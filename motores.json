@@ -912,7 +912,10 @@
         "no-top-gradient-siempre"
       ],
       "grupo": "No top gradient",
-      "variante": "Con F11"
+      "variante": "Con F11",
+      "origen": {
+        "web": "https://gta6-mods.fr/es/no-top-gradient/"
+      }
     },
     {
       "id": "no-top-gradient-siempre",
@@ -947,7 +950,10 @@
       "categoria": "Scripts",
       "requiere": [
         "vise"
-      ]
+      ],
+      "origen": {
+        "repo": "keiranross/lightbar"
+      }
     },
     {
       "id": "controller-icons-xbox",
@@ -967,7 +973,11 @@
         "m0-mod-menu",
         "menyoo-dx12-v3-6-85d2e8"
       ],
-      "foto": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/all-icons.png"
+      "foto": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/all-icons.png",
+      "origen": {
+        "repo": "thyaguster/gta-vi-controller-icons-mod",
+        "web": "https://gta6-mods.fr/es/controller-icons-mod/"
+      }
     },
     {
       "id": "controller-icons-ps",
@@ -987,7 +997,10 @@
         "m0-mod-menu",
         "menyoo-dx12-v3-6-85d2e8"
       ],
-      "foto": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/all-icons.png"
+      "foto": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/all-icons.png",
+      "origen": {
+        "repo": "thyaguster/gta-vi-controller-icons-mod"
+      }
     },
     {
       "id": "controller-icons-teclado",
@@ -1007,7 +1020,10 @@
         "m0-mod-menu",
         "menyoo-dx12-v3-6-85d2e8"
       ],
-      "foto": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/all-icons.png"
+      "foto": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/all-icons.png",
+      "origen": {
+        "repo": "thyaguster/gta-vi-controller-icons-mod"
+      }
     },
     {
       "id": "larp-movil",
@@ -1026,6 +1042,9 @@
         "LARP_PHONE_WEB": "1",
         "LARP_PHONE_WEB_KEY": "F8",
         "LARP_TRAINER": "1"
+      },
+      "origen": {
+        "repo": "aaddrruuss/larp-phone-mod"
       }
     },
     {
@@ -1040,7 +1059,10 @@
       "archivo": "mod-larp-tv-20261213183958.zip",
       "fecha": "2026-12-13T20:00:00Z",
       "categoria": "Scripts",
-      "foto": "https://opengraph.githubassets.com/1/aaddrruuss/larp-phone-mod"
+      "foto": "https://opengraph.githubassets.com/1/aaddrruuss/larp-phone-mod",
+      "origen": {
+        "repo": "aaddrruuss/larp-phone-mod"
+      }
     }
   ]
 }

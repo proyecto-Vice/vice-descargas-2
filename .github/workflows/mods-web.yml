@@ -1,0 +1,34 @@
+# Una vez al día: añade al launcher los mods nuevos de la web de mods que se pueden poner (ver .github/scripts/mods_web.py).
+name: Mods de la web
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mods-web
+  cancel-in-progress: false
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Revisar la web
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -I .github/scripts/mods_web.py
+      - name: Guardar
+        run: |
+          if [ -n "$(git status --porcelain motores.json mods-web.json)" ]; then
+            git config user.name santhysanthy
+            git config user.email 152785723+santhysanthy@users.noreply.github.com
+            git add motores.json mods-web.json
+            git commit -m "Mods de la web: revisión diaria"
+            git pull --rebase origin main
+            git push
+          fi
