@@ -1156,10 +1156,10 @@
     }
   ],
   "viper": {
-    "version": "0.3.7",
-    "url": "https://github.com/viper-community/viper/releases/download/v0.3.7/viper-0.3.7-windows.zip",
-    "sha": "bff3d11345317f5eb8604fa29c7736ab9fc1236e93b6f2da87ccaf8ba8256d7d",
-    "tam": 5256018,
+    "version": "0.3.8",
+    "url": "https://github.com/viper-community/viper/releases/download/v0.3.8/viper-0.3.8-windows.zip",
+    "sha": "50bd63dedfc2f53c345aabe0ecda00d43554213ab4159443564059ef819a7c4a",
+    "tam": 5307845,
     "apartados": [
       "Trainers y menús",
       "Apariencia y modelos",
@@ -2383,7 +2383,7 @@
         ]
       }
     ],
-    "fecha": "2026-12-13T21:23:22+00:00"
+    "fecha": "2026-12-13T21:31:26+00:00"
   },
   "movido": "proyecto-Vice/vice-descargas-2"
 }
