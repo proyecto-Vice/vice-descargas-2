@@ -1,0 +1,270 @@
+{
+ "default-mod": {
+  "en": "In-game F4 trainer menu: spawn vehicles, weapons, teleport, weather, time, and World toggles.",
+  "es": "Menú de trucos en el juego (F4): saca coches y armas, teletransporte, clima, hora y opciones del mundo."
+ },
+ "model-replacement": {
+  "en": "Replace any character, NPC or vehicle (F8 menu): swap in-game models (Jason, Lucia, Mandy, Vickie or any ped/vehicle) with forced outfits, put a look saved with the Appearance Menu mod on anyone (also one nearby character you pick; the menu shows which preset is in use), a replaced character keeps doing what the original did (a club dancer keeps dancing, and her lines move the new face), copy the ",
+  "es": "Cambia cualquier personaje, NPC o coche (menú F8): pon otro modelo (Jason, Lucía, Mandy, Vickie o cualquier persona o vehículo) con ropa fija, ponle a cualquiera un look guardado con Appearance Menu (también a alguien cercano que elijas). El personaje cambiado sigue haciendo lo mismo que el original (una bailarina sigue bailando y sus frases mueven la cara nueva)…"
+ },
+ "appearance-menu": {
+  "en": "Browse and apply outfits, clothing slots, presets, and NPC models for Jason, Lucia, and partners. Custom NPC presets pinned to Auto Lucia / Auto Jason use native ARCHETYPE_MAP redirection so your protagonist identity stays 100% intact (switch wheel, weapons, money, car trunk, and garages all work natively). v0.1.7 adds a persisted Presets: Clothing Only (Keep Hair/Skin/Tattoos) toggle in the Prese",
+  "es": "Mira y pon ropa, prendas por huecos, conjuntos guardados y modelos de NPC para Jason, Lucía y sus parejas. Los conjuntos de NPC fijados a Lucía o Jason mantienen intacto a tu protagonista (rueda de cambio, armas, dinero, maletero y garajes funcionan igual). Opción para poner solo la ropa (sin cambiar pelo, piel ni tatuajes)."
+ },
+ "outfit-lock": {
+  "en": "Outfit Tools: Outfit Lock, Better Outfit Layers and NPC Slot Unequip in one mod, one menu on F7 (Num 5 opens NPC Slot Unequip directly; an optional layers_menu key opens Outfit Layers). Each part has its own on/off switch, and your old settings, presets and pinned outfits carry over. Menus and messages in 21 languages (follows the language picked in the VIper launcher). OUTFIT LOCK: lock your full",
+  "es": "Herramientas de ropa: bloquear conjunto, capas de ropa mejores y quitar prendas a NPC, todo en un menú con F7 (Num 5 abre directamente el de los NPC). Cada parte se puede encender o apagar y se conservan tus ajustes y conjuntos. Menús en 21 idiomas (usa el idioma elegido en VIper)…"
+ },
+ "epoch-menu": {
+  "en": "Mod Menu with Chaotic Options, 390 cars, RGB Paint, Underglow, Epoch Saber, Blackwall quickhacks & more (Insert or L3+R3).",
+  "es": "Menú de mods con opciones caóticas, 390 coches, pintura RGB, luces de neón por debajo, sable Epoch, hackeos Blackwall y más (Insert o L3+R3)."
+ },
+ "waypoint": {
+  "en": "F10 saves where you stand, F11 takes you back there instantly.",
+  "es": "F10 guarda el sitio donde estás y F11 te lleva allí al instante."
+ },
+ "spotify-radio": {
+  "en": "Links Spotify to GTA VI's in-game car radio. Auto-plays/pauses Spotify when tuning radio to OFF. Requires Spotify Premium.",
+  "es": "Conecta Spotify con la radio del coche. Spotify suena o se pausa solo al poner la radio en APAGADA. Necesita Spotify Premium."
+ },
+ "unlock-map": {
+  "en": "Reveal and explore all 6 regions of Leonida: color-coded landmark blips, region outlines, GPS waypoints, custom pins and safe-drop fast travel (F12 menu, 0 toggles the blips). Includes Saved Spot: Num 1 saves where you stand, Num 2 takes you back.",
+  "es": "Descubre y explora las 6 regiones de Leonida: marcas de lugares por colores, bordes de regiones, rutas de GPS, chinchetas propias y viaje rápido seguro (menú F12; 0 enciende o apaga las marcas). Incluye «sitio guardado»: Num 1 guarda donde estás y Num 2 te lleva allí."
+ },
+ "everyone-is-mandy": {
+  "en": "Replaces everyone in Vice City (except Jason) with Mandy in her Pipeworks outfit. Press F8 in-game to customize character swaps and forced outfits.",
+  "es": "Cambia a toda la gente de Vice City (menos Jason) por Mandy con su ropa de Pipeworks. F8 en el juego para elegir cambios de personaje y ropa."
+ },
+ "noclip-menu": {
+  "en": "Single-player menu for VIper (Delete to open). Noclip freezes you in the air with collision and gravity off: move along the camera, jump up, crouch down. Also heal, invincibility, never wanted, waypoint teleport, vehicle repair, noon, and clear weather.",
+  "es": "Menú para un jugador (Supr lo abre). El noclip te deja flotando sin choques ni gravedad: te mueves hacia donde mira la cámara, saltar sube y agacharte baja. También curarte, invencible, sin estrellas de búsqueda, teletransporte al punto marcado, arreglar el coche, mediodía y cielo despejado."
+ },
+ "first-person-view": {
+  "en": "Toggle first person view ON and OFF: Ctrl + Shift + F5 or long press Back button on controller (XInput only)",
+  "es": "Activa o quita la vista en primera persona: Ctrl + Mayús + F5, o mantén pulsado el botón Atrás del mando (solo XInput)."
+ },
+ "local-music-player": {
+  "en": "Plays your own MP3 files from a music folder in GTA VI. No Spotify Premium needed. Uses VIper SDK + Python bridge (MCI audio playback). Hotkeys: / (play/pause), Right (next), Left (prev), Down (stop). Controller support via INPUT_CONTEXT button.",
+  "es": "Pon tus propios MP3 en el juego desde una carpeta de música. Sin Spotify Premium. Teclas: / (reproducir/pausa), Derecha (siguiente), Izquierda (anterior), Abajo (parar). También con mando."
+ },
+ "viper-fps": {
+  "en": "A performance mod for GTA VI on VIper. It shows your FPS and frame-time graph on screen, tracks 1% lows and stutter, and can automatically drop or raise visual quality to hold your target frame rate. It also logs hitches with map locations, runs benchmarks, and gives tips on what's costing you frames.",
+  "es": "Mod de rendimiento: muestra en pantalla los FPS y la gráfica de tiempos de fotograma, mide los mínimos del 1% y los tirones, y puede bajar o subir la calidad sola para mantener los FPS que quieras. También apunta los tirones con el sitio del mapa, hace pruebas de rendimiento y te da consejos sobre qué te quita FPS."
+ },
+ "squirtles-viper-trainer": {
+  "en": "Squirtles VIper Trainer mod menu.",
+  "es": "Menú de trucos Squirtles VIper Trainer."
+ },
+ "safehouses": {
+  "en": "Claim any house or interior as a persistent safehouse with map blips, Sleep & Autosave, Wardrobe (3 outfit slots + clothing editor), Heal & Ammo Refill, Interior NPC Clearing, and Driveway Vehicle Persistence. v0.2.0 adds built-in Chapter 4 Hotel (Suite 701) with proximity lobby elevator & 7th-floor door warps.",
+  "es": "Convierte cualquier casa o interior en tu escondite: marca en el mapa, dormir y guardar partida, armario (3 conjuntos y editor de ropa), curarte y recargar munición, vaciar el interior de NPC y que los coches de la entrada se queden. Incluye la suite 701 del hotel del capítulo 4 con ascensor."
+ },
+ "leonida-first-response": {
+  "en": "A police career for GTA VI with 911 calls built in. Go on duty in an officer uniform, spawn police, SWAT, fire and EMS vehicles, run traffic stops, detain and book suspects, answer dispatch callouts and call AI backup. Off duty, dial 911 (9) and a patrol car really drives to you; press 9 twice to send it to your map waypoint. Calling never gives you a wanted level.",
+  "es": "Carrera de policía con llamadas al 911. Ponte el uniforme, saca coches de policía, SWAT, bomberos y ambulancia, haz controles de tráfico, detén y ficha sospechosos, atiende avisos y pide refuerzos. Fuera de servicio, marca el 911 (9) y una patrulla viene de verdad; pulsa 9 dos veces para mandarla a tu punto marcado. Llamar nunca te da estrellas."
+ },
+ "remove-flight-ceiling": {
+  "en": "Everything for flying in one menu (F10) plus a custom VIper Launcher settings panel. Flight Ceiling & Altitude HUD: fly past the ~850m ceiling without stalls or engine damage, mute stall alarms, boost climb, and see a live MSL/AGL/vertical-speed readout. My Hangar: register aircraft as yours, save parking spots at airstrips, the airport or helipads, and find each owned aircraft waiting on its spot",
+  "es": "Todo para volar en un menú (F10) y un panel de ajustes en VIper. Sin techo de vuelo: pasa de los ~850 m sin que el motor se cale ni se rompa, quita las alarmas, sube más rápido y ve la altitud y la velocidad vertical en pantalla. Mi hangar: registra aviones como tuyos, guarda sitios para aparcarlos en pistas, el aeropuerto o helipuertos y encuéntralos esperándote…"
+ },
+ "kyoda-s-better-bodyguard": {
+  "en": "A full bodyguard menu (F3): call a guard of any of the game's 1,664 named characters (with search), copy someone nearby or recruit the nearest person. Guards are armed, invincible, never flee, follow you on foot and in your vehicle, and defend you. Orders (follow, wait, attack, bring back, dismiss), per-guard list, options (invincible, never flee, hold position, sharpshooters, formation).",
+  "es": "Menú completo de guardaespaldas (F3): llama a uno entre los 1.664 personajes del juego (con buscador), copia a alguien cercano o recluta al más cercano. Van armados, son invencibles, no huyen, te siguen a pie y en coche y te defienden. Órdenes (seguir, esperar, atacar, volver, despedir), lista de guardias y opciones (invencibles, no huir, mantener posición, francotiradores, formación)."
+ },
+ "vehicle-tracker-remover": {
+  "en": "Strip anti-theft trackers, immobilizers, and alarms from any stolen or restricted vehicle in one click — or auto-strip on enter. v0.2.0 adds Register as Personal Vehicle (marks owned, garage-saveable, unstealable, with a Personal Vehicle map blip).",
+  "es": "Quita localizadores, inmovilizadores y alarmas de cualquier coche robado o restringido con un clic (o solo al subirte). También registrarlo como coche personal (tuyo, se guarda en el garaje, no te lo roban y sale en el mapa)."
+ },
+ "max-fitness-stats": {
+  "en": "Muscle and Weight sliders (the game's body values plus the fitness app levels; they do not change how the body looks yet), one-click Max All Fitness Stats (Strength, Cardio/Stamina, Health, Focus/Special Ability, Shooting, Lung Capacity, Stealth, Driving, Flying), 0-100% sliders for each, values put back after every load, a Lock that keeps your values while you play, Infinite Focus and Infinite St",
+  "es": "Barras de músculo y peso, poner al máximo todas las estadísticas con un clic (fuerza, resistencia, salud, concentración, tiro, pulmones, sigilo, conducción, vuelo), una barra de 0 a 100% para cada una, que se mantengan al cargar partida, un bloqueo para que no bajen mientras juegas, concentración y resistencia infinitas…"
+ },
+ "bank-balance-editor": {
+  "en": "Edit Jason and Lucia bank account balances (up to $2,000,000,000), raise the $20,000 pocket cash cap, plus cash wallet top-up, Set Cash Wallet To (exact amount: $0 / $10K / $100K / $1M / $10M / half the cap) and safehouse stash editor.",
+  "es": "Cambia el dinero del banco de Jason y Lucía (hasta 2.000.000.000 $), sube el límite de 20.000 $ en efectivo, recarga la cartera o ponle una cantidad exacta (0, 10.000, 100.000, 1 millón, 10 millones o la mitad del límite) y edita el alijo del escondite."
+ },
+ "controls": {
+  "en": "Native keyboard-and-mouse controls for GTA VI with added Mouse Look tuning! Maps keys and mouse buttons to the game's own actions with three layout presets, dynamic on-screen K&M prompts, and full mouse look sensitivity, acceleration, aim overdrive, vertical gain, smoothing, deadzone, and invert-Y sliders in the settings panel.",
+  "es": "Controles de teclado y ratón de verdad, con ajustes de la cámara con el ratón. Asigna teclas y botones a las acciones del propio juego con tres distribuciones, avisos de teclas en pantalla, y sensibilidad, aceleración, ayuda al apuntar, ganancia vertical, suavizado, zona muerta e invertir eje Y en el panel de ajustes."
+ },
+ "fpv-drone": {
+  "en": "Complete FPV drone simulation: acro physics, Inspire mode, Dual OP gimbal, Betaflight/Actual/KISS rates, and XInput support (Ctrl+F6 to arm, Ctrl+F8 for menu).",
+  "es": "Simulador completo de dron FPV: física acrobática, modo Inspire, cardán doble, tasas Betaflight/Actual/KISS y mando XInput (Ctrl+F6 para armarlo, Ctrl+F8 para el menú)."
+ },
+ "collectibles-highlighter": {
+  "en": "Highlights nearby pickups with minimap blips and spinning 3D beacons, now sorted by the game's own item data into categories: Weapons & Ammo (red), Collectibles (yellow), Consumables (green), Magazines & Books (blue), Cash & Valuables (pink), Junk & Props (off by default) and Unidentified (white markers; plain map pips, the game has no white pip). Weapons always count as Weapons & Ammo, never as t",
+  "es": "Marca los objetos que hay cerca con puntos en el minimapa y balizas 3D que giran, por categorías con los datos del propio juego: armas y munición (rojo), coleccionables (amarillo), consumibles (verde), revistas y libros (azul), dinero y objetos de valor (rosa), basura (apagado de serie) y sin identificar (blanco)…"
+ },
+ "manual-transmission": {
+  "en": "Full manual transmission for GTA VI: real gearbox hooks for R/N/1-8 manual shifting, downshift RPM blips, free-revving Neutral with engine sound, exhaust pops and roll coal (the game's black engine smoke, load-based: hard acceleration, launches, uphill and free-revs, with an intensity setting), auto or manual clutch with stall simulation (hold L1/LB or R1/RB on a controller), controller presets, a",
+  "es": "Cambio manual completo: marchas R/N/1-8 de verdad, golpe de gas al reducir, punto muerto con sonido del motor, petardeos y humo negro del escape según la carga, embrague automático o manual con calado (L1/LB o R1/RB en el mando), configuraciones de mando…"
+ },
+ "weapon-cycle": {
+  "en": "Cycle between multiple owned weapons of the same type (e.g. multiple pistols, rifles, shotguns, SMGs, melee) without dropping your current gun. Press Num + / Num - to cycle within your held category, or the menu key the launcher assigns for the grouped Loadout Switcher menu (all keys rebindable).",
+  "es": "Cambia entre varias armas del mismo tipo que tengas (varias pistolas, rifles, escopetas, subfusiles o cuerpo a cuerpo) sin soltar la que llevas. Num + / Num - para pasar dentro del tipo que tienes en la mano, o la tecla del menú que ponga el launcher (todas las teclas se pueden cambiar)."
+ },
+ "mission-selector": {
+  "en": "Jump straight to active mission markers, teleport to story chapter hubs, launch or replay story mission scripts, and skip/abort stuck missions. v0.1.1 fixes a 0xC0000005 crash in BlipMgr scanning by reading blip coordinates directly without calling HUD::DOES_BLIP_EXIST.",
+  "es": "Ve directo a las marcas de misiones activas, teletranspórtate a los puntos de cada capítulo, empieza o repite misiones de la historia y salta o cancela misiones atascadas."
+ },
+ "driveby-any-weapon": {
+  "en": "The game's own drive-by with any gun: rifles, shotguns, snipers, launchers, SMGs and pistols. The gun stays in your hand in the car and the game aims and fires it (its own ammo and damage), using the pistol drive-by animation for guns the game has none for, instead of the empty-handed middle finger. Aim or shoot from a car with empty hands to draw your drive-by weapon (picked in the menu, else the",
+  "es": "Dispara desde el coche con cualquier arma: rifles, escopetas, francotiradores, lanzacohetes, subfusiles y pistolas. El arma se queda en tu mano y el juego apunta y dispara con ella (su munición y su daño), usando la animación de la pistola para las que no tienen, en vez de sacar el dedo con la mano vacía…"
+ },
+ "weather-fix": {
+  "en": "Lets GTA VI's own weather system run on 1.0.2.1. The game picks every day's weather from the season of the story chapter you reached (winter, spring, summer, autumn, each with Rockstar's own day patterns), but on 1.0.2.1 it never leaves the first chapter's mostly-clear winter, so it looks stuck on sunny. This mod makes the season choice the game misses, through the same script command the game use",
+  "es": "Deja funcionar el clima del propio juego en la versión 1.0.2.1. El juego elige el tiempo de cada día según la estación del capítulo al que has llegado (invierno, primavera, verano, otoño), pero en la 1.0.2.1 nunca sale del invierno casi despejado del primer capítulo y parece que siempre hace sol. Este mod hace esa elección de estación que el juego se salta…"
+ },
+ "dual-wield": {
+  "en": "Shoot two guns at once with a visible 3D off-hand weapon in your left hand! The second gun stays in your left hand through idle, walking, aiming and firing (held like your right-hand gun, mirrored), lines up with your right gun while you aim, and copies your right-hand gun's textures. Pick any weapon as the off-hand gun or mirror the one you hold; Auto/Pistol/SMG/Rifle grip profiles with fine-tune",
+  "es": "Dispara dos armas a la vez, con la segunda visible en la mano izquierda. Se queda en tu mano al estar quieto, andar, apuntar y disparar (sujeta como la de la derecha, en espejo), se alinea al apuntar y copia las texturas de la otra. Elige cualquier arma para la izquierda o repite la que llevas; perfiles de agarre automático, pistola, subfusil y rifle con ajuste fino…"
+ },
+ "viper-vr": {
+  "en": "True OpenXR D3D12 VR for GTA VI (VDXR / Quest / SteamVR)! v0.3.17: Comfort Screen (Off / 90% / 80% / 70%) shows the whole picture on a smaller part of your headset view, so the HUD corners (also where the HUD is part of the picture, as on LarpCity) come inside the comfortable view; HUD Distance (1.0 / 1.5 / 2.5 / 4.0 m) moves the HUD layer and panels farther away at the same size; new HUD Placemen",
+  "es": "Realidad virtual de verdad (OpenXR D3D12: VDXR, Quest, SteamVR). Pantalla cómoda (apagada, 90%, 80%, 70%) para ver toda la imagen en una parte más pequeña de las gafas, así las esquinas de la interfaz quedan a la vista; distancia de la interfaz (1, 1,5, 2,5 o 4 m) y nuevas posiciones de la interfaz…"
+ },
+ "crime-syndicate": {
+  "en": "Run your own gang with the live 3D in-hand SYNDICATE OS phone UI (D-Pad Up / Up Arrow to open, LB/RB or Q/E for tabs, D-Pad/Arrows to navigate, A/Cross/Enter to act, Y/Triangle/Tab to toggle Stock GTA Phone, B/Circle/Backspace to close — classic mod menu also kept!). Recruit up to 96 soldiers, call backup, run High-Risk Ops (The Yacht Job & Military Jet Heist) with Luxury SUV Manager briefings, an",
+  "es": "Dirige tu propia banda con un móvil SYNDICATE OS en 3D en la mano (cruceta arriba o flecha arriba para abrirlo, LB/RB o Q/E para las pestañas, A/X/Intro para elegir, B/Círculo/Retroceso para cerrar; también tiene el menú de siempre). Recluta hasta 96 soldados, pide refuerzos y haz golpes de alto riesgo (el del yate y el del avión militar)…"
+ },
+ "no-hunger": {
+  "en": "Disables hunger decay and fatigue with a single clean No Hunger toggle and Instant Full Refill. Clears fatigue/overfed/sickness, locks body weight & regen attributes.",
+  "es": "Quita el hambre y el cansancio con un solo interruptor y rellenado instantáneo. Quita el cansancio, el empacho y la enfermedad, y fija el peso y la regeneración."
+ },
+ "dualsense-options": {
+  "en": "Everything for playing GTA VI with a PS5 or PS4 controller, in one menu (menu key: assigned in the launcher's Key Bindings). Adaptive Triggers & Rumble: removes the R2 speed-limiter wall while driving (or turns R2 off while driving, or keeps the game's effect) while keeping the game's road feel on R2 (pot holes, curbs, surface), pedal weight and engine vibration; optional Keep Trigger Feel in Race",
+  "es": "Todo para jugar con un mando de PS5 o PS4 en un menú (su tecla se pone en Key Bindings del launcher de VIper). Gatillos adaptativos y vibración: quita el tope del R2 al conducir (o apaga el R2 conduciendo, o deja el efecto del juego) manteniendo el tacto de la carretera en el R2 (baches, bordillos, firme), el peso del pedal y la vibración del motor…"
+ },
+ "paired-anim-player": {
+  "en": "Synced two-ped animation player & testing framework for GTA VI. Lock a partner ped, configure anim dict/clip names or 0x... JOAAT hashes in the launcher UI, align & freeze/uncollide both peds, and play synced scripted & facial animations (F11 menu).",
+  "es": "Reproduce animaciones sincronizadas de dos personas (y sirve para probarlas). Fija a una pareja, pon los nombres de las animaciones o sus códigos 0x… en el launcher, alinea y congela a los dos sin que choquen y reproduce animaciones y gestos sincronizados (menú F11)."
+ },
+ "hostage-shield": {
+  "en": "Grab any nearby NPC or police officer as a human shield anywhere in freeroam (2 or L1/LB + Triangle/Y on PS5/Xbox controllers), disarm armed hostages on grab, aim and shoot at enemies while holding them (with configurable Escape Difficulty, human-shield bullet absorption, and enemy hesitation), shove/throw them forward (3 or L1/LB + Circle/B), or execute them point-blank (4 or L1/LB + Square/X). I",
+  "es": "Coge a cualquier NPC o policía cercano como escudo humano en el mundo libre (2, o L1/LB + Triángulo/Y en el mando), desarma a los rehenes armados al cogerlos, apunta y dispara a los enemigos mientras lo sujetas (con dificultad de escape ajustable y el rehén parando balas), empújalo hacia delante (3, o L1/LB + Círculo/B) o remátalo (4, o L1/LB + Cuadrado/X)…"
+ },
+ "dive-and-shoot": {
+  "en": "Max Payne-style shootdodge action dive and 360-degree tactical combat roll while shooting on land. Trigger with Aim + Jump (RMB+Space / LT+A / L2+Cross on DualSense), Sprint + Aim + Jump, or 1 (the digit-row 1, rebindable) to dive or roll forward, sideways, or backward while firing real rounds from your equipped weapon directly toward your crosshair (native gunshot audio, muzzle flash, tracers, an",
+  "es": "Salto en cámara lenta al estilo Max Payne y voltereta táctica de 360° disparando. Se hace con Apuntar + Saltar (clic derecho + Espacio, LT+A o L2+X), Correr + Apuntar + Saltar, o la tecla 1 (se puede cambiar), hacia delante, a los lados o hacia atrás, disparando balas de verdad con tu arma hacia la mira (con el sonido, el fogonazo y las trazadoras del juego)…"
+ },
+ "fps-balance": {
+  "en": "balances fps",
+  "es": "Equilibra los FPS."
+ },
+ "enemy-marker": {
+  "en": "Scan and mark all hostile enemies, cops/SWAT/LEO, gang members, mission enemies, and guard/attack dogs (K9) within 25m–150m with color-coded minimap blips AND universal 3D-projected Scaleform overhead markers (works on Darner, LARP & VIctory — visible through cover and in Focus!). Finds enemies by the game's own hostility in both directions (how they treat you and how you treat them), combat tasks",
+  "es": "Busca y marca a todos los enemigos, policías y SWAT, pandilleros, enemigos de misión y perros guardianes o policía (K9) a 25-150 m, con puntos de colores en el minimapa y marcas encima de sus cabezas en 3D que se ven a través de paredes y en modo concentración (funciona en Darner, LARP y VIctory)…"
+ },
+ "partner-loot": {
+  "en": "Everything you do with your partner (Lucia, Jason or a companion) in one menu. Loot Command (7): send them to gather nearby cash, pickups, smashed jewelry cases and interior loot, with Auto-Loot when robbing, a search radius and instant Regroup/Stop. Slap & Relationship (8): a playful slap with the game's own animations and relationship-aware reactions (a flinch, a smile and a nod on good terms; a",
+  "es": "Todo lo que haces con tu pareja (Lucía, Jason o un acompañante) en un menú. Saquear (7): mándala a coger dinero, objetos, vitrinas de joyas rotas y botín de interiores cerca, con saqueo automático al robar, radio de búsqueda y reagrupar o parar al instante. Bofetada y relación (8): una bofetada de broma con animaciones del juego y reacciones según cómo os llevéis…"
+ },
+ "fps-booster": {
+  "en": "Toggle reduced traffic density to boost FPS and reduce lag.",
+  "es": "Activa o quita menos tráfico para ganar FPS y reducir el lag."
+ },
+ "kidnap-ransom": {
+  "en": "Grab NPCs at gunpoint and shove them into a car (5), then press 5 again to call the family: a ransom drop-off point appears on the map. Backseat Ambush (6): hide in the back seat of a parked 4-door car and the owner drives you to your waypoint at gunpoint. Armed/LEO targets fight back, witnesses call the cops, Wealthy VIP / Cartel / Civilian captives with jewelry & drug bag loot, safehouse holding",
+  "es": "Coge a NPC a punta de pistola y mételos en un coche (5); pulsa 5 otra vez para llamar a la familia y sale en el mapa el punto de entrega del rescate. Emboscada en el asiento de atrás (6): escóndete detrás en un coche aparcado de 4 puertas y el dueño te lleva a tu punto marcado a punta de pistola. Los armados y policías se defienden, los testigos llaman a la policía…"
+ },
+ "couch-coop": {
+  "en": "San Andreas-style shared-screen 2-player local co-op for GTA VI! Player 2 controls Jason/Lucia using a 2nd controller of any kind: Xbox, PlayStation/DualSense or one of each (or Keyboard IJKL fallback) — plus a \"Block P2 Pad from P1\" toggle for Keyboard & Mouse + 1 Controller setups — with full movement, sprinting, aiming/shooting with an on-screen aim reticle and target lock, real melee strikes, ",
+  "es": "Cooperativo local para 2 jugadores en la misma pantalla, al estilo San Andreas. El jugador 2 maneja a Jason o Lucía con un segundo mando de cualquier tipo (Xbox, PlayStation/DualSense o uno de cada; o el teclado con IJKL), con opción para usar teclado y ratón más un mando. Moverse, correr, apuntar y disparar con mira en pantalla y fijar objetivo, golpes cuerpo a cuerpo de verdad…"
+ },
+ "open-carry": {
+  "en": "Prevents store clerks and civilians from panicking or calling 911 when you peacefully carry or hold weapons in public or inside shops. Immediately restores normal AI and law enforcement reactions if you fire a weapon, aim at a ped/clerk, attack, cause explosions, or already have a legitimate wanted level.",
+  "es": "Los dependientes y la gente no se asustan ni llaman al 911 cuando llevas armas tranquilamente en la calle o en tiendas. Todo vuelve a la normalidad si disparas, apuntas a alguien, atacas, causas explosiones o ya tienes estrellas."
+ },
+ "wheel-support": {
+  "en": "Wheel support with FFB and external handbrake support (currently G920, G29 coming soon)",
+  "es": "Soporte de volante con force feedback y freno de mano externo (por ahora G920; el G29 llegará pronto)."
+ },
+ "encrypted-trainer": {
+  "en": "Migrated to VIper from □ΞnCrypTΞD□ source! Full 10-category trainer: Player (Superman fly, forcefield, magnet, outfits), Story (cutscene/mission skip, autosave), Weapons (Gravity Gun, infinite ammo), Vehicles (rainbow car, autopilot, mods), Spawner & Object Grabber, 165 Leonida & Vice City landmarks, Time/Weather, World Chaos (Black Hole, Meteor Shower, Bodyguard Squad), and Free Camera. Press F6 ",
+  "es": "Trainer completo de 10 apartados: jugador (volar como Superman, campo de fuerza, imán, ropa), historia (saltar escenas y misiones, autoguardado), armas (pistola de gravedad, munición infinita), vehículos (coche arcoíris, piloto automático, mejoras), aparecer y coger objetos, 165 lugares de Leonida y Vice City, hora y clima, caos en el mundo (agujero negro, lluvia de meteoritos, escuadrón de guardaespaldas) y cámara libre. F6…"
+ },
+ "local-music-player-auto": {
+  "en": "Plays your own MP3s in GTA VI, only while the radio wheel is on your chosen station. Starts its own audio bridge, hides the console, exits with the game, shuffles, and has a settings panel.",
+  "es": "Pon tus propios MP3, solo cuando la ruleta de la radio está en la emisora que elijas. Arranca solo su puente de audio, esconde la consola, se cierra con el juego, reproduce al azar y tiene panel de ajustes."
+ },
+ "passenger-seat-stash": {
+  "en": "Use a car's passenger seat like a trunk: change into saved outfits #1-#3 (saved from the menu away from vehicles), stash the weapon in hand or Store All Big Guns (long guns only: pistols, binoculars and the fishing rod stay on you) and take any one back. Motorcycles: strap up to 2 rifles/shotguns (no storage box). Bicycles: 1 strapped rifle. Police spot strapped rifles. INVENTORY ANYWHERE: the tru",
+  "es": "Usa el asiento del copiloto como maletero: cámbiate a los conjuntos guardados 1-3, guarda el arma que llevas o todas las armas grandes (las pistolas, los prismáticos y la caña se quedan contigo) y saca la que quieras. Motos: hasta 2 rifles o escopetas atados. Bicis: 1 rifle. La policía ve los rifles atados. Inventario en cualquier sitio…"
+ },
+ "weaponized-aircraft": {
+  "en": "Press F9 (rebindable in Key Bindings) to spawn every Buzzard, Valkyrie, Sea Sparrow, Lazer, and military/unnamed aircraft variant in GTA VI's live catalog, and browse or auto-equip native vehicle weapon/customisation items (ADD_VEHICLE_CUSTOM_ITEM) by slot. Includes a diagnostic viper.log dumper for locking in 1-click weaponized presets.",
+  "es": "F9 (se puede cambiar) saca cualquier Buzzard, Valkyrie, Sea Sparrow, Lazer y avión militar o sin nombre del catálogo del juego, y deja ver o poner solas las armas y mejoras de cada hueco. Incluye un volcado en viper.log para preparar configuraciones armadas de un clic."
+ },
+ "ped-shared-assets": {
+  "en": "Keep access to Jason & Lucia's wallet cash, bank balance, owned weapons & ammo, stats/armor, and saved personal vehicle when playing as any pedestrian (via Character Swap or Appearance Menu)! Features live bidirectional cash/bank sync, automatic weapon & ammo mirroring, and a Summon Last Protagonist Vehicle action.",
+  "es": "Sigue teniendo el dinero en mano y en el banco, las armas y munición, las estadísticas y el blindaje, y el coche personal de Jason y Lucía cuando juegas con cualquier otro personaje (con Character Swap o Appearance Menu). Dinero sincronizado en los dos sentidos, armas copiadas solas y opción para traer el último coche del protagonista."
+ },
+ "better-snapmatic": {
+  "en": "Full-resolution PNG/BMP screenshots to a folder you choose (Pause), Snapmatic photos (X) and Reels (Num *) posted to Jason's or Lucia's profile with contact reactions and a browser gallery, and a clean frame without depth of field or vignette (Num .). Each part has its own on/off switch.",
+  "es": "Capturas a resolución completa en PNG o BMP a la carpeta que elijas (Pausa), fotos de Snapmatic (X) y Reels (Num *) publicados en el perfil de Jason o Lucía con reacciones de contactos y galería, e imagen limpia sin desenfoque ni viñeta (Num .). Cada parte se puede encender o apagar."
+ },
+ "ps-button-prompts": {
+  "en": "Replaces GTA VI Xbox button prompts with crisp PlayStation icons (Cross, Circle, Square, Triangle, L1/L2/L3, R1/R2/R3, Touchpad, Options) in both PS5 Monochrome and PS4 Classic Color styles. v0.1.1 replaces square icon geometry with tight circle/rounded-rect vector silhouettes so Pressed button prompts have fully transparent backgrounds (no black box).",
+  "es": "Cambia los iconos de botones de Xbox por los de PlayStation (X, Círculo, Cuadrado, Triángulo, L1/L2/L3, R1/R2/R3, panel táctil, Options), en estilo PS5 monocromo o PS4 de colores, con fondo transparente."
+ },
+ "discord-rich-presence": {
+  "en": "This mod shows what you're doing in GTA VI as your Discord Rich Presence. It updates automatically as you play, showing whether you're on foot, driving a named vehicle, in a cutscene or in the menus, along with your wanted level. Your status also shows images, a party count and Join and Spectate buttons, adjustable from the mod's settings page in the VIper launcher.",
+  "es": "Muestra en tu estado de Discord lo que haces en el juego. Se actualiza solo: si vas a pie, en qué coche, en una escena o en los menús, y tus estrellas. También imágenes, número de jugadores y botones de unirse y mirar, que se ajustan en su página de ajustes de VIper."
+ },
+ "police-chase-ost": {
+  "en": "Plays custom local music tracks automatically during GTA VI police chases, with per-star-level folders (1-star through 5-star), smooth fade-out on escape, and dedicated single-thread MCI audio playback that cleanly stops the previous track before switching tiers (v0.1.2).",
+  "es": "Pone tus canciones automáticamente durante las persecuciones de la policía, con una carpeta por cada nivel de estrellas (1 a 5), fundido suave al escapar y cambio limpio de canción al subir o bajar de nivel."
+ },
+ "vicefy": {
+  "en": "Phone music player and chase soundtrack in one mod (Police Chase OST is now part of Vicefy). PHONE PLAYER: browse all unlocked GTA VI radio stations and tune the radio wheel to one (on foot Vicefy puts the game's headphones on, since the game plays the radio on foot only through them), save favorites, play your own MP3/WAV files from mods/viper-vicefy/music/ on foot or in vehicles, Now Playing ban",
+  "es": "Reproductor de música en el móvil y banda sonora de persecuciones en un solo mod. Móvil: mira todas las emisoras de radio que tengas, ponlas en la ruleta (a pie te pone los cascos del juego), guarda favoritas y escucha tus propios MP3/WAV de la carpeta mods/viper-vicefy/music a pie o en coche…"
+ },
+ "partner-slap": {
+  "en": "Interactive playful partner slap/pat between Jason and Lucia (Alt+G or mod menu) with relationship-aware reactions: happy/smirk expressions and +3 relationship on good terms, angry expression and optional playful slap-back on bad terms. Includes mutual Jason<->Lucia mode, 3s cooldown, tension watcher, and persisted relationship meter.",
+  "es": "Bofetada o palmadita de broma entre Jason y Lucía (Alt+G o el menú del mod) con reacciones según la relación: caras de alegría y +3 de relación si os lleváis bien; enfado y quizá devolverte la bofetada si os lleváis mal. Modo entre Jason y Lucía, 3 s de espera y medidor de relación que se guarda."
+ },
+ "screenshot-mod": {
+  "en": "One-tap full-resolution GTA VI screenshot capture (default F12, rebindable) saving lossless PNG or 24-bit BMP images with timestamps to your custom folder. Includes a VIper Launcher pre-launch setup page to configure destination folder, image format, filename prefix, shutter sound, toast notifications, and hotkeys.",
+  "es": "Capturas a resolución completa con una tecla (F12 de serie, se puede cambiar), en PNG sin pérdida o BMP con fecha, a tu carpeta. Página de ajustes en VIper para elegir carpeta, formato, nombre, sonido de cámara, avisos y teclas."
+ },
+ "viper-vr-motion": {
+  "en": "Experimental add-on for VIper VR: play with Quest / Touch motion controllers. Sticks, triggers, grips and buttons drive the game as an Xbox controller would, with a remappable layout and a left-handed option. Experimental hand-aimed guns: point your hand to aim, pull the trigger to fire. Needs VIper VR 0.3.12 or later; VIper VR itself stays controller-only.",
+  "es": "Complemento experimental para VIper VR: juega con los mandos de movimiento de Quest/Touch. Sticks, gatillos, agarres y botones funcionan como un mando de Xbox, con botones que se pueden cambiar y opción para zurdos. Armas apuntando con la mano (experimental). Necesita VIper VR 0.3.12 o más nuevo."
+ },
+ "fight-club": {
+  "en": "The story's underground fight club, open in free roam: a map blip on the La Perle warehouse by Felisa Field, a menu (its key is set in the launcher's Key Bindings) to go there, pick an opponent (Rookie, Brawler, Bruiser, Champion: more health, bigger purse and odds) and bet $0 to $5,000 of your cash. Fights are real bare-knuckle melee against an AI fighter (the game's own combat AI, empty hands) i",
+  "es": "El club de lucha clandestino de la historia, abierto en el mundo libre: marca en el mapa en el almacén de La Perle junto a Felisa Field y un menú (su tecla se pone en Key Bindings) para ir, elegir rival (Novato, Peleón, Bruto, Campeón: más vida, más premio y mejores apuestas) y apostar de 0 a 5.000 $. Peleas de verdad a puñetazos contra la IA del juego…"
+ },
+ "special-edition-preorder-bonus": {
+  "en": "Unlocks bonus weapon wraps (Tropical, Transparent Tropical, The OG) plus original preorder awards: Daisy Stanier, Ocean Beach garage, wardrobe and cosmetics.",
+  "es": "Desbloquea los diseños de armas extra (Tropical, Tropical transparente, The OG) y los premios de la reserva: Daisy Stanier, el garaje de Ocean Beach, armario y cosméticos."
+ },
+ "prison-life": {
+  "en": "Live the life of an inmate at the Leonida State Prison, the walled compound in the north-west, in free roam. Open the menu (its key is set in the launcher's Key Bindings) and start a 1 to 7 game-day sentence, or turn yourself in while wanted (a day per star). You start in the main hall with the game's own prison guards around and inmates in the yard. Daily routine on the game clock: headcount at 0",
+  "es": "Vive como un preso en la cárcel estatal de Leonida, el recinto amurallado del noroeste, en el mundo libre. Abre el menú (su tecla se pone en Key Bindings) y empieza una condena de 1 a 7 días del juego, o entrégate con estrellas (un día por estrella). Empiezas en la sala principal con los guardias del juego y presos en el patio. Rutina diaria con el reloj del juego…"
+ },
+ "open-all-doors": {
+  "en": "Automatically unlocks locked world and interior doors (businesses, houses, apartments, motels, and buildings) near the player without touching non-door props, and uncaps nearby interior proxies so real interiors stream in as you approach. Includes an in-game menu (key assigned in Key Bindings) with live nearby door and interior status, configurable unlock radius (15m / 25m / 40m / 60m), Auto-Unloc",
+  "es": "Abre solas las puertas cerradas del mundo y de interiores (negocios, casas, pisos, moteles y edificios) cerca de ti sin tocar otros objetos, y carga los interiores de verdad al acercarte. Menú en el juego (tecla en Key Bindings) con el estado de puertas e interiores cercanos, radio de apertura (15, 25, 40 o 60 m) y apertura automática…"
+ },
+ "universal-wheel": {
+  "en": "Universal USB steering wheel, mixed-brand separate pedal, shifter and handbrake support (Moza wheelbase + Fanatec USB pedals, Logitech, Thrustmaster, Simagic, Heusinkveld and any HID/winmm sim rig). Simultaneously reads multiple USB HID and winmm controllers on a background thread (Generic Desktop 0x01 + Simulation Controls 0x02 with full 16-bit precision), injects smooth analog steering, throttle",
+  "es": "Soporte universal de volantes USB y de pedales, palanca y freno de mano de otras marcas (base Moza con pedales Fanatec, Logitech, Thrustmaster, Simagic, Heusinkveld y cualquier equipo HID/winmm). Lee varios mandos USB a la vez con precisión de 16 bits y manda dirección, acelerador… suaves y analógicos."
+ },
+ "police-response-time": {
+  "en": "Customize GTA VI police dispatch response times per crime category: Petty Crime, Common Stores, Jewelry Stores / Pawn Shops, Grand Theft Auto, Gang Spots, and Higher-End Heists. Hooks the game's real police dispatch gates and wanted incident response triggers (0s Instant to 300s+ realistic delays, or Vanilla passthrough) with Realistic, Slow, Fast, Instant, and Vanilla presets, automatic mid-chase",
+  "es": "Elige cuánto tarda en llegar la policía según el delito: delitos menores, tiendas, joyerías y casas de empeño, robo de coches, zonas de bandas y golpes grandes. De 0 s (al instante) a más de 300 s, o como el juego, con perfiles Realista, Lento, Rápido, Instantáneo y Original…"
+ },
+ "euphoria-highfall": {
+  "en": "Restores classic GTA IV/V Euphoria HighFall (CTaskNMHighFall) so jumping or falling off roofs, bridges, and buildings triggers authentic mid-air windmilling and flailing instead of the canned fall loop, plus a showcase submenu for rare & hidden GTA VI NaturalMotion behaviors (HighFall, Dragged, Shot/Writhe, Impact Velocity, Directional Knockback, Rare FallDown, Brace/Balance, Interactive Ragdoll, ",
+  "es": "Recupera las caídas Euphoria clásicas: al saltar o caer de tejados, puentes y edificios el personaje agita brazos y piernas en el aire en vez de la caída enlatada. Incluye un submenú con comportamientos de física raros y ocultos del juego (arrastrado, disparado, golpes, empujones, caídas, equilibrio, muñeco de trapo interactivo…)."
+ },
+ "dualsense-edge-mapper": {
+  "en": "Shared-read native Sony DualSense Edge (054C:0DF2) & DualSense (054C:0CE6) USB and Bluetooth HID mapper that preserves 100% native DualSense haptics, adaptive triggers, and PS5 rumble without DS4Windows or DSX. Maps ALL DualSense & DualSense Edge inputs — PS Button, Mute, Create, Options, Cross/Circle/Square/Triangle, D-Pad, L1/R1/L2/R2, L3/R3, Fn Left/Right, Left/Right Back Paddles (L4/R4), 4-qua",
+  "es": "Mapeo del mando DualSense Edge y DualSense (USB y Bluetooth) que conserva la vibración háptica, los gatillos adaptativos y la vibración de PS5 sin DS4Windows ni DSX. Usa todos los botones: PS, silencio, Crear, Options, X/Círculo/Cuadrado/Triángulo, cruceta, L1/R1/L2/R2, L3/R3, Fn, palancas traseras…"
+ },
+ "gta6-nude": {
+  "en": "removes as many pieces of clothing as it can from player and NPC's",
+  "es": "Quita toda la ropa que puede al jugador y a los NPC."
+ }
+}

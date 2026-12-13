@@ -286,6 +286,10 @@ def viper(mj):
             if i != 'category': en.setdefault(i, [])
             if i != 'category' and nom not in en[i]: en[i].append(nom)
     viejo = {m['id']: m for m in (mj.get('viper') or {}).get('mods', [])}
+    # Descripciones en español (traducciones-viper.json: id -> {en, es}); si el autor cambia el texto, sale en inglés
+    # hasta que se traduzca de nuevo (se avisa en el registro).
+    try: tr = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'traducciones-viper.json'), encoding='utf-8'))
+    except Exception: tr = {}
     mods = []
     for m in cat.get('mods', []):
         if m.get('status'): continue  # en mantenimiento
@@ -301,6 +305,9 @@ def viper(mj):
         e = {'id': m['id'], 'nombre': m.get('name') or m['id'], 'version': m.get('version') or '', 'autor': autor,
              'descripcion': (m.get('description') or '').strip()[:400], 'archivo': f, 'url': u, 'sha': sha, 'tam': m.get('size') or 0,
              'categoria': aps[0], 'licencia': m.get('license') or '', 'fuente': m.get('source') or ''}
+        t = tr.get(m['id']) or {}
+        if t.get('es') and t.get('en') == e['descripcion']: e['descripcion'] = t['es']
+        elif e['descripcion']: say('  VIper sin traducir:', m['id'])
         if aps[1:]: e['tambien'] = aps[1:]
         if foto: e['foto'] = foto
         mods.append(e)
