@@ -1,1 +1,719 @@
-{"version":1,"tema":{"titulo":"VICE","subtitulo":"PROYECTO VICE","color":"#FF46AA","color2":"#963CE6","fondoTono":0,"fondoSat":100,"fondoLuz":100,"arcoiris":false,"arcoirisFondo":true,"arcoirisVel":3,"animacion":"luciernagas","tituloAnim":"flotar","subAnim":"quieto","fondo":"leonida","tituloArriba":"#FFF096","sol":"#FF78BE","rejilla":"#FF50C8","chispas":"#FF78BE","subModo":"texto","animVel":100},"config":{"accesoNombre":"","jugarNombre":"Jugar {titulo} {boton}","aviso":"Con F7 cambias de tercera a primera persona  ·  ¿Te sale un nombre con HP encima de un personaje? Pulsa F8 para quitarlo\n**Progreso del port:** https://buildwatch.online  ·  https://portwatch-vi.xyz","avisoColor":"#FFC83C","partidasBuzon":"59aa4a27e84a398fcd3dbf8723a5aab8","vpnRed":"a581878f7d00b841","enlaceTexto":"","enlaceUrl":"","jugarTexto":"","versionDefecto":"","serieDefecto":"X","dlssDefecto":true,"ocultos":[],"meteoros":true,"chispas":true,"rejilla":true,"trailer":true,"tinte":"#000000","tinteFuerza":0,"versionMinima":"2.19.119"},"botones":[{"id":"nvidia","nombre":"NVIDIA","color":"#76B900","tipo":"integrado","boton":"NVIDIA","acceso":"NVIDIA"},{"id":"amd","nombre":"AMD","color":"#ED1C24","tipo":"integrado","boton":"AMD","acceso":"AMD"},{"id":"whiplash","nombre":"WHIPLASH","color":"#FF8C00","tipo":"integrado","boton":"WHIPLASH","acceso":"WHIPLASH","oculto":true},{"id":"vodka","nombre":"VODKA","color":"#B44CFF","tipo":"motor","marca":"NVIDIA","url":"https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-vodka.zip","sha":"2413c5064b646c822492d50d8da1fd28c40ce407887788b6d9b71fb1cc831862","tam":12461237,"fecha":"2026-12-13T11:42:30Z","parches":[{"url":"https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-vodka-act-20261213112341.zip","sha":"0ecbb710894028c6b307c2995b8b2d11501e584f879467b5912c3e2454a8818d","tam":19799044,"fecha":"2026-12-13T11:42:30Z","archivo":"motor-vodka-act-20261213112341.zip","nota":"VODKA 0.7.0"}],"acceso":"VODKA"}],"mods":[{"id":"kerosene","nombre":"Kerosene (menú de trucos, F5)","descripcion":"Solo versiones larp. F5: menú (coches, ropa, teletransporte...). F11: noclip. Fin: observador fantasma.","destino":"motor","activo":true,"url":"https://github.com/ACDevkit/Kerosene/releases/download/v0.11.1-alpha/Kerosene-0.11.1-alpha-larp.zip","sha":"8e30717aecf466633bc9ca058170e75a6cb30553d0585643ba00c863b0623d9c","tam":6840350,"fecha":"2026-12-07T00:00:00Z","ini":[{"archivo":"../mods/Kerosene/settings.ini","clave":"ghost_key","valor":"End","si":"F4"}],"fuenteId":"1482713329","fuenteZip":"^Kerosene-.*-larp\\.zip$","fuenteVersion":"v0.11.1-alpha"},{"id":"m0-mod-menu","nombre":"M0 Mod Menu (Insert y F3)","descripcion":"Solo versiones larp. Insert: menú de rendimiento (DLSS/FSR, ajustes). F3: entrenador (F4 es del Kerosene).","destino":"motor","activo":true,"url":"https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-m0-mod-menu-20261213132822.zip","sha":"647f40ae23099d2ed702874a3d4c0a1dd9f4228c1bdc1e1fb9f23e7da207599d","tam":2585714,"fecha":"2026-12-08T15:45:29Z","archivo":"mod-m0-mod-menu-20261213132822.zip","ini":[{"archivo":"M0ModMenu/M0Config.ini","seccion":"UI","clave":"trainer_vk","valor":"0x72","si":"0x73"},{"archivo":"M0ModMenu/M0Config.ini","seccion":"UI","clave":"waypoint_vk","valor":"0x22","si":"0x75"}],"fuenteId":"1486722016","fuenteZip":"^M0-Mod-Menu-v.*-Manual-Windows-x64\\.zip$","mapa":[["M0ModMenu/","bin/M0ModMenu/"]],"fuenteVersion":"v2.0.0"},{"id":"chiev-vi","nombre":"Chiev VI (menú en español, Inicio)","descripcion":"Solo versiones larp. Inicio: abre el menú (coches, armas, ropa, teletransporte, tiempo...). Flechas: moverte, Intro: elegir, Retroceso: volver. Idioma: Settings \u003e Language \u003e Español.","destino":"motor","enJuego":true,"activo":true,"url":"https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-chiev-vi-20261209163707.zip","sha":"794eafe9fbd24306922a195313330df99da4c441bf4ad7ef178ea8c7a86ee988","tam":2400368,"fecha":"2026-12-09T16:37:07Z","archivo":"mod-chiev-vi-20261209163707.zip"},{"id":"menyoo-dx12-v3-6-85d2e8","nombre":"Online (menú y cooperativo, F9)","destino":"motor","activo":true,"url":"https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-menyoo-dx12-v3-6-85d2e8-20261213132822.zip","sha":"40344591eb40ac8c63bdd997714c34215cc5b6bb4189677ddd7c124300c85733","tam":86291266,"archivo":"mod-menyoo-dx12-v3-6-85d2e8-20261213132822.zip","fecha":"2026-12-10T15:26:56Z","descripcion":"Solo versiones larp. F9: menú (v3.6.1). F6: ir al punto marcado en el mapa. F4: VPN, tu IP, «Crear partida» y «Unirme» para jugar con amigos.","ini":[{"archivo":"menyooStuff/menyooConfig.ini","seccion":"settings","clave":"open_key","valor":"120","si":"117,118"},{"archivo":"menyooStuff/menyooConfig.ini","seccion":"coop","clave":"friendly_fire","valor":"true","si":"false"}],"vpn":true,"fuenteId":"1475033909","fuenteZip":"^Menyoo-DX12-v.*-Windows-x64\\.zip$","aplanar":true,"fuenteVersion":"v4.2.2"},{"id":"lucia-mandy","nombre":"Lucía → Mandy","descripcion":"Cambia a Lucía por Mandy al empezar la partida. Necesita el M0 Mod Menu activado (su entrenador hace el cambio; en él, Protagonist Swap para volver o elegir otra).","destino":"motor","activo":true,"url":"https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-lucia-mandy-20261210194707.zip","sha":"35201d2fc8314fbfb3516b11b6df88a1252626f4a07a724f105473b3755d669d","tam":512,"fecha":"2026-12-10T19:47:21Z","archivo":"mod-lucia-mandy-20261210194707.zip"},{"id":"custom-radio-e2839b","nombre":"Custom-Radio","destino":"mods","activo":true,"url":"https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-custom-radio-e2839b-20261213132822.zip","sha":"52f8d8308cc4c2b4a554692f2063738c4c738d166a15767fbc38cc62f25d4f53","tam":17700029,"archivo":"mod-custom-radio-e2839b-20261213132822.zip","fecha":"2026-12-12T20:12:41Z","fuenteId":"1488912107","fuenteZip":"Custom-Radio\\.zip$","fuenteVersion":"v1.7.3"},{"id":"vi-radio-223b5e","nombre":"spotify_radio","destino":"mods","activo":true,"url":"https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-vi-radio-223b5e-20261213144455.zip","sha":"d2ae2e3c6ac439cee2236ed3c21185cbeb211f30551cfab355b192b747db0587","tam":455855,"archivo":"mod-vi-radio-223b5e-20261213144455.zip","fecha":"2026-12-13T14:44:58Z"}]}
+{
+  "version": 1,
+  "tema": {
+    "titulo": "VICE",
+    "subtitulo": "PROYECTO VICE",
+    "color": "#FF46AA",
+    "color2": "#963CE6",
+    "fondoTono": 0,
+    "fondoSat": 100,
+    "fondoLuz": 100,
+    "arcoiris": false,
+    "arcoirisFondo": true,
+    "arcoirisVel": 3,
+    "animacion": "luciernagas",
+    "tituloAnim": "flotar",
+    "subAnim": "quieto",
+    "fondo": "leonida",
+    "tituloArriba": "#FFF096",
+    "sol": "#FF78BE",
+    "rejilla": "#FF50C8",
+    "chispas": "#FF78BE",
+    "subModo": "texto",
+    "animVel": 100
+  },
+  "config": {
+    "accesoNombre": "",
+    "jugarNombre": "Jugar {titulo} {boton}",
+    "aviso": "Con F7 cambias de tercera a primera persona  ·  ¿Te sale un nombre con HP encima de un personaje? Pulsa F8 para quitarlo\n**Progreso del port:** https://buildwatch.online  ·  https://portwatch-vi.xyz",
+    "avisoColor": "#FFC83C",
+    "partidasBuzon": "59aa4a27e84a398fcd3dbf8723a5aab8",
+    "vpnRed": "a581878f7d00b841",
+    "enlaceTexto": "",
+    "enlaceUrl": "",
+    "jugarTexto": "",
+    "versionDefecto": "",
+    "serieDefecto": "X",
+    "dlssDefecto": true,
+    "ocultos": [],
+    "meteoros": true,
+    "chispas": true,
+    "rejilla": true,
+    "trailer": true,
+    "tinte": "#000000",
+    "tinteFuerza": 0,
+    "versionMinima": "2.19.119"
+  },
+  "botones": [
+    {
+      "id": "nvidia",
+      "nombre": "NVIDIA",
+      "color": "#76B900",
+      "tipo": "integrado",
+      "boton": "NVIDIA",
+      "acceso": "NVIDIA"
+    },
+    {
+      "id": "amd",
+      "nombre": "AMD",
+      "color": "#ED1C24",
+      "tipo": "integrado",
+      "boton": "AMD",
+      "acceso": "AMD"
+    },
+    {
+      "id": "whiplash",
+      "nombre": "WHIPLASH",
+      "color": "#FF8C00",
+      "tipo": "integrado",
+      "boton": "WHIPLASH",
+      "acceso": "WHIPLASH",
+      "oculto": true
+    },
+    {
+      "id": "vodka",
+      "nombre": "VODKA",
+      "color": "#B44CFF",
+      "tipo": "motor",
+      "marca": "NVIDIA",
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-vodka.zip",
+      "sha": "2413c5064b646c822492d50d8da1fd28c40ce407887788b6d9b71fb1cc831862",
+      "tam": 12461237,
+      "fecha": "2026-12-13T11:42:30Z",
+      "parches": [
+        {
+          "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/motor-vodka-act-20261213112341.zip",
+          "sha": "0ecbb710894028c6b307c2995b8b2d11501e584f879467b5912c3e2454a8818d",
+          "tam": 19799044,
+          "fecha": "2026-12-13T11:42:30Z",
+          "archivo": "motor-vodka-act-20261213112341.zip",
+          "nota": "VODKA 0.7.0"
+        }
+      ],
+      "acceso": "VODKA"
+    }
+  ],
+  "mods": [
+    {
+      "id": "kerosene",
+      "nombre": "Kerosene (menú de trucos, F5)",
+      "descripcion": "Solo versiones larp. F5: menú (coches, ropa, teletransporte...). F11: noclip. Fin: observador fantasma. Lleva ViceHook (lo usan otros mods). No puede ir a la vez que VISE.",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.11.1-alpha/Kerosene-0.11.1-alpha-larp.zip",
+      "sha": "8e30717aecf466633bc9ca058170e75a6cb30553d0585643ba00c863b0623d9c",
+      "tam": 6840350,
+      "fecha": "2026-12-07T00:00:00Z",
+      "ini": [
+        {
+          "archivo": "../mods/Kerosene/settings.ini",
+          "clave": "ghost_key",
+          "valor": "End",
+          "si": "F4"
+        }
+      ],
+      "fuenteId": "1482713329",
+      "fuenteZip": "^Kerosene-.*-larp\\.zip$",
+      "fuenteVersion": "v0.11.1-alpha",
+      "categoria": "Herramientas",
+      "choca": [
+        "vise"
+      ]
+    },
+    {
+      "id": "m0-mod-menu",
+      "nombre": "M0 Mod Menu (Insert y F3)",
+      "descripcion": "Solo versiones larp. Insert: menú de rendimiento (DLSS/FSR, ajustes). F3: entrenador (F4 es del Kerosene).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-m0-mod-menu-20261213132822.zip",
+      "sha": "647f40ae23099d2ed702874a3d4c0a1dd9f4228c1bdc1e1fb9f23e7da207599d",
+      "tam": 2585714,
+      "fecha": "2026-12-08T15:45:29Z",
+      "archivo": "mod-m0-mod-menu-20261213132822.zip",
+      "ini": [
+        {
+          "archivo": "M0ModMenu/M0Config.ini",
+          "seccion": "UI",
+          "clave": "trainer_vk",
+          "valor": "0x72",
+          "si": "0x73"
+        },
+        {
+          "archivo": "M0ModMenu/M0Config.ini",
+          "seccion": "UI",
+          "clave": "waypoint_vk",
+          "valor": "0x22",
+          "si": "0x75"
+        }
+      ],
+      "fuenteId": "1486722016",
+      "fuenteZip": "^M0-Mod-Menu-v.*-Manual-Windows-x64\\.zip$",
+      "mapa": [
+        [
+          "M0ModMenu/",
+          "bin/M0ModMenu/"
+        ]
+      ],
+      "fuenteVersion": "v2.0.0",
+      "categoria": "Herramientas"
+    },
+    {
+      "id": "chiev-vi",
+      "nombre": "Chiev VI (menú en español, Inicio)",
+      "descripcion": "Solo versiones larp. Inicio: abre el menú (coches, armas, ropa, teletransporte, tiempo...). Flechas: moverte, Intro: elegir, Retroceso: volver. Idioma: Settings > Language > Español.",
+      "destino": "motor",
+      "enJuego": true,
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-chiev-vi-20261209163707.zip",
+      "sha": "794eafe9fbd24306922a195313330df99da4c441bf4ad7ef178ea8c7a86ee988",
+      "tam": 2400368,
+      "fecha": "2026-12-09T16:37:07Z",
+      "archivo": "mod-chiev-vi-20261209163707.zip",
+      "categoria": "Scripts"
+    },
+    {
+      "id": "menyoo-dx12-v3-6-85d2e8",
+      "nombre": "Online (menú y cooperativo, F9)",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-menyoo-dx12-v3-6-85d2e8-20261213132822.zip",
+      "sha": "40344591eb40ac8c63bdd997714c34215cc5b6bb4189677ddd7c124300c85733",
+      "tam": 86291266,
+      "archivo": "mod-menyoo-dx12-v3-6-85d2e8-20261213132822.zip",
+      "fecha": "2026-12-10T15:26:56Z",
+      "descripcion": "Solo versiones larp. F9: menú (v3.6.1). F6: ir al punto marcado en el mapa. F4: VPN, tu IP, «Crear partida» y «Unirme» para jugar con amigos.",
+      "ini": [
+        {
+          "archivo": "menyooStuff/menyooConfig.ini",
+          "seccion": "settings",
+          "clave": "open_key",
+          "valor": "120",
+          "si": "117,118"
+        },
+        {
+          "archivo": "menyooStuff/menyooConfig.ini",
+          "seccion": "coop",
+          "clave": "friendly_fire",
+          "valor": "true",
+          "si": "false"
+        }
+      ],
+      "vpn": true,
+      "fuenteId": "1475033909",
+      "fuenteZip": "^Menyoo-DX12-v.*-Windows-x64\\.zip$",
+      "aplanar": true,
+      "fuenteVersion": "v4.2.2",
+      "categoria": "Scripts"
+    },
+    {
+      "id": "lucia-mandy",
+      "nombre": "Lucía → Mandy",
+      "descripcion": "Cambia a Lucía por Mandy al empezar la partida. Necesita el M0 Mod Menu activado (su entrenador hace el cambio; en él, Protagonist Swap para volver o elegir otra).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-lucia-mandy-20261210194707.zip",
+      "sha": "35201d2fc8314fbfb3516b11b6df88a1252626f4a07a724f105473b3755d669d",
+      "tam": 512,
+      "fecha": "2026-12-10T19:47:21Z",
+      "archivo": "mod-lucia-mandy-20261210194707.zip",
+      "categoria": "Jugador",
+      "choca": [
+        "protagonist-swap"
+      ]
+    },
+    {
+      "id": "custom-radio-e2839b",
+      "nombre": "Custom-Radio",
+      "destino": "mods",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-custom-radio-e2839b-20261213132822.zip",
+      "sha": "52f8d8308cc4c2b4a554692f2063738c4c738d166a15767fbc38cc62f25d4f53",
+      "tam": 17700029,
+      "archivo": "mod-custom-radio-e2839b-20261213132822.zip",
+      "fecha": "2026-12-12T20:12:41Z",
+      "fuenteId": "1488912107",
+      "fuenteZip": "Custom-Radio\\.zip$",
+      "fuenteVersion": "v1.7.3",
+      "categoria": "Scripts"
+    },
+    {
+      "id": "vi-radio-223b5e",
+      "nombre": "spotify_radio",
+      "destino": "mods",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-vi-radio-223b5e-20261213144455.zip",
+      "sha": "d2ae2e3c6ac439cee2236ed3c21185cbeb211f30551cfab355b192b747db0587",
+      "tam": 455855,
+      "archivo": "mod-vi-radio-223b5e-20261213144455.zip",
+      "fecha": "2026-12-13T14:44:58Z",
+      "categoria": "Scripts"
+    },
+    {
+      "id": "vise",
+      "nombre": "VISE (cargador de mods, F4)",
+      "descripcion": "Solo versiones larp. Lo necesitan muchos mods (se activa solo con ellos). F4 o Insert: su menú. No puede ir a la vez que Kerosene: los dos usan el mismo archivo.",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/letilav0/VISE/releases/download/v0.5.0/VISE-Runner-Bundle-0.5.0-windows-x64.zip",
+      "sha": "48b2d7d421a384ff0b4aad9e3b41f70176417d8dec862c07f164d64db8441a6e",
+      "tam": 5466027,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1482758370",
+      "fuenteZip": "^VISE-Runner-Bundle-.*-windows-x64\\.zip$",
+      "fuenteVersion": "v0.5.0",
+      "categoria": "Necesarios",
+      "aplanar": true,
+      "mapa": [
+        [
+          "mods/",
+          "-"
+        ],
+        [
+          "plugins/.disabled/",
+          "-"
+        ],
+        [
+          "scripts/examples/",
+          "-"
+        ],
+        [
+          "plugins/",
+          "bin/plugins/"
+        ],
+        [
+          "profiles/",
+          "bin/profiles/"
+        ],
+        [
+          "scripts/lib/",
+          "bin/scripts/lib/"
+        ],
+        [
+          "xinput1_4.dll",
+          "bin/xinput1_4.dll"
+        ],
+        [
+          "vise_core.dll",
+          "bin/vise_core.dll"
+        ],
+        [
+          "vise.ini",
+          "bin/vise.ini"
+        ],
+        [
+          "ViceHook.dll",
+          "bin/ViceHook.dll"
+        ],
+        [
+          "vise-bundle.json",
+          "bin/vise-bundle.json"
+        ],
+        [
+          "licenses/",
+          "bin/vise-licenses/"
+        ]
+      ],
+      "choca": [
+        "kerosene"
+      ]
+    },
+    {
+      "id": "vibrant",
+      "nombre": "VIbrant (luces y color)",
+      "descripcion": "Solo versiones larp. Más color y mejores luces de coches, farolas y sirenas. Se ajusta en VIbrant.ini (carpeta mods).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/properrrr/VIbrant/releases/download/v0.13.5/VIbrant-v0.13.5.zip",
+      "sha": "f8fe3de613b95d1e1f36674fe6a9aa2d68fc7047436d90fc8caadc566b0901d9",
+      "tam": 2468148,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1494509915",
+      "fuenteZip": "^VIbrant-.*\\.zip$",
+      "fuenteVersion": "v0.13.5",
+      "categoria": "Gráficos",
+      "mapa": [
+        [
+          "VIbrant.dll",
+          "mods/VIbrant.dll"
+        ],
+        [
+          "VIbrant.ini",
+          "mods/VIbrant.ini"
+        ]
+      ]
+    },
+    {
+      "id": "hdr-larp",
+      "nombre": "HDR Larp (necesita ReShade)",
+      "descripcion": "Solo versiones larp. HDR de verdad para pantallas HDR. Es un add-on de ReShade: instala ReShade (con add-ons) desde reshade.me en la carpeta del motor.",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/sov87/hdr-larp/releases/download/v1.3.0/hdr-larp-v1.3.0.zip",
+      "sha": "7bfe975522a7532cd8b9dc66292c05aa77692f71d6db322888943b2552956cd2",
+      "tam": 858860,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1486445541",
+      "fuenteZip": "^hdr-larp-.*\\.zip$",
+      "fuenteVersion": "v1.3.0",
+      "categoria": "Gráficos",
+      "mapa": [
+        [
+          "larp-hdr.addon64",
+          "bin/larp-hdr.addon64"
+        ]
+      ]
+    },
+    {
+      "id": "modmee",
+      "nombre": "Modmee (editor de personaje, F5)",
+      "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo y ropa de Jason y Lucía. F5: abre el editor. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.31.17/ModmeeCharacterEditor-0.31.17.zip",
+      "sha": "faea64f4eb0b9de435c9236a0d50663b601d350ad5c53c2a367ad9d67a69bc81",
+      "tam": 4486731,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1487978985",
+      "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
+      "fuenteVersion": "v0.31.17",
+      "categoria": "Jugador",
+      "mapa": [
+        [
+          "plugins/",
+          "bin/plugins/"
+        ]
+      ],
+      "requiere": [
+        "vise"
+      ]
+    },
+    {
+      "id": "protagonist-swap",
+      "nombre": "Cambio de protagonista (Mandy, Vicky..., F5)",
+      "descripcion": "Solo versiones larp. Juega con otro personaje en lugar de Lucía o Jason. F5: su menú. No va junto a «Lucía → Mandy».",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/Sweet-Victory/protagonist-swap-mod/releases/download/alpha-2.2/ProtagonistSwapMod-alpha2.2.zip",
+      "sha": "be58d2a814b7dc5112ac2227d2be8610cb5326442069a584caa9fbaa108d5174",
+      "tam": 696488,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1485255827",
+      "fuenteZip": "^ProtagonistSwapMod-.*\\.zip$",
+      "fuenteVersion": "alpha-2.2",
+      "categoria": "Jugador",
+      "mapa": [
+        [
+          "for-VODKA/protagonist-swap.dll",
+          "mods/protagonist-swap.dll"
+        ]
+      ],
+      "choca": [
+        "lucia-mandy"
+      ]
+    },
+    {
+      "id": "vicemon",
+      "nombre": "ViceMon (rendimiento en pantalla)",
+      "descripcion": "Solo versiones larp. FPS, tiempos de fotograma y VRAM en una esquina, y registros de pruebas. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/PEVsufferer/ViceMon/releases/download/v1.2.0/ViceMon-v1.2.0-win64.zip",
+      "sha": "fd612be2dadc7f7fbe5216814d8e3e6ff9cb19a935bef525a4d8b87a4cdfc055",
+      "tam": 602266,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1488820408",
+      "fuenteZip": "^ViceMon-.*-win64\\.zip$",
+      "fuenteVersion": "v1.2.0",
+      "categoria": "Herramientas",
+      "mapa": [
+        [
+          "ViceMon.asi",
+          "bin/plugins/ViceMon.asi"
+        ]
+      ],
+      "requiere": [
+        "vise"
+      ]
+    },
+    {
+      "id": "vicecam",
+      "nombre": "ViceCam (cámara libre)",
+      "descripcion": "Solo versiones larp. Cámara libre y de cine con puntos guardados. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/PEVsufferer/ViceCam/releases/download/v1.2.0/ViceCam-v1.2.0-win64.zip",
+      "sha": "d953d6e756ebcfee3f29035c90bd098e6b1c3ae218541e70031b24b46f25ba09",
+      "tam": 654835,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1489185513",
+      "fuenteZip": "^ViceCam-.*-win64\\.zip$",
+      "fuenteVersion": "v1.2.0",
+      "categoria": "Herramientas",
+      "mapa": [
+        [
+          "ViceCam.asi",
+          "bin/plugins/ViceCam.asi"
+        ]
+      ],
+      "requiere": [
+        "vise"
+      ]
+    },
+    {
+      "id": "imz-map-editor",
+      "nombre": "IMZ Map Editor (editor de mapas)",
+      "descripcion": "Solo versiones larp. Pon objetos, coches y personas en el mapa y guárdalo. Necesita Kerosene (se activa solo, trae ViceHook).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/TheImZguy/IMZMapEditor/releases/download/v1.0.2/IMZMapEditor-v1.0.2.zip",
+      "sha": "af7c5bb0e35dcda178db5151721158d3e5fc57b175d43af65a232249b40fffca",
+      "tam": 530461,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1491880114",
+      "fuenteZip": "^IMZMapEditor-.*\\.zip$",
+      "fuenteVersion": "v1.0.2",
+      "categoria": "Herramientas",
+      "mapa": [
+        [
+          "IMZMapEditor.asi",
+          "mods/IMZMapEditor.asi"
+        ],
+        [
+          "IMZMapEditor/",
+          "mods/IMZMapEditor/"
+        ]
+      ],
+      "requiere": [
+        "kerosene"
+      ]
+    },
+    {
+      "id": "home-sweet-home",
+      "nombre": "Home Sweet Home (casas)",
+      "descripcion": "Solo versiones larp. Casas y pisos donde entrar y vivir. Necesita Kerosene (se activa solo, trae ViceHook).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/sjackp/Home-Sweet-Home/releases/download/v0.1.0/HomeSweetHome-v0.1.0-AmericasLauncher.zip",
+      "sha": "6f89ebf5e5fc3a42e327a720d64f867884b6bc6bdda3f838cbac8dae5c8b55ea",
+      "tam": 495619,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1491754220",
+      "fuenteZip": "^HomeSweetHome-.*\\.zip$",
+      "fuenteVersion": "v0.1.0",
+      "categoria": "Mapas",
+      "mapa": [
+        [
+          "HomeSweetHome.asi",
+          "mods/HomeSweetHome.asi"
+        ],
+        [
+          "HomeSweetHome.early.ini",
+          "mods/HomeSweetHome.early.ini"
+        ]
+      ],
+      "requiere": [
+        "kerosene"
+      ]
+    },
+    {
+      "id": "openvault",
+      "nombre": "OpenVault (cámara del banco abierta)",
+      "descripcion": "Solo versiones larp. Deja abierta la puerta de la cámara acorazada del banco. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-5/OpenVault-0.1.0-build5.zip",
+      "sha": "f70bd5b2141ecf1b25727d3ae7581dad29b07f3649c6122f40d66df5f2ab7217",
+      "tam": 179527,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1494602158",
+      "fuenteZip": "^OpenVault-.*\\.zip$",
+      "fuenteVersion": "build-5",
+      "categoria": "Mapas",
+      "mapa": [
+        [
+          "vault-open.asi",
+          "bin/plugins/vault-open.asi"
+        ],
+        [
+          "vault-open.ini",
+          "bin/plugins/vault-open.ini"
+        ]
+      ],
+      "requiere": [
+        "vise"
+      ]
+    },
+    {
+      "id": "karma-control",
+      "nombre": "Karma Control",
+      "descripcion": "Solo versiones larp. Mira y cambia tu karma desde el menú de VISE (F4 › Extensions › Karma). Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/fartcannon420/karma-control/releases/download/v1.0.0/KarmaControl-1.0.0.zip",
+      "sha": "1a64d1c35468dab3816446a8d3221a0aab5356aecd1fd527f61b8efab284e8e0",
+      "tam": 115687,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1494317551",
+      "fuenteZip": "^KarmaControl-.*\\.zip$",
+      "fuenteVersion": "v1.0.0",
+      "categoria": "Scripts",
+      "aplanar": true,
+      "requiere": [
+        "vise"
+      ]
+    },
+    {
+      "id": "quicksilver",
+      "nombre": "QuicksilverVI (cámara lenta y poderes)",
+      "descripcion": "Solo versiones larp. Ralentiza el tiempo mientras tú te mueves normal, con poderes opcionales. Teclas en quicksilver.ini. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/ApolloVulpez/QuicksilverVI/releases/download/v0.2.0/QuicksilverVI-0.2.0.zip",
+      "sha": "f9fe0da4c17f065648dd1ba1567060a0621fdc77b4091148830bceeb39e32c76",
+      "tam": 224116,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1489182462",
+      "fuenteZip": "^QuicksilverVI-.*\\.zip$",
+      "fuenteVersion": "v0.2.0",
+      "categoria": "Scripts",
+      "mapa": [
+        [
+          "plugins/",
+          "bin/plugins/"
+        ],
+        [
+          "quicksilver.ini",
+          "bin/quicksilver.ini"
+        ]
+      ],
+      "requiere": [
+        "vise"
+      ]
+    },
+    {
+      "id": "x3gps",
+      "nombre": "x3GPS (rutas de GPS y zoom del minimapa)",
+      "descripcion": "Solo versiones larp. El GPS hace rutas con sentido y puedes acercar o alejar el minimapa.",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.1.0/x3GPS-v0.1.0.zip",
+      "sha": "4572c3e3e5193301840d0fb25f1150ccf66a51a7950def45f3ccf8bae29b026e",
+      "tam": 111326,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1489263724",
+      "fuenteZip": "^x3GPS-.*\\.zip$",
+      "fuenteVersion": "v0.1.0",
+      "categoria": "Scripts",
+      "mapa": [
+        [
+          "x3GPS.dll",
+          "mods/x3GPS.dll"
+        ],
+        [
+          "x3gps.ini",
+          "mods/x3gps.ini"
+        ]
+      ]
+    },
+    {
+      "id": "vimenu",
+      "nombre": "VImenu (menú de trucos)",
+      "descripcion": "Solo versiones larp. Modo dios, supersalto, armas, tiempo, clima y teletransporte. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/PEVsufferer/VImenu/releases/download/v1.2.0/VImenu-v1.2.0-win64.zip",
+      "sha": "e114ca4f0c280673dd39389615da5f85240f5d0be31e49c554b5f60cd1287ffb",
+      "tam": 745969,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1490334201",
+      "fuenteZip": "^VImenu-.*-win64\\.zip$",
+      "fuenteVersion": "v1.2.0",
+      "categoria": "Scripts",
+      "mapa": [
+        [
+          "VImenu.asi",
+          "bin/plugins/VImenu.asi"
+        ]
+      ],
+      "requiere": [
+        "vise"
+      ]
+    },
+    {
+      "id": "yt-playlist-radio",
+      "nombre": "YT Playlist Radio (radio con tus listas)",
+      "descripcion": "Solo versiones larp. Una emisora con tus listas de YouTube: pon el enlace en plugins\\(carpeta de la radio)\\youtube.txt. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/dkznnsx/yt-playlist-radio/releases/download/v1.1.0/YT-Playlist-Radio-v1.1.0.zip",
+      "sha": "3ed5ecf595bc9a98400a73bec8e25c200791faf3717f945183cea74bfa497436",
+      "tam": 2012676,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1490562269",
+      "fuenteZip": "^YT-Playlist-Radio-.*\\.zip$",
+      "fuenteVersion": "v1.1.0",
+      "categoria": "Scripts",
+      "mapa": [
+        [
+          "plugins/",
+          "bin/plugins/"
+        ]
+      ],
+      "requiere": [
+        "vise"
+      ]
+    },
+    {
+      "id": "palmline",
+      "nombre": "Palmline (menú de trucos, F8)",
+      "descripcion": "Solo versiones larp. Menú de trucos con coches, armas, jugador y mundo. F8: lo abre.",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/Raxu14/palmline/releases/download/v0.2.1/palmline-0.2.1-c5cd4f6.zip",
+      "sha": "701d5a9599c62606f0d2aa4eed1fd901e79714ccc8085ce09b1d7232ac16a2aa",
+      "tam": 1139904,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1486399739",
+      "fuenteZip": "^palmline-.*\\.zip$",
+      "fuenteVersion": "v0.2.1",
+      "categoria": "Scripts",
+      "aplanar": true,
+      "mapa": [
+        [
+          "palmline.dll",
+          "mods/palmline.dll"
+        ],
+        [
+          "palmline/",
+          "mods/palmline/"
+        ]
+      ]
+    },
+    {
+      "id": "leonida-undead",
+      "nombre": "Leonida Undead (modo zombis)",
+      "descripcion": "Solo versiones larp. Oleadas de zombis con armas, mejoras y puntos. Necesita Kerosene (se activa solo, trae ViceHook).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.3.0/LeonidaUndead-v1.3.0.zip",
+      "sha": "0a16bcb95893c87fa66596ce6c3f8daf5ba305b67e84b5a2acf98efae6a77b31",
+      "tam": 47249678,
+      "fecha": "2026-12-13T18:00:00Z",
+      "fuenteId": "1492708380",
+      "fuenteZip": "^LeonidaUndead-.*\\.zip$",
+      "fuenteVersion": "v1.3.0",
+      "categoria": "Scripts",
+      "aplanar": true,
+      "mapa": [
+        [
+          "mods/ViceHook.dll",
+          "-"
+        ]
+      ],
+      "requiere": [
+        "kerosene"
+      ]
+    }
+  ]
+}
