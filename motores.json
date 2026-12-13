@@ -283,7 +283,7 @@
   },
   {
    "id": "custom-radio-e2839b",
-   "nombre": "Custom-Radio",
+   "nombre": "Custom-Radio (tu música en la radio)",
    "destino": "mods",
    "activo": true,
    "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-custom-radio-e2839b-20261213132822.zip",
@@ -294,7 +294,8 @@
    "fuenteId": "1488912107",
    "fuenteZip": "Custom-Radio\\.zip$",
    "fuenteVersion": "v1.7.3",
-   "categoria": "Scripts"
+   "categoria": "Scripts",
+   "desc": "Una emisora «Custom» en la ruleta de la radio con tus canciones (MP3, FLAC, WAV…), sin Spotify ni internet. Suena en el coche como la radio del juego. Debajo: «Abrir carpeta» para poner tu música."
   },
   {
    "id": "vi-radio-223b5e",
