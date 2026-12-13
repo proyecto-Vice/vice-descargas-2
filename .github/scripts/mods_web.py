@@ -212,8 +212,9 @@ def main():
     except Exception as e: say('! BuildWatch', e)
     say('cambios:', cambios)
     if PRUEBA: return
-    estado['mirado'] = ahora()
-    json.dump(estado, open(ESTADO, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=2)
+    if not solo_bw:
+        estado['mirado'] = ahora()
+        json.dump(estado, open(ESTADO, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=2)
     if cambios: open(MOTORES, 'w', encoding='utf-8', newline='\n').write(json.dumps(mj, ensure_ascii=False, indent=2))
 
 
