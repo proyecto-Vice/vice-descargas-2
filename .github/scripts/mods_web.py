@@ -16,8 +16,8 @@ import hashlib, html, io, json, os, re, subprocess, sys, time, urllib.error, url
 from datetime import datetime, timezone
 
 WEB = 'https://gta6-mods.fr/es/'
-UA = 'ProyectoVice-catalogo/1.0 (+https://github.com/santhysanthy/vice-descargas)'
-REPO = os.environ.get('GITHUB_REPOSITORY', 'santhysanthy/vice-descargas')
+REPO = os.environ.get('GITHUB_REPOSITORY', 'santhysanthy/vice-descargas-2')
+UA = 'ProyectoVice-catalogo/1.0 (+https://github.com/' + REPO + ')'
 TOKEN = os.environ.get('GH_TOKEN', '')
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ESTADO = os.path.join(RAIZ, 'mods-web.json')
@@ -185,7 +185,7 @@ def main():
     conocidos, titulos = set(), set()
     for m in mods:
         mm = re.search(r'github\.com/([^/]+/[^/]+)/releases', m.get('url', ''))
-        if mm and not mm.group(1).lower().endswith('/vice-descargas'): conocidos.add(mm.group(1).lower())
+        if mm and not re.search(r'/vice-descargas(-\d+)?$', mm.group(1).lower()): conocidos.add(mm.group(1).lower())
         o = m.get('origen') or {}
         if o.get('repo'): conocidos.add(o['repo'].lower())
         if o.get('web') and o['web'] not in estado['mods']: estado['mods'][o['web']] = {'titulo': m.get('nombre'), 'estado': 'ya estaba'}
