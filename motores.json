@@ -948,6 +948,66 @@
       "requiere": [
         "vise"
       ]
+    },
+    {
+      "id": "controller-icons-xbox",
+      "nombre": "Iconos de mando",
+      "grupo": "Iconos de mando",
+      "variante": "Xbox",
+      "descripcion": "Solo versiones larp. Cambia los iconos de botones del juego por los de Xbox, PlayStation o teclado. No va junto a M0 ni Menyoo/Online (usan el mismo dxgi.dll).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-controller-icons-xbox-20261213183724.zip",
+      "sha": "4d9b6e3afe541c8e14694e22b10c1760e7d120ef85a53a006a1298e68be142e7",
+      "tam": 217247,
+      "archivo": "mod-controller-icons-xbox-20261213183724.zip",
+      "fecha": "2026-12-13T19:45:00Z",
+      "categoria": "Herramientas",
+      "choca": [
+        "m0-mod-menu",
+        "menyoo-dx12-v3-6-85d2e8"
+      ],
+      "foto": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/all-icons.png"
+    },
+    {
+      "id": "controller-icons-ps",
+      "nombre": "Iconos de mando",
+      "grupo": "Iconos de mando",
+      "variante": "PlayStation",
+      "descripcion": "Solo versiones larp. Cambia los iconos de botones del juego por los de Xbox, PlayStation o teclado. No va junto a M0 ni Menyoo/Online (usan el mismo dxgi.dll).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-controller-icons-ps-20261213183724.zip",
+      "sha": "780eb0300d02559a5b7cabefbd96c6106519e575c4f05fa216a2f1c760777ca1",
+      "tam": 218084,
+      "archivo": "mod-controller-icons-ps-20261213183724.zip",
+      "fecha": "2026-12-13T19:45:00Z",
+      "categoria": "Herramientas",
+      "choca": [
+        "m0-mod-menu",
+        "menyoo-dx12-v3-6-85d2e8"
+      ],
+      "foto": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/all-icons.png"
+    },
+    {
+      "id": "controller-icons-teclado",
+      "nombre": "Iconos de mando",
+      "grupo": "Iconos de mando",
+      "variante": "Teclado",
+      "descripcion": "Solo versiones larp. Cambia los iconos de botones del juego por los de Xbox, PlayStation o teclado. No va junto a M0 ni Menyoo/Online (usan el mismo dxgi.dll).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-controller-icons-teclado-20261213183724.zip",
+      "sha": "aea7d88a8a5f5afeb01cb5d28b5ff596f1244f7a98a28d7a444b1f8dfd4ab7ba",
+      "tam": 215319,
+      "archivo": "mod-controller-icons-teclado-20261213183724.zip",
+      "fecha": "2026-12-13T19:45:00Z",
+      "categoria": "Herramientas",
+      "choca": [
+        "m0-mod-menu",
+        "menyoo-dx12-v3-6-85d2e8"
+      ],
+      "foto": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/all-icons.png"
     }
   ]
 }
