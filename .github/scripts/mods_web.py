@@ -215,7 +215,11 @@ def main():
     if not solo_bw:
         estado['mirado'] = ahora()
         json.dump(estado, open(ESTADO, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=2)
-    if cambios: open(MOTORES, 'w', encoding='utf-8', newline='\n').write(json.dumps(mj, ensure_ascii=False, indent=2))
+    if cambios:
+        # misma sangría que ya tiene el archivo (si no, cada pasada lo reescribe entero y choca con otros cambios)
+        crudo = open(MOTORES, encoding='utf-8').read()
+        ind = 2 if crudo.startswith('{\n  "') else 1
+        open(MOTORES, 'w', encoding='utf-8', newline='\n').write(json.dumps(mj, ensure_ascii=False, indent=ind))
 
 
 def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
