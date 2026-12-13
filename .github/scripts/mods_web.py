@@ -378,6 +378,12 @@ def bw_motor(mj, e, viejo=None):
               'descripcion': '%s %s: n.º 1 en BuildWatch (%s). De %s (%s). Añadido solo.' % (e['nombre'], ver, e.get('marca') or '', e['repo'].split('/')[0], lic),
               'auto': {'repo': e['repo'], 'version': e.get('version'), 'web': e.get('web'), 'fuente': 'buildwatch'}})
     b.pop('parches', None)
+    # Hecho sobre VODKA (lo dice su README): comparte los pipelines ya compilados y la precarga de VODKA.
+    try:
+        txt = ' '.join(zi.read(rel[k]).decode('utf-8', 'ignore') for k in ('README.md',) if k in rel)
+        if re.search(r'\b(built on|based on|fork of)\s+\[?vodka', txt, re.I) and any(x.get('id') == 'vodka' for x in mj.get('botones', [])) and mid != 'vodka':
+            b['cacheDe'] = 'vodka'
+    except Exception: pass
     if viejo is None:
         bs = mj.setdefault('botones', [])
         i = max([k for k, x in enumerate(bs) if x.get('tipo') == 'motor'] + [len(bs) - 1])
