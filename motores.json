@@ -192,7 +192,7 @@
       "sha": "a56c35205a7b91705f0c90d72705b770607ef2d313426bc304ef80463af1c7a0",
       "tam": 86418354,
       "fecha": "2026-12-13T14:48:21Z",
-      "descripcion": "Solo versiones larp. F9: menú (v4.2.5). F6: ir al punto marcado en el mapa. F4: VPN, tu IP, «Crear partida» y «Unirme» para jugar con amigos.",
+      "descripcion": "Solo versiones larp. F9: menú (v4.2.5). F6: ir al punto marcado en el mapa. F3: VPN, tu IP, «Crear partida» y «Unirme» para jugar con amigos.",
       "ini": [
         {
           "archivo": "menyooStuff/menyooConfig.ini",
