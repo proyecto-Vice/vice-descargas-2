@@ -420,7 +420,21 @@
       "id": "deezer-radio-web",
       "repo": "Johan0o0/GTA-VI-Deezer-Radio",
       "tag": "v0.4.0"
+    },
+    "https://gta6-mods.fr/es/chiev-vi-story-mode-mod-menu-trainer/": {
+      "titulo": "Chiev VI – Story Mode Mod Menu & Trainer",
+      "estado": "no se puede",
+      "mirado": "2026-12-13T22:45:49+00:00",
+      "repo": "Lechefdev/chiev-vi",
+      "tag": "v0.7.5",
+      "motivo": "trae programas o instaladores"
+    },
+    "https://gta6-mods.fr/es/gps-heads-up-display/": {
+      "titulo": "GPS Heads-Up Display",
+      "estado": "no se puede",
+      "mirado": "2026-12-13T22:45:51+00:00",
+      "motivo": "sin GitHub: solo se baja desde la web"
     }
   },
-  "mirado": "2026-12-13T21:54:55+00:00"
+  "mirado": "2026-12-13T22:46:47+00:00"
 }

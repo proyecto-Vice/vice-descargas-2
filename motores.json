@@ -1220,10 +1220,10 @@
     }
   ],
   "viper": {
-    "version": "0.3.8",
-    "url": "https://github.com/viper-community/viper/releases/download/v0.3.8/viper-0.3.8-windows.zip",
-    "sha": "50bd63dedfc2f53c345aabe0ecda00d43554213ab4159443564059ef819a7c4a",
-    "tam": 5307845,
+    "version": "0.3.9",
+    "url": "https://github.com/viper-community/viper/releases/download/v0.3.9/viper-0.3.9-windows.zip",
+    "sha": "4d45aa377635b1507b50afab53abf1dccba8a6b236e44e07e7b394c604b427a3",
+    "tam": 5325026,
     "apartados": [
       "Trainers y menús",
       "Apariencia y modelos",
@@ -1711,21 +1711,6 @@
         "foto": "https://viper-mods.com/thumbnails/mission-selector.jpg?v=0.1.8"
       },
       {
-        "id": "weather-fix",
-        "nombre": "Weather Fix (Story Seasons)",
-        "version": "0.2.1",
-        "autor": "VIper Community",
-        "descripcion": "Lets GTA VI's own weather system run on 1.0.2.1. The game picks every day's weather from the season of the story chapter you reached (winter, spring, summer, autumn, each with Rockstar's own day patterns), but on 1.0.2.1 it never leaves the first chapter's mostly-clear winter, so it looks stuck on sunny. This mod makes the season choice the game misses, through the same script command the game use",
-        "archivo": "viper_weather_fix.dll",
-        "url": "https://viper-mods.com/mods/viper_weather_fix.dll?v=0.2.1",
-        "sha": "0141eb058ad4c2f89c4d71a808f0f8232d0fe760400c1f752159a84b6f6a607f",
-        "tam": 615424,
-        "categoria": "Jugabilidad y combate",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-weather-fix",
-        "foto": "https://viper-mods.com/thumbnails/weather-fix.jpg?v=0.2.1"
-      },
-      {
         "id": "driveby-any-weapon",
         "nombre": "Drive-By Any Weapon",
         "version": "0.3.1",
@@ -1742,6 +1727,21 @@
           "Armas"
         ],
         "foto": "https://viper-mods.com/thumbnails/driveby-any-weapon.jpg?v=0.3.1"
+      },
+      {
+        "id": "weather-fix",
+        "nombre": "Weather Fix (Story Seasons)",
+        "version": "0.2.1",
+        "autor": "VIper Community",
+        "descripcion": "Lets GTA VI's own weather system run on 1.0.2.1. The game picks every day's weather from the season of the story chapter you reached (winter, spring, summer, autumn, each with Rockstar's own day patterns), but on 1.0.2.1 it never leaves the first chapter's mostly-clear winter, so it looks stuck on sunny. This mod makes the season choice the game misses, through the same script command the game use",
+        "archivo": "viper_weather_fix.dll",
+        "url": "https://viper-mods.com/mods/viper_weather_fix.dll?v=0.2.1",
+        "sha": "0141eb058ad4c2f89c4d71a808f0f8232d0fe760400c1f752159a84b6f6a607f",
+        "tam": 615424,
+        "categoria": "Jugabilidad y combate",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-weather-fix",
+        "foto": "https://viper-mods.com/thumbnails/weather-fix.jpg?v=0.2.1"
       },
       {
         "id": "dual-wield",
@@ -1780,13 +1780,13 @@
       {
         "id": "crime-syndicate",
         "nombre": "Crime Syndicate",
-        "version": "0.5.7",
+        "version": "0.5.8",
         "autor": "VIper Community",
         "descripcion": "Run your own gang with the live 3D in-hand SYNDICATE OS phone UI (D-Pad Up / Up Arrow to open, LB/RB or Q/E for tabs, D-Pad/Arrows to navigate, A/Cross/Enter to act, Y/Triangle/Tab to toggle Stock GTA Phone, B/Circle/Backspace to close — classic mod menu also kept!). Recruit up to 96 soldiers, call backup, run High-Risk Ops (The Yacht Job & Military Jet Heist) with Luxury SUV Manager briefings, an",
         "archivo": "viper_crime_syndicate.dll",
-        "url": "https://viper-mods.com/mods/viper_crime_syndicate.dll?v=0.5.7",
-        "sha": "284b5b05fa229cde0595fe865601c5eef223f6b6328c895e7b34b52721a8a4c8",
-        "tam": 1486848,
+        "url": "https://viper-mods.com/mods/viper_crime_syndicate.dll?v=0.5.8",
+        "sha": "ccb3accea13d50a1d72337f6fabab3323cb288bc95b6071b9f5fc1c90ad2131d",
+        "tam": 1512448,
         "categoria": "Trainers y menús",
         "licencia": "GPL-3.0-or-later",
         "fuente": "https://github.com/viper-mods/mod-crime-syndicate",
@@ -1853,17 +1853,37 @@
       {
         "id": "hostage-shield",
         "nombre": "Hostage Shield (Grab, Throw & Shoot)",
-        "version": "0.1.11",
+        "version": "0.1.12",
         "autor": "VIper Community",
         "descripcion": "Grab any nearby NPC or police officer as a human shield anywhere in freeroam (2 or L1/LB + Triangle/Y on PS5/Xbox controllers), disarm armed hostages on grab, aim and shoot at enemies while holding them (with configurable Escape Difficulty, human-shield bullet absorption, and enemy hesitation), shove/throw them forward (3 or L1/LB + Circle/B), or execute them point-blank (4 or L1/LB + Square/X). I",
         "archivo": "viper_hostage_shield.dll",
-        "url": "https://viper-mods.com/mods/viper_hostage_shield.dll?v=0.1.11",
-        "sha": "21a0d483c8a6ade4e8efc470efdece6737adbd28d096216062a8acb2f5bf461c",
-        "tam": 761344,
+        "url": "https://viper-mods.com/mods/viper_hostage_shield.dll?v=0.1.12",
+        "sha": "15f625715194cd1d5bd2d595f0548065299d0b27a4d19d496a47120519139063",
+        "tam": 762880,
         "categoria": "Jugabilidad y combate",
         "licencia": "GPL-3.0-or-later",
         "fuente": "https://github.com/viper-mods/mod-hostage-shield",
         "tambien": [
+          "Mandos y controles"
+        ],
+        "foto": "https://viper-mods.com/assets/home-hero.jpg"
+      },
+      {
+        "id": "dive-and-shoot",
+        "nombre": "Dive & Shoot (Max Payne Shootdodge)",
+        "version": "0.1.16",
+        "autor": "VIper Community",
+        "descripcion": "Max Payne-style shootdodge action dive and 360-degree tactical combat roll while shooting on land. Trigger with Aim + Jump (RMB+Space / LT+A / L2+Cross on DualSense), Sprint + Aim + Jump, or 1 (the digit-row 1, rebindable) to dive or roll forward, sideways, or backward while firing real rounds from your equipped weapon directly toward your crosshair (native gunshot audio, muzzle flash, tracers, an",
+        "archivo": "viper_dive_and_shoot.dll",
+        "url": "https://viper-mods.com/mods/viper_dive_and_shoot.dll?v=0.1.16",
+        "sha": "ca8f6b38b08097f9cd36b14d0b84e08d69a24b07aa26d4c27592dd7142e709f3",
+        "tam": 727040,
+        "categoria": "Jugabilidad y combate",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-dive-and-shoot",
+        "tambien": [
+          "Armas",
+          "Música y radio",
           "Mandos y controles"
         ],
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
@@ -1884,22 +1904,20 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
-        "id": "dive-and-shoot",
-        "nombre": "Dive & Shoot (Max Payne Shootdodge)",
-        "version": "0.1.15",
+        "id": "enemy-marker",
+        "nombre": "Enemy, Cop & Gang Radar Marker",
+        "version": "0.2.10",
         "autor": "VIper Community",
-        "descripcion": "Max Payne-style shootdodge action dive and 360-degree tactical combat roll while shooting on land. Trigger with Aim + Jump (RMB+Space / LT+A / L2+Cross on DualSense), Sprint + Aim + Jump, or 1 (the digit-row 1, rebindable) to dive or roll forward, sideways, or backward while firing real rounds from your equipped weapon directly toward your crosshair (native gunshot audio, muzzle flash, tracers, an",
-        "archivo": "viper_dive_and_shoot.dll",
-        "url": "https://viper-mods.com/mods/viper_dive_and_shoot.dll?v=0.1.15",
-        "sha": "66e4e3b45530667cea0991fc17811ccebffa3c8e51d04d81b35e6d700c223492",
-        "tam": 724992,
-        "categoria": "Jugabilidad y combate",
+        "descripcion": "Scan and mark all hostile enemies, cops/SWAT/LEO, gang members, mission enemies, and guard/attack dogs (K9) within 25m–150m with color-coded minimap blips AND universal 3D-projected Scaleform overhead markers (works on Darner, LARP & VIctory — visible through cover and in Focus!). Finds enemies by the game's own hostility in both directions (how they treat you and how you treat them), combat tasks",
+        "archivo": "viper_enemy_marker.dll",
+        "url": "https://viper-mods.com/mods/viper_enemy_marker.dll?v=0.2.10",
+        "sha": "d28fe92da053953c73c006f9ecc11d09e7711947d0de2f5a8f288f96e867d9a8",
+        "tam": 780800,
+        "categoria": "Vehículos",
         "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-dive-and-shoot",
+        "fuente": "https://github.com/viper-mods/mod-enemy-marker",
         "tambien": [
-          "Armas",
-          "Música y radio",
-          "Mandos y controles"
+          "Jugabilidad y combate"
         ],
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
@@ -1918,24 +1936,6 @@
         "fuente": "https://github.com/viper-mods/mod-partner-loot",
         "tambien": [
           "Cooperativo"
-        ],
-        "foto": "https://viper-mods.com/assets/home-hero.jpg"
-      },
-      {
-        "id": "enemy-marker",
-        "nombre": "Enemy, Cop & Gang Radar Marker",
-        "version": "0.2.10",
-        "autor": "VIper Community",
-        "descripcion": "Scan and mark all hostile enemies, cops/SWAT/LEO, gang members, mission enemies, and guard/attack dogs (K9) within 25m–150m with color-coded minimap blips AND universal 3D-projected Scaleform overhead markers (works on Darner, LARP & VIctory — visible through cover and in Focus!). Finds enemies by the game's own hostility in both directions (how they treat you and how you treat them), combat tasks",
-        "archivo": "viper_enemy_marker.dll",
-        "url": "https://viper-mods.com/mods/viper_enemy_marker.dll?v=0.2.10",
-        "sha": "d28fe92da053953c73c006f9ecc11d09e7711947d0de2f5a8f288f96e867d9a8",
-        "tam": 780800,
-        "categoria": "Vehículos",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-enemy-marker",
-        "tambien": [
-          "Jugabilidad y combate"
         ],
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
@@ -2351,6 +2351,21 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
+        "id": "police-response-time",
+        "nombre": "Police Response Time",
+        "version": "0.1.0",
+        "autor": "VIper Community",
+        "descripcion": "Customize GTA VI police dispatch response times per crime category: Petty Crime, Common Stores, Jewelry Stores / Pawn Shops, Grand Theft Auto, Gang Spots, and Higher-End Heists. Hooks the game's real police dispatch gates and wanted incident response triggers (0s Instant to 300s+ realistic delays, or Vanilla passthrough) with Realistic, Slow, Fast, Instant, and Vanilla presets, automatic mid-chase",
+        "archivo": "viper_police_response.dll",
+        "url": "https://viper-mods.com/mods/viper_police_response.dll?v=0.1.0",
+        "sha": "a4c6f2b9847eeab63ce17b47dcca72edd74c39c1e4167b34fff5f6fbfdadbb62",
+        "tam": 717312,
+        "categoria": "Jugabilidad y combate",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-police-response-time",
+        "foto": "https://viper-mods.com/assets/home-hero.jpg"
+      },
+      {
         "id": "euphoria-highfall",
         "nombre": "Euphoria Highfall & Restored Behaviors",
         "version": "0.1.0",
@@ -2381,21 +2396,6 @@
         "tambien": [
           "Mandos y controles"
         ],
-        "foto": "https://viper-mods.com/assets/home-hero.jpg"
-      },
-      {
-        "id": "police-response-time",
-        "nombre": "Police Response Time",
-        "version": "0.1.0",
-        "autor": "VIper Community",
-        "descripcion": "Customize GTA VI police dispatch response times per crime category: Petty Crime, Common Stores, Jewelry Stores / Pawn Shops, Grand Theft Auto, Gang Spots, and Higher-End Heists. Hooks the game's real police dispatch gates and wanted incident response triggers (0s Instant to 300s+ realistic delays, or Vanilla passthrough) with Realistic, Slow, Fast, Instant, and Vanilla presets, automatic mid-chase",
-        "archivo": "viper_police_response.dll",
-        "url": "https://viper-mods.com/mods/viper_police_response.dll?v=0.1.0",
-        "sha": "a4c6f2b9847eeab63ce17b47dcca72edd74c39c1e4167b34fff5f6fbfdadbb62",
-        "tam": 717312,
-        "categoria": "Jugabilidad y combate",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-police-response-time",
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
@@ -2447,7 +2447,7 @@
         ]
       }
     ],
-    "fecha": "2026-12-13T21:54:55+00:00"
+    "fecha": "2026-12-13T22:46:36+00:00"
   },
   "movido": "proyecto-Vice/vice-descargas-2",
   "buildwatch": {
