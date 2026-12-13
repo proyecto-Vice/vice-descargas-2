@@ -378,7 +378,23 @@
       "estado": "no se puede",
       "mirado": "2026-12-13T18:53:34+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
+    },
+    "https://gta6-mods.fr/es/palmshift-car-marketplace/": {
+      "titulo": "Palmshift – Car marketplace",
+      "estado": "no se puede",
+      "mirado": "2026-12-13T19:47:15+00:00",
+      "repo": "Piixell/Palmshift",
+      "tag": "v0.1.0",
+      "motivo": "trae programas o instaladores"
+    },
+    "https://gta6-mods.fr/es/garage-lens-vehicle-previews-for-scooter-bros/": {
+      "titulo": "Garage Lens – Vehicle Previews for Scooter Bros",
+      "estado": "no se puede",
+      "mirado": "2026-12-13T19:47:20+00:00",
+      "repo": "GreyTheImp/Garage-Lens",
+      "tag": "v0.4.1",
+      "motivo": "trae programas o instaladores"
     }
   },
-  "mirado": "2026-12-13T19:25:11+00:00"
+  "mirado": "2026-12-13T19:49:26+00:00"
 }
