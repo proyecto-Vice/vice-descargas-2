@@ -1072,6 +1072,69 @@
       },
       "origen": {
         "repo": "aaddrruuss/larp-phone-mod"
+      },
+      "grupo": "Apps en el móvil",
+      "variante": "YouTube y navegador (F8)",
+      "choca": [
+        "tekila-movil",
+        "bing-movil"
+      ]
+    },
+    {
+      "id": "bing-movil",
+      "nombre": "Móvil con el buscador Bing",
+      "descripcion": "Solo versiones larp. Añade la app Bing al móvil del juego para buscar y abrir webs (versión de 21i0 del mod del móvil). F8 la abre; Ctrl+B vuelve atrás y Esc la cierra.",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-bing-movil-20261213202600.zip",
+      "sha": "155b120b80fff012a1f4c93fb1f1162b668aaf179077a5e7715cc337c87e0ab5",
+      "tam": 601020,
+      "archivo": "mod-bing-movil-20261213202600.zip",
+      "fecha": "2026-12-13T20:30:00Z",
+      "categoria": "Scripts",
+      "foto": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/foto-larp-movil-20261213201526.jpg",
+      "grupo": "Apps en el móvil",
+      "variante": "Buscador Bing (F8)",
+      "choca": [
+        "larp-movil",
+        "tekila-movil"
+      ],
+      "origen": {
+        "repo": "21i0/larp-phone-bing"
+      },
+      "env": {
+        "LARP_PHONE_WEB": "1",
+        "LARP_PHONE_WEB_KEY": "F8",
+        "LARP_TRAINER": "1"
+      }
+    },
+    {
+      "id": "tekila-movil",
+      "nombre": "Móvil con YouTube y las webs que quieras (Tekila)",
+      "descripcion": "Funciona en larp y VODKA. Dos apps en el móvil del juego: YouTube y DuckDuckGo; puedes cambiarlas por Spotify Web, Twitch o la web que quieras en mods\\tekila-phone-apps.ini. Con el móvil abierto, F8 abre la app. Ratón o mando; Esc la cierra.",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-tekila-movil-20261213202600.zip",
+      "sha": "9e454663e1988fc17afe4fb33cc25fd1d92144957786c0e4c89399e5bb12749f",
+      "tam": 211933,
+      "archivo": "mod-tekila-movil-20261213202600.zip",
+      "fecha": "2026-12-13T20:30:00Z",
+      "categoria": "Scripts",
+      "foto": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/foto-larp-movil-20261213201526.jpg",
+      "grupo": "Apps en el móvil",
+      "variante": "YouTube y webs a tu gusto (Tekila, F8)",
+      "choca": [
+        "larp-movil",
+        "bing-movil"
+      ],
+      "origen": {
+        "repo": "ianjos1993/TekilaPhoneAppsGTAVI"
+      },
+      "tecla": {
+        "archivo": "mods/tekila-phone-apps.ini",
+        "clave": "hotkey",
+        "formato": "nombre",
+        "def": "F8"
       }
     },
     {
