@@ -51,9 +51,7 @@
       "color": "#76B900",
       "tipo": "integrado",
       "boton": "NVIDIA",
-      "acceso": "NVIDIA",
-      "icono": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/icono-497c6cc5f1365f3b.ico",
-      "iconoSha": "497c6cc5f1365f3b155ea06f1c69df0f98e016584e4838d764b4dbf36c61f92d"
+      "acceso": "NVIDIA"
     },
     {
       "id": "amd",
@@ -61,9 +59,7 @@
       "color": "#ED1C24",
       "tipo": "integrado",
       "boton": "AMD",
-      "acceso": "AMD",
-      "icono": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/icono-497c6cc5f1365f3b.ico",
-      "iconoSha": "497c6cc5f1365f3b155ea06f1c69df0f98e016584e4838d764b4dbf36c61f92d"
+      "acceso": "AMD"
     },
     {
       "id": "whiplash",
@@ -72,8 +68,6 @@
       "tipo": "integrado",
       "boton": "WHIPLASH",
       "acceso": "WHIPLASH",
-      "icono": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/icono-b886a9e771489cd4.ico",
-      "iconoSha": "b886a9e771489cd4011d2c7d7fc2bbae66b59a6d50ff16f767ff905282c48c5c",
       "oculto": true
     },
     {
@@ -96,9 +90,7 @@
           "nota": "VODKA 0.7.0"
         }
       ],
-      "acceso": "VODKA",
-      "icono": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/icono-497c6cc5f1365f3b.ico",
-      "iconoSha": "497c6cc5f1365f3b155ea06f1c69df0f98e016584e4838d764b4dbf36c61f92d"
+      "acceso": "VODKA"
     }
   ],
   "mods": [
