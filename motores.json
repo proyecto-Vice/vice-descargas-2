@@ -393,7 +393,8 @@
       ],
       "tecla": {
         "def": "F4",
-        "remap": true
+        "remap": true,
+        "tambien": "Insert"
       }
     },
     {
