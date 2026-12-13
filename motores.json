@@ -760,6 +760,132 @@
         "vise"
       ],
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-09ad8ee683118076386cc49f823ea65b/photo-5f7301f24ceadeebeae84c798bc69d75.webp"
+    },
+    {
+      "id": "open-all-interiors",
+      "nombre": "Open All Interiors (abre los interiores)",
+      "descripcion": "Solo versiones larp. Puedes entrar en edificios cerrados. En el menú de VISE: Extensions › Open Access. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/AvixWinner/open-all-interiors/releases/download/v1/open-all-interiors-v1.zip",
+      "sha": "bf6f4ebe4f73bd7a102a0ad9119f931e6eea29174aee8e2a65a65690a1293f0e",
+      "tam": 68887,
+      "fecha": "2026-12-13T19:30:00Z",
+      "fuenteId": "1489485939",
+      "fuenteZip": "^open-all-interiors-.*\\.zip$",
+      "fuenteVersion": "v1",
+      "categoria": "Mapas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-502c7bf4a49e2db1e4e23be0b188ee77/photo-939a76beaa88aca4f061625d09e0cc1f.webp",
+      "aplanar": true,
+      "mapa": [
+        [
+          "scripts/",
+          "bin/scripts/"
+        ]
+      ],
+      "requiere": [
+        "vise"
+      ]
+    },
+    {
+      "id": "rising-ocean",
+      "nombre": "Rising Ocean (tsunami e inundación)",
+      "descripcion": "Solo versiones larp. Sube el nivel del mar e inunda Leonida. Se ajusta en rising-ocean.ini (carpeta mods).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/FabulousHotdog/GTA6FLOODMOD/releases/download/Mod/RisingOceanMod.zip",
+      "sha": "0a542a32b9bbff95d5c7f78bd4f90c779f6cc8fa63dc8a49f3640f2b8cad5d5f",
+      "tam": 165556,
+      "fecha": "2026-12-13T19:30:00Z",
+      "fuenteId": "1492977119",
+      "fuenteZip": "^RisingOceanMod\\.zip$",
+      "fuenteVersion": "Mod",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-95af84b3d3976dc2d220ec2fb933cf1a/photo-b7b451453e7a404f5a35ba3e06200516.webp"
+    },
+    {
+      "id": "persistent-bodyguard",
+      "nombre": "Persistent Bodyguard (guardaespaldas)",
+      "descripcion": "Solo versiones larp. Guardaespaldas que te siguen siempre, con su propio menú. Necesita Kerosene (se activa solo, trae ViceHook).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/affifuddin-hazam/persistent-bodyguard/releases/download/v1.0.2/PersistentBodyguard-v1.0.2.zip",
+      "sha": "48aa023dfa0616c81e50434a3be07076addce3c9ab5c260d0e6c7acd9d9df00f",
+      "tam": 973980,
+      "fecha": "2026-12-13T19:30:00Z",
+      "fuenteId": "1490172979",
+      "fuenteZip": "^PersistentBodyguard-.*\\.zip$",
+      "fuenteVersion": "v1.0.2",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-0c49a7b1a0f94ca693b269e6cd02ffaa/photo-16b399918e9df1a01ce84259e96bc22c.webp",
+      "requiere": [
+        "kerosene"
+      ]
+    },
+    {
+      "id": "vicenet",
+      "nombre": "ViceNet (personas con IA)",
+      "descripcion": "Solo versiones larp. Las personas de la calle hablan y reaccionan con IA, con un panel en el navegador. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/trevaun23/ViceNET/releases/download/2.1.11/ViceNet-2.1.11-vise.zip",
+      "sha": "121dcdd929c28821086e59b3944f118b65fb263c48039c9fd5771084f5c95b6a",
+      "tam": 12676766,
+      "fecha": "2026-12-13T19:30:00Z",
+      "fuenteId": "1490656392",
+      "fuenteZip": "^ViceNet-.*-vise\\.zip$",
+      "fuenteVersion": "2.1.11",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-f72524ebb36ef7b50bd670f56990e5a1/photo-af05edf4e23a1b7c13adc71d9f078dc8.webp",
+      "aplanar": true,
+      "requiere": [
+        "vise"
+      ]
+    },
+    {
+      "id": "scripthook-vi",
+      "nombre": "ScriptHook VI",
+      "descripcion": "Solo versiones larp. Cargador de scripts (.asi, Lua, JavaScript y .NET) con un entrenador de ejemplo. Lo necesitan algunos mods de la web.",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/modpapi/scripthook-vi/releases/download/v0.6.0/scripthook-vi-0.6.0-mods-folder.zip",
+      "sha": "a069006a3162150a7f10bdb9324ec57fc72ddf75387958ffce52fa6a16082d07",
+      "tam": 12030345,
+      "fecha": "2026-12-13T19:30:00Z",
+      "fuenteId": "1472797081",
+      "fuenteZip": "^scripthook-vi-.*-mods-folder\\.zip$",
+      "fuenteVersion": "v0.6.0",
+      "categoria": "Herramientas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-488a467896134e7c35be0908f0c2a5ba/photo-6b24a349c6115400bcd9ff0058374fc3.webp"
+    },
+    {
+      "id": "vicemenu",
+      "nombre": "ViceMenu (menú de ViceHook, F4)",
+      "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre. Necesita Kerosene (se activa solo, trae ViceHook).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.9.0/ViceHook-0.9.0-windows-x64.zip",
+      "sha": "3816da41e86a65f8e4149c56a2b759e54ff674dae5b39995fd063743f2fd771f",
+      "tam": 1583408,
+      "fecha": "2026-12-13T19:30:00Z",
+      "fuenteId": "1478483229",
+      "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
+      "fuenteVersion": "v0.9.0",
+      "categoria": "Menús",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
+      "mapa": [
+        [
+          "bin/ViceMenu.asi",
+          "mods/ViceMenu.asi"
+        ],
+        [
+          "bin/ViceHook.dll",
+          "-"
+        ]
+      ],
+      "requiere": [
+        "kerosene"
+      ]
     }
   ]
 }
