@@ -919,6 +919,22 @@
       "choca": [
         "no-top-gradient"
       ]
+    },
+    {
+      "id": "lightbar",
+      "nombre": "Luces y sirena por fases (Lightbar)",
+      "descripcion": "Solo versiones larp. Luces de emergencia y sirena en fases para los coches con sirena. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": false,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-lightbar-20261213183259.zip",
+      "sha": "d40adab2c526071151c88c7e75b715b0fae2ce90071ad2a8e75f1b6a5d4f42ae",
+      "tam": 4535,
+      "archivo": "mod-lightbar-20261213183259.zip",
+      "fecha": "2026-12-13T19:40:00Z",
+      "categoria": "Scripts",
+      "requiere": [
+        "vise"
+      ]
     }
   ]
 }
