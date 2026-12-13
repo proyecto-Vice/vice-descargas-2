@@ -406,7 +406,21 @@
       "estado": "no se puede",
       "mirado": "2026-12-13T21:22:30+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
+    },
+    "https://gta6-mods.fr/es/audacity-6-modloader/": {
+      "titulo": "Audacity 6 – Modloader",
+      "estado": "no se puede",
+      "mirado": "2026-12-13T21:54:00+00:00",
+      "motivo": "sin GitHub: solo se baja desde la web"
+    },
+    "https://gta6-mods.fr/es/deezer-radio/": {
+      "titulo": "Deezer Radio",
+      "estado": "añadido",
+      "mirado": "2026-12-13T21:54:09+00:00",
+      "id": "deezer-radio-web",
+      "repo": "Johan0o0/GTA-VI-Deezer-Radio",
+      "tag": "v0.4.0"
     }
   },
-  "mirado": "2026-12-13T21:40:55+00:00"
+  "mirado": "2026-12-13T21:54:55+00:00"
 }

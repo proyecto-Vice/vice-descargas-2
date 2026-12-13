@@ -1153,6 +1153,28 @@
       "origen": {
         "repo": "aaddrruuss/larp-phone-mod"
       }
+    },
+    {
+      "id": "deezer-radio-web",
+      "nombre": "Deezer Radio",
+      "descripcion": "Solo versiones larp. Mod de la web de mods. Necesita Kerosene (se activa solo, trae ViceHook).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-deezer-radio-web-20261213215408.zip",
+      "sha": "42cbb53ab74431ddaceaf5ba39c0222384f12198f361ce59f41cc8185d1fa965",
+      "tam": 413839,
+      "archivo": "mod-deezer-radio-web-20261213215408.zip",
+      "fecha": "2026-12-13T21:54:09Z",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-ea1f403bc106e8ca74dccd5121ae6c61/photo-b55873e95ba8a3c8e0e5210a97e1b080.webp",
+      "origen": {
+        "web": "https://gta6-mods.fr/es/deezer-radio/",
+        "repo": "Johan0o0/GTA-VI-Deezer-Radio",
+        "tag": "v0.4.0"
+      },
+      "requiere": [
+        "kerosene"
+      ]
     }
   ],
   "viper": {
@@ -1716,13 +1738,13 @@
       {
         "id": "crime-syndicate",
         "nombre": "Crime Syndicate",
-        "version": "0.5.6",
+        "version": "0.5.7",
         "autor": "VIper Community",
         "descripcion": "Run your own gang with the live 3D in-hand SYNDICATE OS phone UI (D-Pad Up / Up Arrow to open, LB/RB or Q/E for tabs, D-Pad/Arrows to navigate, A/Cross/Enter to act, Y/Triangle/Tab to toggle Stock GTA Phone, B/Circle/Backspace to close — classic mod menu also kept!). Recruit up to 96 soldiers, call backup, run High-Risk Ops (The Yacht Job & Military Jet Heist) with Luxury SUV Manager briefings, an",
         "archivo": "viper_crime_syndicate.dll",
-        "url": "https://viper-mods.com/mods/viper_crime_syndicate.dll?v=0.5.6",
-        "sha": "1b5f22fe0437674cf7e541c38bfaba292c48ff9f5c2e01b5fa2bb8c4785396be",
-        "tam": 1472512,
+        "url": "https://viper-mods.com/mods/viper_crime_syndicate.dll?v=0.5.7",
+        "sha": "284b5b05fa229cde0595fe865601c5eef223f6b6328c895e7b34b52721a8a4c8",
+        "tam": 1486848,
         "categoria": "Trainers y menús",
         "licencia": "GPL-3.0-or-later",
         "fuente": "https://github.com/viper-mods/mod-crime-syndicate",
@@ -2302,6 +2324,24 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
+        "id": "dualsense-edge-mapper",
+        "nombre": "DualSense Edge & Touchpad Mapper",
+        "version": "0.1.2",
+        "autor": "VIper Community",
+        "descripcion": "Shared-read native Sony DualSense Edge (054C:0DF2) & DualSense (054C:0CE6) USB and Bluetooth HID mapper that preserves 100% native DualSense haptics, adaptive triggers, and PS5 rumble without DS4Windows or DSX. Maps ALL DualSense & DualSense Edge inputs — PS Button, Mute, Create, Options, Cross/Circle/Square/Triangle, D-Pad, L1/R1/L2/R2, L3/R3, Fn Left/Right, Left/Right Back Paddles (L4/R4), 4-qua",
+        "archivo": "viper_dualsense_edge_mapper.dll",
+        "url": "https://viper-mods.com/mods/viper_dualsense_edge_mapper.dll?v=0.1.2",
+        "sha": "cefc8d6e625413096be5911fc852925a2639d90aabada59f825deaa452acd6b5",
+        "tam": 733696,
+        "categoria": "Trainers y menús",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-dualsense-edge-mapper",
+        "tambien": [
+          "Mandos y controles"
+        ],
+        "foto": "https://viper-mods.com/assets/home-hero.jpg"
+      },
+      {
         "id": "police-response-time",
         "nombre": "Police Response Time",
         "version": "0.1.0",
@@ -2314,24 +2354,6 @@
         "categoria": "Jugabilidad y combate",
         "licencia": "GPL-3.0-or-later",
         "fuente": "https://github.com/viper-mods/mod-police-response-time",
-        "foto": "https://viper-mods.com/assets/home-hero.jpg"
-      },
-      {
-        "id": "dualsense-edge-mapper",
-        "nombre": "DualSense Edge & Touchpad Mapper",
-        "version": "0.1.1",
-        "autor": "VIper Community",
-        "descripcion": "Shared-read native Sony DualSense Edge (054C:0DF2) & DualSense (054C:0CE6) USB and Bluetooth HID mapper that preserves 100% native DualSense haptics, adaptive triggers, and PS5 rumble without DS4Windows or DSX. Maps ALL DualSense & DualSense Edge inputs — PS Button, Mute, Create, Options, Cross/Circle/Square/Triangle, D-Pad, L1/R1/L2/R2, L3/R3, Fn Left/Right, Left/Right Back Paddles (L4/R4), 4-qua",
-        "archivo": "viper_dualsense_edge_mapper.dll",
-        "url": "https://viper-mods.com/mods/viper_dualsense_edge_mapper.dll?v=0.1.1",
-        "sha": "97bf3b8a293961608799c0f855d2bfad0c6ea8ce281efcfed50ba56cc7955ab8",
-        "tam": 729088,
-        "categoria": "Trainers y menús",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-dualsense-edge-mapper",
-        "tambien": [
-          "Mandos y controles"
-        ],
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
@@ -2383,7 +2405,7 @@
         ]
       }
     ],
-    "fecha": "2026-12-13T21:40:55+00:00"
+    "fecha": "2026-12-13T21:54:55+00:00"
   },
   "movido": "proyecto-Vice/vice-descargas-2"
 }
