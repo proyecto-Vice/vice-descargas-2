@@ -1647,6 +1647,21 @@
         "foto": "https://viper-mods.com/thumbnails/mission-selector.jpg?v=0.1.8"
       },
       {
+        "id": "weather-fix",
+        "nombre": "Weather Fix (Story Seasons)",
+        "version": "0.2.1",
+        "autor": "VIper Community",
+        "descripcion": "Lets GTA VI's own weather system run on 1.0.2.1. The game picks every day's weather from the season of the story chapter you reached (winter, spring, summer, autumn, each with Rockstar's own day patterns), but on 1.0.2.1 it never leaves the first chapter's mostly-clear winter, so it looks stuck on sunny. This mod makes the season choice the game misses, through the same script command the game use",
+        "archivo": "viper_weather_fix.dll",
+        "url": "https://viper-mods.com/mods/viper_weather_fix.dll?v=0.2.1",
+        "sha": "0141eb058ad4c2f89c4d71a808f0f8232d0fe760400c1f752159a84b6f6a607f",
+        "tam": 615424,
+        "categoria": "Jugabilidad y combate",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-weather-fix",
+        "foto": "https://viper-mods.com/thumbnails/weather-fix.jpg?v=0.2.1"
+      },
+      {
         "id": "driveby-any-weapon",
         "nombre": "Drive-By Any Weapon",
         "version": "0.3.1",
@@ -1663,21 +1678,6 @@
           "Armas"
         ],
         "foto": "https://viper-mods.com/thumbnails/driveby-any-weapon.jpg?v=0.3.1"
-      },
-      {
-        "id": "weather-fix",
-        "nombre": "Weather Fix (Story Seasons)",
-        "version": "0.2.1",
-        "autor": "VIper Community",
-        "descripcion": "Lets GTA VI's own weather system run on 1.0.2.1. The game picks every day's weather from the season of the story chapter you reached (winter, spring, summer, autumn, each with Rockstar's own day patterns), but on 1.0.2.1 it never leaves the first chapter's mostly-clear winter, so it looks stuck on sunny. This mod makes the season choice the game misses, through the same script command the game use",
-        "archivo": "viper_weather_fix.dll",
-        "url": "https://viper-mods.com/mods/viper_weather_fix.dll?v=0.2.1",
-        "sha": "0141eb058ad4c2f89c4d71a808f0f8232d0fe760400c1f752159a84b6f6a607f",
-        "tam": 615424,
-        "categoria": "Jugabilidad y combate",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-weather-fix",
-        "foto": "https://viper-mods.com/thumbnails/weather-fix.jpg?v=0.2.1"
       },
       {
         "id": "dual-wield",
@@ -1840,24 +1840,6 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
-        "id": "enemy-marker",
-        "nombre": "Enemy, Cop & Gang Radar Marker",
-        "version": "0.2.10",
-        "autor": "VIper Community",
-        "descripcion": "Scan and mark all hostile enemies, cops/SWAT/LEO, gang members, mission enemies, and guard/attack dogs (K9) within 25m–150m with color-coded minimap blips AND universal 3D-projected Scaleform overhead markers (works on Darner, LARP & VIctory — visible through cover and in Focus!). Finds enemies by the game's own hostility in both directions (how they treat you and how you treat them), combat tasks",
-        "archivo": "viper_enemy_marker.dll",
-        "url": "https://viper-mods.com/mods/viper_enemy_marker.dll?v=0.2.10",
-        "sha": "d28fe92da053953c73c006f9ecc11d09e7711947d0de2f5a8f288f96e867d9a8",
-        "tam": 780800,
-        "categoria": "Vehículos",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-enemy-marker",
-        "tambien": [
-          "Jugabilidad y combate"
-        ],
-        "foto": "https://viper-mods.com/assets/home-hero.jpg"
-      },
-      {
         "id": "partner-loot",
         "nombre": "Partner Interactions",
         "version": "0.2.7",
@@ -1872,6 +1854,24 @@
         "fuente": "https://github.com/viper-mods/mod-partner-loot",
         "tambien": [
           "Cooperativo"
+        ],
+        "foto": "https://viper-mods.com/assets/home-hero.jpg"
+      },
+      {
+        "id": "enemy-marker",
+        "nombre": "Enemy, Cop & Gang Radar Marker",
+        "version": "0.2.10",
+        "autor": "VIper Community",
+        "descripcion": "Scan and mark all hostile enemies, cops/SWAT/LEO, gang members, mission enemies, and guard/attack dogs (K9) within 25m–150m with color-coded minimap blips AND universal 3D-projected Scaleform overhead markers (works on Darner, LARP & VIctory — visible through cover and in Focus!). Finds enemies by the game's own hostility in both directions (how they treat you and how you treat them), combat tasks",
+        "archivo": "viper_enemy_marker.dll",
+        "url": "https://viper-mods.com/mods/viper_enemy_marker.dll?v=0.2.10",
+        "sha": "d28fe92da053953c73c006f9ecc11d09e7711947d0de2f5a8f288f96e867d9a8",
+        "tam": 780800,
+        "categoria": "Vehículos",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-enemy-marker",
+        "tambien": [
+          "Jugabilidad y combate"
         ],
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
@@ -2287,21 +2287,6 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
-        "id": "police-response-time",
-        "nombre": "Police Response Time",
-        "version": "0.1.0",
-        "autor": "VIper Community",
-        "descripcion": "Customize GTA VI police dispatch response times per crime category: Petty Crime, Common Stores, Jewelry Stores / Pawn Shops, Grand Theft Auto, Gang Spots, and Higher-End Heists. Hooks the game's real police dispatch gates and wanted incident response triggers (0s Instant to 300s+ realistic delays, or Vanilla passthrough) with Realistic, Slow, Fast, Instant, and Vanilla presets, automatic mid-chase",
-        "archivo": "viper_police_response.dll",
-        "url": "https://viper-mods.com/mods/viper_police_response.dll?v=0.1.0",
-        "sha": "a4c6f2b9847eeab63ce17b47dcca72edd74c39c1e4167b34fff5f6fbfdadbb62",
-        "tam": 717312,
-        "categoria": "Jugabilidad y combate",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-police-response-time",
-        "foto": "https://viper-mods.com/assets/home-hero.jpg"
-      },
-      {
         "id": "euphoria-highfall",
         "nombre": "Euphoria Highfall & Restored Behaviors",
         "version": "0.1.0",
@@ -2314,6 +2299,21 @@
         "categoria": "FPS y rendimiento",
         "licencia": "GPL-3.0-or-later",
         "fuente": "https://github.com/viper-mods/mod-euphoria-highfall",
+        "foto": "https://viper-mods.com/assets/home-hero.jpg"
+      },
+      {
+        "id": "police-response-time",
+        "nombre": "Police Response Time",
+        "version": "0.1.0",
+        "autor": "VIper Community",
+        "descripcion": "Customize GTA VI police dispatch response times per crime category: Petty Crime, Common Stores, Jewelry Stores / Pawn Shops, Grand Theft Auto, Gang Spots, and Higher-End Heists. Hooks the game's real police dispatch gates and wanted incident response triggers (0s Instant to 300s+ realistic delays, or Vanilla passthrough) with Realistic, Slow, Fast, Instant, and Vanilla presets, automatic mid-chase",
+        "archivo": "viper_police_response.dll",
+        "url": "https://viper-mods.com/mods/viper_police_response.dll?v=0.1.0",
+        "sha": "a4c6f2b9847eeab63ce17b47dcca72edd74c39c1e4167b34fff5f6fbfdadbb62",
+        "tam": 717312,
+        "categoria": "Jugabilidad y combate",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-police-response-time",
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
@@ -2383,7 +2383,7 @@
         ]
       }
     ],
-    "fecha": "2026-12-13T21:31:26+00:00"
+    "fecha": "2026-12-13T21:40:55+00:00"
   },
   "movido": "proyecto-Vice/vice-descargas-2"
 }
