@@ -394,7 +394,19 @@
       "repo": "GreyTheImp/Garage-Lens",
       "tag": "v0.4.1",
       "motivo": "trae programas o instaladores"
+    },
+    "https://gta6-mods.fr/es/real-brands/": {
+      "titulo": "Real Brands",
+      "estado": "no se puede",
+      "mirado": "2026-12-13T21:22:28+00:00",
+      "motivo": "sin GitHub: solo se baja desde la web"
+    },
+    "https://gta6-mods.fr/es/morality-tweak/": {
+      "titulo": "Morality Tweak",
+      "estado": "no se puede",
+      "mirado": "2026-12-13T21:22:30+00:00",
+      "motivo": "sin GitHub: solo se baja desde la web"
     }
   },
-  "mirado": "2026-12-13T19:49:26+00:00"
+  "mirado": "2026-12-13T21:23:22+00:00"
 }
