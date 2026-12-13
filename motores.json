@@ -889,7 +889,7 @@
     {
       "id": "no-top-gradient",
       "nombre": "No top gradient (F11)",
-      "descripcion": "Solo versiones larp. Quita el degradado negro de arriba de la imagen. F11: lo quitas o lo pones.",
+      "descripcion": "Solo versiones larp. Quita el degradado negro de arriba de la imagen. Elige: «Con F11» (lo quitas o lo pones con F11) o «Siempre quitado».",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-no-top-gradient-f11-20261213182904.zip",
@@ -901,7 +901,9 @@
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1/gallery-8ea8189ab586963d679ea72364817cb3/photo-ae970f21e735fe9ceb4cdab6836f4934.webp",
       "choca": [
         "no-top-gradient-siempre"
-      ]
+      ],
+      "grupo": "No top gradient",
+      "variante": "Con F11"
     },
     {
       "id": "no-top-gradient-siempre",
@@ -918,7 +920,9 @@
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1/gallery-8ea8189ab586963d679ea72364817cb3/photo-ae970f21e735fe9ceb4cdab6836f4934.webp",
       "choca": [
         "no-top-gradient"
-      ]
+      ],
+      "grupo": "No top gradient",
+      "variante": "Siempre quitado"
     },
     {
       "id": "lightbar",
