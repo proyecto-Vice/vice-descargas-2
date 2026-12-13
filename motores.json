@@ -115,10 +115,11 @@
       "fuenteId": "1482713329",
       "fuenteZip": "^Kerosene-.*-larp\\.zip$",
       "fuenteVersion": "v0.11.1-alpha",
-      "categoria": "Herramientas",
+      "categoria": "Menús",
       "choca": [
         "vise"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-5f64122609cc474032cf5118c07ea755/photo-4ebfabfa82e5986728e57a5f6f8b3218.webp"
     },
     {
       "id": "m0-mod-menu",
@@ -156,7 +157,7 @@
         ]
       ],
       "fuenteVersion": "v2.0.0",
-      "categoria": "Herramientas"
+      "categoria": "Menús"
     },
     {
       "id": "chiev-vi",
@@ -170,7 +171,7 @@
       "tam": 2400368,
       "fecha": "2026-12-09T16:37:07Z",
       "archivo": "mod-chiev-vi-20261209163707.zip",
-      "categoria": "Scripts"
+      "categoria": "Menús"
     },
     {
       "id": "menyoo-dx12-v3-6-85d2e8",
@@ -204,7 +205,8 @@
       "fuenteZip": "^Menyoo-DX12-v.*-Windows-x64\\.zip$",
       "aplanar": true,
       "fuenteVersion": "v4.2.2",
-      "categoria": "Scripts"
+      "categoria": "Menús",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-dc2d5b7ba4ddc870c821f7575faba0bf/photo-c3c409d85ccaf423b11f30fad7c19652.webp"
     },
     {
       "id": "lucia-mandy",
@@ -220,7 +222,8 @@
       "categoria": "Jugador",
       "choca": [
         "protagonist-swap"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-9280d753604fbe4864d455e54f8e6f4a/photo-748e40bc29af8dbdfdd0c4d4b15fdd58.webp"
     },
     {
       "id": "custom-radio-e2839b",
@@ -239,7 +242,7 @@
     },
     {
       "id": "vi-radio-223b5e",
-      "nombre": "spotify_radio",
+      "nombre": "Spotify Radio",
       "destino": "mods",
       "activo": true,
       "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-vi-radio-223b5e-20261213144455.zip",
@@ -247,7 +250,8 @@
       "tam": 455855,
       "archivo": "mod-vi-radio-223b5e-20261213144455.zip",
       "fecha": "2026-12-13T14:44:58Z",
-      "categoria": "Scripts"
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-b72495be708fc9b89d06d30505634fd5/photo-bd11a1e5255a677aae4ef8f03dadd630.webp"
     },
     {
       "id": "vise",
@@ -316,7 +320,8 @@
       ],
       "choca": [
         "kerosene"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-c6594c7f7188c02cc773cf8904d4f603/photo-a160d738b1b313155c7e9f60658e3746.webp"
     },
     {
       "id": "vibrant",
@@ -341,7 +346,8 @@
           "VIbrant.ini",
           "mods/VIbrant.ini"
         ]
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-320256c7e3abc5ac9566d09427f33ab9/photo-8266070e13cbfc53e0c417786b9e77e8.webp"
     },
     {
       "id": "hdr-larp",
@@ -362,7 +368,8 @@
           "larp-hdr.addon64",
           "bin/larp-hdr.addon64"
         ]
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-d66032f862bd09b827af81064d354207/photo-d361d81280201e0f49901e9f54717652.webp"
     },
     {
       "id": "modmee",
@@ -386,7 +393,8 @@
       ],
       "requiere": [
         "vise"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-87ad3184d4b6934603c0418dac11224f/photo-cef078d47a7be8ece65ddfe12b3e17b4.webp"
     },
     {
       "id": "protagonist-swap",
@@ -410,7 +418,8 @@
       ],
       "choca": [
         "lucia-mandy"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-9280d753604fbe4864d455e54f8e6f4a/photo-748e40bc29af8dbdfdd0c4d4b15fdd58.webp"
     },
     {
       "id": "vicemon",
@@ -434,7 +443,8 @@
       ],
       "requiere": [
         "vise"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-1d6231752a9bf976e61286447c7038ff/photo-db804f7d5119e649a131234acc037e20.webp"
     },
     {
       "id": "vicecam",
@@ -458,7 +468,8 @@
       ],
       "requiere": [
         "vise"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-d5cd46c68fe01ffaebace5842aa284d4/photo-d5f4912c44f41afcd7148d5685cd79ce.webp"
     },
     {
       "id": "imz-map-editor",
@@ -486,7 +497,8 @@
       ],
       "requiere": [
         "kerosene"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-ef2814506c1e7505adcc2f2545b7386c/photo-e663e5357c60ce006e6e92f8f270af4d.webp"
     },
     {
       "id": "home-sweet-home",
@@ -514,7 +526,8 @@
       ],
       "requiere": [
         "kerosene"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-01c296f8b914e8d1e11cbf066e185dff/photo-a059af43d74f2df90b6dd7b8749e535a.webp"
     },
     {
       "id": "openvault",
@@ -542,7 +555,8 @@
       ],
       "requiere": [
         "vise"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-a0e7f977f1ab40c905844b1e7adccf12/photo-e27def0675542d51625f3ff667054b4a.webp"
     },
     {
       "id": "karma-control",
@@ -561,7 +575,8 @@
       "aplanar": true,
       "requiere": [
         "vise"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-112719ba0d18390c1cf2cdac21c4ccf4/photo-2845de0d50bc98e9551b55b63c943499.webp"
     },
     {
       "id": "quicksilver",
@@ -589,7 +604,8 @@
       ],
       "requiere": [
         "vise"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-fd373d65fc547eed377c3f48090d7a41/photo-61760fe960ef1b1b1cbd41e803e2cf21.webp"
     },
     {
       "id": "x3gps",
@@ -614,7 +630,8 @@
           "x3gps.ini",
           "mods/x3gps.ini"
         ]
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-d4f0ce07b771159496d1a733ab43d578/photo-36b2d16f086f3a9e697e775c217cb4f4.webp"
     },
     {
       "id": "vimenu",
@@ -629,7 +646,7 @@
       "fuenteId": "1490334201",
       "fuenteZip": "^VImenu-.*-win64\\.zip$",
       "fuenteVersion": "v1.2.0",
-      "categoria": "Scripts",
+      "categoria": "Menús",
       "mapa": [
         [
           "VImenu.asi",
@@ -638,7 +655,8 @@
       ],
       "requiere": [
         "vise"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-5b962d554c2ee95172ec2431accbfeb9/photo-00390ec33d1133fb9c84c4f0d77a8256.webp"
     },
     {
       "id": "yt-playlist-radio",
@@ -662,7 +680,8 @@
       ],
       "requiere": [
         "vise"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-27b0fc2b0572ddabafdd0670ea1d6e9b/photo-5e2c6eb421c8f9be185985654b3eaeac.webp"
     },
     {
       "id": "palmline",
@@ -677,7 +696,7 @@
       "fuenteId": "1486399739",
       "fuenteZip": "^palmline-.*\\.zip$",
       "fuenteVersion": "v0.2.1",
-      "categoria": "Scripts",
+      "categoria": "Menús",
       "aplanar": true,
       "mapa": [
         [
@@ -688,7 +707,8 @@
           "palmline/",
           "mods/palmline/"
         ]
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-709a55773cf816bb0ea43638f5031ab8/photo-e24db98dc742ad996742c54b32e5d627.webp"
     },
     {
       "id": "leonida-undead",
@@ -713,7 +733,33 @@
       ],
       "requiere": [
         "kerosene"
-      ]
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-218054b6939a47b2eb5930f1b881c91b/photo-f9add4f88886f7bc959e063fc3cfdae5.webp"
+    },
+    {
+      "id": "flying-cars",
+      "nombre": "Flying Cars (coches que vuelan)",
+      "descripcion": "Solo versiones larp. Los coches vuelan con física de avión. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/iMex6K/FlyingCarsGTAVI/releases/download/v1.1.0/FlyingCars-1.1.0.zip",
+      "sha": "ba80684e4321fce36447d1eedc117f7ec23ce5ca7b0d1e10660232e2ed00b40d",
+      "tam": 171075,
+      "fecha": "2026-12-13T19:00:00Z",
+      "fuenteId": "1488971907",
+      "fuenteZip": "^FlyingCars-.*\\.zip$",
+      "fuenteVersion": "v1.1.0",
+      "categoria": "Vehículos",
+      "mapa": [
+        [
+          "bin/",
+          "bin/"
+        ]
+      ],
+      "requiere": [
+        "vise"
+      ],
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-09ad8ee683118076386cc49f823ea65b/photo-5f7301f24ceadeebeae84c798bc69d75.webp"
     }
   ]
 }
