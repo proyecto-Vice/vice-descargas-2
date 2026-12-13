@@ -206,6 +206,9 @@ def main():
     try:
         if viper(mj): cambios += 1
     except Exception as e: say('! VIper', e)
+    try:
+        if buildwatch(mj): cambios += 1
+    except Exception as e: say('! BuildWatch', e)
     say('cambios:', cambios)
     if PRUEBA: return
     estado['mirado'] = ahora()
@@ -311,3 +314,48 @@ def viper(mj):
 
 if __name__ == '__main__':
     main()
+
+
+# BuildWatch (buildwatch.online): si el #1 de NVIDIA o de AMD es un motor que el launcher no tiene, se apunta en
+# motores.json["buildwatch"]["pendientes"]. NO se añade solo: el Admin lo enseña y lo añade si el dueño dice que sí.
+BW_URL = 'https://buildwatch.online/builds.js'
+BW_YA = {'gimzzy', 'victoryxmem', 'vodka', 'whiplash'}  # los que ya lleva el launcher con otro nombre de botón
+
+
+def bw_clave(nombre):
+    return re.sub(r'[^a-z0-9]', '', re.split(r'\s*\(', (nombre or '').lower())[0])
+
+
+def buildwatch(mj):
+    s = get(BW_URL)
+    if not s: return False
+    d = json.loads(s[s.index('{'):s.rindex('}') + 1])
+    bw = mj.get('buildwatch') or {}
+    ya = set(BW_YA) | set(bw.get('hechos', []))
+    for b in mj.get('botones', []):
+        ya.add(bw_clave(b.get('nombre'))); ya.add(bw_clave(b.get('id')))
+    cand = [p for p in d.get('projects', []) if not p.get('comingSoon') and p.get('status') == 'Playable'
+            and p.get('verified') and (p.get('os') or 'windows') == 'windows' and isinstance(p.get('score'), (int, float))]
+    cand.sort(key=lambda p: -p['score'])  # estable: con empate, el orden de la web
+    pend = []
+    for marca in ('nvidia', 'amd'):
+        top = next((p for p in cand if marca in ([p['vendor']] if isinstance(p.get('vendor'), str) else p.get('vendor') or [])), None)
+        if not top: continue
+        clave = bw_clave(top.get('name'))
+        say('BuildWatch #1', marca.upper() + ':', top.get('name'), top.get('score'), '(ya está)' if clave in ya else '(NUEVO)')
+        if clave in ya or any(x['clave'] == clave for x in pend): continue
+        e = {'clave': clave, 'nombre': re.split(r'\s*\(', top['name'])[0].strip(), 'titulo': top.get('name'), 'autor': top.get('author'),
+             'marca': marca.upper(), 'nota': top.get('score'), 'web': top.get('url'), 'desc': (top.get('desc') or '')[:300]}
+        m = re.match(r'https://github\.com/([A-Za-z0-9-]+/[A-Za-z0-9._-]+)', top.get('url') or '')
+        if m:
+            r, a = release(m.group(1).rstrip('/'))
+            if a and a['name'].lower().endswith('.zip'):
+                dg = (a.get('digest') or '')
+                e.update({'repo': m.group(1), 'version': r.get('tag_name'), 'url': a['browser_download_url'], 'archivo': a['name'], 'tam': a['size'],
+                          'sha': dg[7:] if dg.startswith('sha256:') and re.fullmatch(r'[0-9a-f]{64}', dg[7:]) else None})
+        pend.append(e)
+    nuevo = {'hechos': bw.get('hechos', []), 'pendientes': pend}
+    if {k: v for k, v in bw.items() if k != 'fecha'} == nuevo: return False
+    nuevo['fecha'] = ahora()
+    mj['buildwatch'] = nuevo
+    return True
