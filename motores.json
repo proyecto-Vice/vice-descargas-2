@@ -295,7 +295,8 @@
    "fuenteZip": "Custom-Radio\\.zip$",
    "fuenteVersion": "v1.7.3",
    "categoria": "Scripts",
-   "desc": "Una emisora «Custom» en la ruleta de la radio con tus canciones (MP3, FLAC, WAV…), sin Spotify ni internet. Suena en el coche como la radio del juego. Debajo: «Abrir carpeta» para poner tu música."
+   "descripcion": "Una emisora «Custom» en la ruleta de la radio con tus canciones (MP3, FLAC, WAV…), sin Spotify ni internet. Suena en el coche como la radio del juego. Debajo: «Abrir carpeta» para poner tu música.",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-b72495be708fc9b89d06d30505634fd5/photo-bd11a1e5255a677aae4ef8f03dadd630.webp"
   },
   {
    "id": "vi-radio-223b5e",
