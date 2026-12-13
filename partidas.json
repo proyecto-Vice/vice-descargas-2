@@ -119,6 +119,21 @@
    "publicada": "2026-12-12T07:53:40Z",
    "id": "b6527171",
    "comentario": 6527171
+  },
+  {
+   "mision": "Artista principal",
+   "pct": 49,
+   "fecha": "2026-12-13T03:14:06Z",
+   "auto": false,
+   "autor": "bryancolombi",
+   "slot": "SARC0001",
+   "zip": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/partida-b6529846.zip",
+   "sha": "a45738901ec5e6d716a6651dabfeb21058d3952922e85112ba5c08936b3a0e0b",
+   "tam": 472281,
+   "foto": "https://github.com/santhysanthy/vice-descargas/releases/download/partidas/foto-b6529846.jpg",
+   "publicada": "2026-12-13T14:27:13Z",
+   "id": "b6529846",
+   "comentario": 6529846
   }
  ],
  "buzon_hechos": [
@@ -129,6 +144,7 @@
   "6524858",
   "6524885",
   "6527078",
-  "6527171"
+  "6527171",
+  "6529846"
  ]
 }
