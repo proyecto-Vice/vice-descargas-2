@@ -203,6 +203,9 @@ def main():
             try:
                 if mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado): cambios += 1
             except Exception as e: say('!', tit, e)
+    try:
+        if viper(mj): cambios += 1
+    except Exception as e: say('! VIper', e)
     say('cambios:', cambios)
     if PRUEBA: return
     estado['mirado'] = ahora()
@@ -252,6 +255,58 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
     if re.search(r'\b(menu|menú|trainer)\b', tit, re.I): e['tambien'] = ['Menús']
     conocidos.add(repo.lower()); titulos.add(norm(tit))
     return marca('añadido', id=mid, repo=repo, tag=rel['tag_name'])
+
+
+# ---- VIper (viper-mods.com) ----
+# Su catálogo (mods.json, con la suma SHA-256 de cada mod) y sus apartados van a motores.json["viper"]. El launcher
+# los enseña en su propio apartado «VIper» y baja cada mod de viper-mods.com al activarlo (comprobando la suma).
+# Son mods de VIper: se juegan con viper.exe (su release de GitHub, también con su suma).
+VIPER = 'https://viper-mods.com'
+VIPER_AP = [('trainers', 'Trainers y menús'), ('appearance', 'Apariencia y modelos'), ('vehicles', 'Vehículos'),
+            ('gameplay', 'Jugabilidad y combate'), ('roleplay', 'Rol, policía y crimen'), ('vr-camera', 'VR y cámara'),
+            ('multiplayer', 'Cooperativo'), ('weapons', 'Armas'), ('performance', 'FPS y rendimiento'),
+            ('audio-radio', 'Música y radio'), ('controls', 'Mandos y controles'), ('tools', 'Herramientas y mapas')]
+
+
+def viper(mj):
+    cat = json.loads(get(VIPER + '/mods.json'))
+    en = {}
+    for slug, nom in VIPER_AP:
+        h = web(VIPER + '/mods/category/' + slug) or ''
+        for i in re.findall(r'href="/mods/([a-z0-9-]+)"', h):
+            if i != 'category': en.setdefault(i, [])
+            if i != 'category' and nom not in en[i]: en[i].append(nom)
+    viejo = {m['id']: m for m in (mj.get('viper') or {}).get('mods', [])}
+    mods = []
+    for m in cat.get('mods', []):
+        if m.get('status'): continue  # en mantenimiento
+        f, u, sha = m.get('file', ''), m.get('url', ''), (m.get('sha256') or '').lower()
+        if not re.fullmatch(r'[A-Za-z0-9_.-]+\.dll', f) or not u.startswith(VIPER + '/') or not re.fullmatch(r'[0-9a-f]{64}', sha): continue
+        aps = en.get(m['id']) or ['Herramientas y mapas']
+        foto = m.get('thumbnailUrl') or (viejo.get(m['id']) or {}).get('foto')
+        if not foto:
+            h = web(VIPER + '/mods/' + m['id']) or ''
+            g = re.search(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"', h)
+            if g and g.group(1).startswith('https://') and 'og-default' not in g.group(1): foto = html.unescape(g.group(1))
+        autor = (m.get('author') or {}).get('name') or ''
+        e = {'id': m['id'], 'nombre': m.get('name') or m['id'], 'version': m.get('version') or '', 'autor': autor,
+             'descripcion': (m.get('description') or '').strip()[:400], 'archivo': f, 'url': u, 'sha': sha, 'tam': m.get('size') or 0,
+             'categoria': aps[0], 'licencia': m.get('license') or '', 'fuente': m.get('source') or ''}
+        if aps[1:]: e['tambien'] = aps[1:]
+        if foto: e['foto'] = foto
+        mods.append(e)
+    retirados = [{'archivo': r['file'], 'shas': [x.lower() for x in r.get('sha256s', [])]} for r in cat.get('replaced', []) if r.get('file')]
+    rel = json.loads(get('https://api.github.com/repos/viper-community/viper/releases/latest', api=True))
+    zp = next(a for a in rel['assets'] if re.fullmatch(r'viper-[0-9.]+-windows\.zip', a['name']))
+    zsha = (zp.get('digest') or '').replace('sha256:', '')
+    if not re.fullmatch(r'[0-9a-f]{64}', zsha): zsha = hashlib.sha256(get(zp['browser_download_url'], raw=True)).hexdigest()
+    nuevo = {'version': rel['tag_name'].lstrip('v'), 'url': zp['browser_download_url'], 'sha': zsha, 'tam': zp['size'],
+             'apartados': [n for _, n in VIPER_AP], 'mods': mods, 'retirados': retirados}
+    antes = dict(mj.get('viper') or {}); antes.pop('fecha', None)
+    if json.dumps(antes, sort_keys=True) == json.dumps(nuevo, sort_keys=True):
+        say('VIper: sin cambios,', len(mods), 'mods'); return False
+    nuevo['fecha'] = ahora(); mj['viper'] = nuevo
+    say('VIper:', len(mods), 'mods, viper', nuevo['version']); return True
 
 
 if __name__ == '__main__':
