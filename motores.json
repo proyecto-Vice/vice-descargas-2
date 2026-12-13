@@ -160,7 +160,14 @@
         ]
       ],
       "fuenteVersion": "v2.0.0",
-      "categoria": "Menús"
+      "categoria": "Menús",
+      "tecla": {
+        "archivo": "M0ModMenu/M0Config.ini",
+        "seccion": "UI",
+        "clave": "trainer_vk",
+        "formato": "vkhex",
+        "def": "F3"
+      }
     },
     {
       "id": "chiev-vi",
@@ -208,7 +215,14 @@
       "aplanar": true,
       "fuenteVersion": "v4.2.5",
       "categoria": "Menús",
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-dc2d5b7ba4ddc870c821f7575faba0bf/photo-c3c409d85ccaf423b11f30fad7c19652.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-dc2d5b7ba4ddc870c821f7575faba0bf/photo-c3c409d85ccaf423b11f30fad7c19652.webp",
+      "tecla": {
+        "archivo": "menyooStuff/menyooConfig.ini",
+        "seccion": "settings",
+        "clave": "open_key",
+        "formato": "vk",
+        "def": "F9"
+      }
     },
     {
       "id": "lucia-mandy",
@@ -639,7 +653,14 @@
           "mods/x3gps.ini"
         ]
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-d4f0ce07b771159496d1a733ab43d578/photo-36b2d16f086f3a9e697e775c217cb4f4.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-d4f0ce07b771159496d1a733ab43d578/photo-36b2d16f086f3a9e697e775c217cb4f4.webp",
+      "tecla": {
+        "archivo": "mods/x3gps.ini",
+        "seccion": "x3gps",
+        "clave": "open_key",
+        "formato": "vk",
+        "def": "Inicio"
+      }
     },
     {
       "id": "vimenu",
@@ -689,7 +710,13 @@
       "requiere": [
         "vise"
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-27b0fc2b0572ddabafdd0670ea1d6e9b/photo-5e2c6eb421c8f9be185985654b3eaeac.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-27b0fc2b0572ddabafdd0670ea1d6e9b/photo-5e2c6eb421c8f9be185985654b3eaeac.webp",
+      "tecla": {
+        "archivo": "plugins/gta6-custom-radio/radio.ini",
+        "clave": "key_toggle",
+        "formato": "nombre",
+        "def": "F8"
+      }
     },
     {
       "id": "palmline",
