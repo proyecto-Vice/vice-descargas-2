@@ -747,7 +747,11 @@
       "requiere": [
         "vise"
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-5b962d554c2ee95172ec2431accbfeb9/photo-00390ec33d1133fb9c84c4f0d77a8256.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-5b962d554c2ee95172ec2431accbfeb9/photo-00390ec33d1133fb9c84c4f0d77a8256.webp",
+      "tecla": {
+        "def": "F7",
+        "remap": true
+      }
     },
     {
       "id": "yt-playlist-radio",
