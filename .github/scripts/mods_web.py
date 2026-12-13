@@ -191,7 +191,8 @@ def main():
         if o.get('web') and o['web'] not in estado['mods']: estado['mods'][o['web']] = {'titulo': m.get('nombre'), 'estado': 'ya estaba'}
         titulos.add(norm(m.get('nombre')))
     cambios = 0
-    for slug, cat in APARTADOS.items():
+    solo_bw = '--buildwatch' in sys.argv  # (cada 2 horas) solo BuildWatch
+    for slug, cat in ({} if solo_bw else APARTADOS).items():
         try: cards = tarjetas(slug)
         except Exception as e: say('!', slug, e); continue
         say('==', cat, len(cards), 'mods en la web')
@@ -204,7 +205,7 @@ def main():
                 if mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado): cambios += 1
             except Exception as e: say('!', tit, e)
     try:
-        if viper(mj): cambios += 1
+        if not solo_bw and viper(mj): cambios += 1
     except Exception as e: say('! VIper', e)
     try:
         if buildwatch(mj): cambios += 1
@@ -326,6 +327,95 @@ def bw_clave(nombre):
     return re.sub(r'[^a-z0-9]', '', re.split(r'\s*\(', (nombre or '').lower())[0])
 
 
+COLORES_BW = ['#E0902C', '#2CC8E0', '#7CE02C', '#E02C6E', '#B48CFF', '#FFD23C', '#3CE6A0', '#FF6A3C']
+NO_EXE = re.compile(r'launcher|setup|install|update|uninst|crash|helper', re.I)
+
+
+def bw_motor(mj, e, viejo=None):
+    """Baja el .zip del autor (comprobado con su SHA-256), lo deja como los motores del Admin (su exe como larp.exe)
+    y lo sube a la release «motores». Solo motores de la familia larp (los ajustes y mods del launcher van con ellos)
+    y con licencia que deje repartirlos."""
+    info = json.loads(get('https://api.github.com/repos/' + e['repo'], api=True) or '{}')
+    lic = ((info.get('license') or {}).get('spdx_id') or '')
+    if not lic or lic == 'NOASSERTION': say('BuildWatch:', e['nombre'], 'sin licencia: no se reparte'); return False
+    data = urllib.request.urlopen(urllib.request.Request(e['url'], headers={'User-Agent': UA}), timeout=300).read()
+    if hashlib.sha256(data).hexdigest() != e['sha'].lower(): raise Exception('el SHA-256 no coincide')
+    zi = zipfile.ZipFile(io.BytesIO(data))
+    nombres = [n for n in zi.namelist() if not n.endswith('/')]
+    raiz = ''
+    tops = {n.split('/')[0] for n in nombres}
+    if len(tops) == 1 and all('/' in n for n in nombres): raiz = tops.pop() + '/'
+    rel = {n[len(raiz):]: n for n in nombres}
+    if not ('scripts/get-runtimes.ps1' in rel or 'larp.exe' in rel or any(k.startswith('shader-replace/') for k in rel)):
+        say('BuildWatch:', e['nombre'], 'no es de la familia larp: no se añade solo'); return False
+    exes = [k for k in rel if '/' not in k and k.lower().endswith('.exe')]
+    exe = 'larp.exe' if 'larp.exe' in rel else max((k for k in exes if not NO_EXE.search(k)), key=lambda k: zi.getinfo(rel[k]).file_size, default=None)
+    if not exe: raise Exception('no hay exe de motor')
+    mid = (viejo or {}).get('id') or re.sub(r'[^a-z0-9]', '', e['nombre'].lower())[:20] or 'motor'
+    ids = {b.get('id') for b in mj.get('botones', [])}
+    if not viejo:
+        base = mid; k = 2
+        while mid in ids: mid = base + str(k); k += 1
+    ver = re.sub(r'[^0-9A-Za-z._-]', '', (e.get('version') or 'v1').lstrip('vV')) or '1'
+    out = io.BytesIO()
+    with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as zo:
+        zo.writestr('larp.exe', zi.read(rel[exe]))
+        for k, n in rel.items():
+            kl = k.lower()
+            if k == exe or kl.endswith('.log') or kl.startswith('linux/') or k in ('README.md', 'CHANGELOG.md'): continue
+            if re.search(r'gta|rockstar', k, re.I): continue
+            if '/' not in k and kl.endswith('.exe') and not kl.endswith('-launcher.exe'): continue
+            zo.writestr(k, zi.read(n))
+        zo.writestr('vice-version.txt', ver)
+        zo.writestr('vice-limpiar.txt', 'shader-replace\n')
+    blob = out.getvalue()
+    archivo = 'motor-%s-%s.zip' % (mid, ver)
+    tmp = os.path.join(os.environ.get('RUNNER_TEMP', '.'), archivo)
+    open(tmp, 'wb').write(blob)
+    subprocess.run(['gh', 'release', 'upload', 'motores', tmp, '--clobber', '-R', REPO], check=True)
+    os.remove(tmp)
+    b = viejo if viejo is not None else {}
+    b.update({'id': mid, 'nombre': b.get('nombre') or e['nombre'].upper()[:14], 'color': b.get('color') or COLORES_BW[len(ids) % len(COLORES_BW)],
+              'tipo': 'motor', 'marca': b.get('marca') or (e.get('marca') or 'NVIDIA').upper(),
+              'url': 'https://github.com/%s/releases/download/motores/%s' % (REPO, archivo), 'sha': hashlib.sha256(blob).hexdigest(), 'tam': len(blob), 'fecha': ahora(),
+              'acceso': b.get('acceso') or e['nombre'].upper()[:14],
+              'descripcion': '%s %s: n.º 1 en BuildWatch (%s). De %s (%s). Añadido solo.' % (e['nombre'], ver, e.get('marca') or '', e['repo'].split('/')[0], lic),
+              'auto': {'repo': e['repo'], 'version': e.get('version'), 'web': e.get('web'), 'fuente': 'buildwatch'}})
+    b.pop('parches', None)
+    if viejo is None:
+        bs = mj.setdefault('botones', [])
+        i = max([k for k, x in enumerate(bs) if x.get('tipo') == 'motor'] + [len(bs) - 1])
+        bs.insert(i + 1, b)
+    say('BuildWatch:', 'actualizado' if viejo is not None else 'AÑADIDO', b['nombre'], ver, archivo)
+    return True
+
+
+BW_DE = {'nvidia': 'gimzzy', 'amd': 'victoryxmem'}  # botones integrados -> su nombre en BuildWatch
+
+
+def bw_notas(mj, projects):
+    """Pone en cada motor su nota de BuildWatch y marca el más nuevo (el último actualizado en la web)."""
+    por = {}
+    for p in projects:
+        if isinstance(p.get('score'), (int, float)) and p.get('status') != 'Private': por.setdefault(bw_clave(p.get('name')), p)
+    hay = []
+    for b in mj.get('botones', []):
+        p = por.get(BW_DE.get(b.get('id'), '')) or por.get(bw_clave(b.get('id'))) or por.get(bw_clave(b.get('nombre'))) or por.get(bw_clave(b.get('acceso')))
+        if not p and (b.get('auto') or {}).get('repo'):
+            p = next((q for q in projects if (b['auto']['repo'].lower() in (q.get('url') or '').lower())), None)
+        hay.append((b, p))
+    fechas = [p.get('updated') or '' for b, p in hay if p]
+    top = max(fechas) if fechas else None
+    cambio = False
+    for b, p in hay:
+        n = {'nota': int(p['score']), 'nueva': bool(top) and (p.get('updated') or '') == top, 'nombre': p.get('name')} if p else None
+        if b.get('buildwatch') != n:
+            if n: b['buildwatch'] = n
+            else: b.pop('buildwatch', None)
+            cambio = True
+    return cambio
+
+
 def buildwatch(mj):
     s = get(BW_URL)
     if not s: return False
@@ -338,6 +428,7 @@ def buildwatch(mj):
             and p.get('verified') and (p.get('os') or 'windows') == 'windows' and isinstance(p.get('score'), (int, float))]
     cand.sort(key=lambda p: -p['score'])  # estable: con empate, el orden de la web
     pend = []
+    cambio = bw_notas(mj, d.get('projects', []))
     for marca in ('nvidia', 'amd'):
         top = next((p for p in cand if marca in ([p['vendor']] if isinstance(p.get('vendor'), str) else p.get('vendor') or [])), None)
         if not top: continue
@@ -353,9 +444,28 @@ def buildwatch(mj):
                 dg = (a.get('digest') or '')
                 e.update({'repo': m.group(1), 'version': r.get('tag_name'), 'url': a['browser_download_url'], 'archivo': a['name'], 'tam': a['size'],
                           'sha': dg[7:] if dg.startswith('sha256:') and re.fullmatch(r'[0-9a-f]{64}', dg[7:]) else None})
+        # Si se puede, se añade solo al launcher (sin esperar al Admin).
+        if e.get('url') and e.get('sha'):
+            try:
+                if bw_motor(mj, e):
+                    bw.setdefault('hechos', []).append(clave); ya.add(clave); cambio = True
+                    continue
+            except Exception as ex: say('! BuildWatch: no se pudo añadir', e['nombre'], ex)
         pend.append(e)
-    nuevo = {'hechos': bw.get('hechos', []), 'pendientes': pend}
-    if {k: v for k, v in bw.items() if k != 'fecha'} == nuevo: return False
+    # Los motores que se añadieron solos se actualizan cuando su autor saca otra versión.
+    for b in mj.get('botones', []):
+        a = b.get('auto') or {}
+        if not a.get('repo'): continue
+        try:
+            r, asset = release(a['repo'])
+            if not r or not asset or r.get('tag_name') == a.get('version'): continue
+            dg = asset.get('digest') or ''
+            e = {'clave': bw_clave(b.get('nombre')), 'nombre': b.get('acceso') or b.get('nombre'), 'marca': b.get('marca'), 'repo': a['repo'], 'version': r.get('tag_name'),
+                 'url': asset['browser_download_url'], 'archivo': asset['name'], 'sha': dg[7:] if dg.startswith('sha256:') else None, 'web': a.get('web'), 'desc': ''}
+            if e['sha'] and bw_motor(mj, e, b): cambio = True
+        except Exception as ex: say('! BuildWatch: no se pudo actualizar', b.get('nombre'), ex)
+    nuevo = {'hechos': sorted(set(bw.get('hechos', []))), 'pendientes': pend}
+    if not cambio and {k: v for k, v in bw.items() if k != 'fecha'} == nuevo: return False
     nuevo['fecha'] = ahora()
     mj['buildwatch'] = nuevo
     return True

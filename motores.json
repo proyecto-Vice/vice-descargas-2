@@ -51,7 +51,12 @@
    "color": "#76B900",
    "tipo": "integrado",
    "boton": "NVIDIA",
-   "acceso": "NVIDIA"
+   "acceso": "NVIDIA",
+   "buildwatch": {
+    "nota": 93,
+    "nueva": false,
+    "nombre": "GIMZZY (4.5 update)"
+   }
   },
   {
    "id": "amd",
@@ -59,7 +64,12 @@
    "color": "#ED1C24",
    "tipo": "integrado",
    "boton": "AMD",
-   "acceso": "AMD"
+   "acceso": "AMD",
+   "buildwatch": {
+    "nota": 84,
+    "nueva": false,
+    "nombre": "VIctory-xmem"
+   }
   },
   {
    "id": "whiplash",
@@ -90,7 +100,12 @@
      "nota": "VODKA 0.7.0"
     }
    ],
-   "acceso": "VODKA"
+   "acceso": "VODKA",
+   "buildwatch": {
+    "nota": 94,
+    "nueva": false,
+    "nombre": "vodka (0.7)"
+   }
   },
   {
    "id": "whiskey",
@@ -103,7 +118,18 @@
    "tam": 18290405,
    "fecha": "2026-12-13T23:30:00Z",
    "acceso": "WHISKEY",
-   "descripcion": "Whiskey 0.1.1 (basado en VODKA 0.7): 4K nativo con trazado de rayos en NVIDIA RTX. N.º 1 en BuildWatch. De nerofrizzy (GPL-3.0)."
+   "descripcion": "Basado en VODKA 0.7: 4K nativo con trazado de rayos en NVIDIA RTX. De nerofrizzy (GPL-3.0).",
+   "auto": {
+    "repo": "nerofrizzy/Whiskey",
+    "version": "v0.1.1",
+    "web": "https://github.com/nerofrizzy/Whiskey",
+    "fuente": "buildwatch"
+   },
+   "buildwatch": {
+    "nota": 94,
+    "nueva": true,
+    "nombre": "whiskey"
+   }
   }
  ],
  "mods": [

@@ -1,0 +1,35 @@
+# Cada 2 horas: mira BuildWatch, añade solo el motor n.º 1 nuevo (si está en GitHub, tiene licencia y es de la familia larp),
+# actualiza los que se añadieron solos y pone a cada motor su nota y cuál es el más nuevo (ver .github/scripts/mods_web.py).
+name: BuildWatch
+on:
+  schedule:
+    - cron: '41 */2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mods-web
+  cancel-in-progress: false
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Revisar BuildWatch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -I .github/scripts/mods_web.py --buildwatch
+      - name: Guardar
+        run: |
+          if [ -n "$(git status --porcelain motores.json)" ]; then
+            git config user.name santhysanthy
+            git config user.email 152785723+santhysanthy@users.noreply.github.com
+            git add motores.json
+            git commit -m "BuildWatch: revisión"
+            git pull --rebase origin main
+            git push
+          fi
