@@ -313,6 +313,8 @@ def viper(mj):
     say('VIper:', len(mods), 'mods, viper', nuevo['version']); return True
 
 
+# BuildWatch (buildwatch.online): si el #1 de NVIDIA o de AMD es nuevo, está en GitHub, tiene licencia y es de la familia
+# larp, se añade solo (bw_motor); si no, queda en motores.json["buildwatch"]["pendientes"] para el Admin.
 BW_URL = 'https://buildwatch.online/builds.js'
 BW_YA = {'gimzzy', 'victoryxmem', 'vodka', 'whiplash'}  # los que ya lleva el launcher con otro nombre de botón
 
@@ -467,7 +469,3 @@ def buildwatch(mj):
 
 if __name__ == '__main__':
     main()
-
-
-# BuildWatch (buildwatch.online): si el #1 de NVIDIA o de AMD es un motor que el launcher no tiene, se apunta en
-# motores.json["buildwatch"]["pendientes"]. NO se añade solo: el Admin lo enseña y lo añade si el dueño dice que sí.
