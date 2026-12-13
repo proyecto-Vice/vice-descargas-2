@@ -1008,6 +1008,39 @@
         "menyoo-dx12-v3-6-85d2e8"
       ],
       "foto": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/all-icons.png"
+    },
+    {
+      "id": "larp-movil",
+      "nombre": "Móvil con YouTube y navegador (F8)",
+      "descripcion": "Solo versiones larp. Añade YouTube y un navegador al móvil del juego, con las webs de verdad en su pantalla. F8 abre YouTube. Ratón o mando para moverte; Esc lo cierra.",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-larp-movil-20261213183958.zip",
+      "sha": "59a00c7e94d2a8a57d36f0afb843786302b2f0ada58418d45dbb339e05e69856",
+      "tam": 198483,
+      "archivo": "mod-larp-movil-20261213183958.zip",
+      "fecha": "2026-12-13T20:00:00Z",
+      "categoria": "Scripts",
+      "foto": "https://opengraph.githubassets.com/1/aaddrruuss/larp-phone-mod",
+      "env": {
+        "LARP_PHONE_WEB": "1",
+        "LARP_PHONE_WEB_KEY": "F8",
+        "LARP_TRAINER": "1"
+      }
+    },
+    {
+      "id": "larp-tv",
+      "nombre": "TV en directo (F12)",
+      "descripcion": "Solo versiones larp. Pone canales en directo en las teles del juego, con su sonido cerca de la tele. F12: cambia de canal. Los canales los pones tú en tv-channels.txt.",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/santhysanthy/vice-descargas/releases/download/motores/mod-larp-tv-20261213183958.zip",
+      "sha": "f69a965f705372438d34b8a58d740c73b468df63df2cc0a8eb5babf3d4b6e17d",
+      "tam": 141818,
+      "archivo": "mod-larp-tv-20261213183958.zip",
+      "fecha": "2026-12-13T20:00:00Z",
+      "categoria": "Scripts",
+      "foto": "https://opengraph.githubassets.com/1/aaddrruuss/larp-phone-mod"
     }
   ]
 }
