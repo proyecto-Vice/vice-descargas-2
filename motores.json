@@ -476,13 +476,13 @@
    "descripcion": "Solo versiones larp. Luces de emergencia: hace que las luces rojas y azules de los coches de policía y emergencias iluminen la calle, los edificios y los coches de alrededor. Solo se nota en coches con sirena. Cómo se usa: súbete a un coche de policía y pulsa el botón de la sirena del juego (una vez: solo luces, otra: persecución con sirena, otra: apagado). Fin: siguiente patrón de luces, AvPág: el anterior. Abajo a la derecha sale su panel (necesita Pantalla en ventana o sin bordes). Se ajusta en mods\\VIbrant.ini.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/properrrr/VIbrant/releases/download/v0.13.6/VIbrant-v0.13.6.zip",
-   "sha": "547af466f653f52321556ac6aea4c309ba7b7fe7b9382074d1443300b883e37a",
-   "tam": 2471726,
-   "fecha": "2026-12-14T14:06:59+00:00",
+   "url": "https://github.com/properrrr/VIbrant/releases/download/v0.13.7/VIbrant-v0.13.7.zip",
+   "sha": "854634aa92a9164fd15a572d3fb960406b61cb4820f52ae50892e8ea367ec0fb",
+   "tam": 2474118,
+   "fecha": "2026-12-14T20:08:48+00:00",
    "fuenteId": "1494509915",
    "fuenteZip": "^VIbrant-.*\\.zip$",
-   "fuenteVersion": "v0.13.6",
+   "fuenteVersion": "v0.13.7",
    "categoria": "Gráficos",
    "mapa": [
     [
@@ -2152,24 +2152,6 @@
     "foto": "https://viper-mods.com/thumbnails/controls.png?v=0.1.3"
    },
    {
-    "id": "kyoda-s-better-bodyguard",
-    "nombre": "Kyoda's Better Bodyguard",
-    "version": "1.1.1",
-    "autor": "Kyoda (@whereskyoda)",
-    "descripcion": "Menú completo de guardaespaldas (F3): llama a uno entre los 1.664 personajes del juego (con buscador), copia a alguien cercano o recluta al más cercano. Van armados, son invencibles, no huyen, te siguen a pie y en coche y te defienden. Órdenes (seguir, esperar, atacar, volver, despedir), lista de guardias y opciones (invencibles, no huir, mantener posición, francotiradores, formación).",
-    "archivo": "viper_bodyguard_menu.dll",
-    "url": "https://viper-mods.com/mods/viper_bodyguard_menu.dll?v=1.1.1",
-    "sha": "b892bf92b7032d21eab77b4017b2ed646a2ccba6874af455517e922b29af1344",
-    "tam": 401408,
-    "categoria": "Vehículos",
-    "licencia": "",
-    "fuente": "",
-    "tambien": [
-     "Jugabilidad y combate"
-    ],
-    "foto": "https://viper-mods.com/thumbnails/kyoda-s-better-bodyguard.jpg?v=1.1.1"
-   },
-   {
     "id": "bank-balance-editor",
     "nombre": "Bank Balance Editor",
     "version": "0.1.10",
@@ -2187,6 +2169,24 @@
      "FPS y rendimiento"
     ],
     "foto": "https://viper-mods.com/thumbnails/bank-balance-editor.jpg?v=0.1.10"
+   },
+   {
+    "id": "kyoda-s-better-bodyguard",
+    "nombre": "Kyoda's Better Bodyguard",
+    "version": "1.1.1",
+    "autor": "Kyoda (@whereskyoda)",
+    "descripcion": "Menú completo de guardaespaldas (F3): llama a uno entre los 1.664 personajes del juego (con buscador), copia a alguien cercano o recluta al más cercano. Van armados, son invencibles, no huyen, te siguen a pie y en coche y te defienden. Órdenes (seguir, esperar, atacar, volver, despedir), lista de guardias y opciones (invencibles, no huir, mantener posición, francotiradores, formación).",
+    "archivo": "viper_bodyguard_menu.dll",
+    "url": "https://viper-mods.com/mods/viper_bodyguard_menu.dll?v=1.1.1",
+    "sha": "b892bf92b7032d21eab77b4017b2ed646a2ccba6874af455517e922b29af1344",
+    "tam": 401408,
+    "categoria": "Vehículos",
+    "licencia": "",
+    "fuente": "",
+    "tambien": [
+     "Jugabilidad y combate"
+    ],
+    "foto": "https://viper-mods.com/thumbnails/kyoda-s-better-bodyguard.jpg?v=1.1.1"
    },
    {
     "id": "fpv-drone",
@@ -2272,13 +2272,13 @@
    {
     "id": "crime-syndicate",
     "nombre": "Crime Syndicate",
-    "version": "0.6.3",
+    "version": "0.6.4",
     "autor": "VIper Community",
     "descripcion": "Dirige tu propia banda con un móvil SYNDICATE OS en 3D en la mano (cruceta arriba o flecha arriba para abrirlo, LB/RB o Q/E para las pestañas, A/X/Intro para elegir, B/Círculo/Retroceso para cerrar; también tiene el menú de siempre). Recluta hasta 96 soldados, pide refuerzos y haz golpes de alto riesgo (el del yate y el del avión militar)…",
     "archivo": "viper_crime_syndicate.dll",
-    "url": "https://viper-mods.com/mods/viper_crime_syndicate.dll?v=0.6.3",
-    "sha": "3bcfb854cb203644cfd2081fe88636804d3068d3ec0413cdb413beeb18060e25",
-    "tam": 1670144,
+    "url": "https://viper-mods.com/mods/viper_crime_syndicate.dll?v=0.6.4",
+    "sha": "9516385138eff4fa1de29381c4effe79564fe7bbfda296736dee1054cd50c9f5",
+    "tam": 1739264,
     "categoria": "Trainers y menús",
     "licencia": "GPL-3.0-or-later",
     "fuente": "https://github.com/viper-mods/mod-crime-syndicate",
@@ -2286,7 +2286,7 @@
      "Jugabilidad y combate",
      "Rol, policía y crimen"
     ],
-    "foto": "https://viper-mods.com/thumbnails/crime-syndicate.jpg?v=0.6.3"
+    "foto": "https://viper-mods.com/thumbnails/crime-syndicate.jpg?v=0.6.4"
    },
    {
     "id": "weapon-cycle",
@@ -2412,26 +2412,6 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
-    "id": "paired-anim-player",
-    "nombre": "Paired Anim Player",
-    "version": "0.1.6",
-    "autor": "VIper Team",
-    "descripcion": "Reproduce animaciones sincronizadas de dos personas (y sirve para probarlas). Fija a una pareja, pon los nombres de las animaciones o sus códigos 0x… en el launcher, alinea y congela a los dos sin que choquen y reproduce animaciones y gestos sincronizados (menú F11).",
-    "archivo": "viper_paired_anim.dll",
-    "url": "https://viper-mods.com/mods/viper_paired_anim.dll?v=0.1.6",
-    "sha": "bad1c0e961d4449a595c472e2b96dc8dc940bb67c82f39fda829473e8bb11b31",
-    "tam": 662528,
-    "categoria": "Apariencia y modelos",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-paired-anim-player",
-    "tambien": [
-     "Jugabilidad y combate",
-     "Cooperativo",
-     "Herramientas y mapas"
-    ],
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
     "id": "dive-and-shoot",
     "nombre": "Dive & Shoot (Max Payne Shootdodge)",
     "version": "0.1.17",
@@ -2448,6 +2428,26 @@
      "Armas",
      "Música y radio",
      "Mandos y controles"
+    ],
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
+    "id": "paired-anim-player",
+    "nombre": "Paired Anim Player",
+    "version": "0.1.6",
+    "autor": "VIper Team",
+    "descripcion": "Reproduce animaciones sincronizadas de dos personas (y sirve para probarlas). Fija a una pareja, pon los nombres de las animaciones o sus códigos 0x… en el launcher, alinea y congela a los dos sin que choquen y reproduce animaciones y gestos sincronizados (menú F11).",
+    "archivo": "viper_paired_anim.dll",
+    "url": "https://viper-mods.com/mods/viper_paired_anim.dll?v=0.1.6",
+    "sha": "bad1c0e961d4449a595c472e2b96dc8dc940bb67c82f39fda829473e8bb11b31",
+    "tam": 662528,
+    "categoria": "Apariencia y modelos",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-paired-anim-player",
+    "tambien": [
+     "Jugabilidad y combate",
+     "Cooperativo",
+     "Herramientas y mapas"
     ],
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
@@ -2488,21 +2488,6 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
-    "id": "fps-balance",
-    "nombre": "fps balance",
-    "version": "0.1.0",
-    "autor": "robinioheimer",
-    "descripcion": "Equilibra los FPS. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada.",
-    "archivo": "viper_fps_balance.dll",
-    "url": "https://viper-mods.com/mods/viper_fps_balance.dll?v=0.1.0",
-    "sha": "6680eb83848dbbda50e18f4e104664b19a14d27386b6c3dfe3bbad1d6f30d4c9",
-    "tam": 246784,
-    "categoria": "FPS y rendimiento",
-    "licencia": "",
-    "fuente": "",
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
     "id": "couch-coop",
     "nombre": "Couch Co-op",
     "version": "0.1.12",
@@ -2522,6 +2507,21 @@
      "Armas",
      "Mandos y controles"
     ],
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
+    "id": "fps-balance",
+    "nombre": "fps balance",
+    "version": "0.1.0",
+    "autor": "robinioheimer",
+    "descripcion": "Equilibra los FPS. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada.",
+    "archivo": "viper_fps_balance.dll",
+    "url": "https://viper-mods.com/mods/viper_fps_balance.dll?v=0.1.0",
+    "sha": "6680eb83848dbbda50e18f4e104664b19a14d27386b6c3dfe3bbad1d6f30d4c9",
+    "tam": 246784,
+    "categoria": "FPS y rendimiento",
+    "licencia": "",
+    "fuente": "",
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
@@ -2674,21 +2674,6 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
-    "id": "better-snapmatic",
-    "nombre": "Photo & Screenshot",
-    "version": "0.2.10",
-    "autor": "VIper Community",
-    "descripcion": "Capturas a resolución completa en PNG o BMP a la carpeta que elijas (Pausa), fotos de Snapmatic (X) y Reels (Num *) publicados en el perfil de Jason o Lucía con reacciones de contactos y galería, e imagen limpia sin desenfoque ni viñeta (Num .). Cada parte se puede encender o apagar.",
-    "archivo": "viper_better_snapmatic.dll",
-    "url": "https://viper-mods.com/mods/viper_better_snapmatic.dll?v=0.2.10",
-    "sha": "37c0d673c8428c33eb6de683b2016ba93476fc5ffba0eff542bd8a9da8fa9c94",
-    "tam": 694784,
-    "categoria": "VR y cámara",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-better-snapmatic",
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
     "id": "discord-rich-presence",
     "nombre": "Discord Rich Presence",
     "version": "0.1.1",
@@ -2705,6 +2690,21 @@
      "Herramientas y mapas"
     ],
     "foto": "https://viper-mods.com/thumbnails/discord-rich-presence.png?v=0.1.1"
+   },
+   {
+    "id": "better-snapmatic",
+    "nombre": "Photo & Screenshot",
+    "version": "0.2.10",
+    "autor": "VIper Community",
+    "descripcion": "Capturas a resolución completa en PNG o BMP a la carpeta que elijas (Pausa), fotos de Snapmatic (X) y Reels (Num *) publicados en el perfil de Jason o Lucía con reacciones de contactos y galería, e imagen limpia sin desenfoque ni viñeta (Num .). Cada parte se puede encender o apagar.",
+    "archivo": "viper_better_snapmatic.dll",
+    "url": "https://viper-mods.com/mods/viper_better_snapmatic.dll?v=0.2.10",
+    "sha": "37c0d673c8428c33eb6de683b2016ba93476fc5ffba0eff542bd8a9da8fa9c94",
+    "tam": 694784,
+    "categoria": "VR y cámara",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-better-snapmatic",
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
     "id": "weaponized-aircraft",
@@ -3065,7 +3065,7 @@
     ]
    }
   ],
-  "fecha": "2026-12-14T19:52:51+00:00"
+  "fecha": "2026-12-14T20:08:34+00:00"
  },
  "movido": "proyecto-Vice/vice-descargas-2",
  "buildwatch": {
@@ -3360,7 +3360,7 @@
   {
    "id": "fight-club-mod-pag",
    "nombre": "Fight Club Mod",
-   "descripcion": "Step into the Yard Wrestling Ring and put your melee skills to the test. This mod introduces an interactive underground fight club complete with a bout booker for wagered matches and a survival host for endless brawls.",
+   "descripcion": "Club de Pelea del Patio Trasero",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/fight-club-mod/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-7152ca74e6b251afd21333b620f8d403/photo-d94d27243bbe359e203a3b2aa0e08f42.webp",
@@ -3396,7 +3396,7 @@
   {
    "id": "leonida-voices-pag",
    "nombre": "Leonida Voices",
-   "descripcion": "Leonida Voices is a GTA VI mod that lets you talk to any NPC with your own microphone. Hold a key, say anything, and the person in front of you answers out loud with their own voice and accent — then really does what they agreed to: follow you, steal a car, dr…",
+   "descripcion": "Leonida Voices es un mod de GTA VI que te permite hablar con cualquier PNJ con tu propio micrófono. Mantén pulsada una tecla, di lo que quieras y la persona que tienes delante responde en voz alta con su propia voz y acento — y luego hace de verdad lo que ha a…",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/leonida-voices/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-ed558194309bc739d937c0888175e76c/photo-36732728ece8b04652841a780421009d.webp",
@@ -3423,7 +3423,7 @@
   {
    "id": "mission-moments-replay-pag",
    "nombre": "Mission & Moments Replay",
-   "descripcion": "Play your finished story missions again in LarpCity or Vodka, from the beginning or from your favorite part. The story mode has no replay menu. This mod adds one.",
+   "descripcion": "Vuelve a jugar tus misiones de historia terminadas en LarpCity o Vodka, desde el principio o desde tu parte favorita. El modo historia no tiene menú de repetición. Este mod añade uno.",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/mission-moments-replay/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-e803f24c212e1d669ce1f1b082f7ee37/photo-c930945df10c7324a9e7e377663fe823.webp",
@@ -3495,7 +3495,7 @@
   {
    "id": "taxi-leonida-pag",
    "nombre": "Taxi Leonida",
-   "descripcion": "A story-mode taxi career for GTA VI, built with VISE. Pick up NPC passengers, drive them to curbside stops, earn in-game cash, and unlock harder fares as you build a streak.",
+   "descripcion": "Una carrera de taxista en modo historia para GTA VI, creada con VISE. Recoge pasajeros NPC, llévalos hasta paradas junto a la acera, gana dinero del juego y desbloquea tarifas más difíciles a medida que acumulas una racha.",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/taxi-leonida/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-e90af849dca57ef1e9a5a8b8762a0b40/photo-6cbc3e3d3b99eddfb13421500559e060.webp",
