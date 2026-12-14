@@ -192,7 +192,10 @@ def main():
         titulos.add(norm(m.get('nombre')))
     cambios = 0
     solo_bw = '--buildwatch' in sys.argv  # (cada 2 horas) solo BuildWatch
-    for slug, cat in ({} if solo_bw else APARTADOS).items():
+    # Interruptores del Admin («Actualizaciones»): sin marcar, no se añade ni se actualiza nada solo.
+    auto_mods = (mj.get('config') or {}).get('autoMods', True) is not False
+    if not auto_mods: say('Mods automáticos: apagados en el Admin')
+    for slug, cat in ({} if solo_bw or not auto_mods else APARTADOS).items():
         try: cards = tarjetas(slug)
         except Exception as e: say('!', slug, e); continue
         say('==', cat, len(cards), 'mods en la web')
@@ -205,13 +208,13 @@ def main():
                 if mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado): cambios += 1
             except Exception as e: say('!', tit, e)
     try:
-        if not solo_bw and viper(mj): cambios += 1
+        if not solo_bw and auto_mods and viper(mj): cambios += 1
     except Exception as e: say('! VIper', e)
     try:
         if buildwatch(mj): cambios += 1
     except Exception as e: say('! BuildWatch', e)
     try:
-        if fuentes(mj): cambios += 1
+        if auto_mods and fuentes(mj): cambios += 1
     except Exception as e: say('! Autores', e)
     say('cambios:', cambios)
     if PRUEBA: return
@@ -471,6 +474,8 @@ def buildwatch(mj):
     cand.sort(key=lambda p: -p['score'])  # estable: con empate, el orden de la web
     pend = []
     cambio = bw_notas(mj, d.get('projects', []))
+    auto_mot = (mj.get('config') or {}).get('autoMotores', True) is not False
+    if not auto_mot: say('Forks automáticas: apagadas en el Admin')
     for marca in ('nvidia', 'amd'):
         top = next((p for p in cand if marca in ([p['vendor']] if isinstance(p.get('vendor'), str) else p.get('vendor') or [])), None)
         if not top: continue
@@ -487,7 +492,7 @@ def buildwatch(mj):
                 e.update({'repo': m.group(1), 'version': r.get('tag_name'), 'url': a['browser_download_url'], 'archivo': a['name'], 'tam': a['size'],
                           'sha': dg[7:] if dg.startswith('sha256:') and re.fullmatch(r'[0-9a-f]{64}', dg[7:]) else None})
         # Si se puede, se añade solo al launcher (sin esperar al Admin).
-        if e.get('url') and e.get('sha'):
+        if e.get('url') and e.get('sha') and auto_mot:
             try:
                 if bw_motor(mj, e):
                     bw.setdefault('hechos', []).append(clave); ya.add(clave); cambio = True
@@ -495,7 +500,7 @@ def buildwatch(mj):
             except Exception as ex: say('! BuildWatch: no se pudo añadir', e['nombre'], ex)
         pend.append(e)
     # Los motores que se añadieron solos se actualizan cuando su autor saca otra versión.
-    for b in mj.get('botones', []):
+    for b in (mj.get('botones', []) if auto_mot else []):
         a = b.get('auto') or {}
         if not a.get('repo'): continue
         try:
