@@ -81,8 +81,11 @@ def tarjetas(slug):
     return out
 
 
+MUESTRA = [False]
 def pagina(url):
     t = web(url) or ''
+    # (14-dic) Paginas de muestra de la web (contenido ficticio, «no se ofrece ningún archivo»): salen igual, marcadas.
+    MUESTRA[0] = bool(re.search(r'no se ofrece ning[uú]n archivo|contenido ficticio|aucun fichier|contenu fictif', t, re.I))
     reps = {}
     for m in re.finditer(r'github\.com/([A-Za-z0-9\-_.]+)/([A-Za-z0-9\-_.]+?)(?:\.git)?(?=[/#"&?\s<)]|$)', t):
         o, r = m.group(1), m.group(2)
@@ -203,7 +206,7 @@ def mods_web(mj, estado, tope=100):
     l, ids = [], set()
     for url, st in estado['mods'].items():
         if st.get('estado') != 'no se puede' or not st.get('categoria') or not url.startswith(WEB): continue
-        mid = re.sub(r'-web$', '', idde(st.get('titulo') or 'mod'))[:36] + '-pag'
+        mid = re.sub(r'-web$', '', idde(st.get('titulo') or 'mod'))[:34].rstrip('-') + '-pag'
         while mid in ids: mid += '2'
         ids.add(mid)
         d = (st.get('desc') or '').strip()
@@ -211,6 +214,7 @@ def mods_web(mj, estado, tope=100):
         e = {'id': mid, 'nombre': (st.get('titulo') or mid)[:60], 'descripcion': d, 'categoria': st['categoria'], 'pagina': url}
         if st.get('foto', '').startswith('https://'): e['foto'] = st['foto']
         if st.get('motivo'): e['motivo'] = st['motivo']
+        if st.get('muestra'): e['muestra'] = True
         l.append(e)
         if len(l) >= tope: break
     l.sort(key=lambda x: (x['categoria'], x['nombre'].lower()))
@@ -297,6 +301,7 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
     if re.search(r'reshade', tit + ' ' + desc, re.I): return marca('no se puede', motivo='trae ReShade: hay que bajarlo desde la web')
     # El repo del mod: el que más sale, pero antes el que se llama como el mod (la página puede enlazar VISE, Kerosene...).
     reps = sorted(reps.items(), key=lambda x: -(x[1] + (1000 if norm(x[0].split('/')[1]) in norm(tit) or norm(tit) in norm(x[0].split('/')[1]) else 0)))
+    if MUESTRA[0]: return marca('no se puede', motivo='de muestra: aún sin archivo', muestra=True)
     if not reps: return marca('no se puede', motivo='sin GitHub')
     repo = None
     for r, n in reps[:4]:
