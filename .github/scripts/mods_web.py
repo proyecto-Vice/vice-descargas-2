@@ -66,7 +66,9 @@ def tarjetas(slug):
     # Mods de un apartado: [(url, titulo, foto)], todas sus páginas.
     out, vistos, p = [], set(), 1
     while p <= 30:
-        t = web(WEB + 'categoria/' + slug + '/' + ('' if p == 1 else 'list/change-page/p/%d/' % p))
+        # (14-dic) la web pasó de list/change-page/p/N/ a page/N/ (rel="next"); se aceptan las dos
+        t = web(WEB + 'categoria/' + slug + '/' + ('' if p == 1 else 'page/%d/' % p))
+        if not t and p > 1: t = web(WEB + 'categoria/' + slug + '/list/change-page/p/%d/' % p)
         if not t: break
         nuevos = 0
         for m in re.finditer(r'<a href="(https://gta6-mods\.fr/es/[a-z0-9\-]+/)">\s*<img alt="([^"]*)"[^>]*?data-src="([^"]+)"', t):
@@ -74,7 +76,7 @@ def tarjetas(slug):
             if url in vistos: continue
             vistos.add(url); nuevos += 1
             out.append((url, tit, re.sub(r'-\d+x\d+(\.\w+)$', r'\1', img)))
-        if nuevos == 0 or ('change-page/p/%d/' % (p + 1)) not in t: break
+        if nuevos == 0 or (('change-page/p/%d/' % (p + 1)) not in t and ('/page/%d/' % (p + 1)) not in t): break
         p += 1
     return out
 
