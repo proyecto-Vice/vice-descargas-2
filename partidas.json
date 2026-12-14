@@ -149,6 +149,21 @@
    "publicada": "2026-12-14T09:11:50Z",
    "id": "b6529849",
    "comentario": 6529849
+  },
+  {
+   "mision": "Ven, gatito, gatito",
+   "pct": 45,
+   "fecha": "2026-12-13T19:37:39Z",
+   "auto": true,
+   "autor": "santhysanthy",
+   "slot": "SARC0015",
+   "zip": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/partidas/partida-b6530210.zip",
+   "sha": "40a894ad9b2ab60ec02e517631d8d7141be50398971aa7d32cb368e78a7b9fc3",
+   "tam": 486992,
+   "foto": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/partidas/foto-b6530210.jpg",
+   "publicada": "2026-12-14T09:11:54Z",
+   "id": "b6530210",
+   "comentario": 6530210
   }
  ],
  "buzon_hechos": [
@@ -161,6 +176,7 @@
   "6527078",
   "6527171",
   "6529846",
-  "6529849"
+  "6529849",
+  "6530210"
  ]
 }
