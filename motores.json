@@ -1780,6 +1780,225 @@
     "protagonist-swap"
    ],
    "teclaAuto": false
+  },
+  {
+   "id": "leonida-voices-web",
+   "nombre": "Leonida Voices",
+   "descripcion": "Solo versiones larp. Leonida Voices es un mod de GTA VI que te permite hablar con cualquier PNJ con tu propio micrófono. Mantén pulsada una tecla, di lo que quieras y la persona que tienes delante responde en voz alta con su propia voz y ace… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-leonida-voices-web-20261214200957.zip",
+   "sha": "c915f11ba8ec3060072a7017fe7d4160362676e889f9e5a0d3bd0f60ba75518d",
+   "tam": 920432,
+   "archivo": "mod-leonida-voices-web-20261214200957.zip",
+   "fecha": "2026-12-14T20:09:59Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-ed558194309bc739d937c0888175e76c/photo-36732728ece8b04652841a780421009d.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/leonida-voices/",
+    "repo": "ssyst3mfr/leonida-voices",
+    "tag": "v1.1.3"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/LeonidaVoices-v1-1-3/mods/LeonidaVoices/service/install.bat"
+   }
+  },
+  {
+   "id": "extended-shops-web",
+   "nombre": "Extended Shops",
+   "descripcion": "Solo versiones larp. Todos los peinados, tatuajes, piercings, maquillaje, estilos de uñas y grills de GTA VI, en las propias tiendas del juego, para Jason y Lucia. Sin menú de trainer. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-extended-shops-web-20261214201013.zip",
+   "sha": "01725af09b24c1c5c6e569d5a23aa9075c8fd72a83225f054cf22d65c124798c",
+   "tam": 12880728,
+   "archivo": "mod-extended-shops-web-20261214201013.zip",
+   "fecha": "2026-12-14T20:10:16Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-391e3e0287f506fe77b89d280ab72963/photo-85ca1f0ad2f54235036ff4114daef391.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/extended-shops/",
+    "repo": "iMex6K/ExtendedShops",
+    "tag": "v1.0.31"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/ExtendedShops-1-0-31/ExtendedShops-Setup-1.0.31.exe"
+   }
+  },
+  {
+   "id": "revived-multiplayer-web",
+   "nombre": "ReVIved Multiplayer",
+   "descripcion": "Solo versiones larp. Re de revived, VI de GTA VI, MP de multijugador. ReVIvedMP es el multijugador para GTA VI (compilación de Xbox 1.0.2.1) que se ejecuta en PC mediante la compilación larp (GPL-3.0-or-later, un fork de VIctory de Marvisak)… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-revived-multiplayer-web-20261214201029.zip",
+   "sha": "b023162b80666466ff56149f4389222276a73edbe78d23a5e8d67b9ea2dbd3f6",
+   "tam": 3102713,
+   "archivo": "mod-revived-multiplayer-web-20261214201029.zip",
+   "fecha": "2026-12-14T20:10:31Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-a526bae6be14dc481c7624c0702378be/photo-3551e24ff840c95648b2c71a5dc4287c.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/revived-multiplayer/",
+    "repo": "ReVIvedMP/ReVIved-MP",
+    "tag": "v0.1.148"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/ReVIved-0-1-148-server-windows-x86_64/Install-Server.cmd"
+   }
+  },
+  {
+   "id": "mission-moments-replay-web",
+   "nombre": "Mission & Moments Replay",
+   "descripcion": "Solo versiones larp. Vuelve a jugar tus misiones de historia terminadas en LarpCity o Vodka, desde el principio o desde tu parte favorita. El modo historia no tiene menú de repetición. Este mod añade uno. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-mission-moments-replay-web-20261214201037.zip",
+   "sha": "fbef8e4d166d486b9df2d4f76e37a38c912d1af27960a5dff773864c84137052",
+   "tam": 5327890,
+   "archivo": "mod-mission-moments-replay-web-20261214201037.zip",
+   "fecha": "2026-12-14T20:10:40Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-e803f24c212e1d669ce1f1b082f7ee37/photo-c930945df10c7324a9e7e377663fe823.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/mission-moments-replay/",
+    "repo": "0x000NULL/vicerpf",
+    "tag": "v0.3.4"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/vicerpf-v0-3-4-windows-arm64/vicerpf.exe"
+   }
+  },
+  {
+   "id": "chiev-vi-story-mode-mod-menu-trainer-web",
+   "nombre": "Chiev VI – Story Mode Mod Menu & Trainer",
+   "descripcion": "Solo versiones larp. Chiev VI es un entrenador de modo historia gratuito y de código abierto para ScriptHook VI. Un solo menú con todo: vehículos, armas, poderes del jugador, policía, atuendos, teletransportes, hora y clima, y el mundo que t… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-chiev-vi-story-mode-mod-menu-trainer-web-20261214201045.zip",
+   "sha": "d85403ea433dfe1cd6ac4d33a084bfe75879a26cb3973ac30bd19f36713ef1cd",
+   "tam": 5064575,
+   "archivo": "mod-chiev-vi-story-mode-mod-menu-trainer-web-20261214201045.zip",
+   "fecha": "2026-12-14T20:10:47Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-359/gallery-9cbda946c5885bd387b5159d62fc9258/photo-78bb5aaf0f5365540d064852a4582398.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/chiev-vi-story-mode-mod-menu-trainer/",
+    "repo": "Lechefdev/chiev-vi",
+    "tag": "v0.7.5"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/Chiev-VI-v0-7-5/Chiev-VI-Setup.exe"
+   },
+   "tambien": [
+    "Menús"
+   ]
+  },
+  {
+   "id": "palmshift-car-marketplace-web",
+   "nombre": "Palmshift – Car marketplace",
+   "descripcion": "Solo versiones larp. Un mercado de coches en la palma de tu mano. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-palmshift-car-marketplace-web-20261214201059.zip",
+   "sha": "dea3cad8f063f65831ace72498c0dcb6401910388dc68dd2324c2b2fed578b25",
+   "tam": 17394873,
+   "archivo": "mod-palmshift-car-marketplace-web-20261214201059.zip",
+   "fecha": "2026-12-14T20:11:02Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-46039849312412c8c245b976d005f140/photo-9e57e9a77d1b40689ce41756405be6b8.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/palmshift-car-marketplace/",
+    "repo": "Piixell/Palmshift",
+    "tag": "v0.1.1"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/Palmshift-0-1-1-win64/Install.cmd"
+   }
+  },
+  {
+   "id": "garage-lens-vehicle-previews-for-scooter-web",
+   "nombre": "Garage Lens – Vehicle Previews for Scooter Bros",
+   "descripcion": "Solo versiones larp. Consulta qué coche o moto estás a punto de llamar en Scooter Bros. Abre la aplicación en el teléfono del juego y desplázate por tu garaje. Garage Lens muestra una vista previa del vehículo resaltado en el lado izquierdo… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-garage-lens-vehicle-previews-for-scooter-web-20261214201107.zip",
+   "sha": "12a7d8e541950ce710936896a3b6bdd14896c0fe41f6251be843d24d2885ed79",
+   "tam": 53193424,
+   "archivo": "mod-garage-lens-vehicle-previews-for-scooter-web-20261214201107.zip",
+   "fecha": "2026-12-14T20:11:12Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-886/gallery-a90869783e6badabecaf72dadc3f31b3/photo-87558d29fdbc6c39771398d785285921.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/garage-lens-vehicle-previews-for-scooter-bros/",
+    "repo": "GreyTheImp/Garage-Lens",
+    "tag": "v0.4.1"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/Garage-Lens-0-4-1-manual/installer/build.ps1"
+   }
+  },
+  {
+   "id": "truekeys-web",
+   "nombre": "Truekeys",
+   "descripcion": "Solo versiones larp. Controles nativos de teclado y ratón para una compilación de consola de un juego que los hosts de PC pueden ejecutar. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-truekeys-web-20261214201128.zip",
+   "sha": "c7e274208bde0b996b7ab5dafe75e63169c4e3a38f2304da5cf7816a337210a2",
+   "tam": 2291043,
+   "archivo": "mod-truekeys-web-20261214201128.zip",
+   "fecha": "2026-12-14T20:11:30Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4a1265a746a8f2712d5683d639be4653/photo-04b998a44a3e50db05f9c5ddd91d9ce2.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/truekeys/",
+    "repo": "FiveNine/truekeys",
+    "tag": "v0.4.4"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/truekeys-0-4-4-windows/truekeys-installer.exe"
+   }
+  },
+  {
+   "id": "gta-vi-lithuanian-translation-web",
+   "nombre": "GTA VI Lithuanian Translation",
+   "descripcion": "Solo versiones larp. Unofficial GTA VI Lithuanian language translation mod (beta 0.4.15), intended for the Xbox Series X|S copy running in a Windows environment via LARP (CNF) or Vodka. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gta-vi-lithuanian-translation-web-20261214201302.zip",
+   "sha": "063ca647934d35cfef79d706c94fd842d50080e1a1dc8042cb0e087e50a55a01",
+   "tam": 15497560,
+   "archivo": "mod-gta-vi-lithuanian-translation-web-20261214201302.zip",
+   "fecha": "2026-12-14T20:13:07Z",
+   "categoria": "Varios",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-2c240daab5d638688e067f7c232e3c95/photo-782ad92c189d70f5fa9a2c1b8bb43727.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/gta-vi-lithuanian-translation/",
+    "repo": "pauliusmed/gta-kaunas-2",
+    "tag": "v0.4.15"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/gta-kaunas-2-v0-4-15/GTA KAUNAS 2.cmd"
+   }
   }
  ],
  "viper": {
@@ -1861,20 +2080,20 @@
    {
     "id": "outfit-lock",
     "nombre": "Outfit Tools",
-    "version": "0.5.15",
+    "version": "0.5.16",
     "autor": "VIper Community",
     "descripcion": "Herramientas de ropa: bloquear conjunto, capas de ropa mejores y quitar prendas a NPC, todo en un menú con F7 (Num 5 abre directamente el de los NPC). Cada parte se puede encender o apagar y se conservan tus ajustes y conjuntos. Menús en 21 idiomas (usa el idioma elegido en VIper)…",
     "archivo": "viper_outfit_lock.dll",
-    "url": "https://viper-mods.com/mods/viper_outfit_lock.dll?v=0.5.15",
-    "sha": "2d6bc36b25e98000dea297c4bea1f1c041caffe499953ad918a93f605262f24c",
-    "tam": 2399232,
+    "url": "https://viper-mods.com/mods/viper_outfit_lock.dll?v=0.5.16",
+    "sha": "9e57afd588c45fa4d987e92575bffd911b4387d009e1d92cfa02bf70615f5668",
+    "tam": 2416640,
     "categoria": "Apariencia y modelos",
     "licencia": "GPL-3.0-or-later",
     "fuente": "https://github.com/viper-mods/mod-outfit-lock",
     "tambien": [
      "Jugabilidad y combate"
     ],
-    "foto": "https://viper-mods.com/thumbnails/outfit-lock.jpg?v=0.5.15"
+    "foto": "https://viper-mods.com/thumbnails/outfit-lock.jpg?v=0.5.16"
    },
    {
     "id": "epoch-menu",
@@ -3065,7 +3284,7 @@
     ]
    }
   ],
-  "fecha": "2026-12-14T20:08:34+00:00"
+  "fecha": "2026-12-14T20:13:39+00:00"
  },
  "movido": "proyecto-Vice/vice-descargas-2",
  "buildwatch": {
@@ -3313,15 +3532,6 @@
    "motivo": "sin GitHub: solo se baja desde la web"
   },
   {
-   "id": "chiev-vi-story-mode-mod-menu-trainer-pag",
-   "nombre": "Chiev VI – Story Mode Mod Menu & Trainer",
-   "descripcion": "Chiev VI es un entrenador de modo historia gratuito y de código abierto para ScriptHook VI. Un solo menú con todo: vehículos, armas, poderes del jugador, policía, atuendos, teletransportes, hora y clima, y el mundo que te rodea. Ábrelo con F4 (teclado y teclad…",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/chiev-vi-story-mode-mod-menu-trainer/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-359/gallery-9cbda946c5885bd387b5159d62fc9258/photo-78bb5aaf0f5365540d064852a4582398.webp",
-   "motivo": "trae programas o instaladores"
-  },
-  {
    "id": "core-drug-dealer-pag",
    "nombre": "Core Drug Dealer",
    "descripcion": "Corre: mod de tráfico desde el celular",
@@ -3349,15 +3559,6 @@
    "motivo": "sin GitHub: solo se baja desde la web"
   },
   {
-   "id": "extended-shops-pag",
-   "nombre": "Extended Shops",
-   "descripcion": "Todos los peinados, tatuajes, piercings, maquillaje, estilos de uñas y grills de GTA VI, en las propias tiendas del juego, para Jason y Lucia. Sin menú de trainer.",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/extended-shops/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-391e3e0287f506fe77b89d280ab72963/photo-85ca1f0ad2f54235036ff4114daef391.webp",
-   "motivo": "trae programas o instaladores"
-  },
-  {
    "id": "fight-club-mod-pag",
    "nombre": "Fight Club Mod",
    "descripcion": "Club de Pelea del Patio Trasero",
@@ -3376,15 +3577,6 @@
    "motivo": "sin release descargable"
   },
   {
-   "id": "garage-lens-vehicle-previews-for-sco-pag",
-   "nombre": "Garage Lens – Vehicle Previews for Scooter Bros",
-   "descripcion": "Consulta qué coche o moto estás a punto de llamar en Scooter Bros. Abre la aplicación en el teléfono del juego y desplázate por tu garaje. Garage Lens muestra una vista previa del vehículo resaltado en el lado izquierdo de la pantalla. La tarjeta permanece en…",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/garage-lens-vehicle-previews-for-scooter-bros/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-886/gallery-a90869783e6badabecaf72dadc3f31b3/photo-87558d29fdbc6c39771398d785285921.webp",
-   "motivo": "trae programas o instaladores"
-  },
-  {
    "id": "leonida-patrol-pag",
    "nombre": "Leonida Patrol",
    "descripcion": "Leonida Patrol te convierte en un agente de patrulla en GTA VI. Eliges tus propias comisarías, la radio crepita con llamadas, tu agente responde con los códigos 10 reales de la Patrulla de Carreteras de Florida y cada parada termina con una decisión que debes…",
@@ -3392,15 +3584,6 @@
    "pagina": "https://gta6-mods.fr/es/leonida-patrol/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-3c4091c86d3e01e476fe853f410e53da/photo-13421a5512fd101cd7366a5de67a73a6.webp",
    "motivo": "sin release descargable"
-  },
-  {
-   "id": "leonida-voices-pag",
-   "nombre": "Leonida Voices",
-   "descripcion": "Leonida Voices es un mod de GTA VI que te permite hablar con cualquier PNJ con tu propio micrófono. Mantén pulsada una tecla, di lo que quieras y la persona que tienes delante responde en voz alta con su propia voz y acento — y luego hace de verdad lo que ha a…",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/leonida-voices/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-ed558194309bc739d937c0888175e76c/photo-36732728ece8b04652841a780421009d.webp",
-   "motivo": "trae programas o instaladores"
   },
   {
    "id": "manual-6-semi-realistic-manual-gearb-pag",
@@ -3421,15 +3604,6 @@
    "motivo": "sin GitHub: solo se baja desde la web"
   },
   {
-   "id": "mission-moments-replay-pag",
-   "nombre": "Mission & Moments Replay",
-   "descripcion": "Vuelve a jugar tus misiones de historia terminadas en LarpCity o Vodka, desde el principio o desde tu parte favorita. El modo historia no tiene menú de repetición. Este mod añade uno.",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/mission-moments-replay/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-e803f24c212e1d669ce1f1b082f7ee37/photo-c930945df10c7324a9e7e377663fe823.webp",
-   "motivo": "trae programas o instaladores"
-  },
-  {
    "id": "morality-tweak-pag",
    "nombre": "Morality Tweak",
    "descripcion": "Haz lo que quieras: tu karma no se moverá.",
@@ -3446,15 +3620,6 @@
    "pagina": "https://gta6-mods.fr/es/no-quick-swap-removes-weapon-quick-swapping-while-aiming/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-547/gallery-1587886fc54060dd269fc2754951b4b6/photo-60b3706e6615f709817874b1e1a8d28f.webp",
    "motivo": "sin GitHub: solo se baja desde la web"
-  },
-  {
-   "id": "palmshift-car-marketplace-pag",
-   "nombre": "Palmshift – Car marketplace",
-   "descripcion": "Un mercado de coches en la palma de tu mano.",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/palmshift-car-marketplace/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-46039849312412c8c245b976d005f140/photo-9e57e9a77d1b40689ce41756405be6b8.webp",
-   "motivo": "trae programas o instaladores"
   },
   {
    "id": "persistent-bodyguard-pag",
@@ -3475,15 +3640,6 @@
    "motivo": "sin GitHub: solo se baja desde la web"
   },
   {
-   "id": "revived-multiplayer-pag",
-   "nombre": "ReVIved Multiplayer",
-   "descripcion": "Re de revived, VI de GTA VI, MP de multijugador. ReVIvedMP es el multijugador para GTA VI (compilación de Xbox 1.0.2.1) que se ejecuta en PC mediante la compilación larp (GPL-3.0-or-later, un fork de VIctory de Marvisak). Es una DLL que se coloca en la carpeta…",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/revived-multiplayer/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-a526bae6be14dc481c7624c0702378be/photo-3551e24ff840c95648b2c71a5dc4287c.webp",
-   "motivo": "trae programas o instaladores"
-  },
-  {
    "id": "rising-ocean-tsunami-flood-mod-pag",
    "nombre": "Rising Ocean & Tsunami Flood Mod",
    "descripcion": "Mod de la web de mods.",
@@ -3500,15 +3656,6 @@
    "pagina": "https://gta6-mods.fr/es/taxi-leonida/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-e90af849dca57ef1e9a5a8b8762a0b40/photo-6cbc3e3d3b99eddfb13421500559e060.webp",
    "motivo": "sin GitHub: solo se baja desde la web"
-  },
-  {
-   "id": "truekeys-pag",
-   "nombre": "Truekeys",
-   "descripcion": "Controles nativos de teclado y ratón para una compilación de consola de un juego que los hosts de PC pueden ejecutar.",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/truekeys/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4a1265a746a8f2712d5683d639be4653/photo-04b998a44a3e50db05f9c5ddd91d9ce2.webp",
-   "motivo": "trae programas o instaladores"
   },
   {
    "id": "vcpdfr-leonida-police-response-pag",
@@ -3549,7 +3696,7 @@
   {
    "id": "vise-street-scene-pag",
    "nombre": "VISE Street Scene",
-   "descripcion": "Free-roam street races for GTA VI, as a script for VISE.",
+   "descripcion": "Carreras callejeras de recorrido libre para GTA VI, como un script para VISE.",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/vise-street-scene/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-5d06ba6a8fbe75241188bc84c74cf994/photo-2e9632789cbb2c580849c6ccfe695d0c.webp",
@@ -3563,15 +3710,6 @@
    "pagina": "https://gta6-mods.fr/es/enable-japanese-language-setting/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-644/gallery-eaa4333e549d7bf4c7671e7f6457c35d/photo-6a5facef5cdf46239ca6f7308fa6927e.webp",
    "motivo": "sin GitHub: solo se baja desde la web"
-  },
-  {
-   "id": "gta-vi-lithuanian-translation-pag",
-   "nombre": "GTA VI Lithuanian Translation",
-   "descripcion": "Unofficial GTA VI Lithuanian language translation mod (beta 0.4.15), intended for the Xbox Series X|S copy running in a Windows environment via LARP (CNF) or Vodka.",
-   "categoria": "Varios",
-   "pagina": "https://gta6-mods.fr/es/gta-vi-lithuanian-translation/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-2c240daab5d638688e067f7c232e3c95/photo-782ad92c189d70f5fa9a2c1b8bb43727.webp",
-   "motivo": "trae programas o instaladores"
   },
   {
    "id": "aeroliner-200-add-on-pag",
