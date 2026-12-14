@@ -16,7 +16,7 @@ import hashlib, html, io, json, os, re, subprocess, sys, time, urllib.error, url
 from datetime import datetime, timezone
 
 WEB = 'https://gta6-mods.fr/es/'
-REPO = os.environ.get('GITHUB_REPOSITORY', 'santhysanthy/vice-descargas-2')
+REPO = os.environ.get('GITHUB_REPOSITORY', 'proyecto-Vice/vice-descargas-2')
 UA = 'ProyectoVice-catalogo/1.0 (+https://github.com/' + REPO + ')'
 TOKEN = os.environ.get('GH_TOKEN', '')
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -360,6 +360,10 @@ def bw_motor(mj, e, viejo=None):
     tops = {n.split('/')[0] for n in nombres}
     if len(tops) == 1 and all('/' in n for n in nombres): raiz = tops.pop() + '/'
     rel = {n[len(raiz):]: n for n in nombres}
+    # Motores con todo en una subcarpeta (AURA: engine\aura.exe y engine\shader-replace): esa carpeta es el motor.
+    if 'larp.exe' not in rel and not any(k.startswith('shader-replace/') for k in rel):
+        sub = next((k.split('/')[0] + '/' for k in rel if k.count('/') >= 2 and k.split('/')[1] == 'shader-replace'), None)
+        if sub: rel = {k[len(sub):]: v for k, v in rel.items() if k.startswith(sub)}
     if not ('scripts/get-runtimes.ps1' in rel or 'larp.exe' in rel or any(k.startswith('shader-replace/') for k in rel)):
         say('BuildWatch:', e['nombre'], 'no es de la familia larp: no se añade solo'); return False
     exes = [k for k in rel if '/' not in k and k.lower().endswith('.exe')]
