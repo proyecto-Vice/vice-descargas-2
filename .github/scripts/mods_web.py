@@ -295,6 +295,8 @@ def viper(mj):
     viejo = {m['id']: m for m in (mj.get('viper') or {}).get('mods', [])}
     # Descripciones en español (traducciones-viper.json: id -> {en, es}); si el autor cambia el texto, sale en inglés
     # hasta que se traduzca de nuevo (se avisa en el registro).
+    try: como = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'como-viper.json'), encoding='utf-8'))
+    except Exception: como = {}
     try: tr = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'traducciones-viper.json'), encoding='utf-8'))
     except Exception: tr = {}
     mods = []
@@ -314,6 +316,9 @@ def viper(mj):
              'categoria': aps[0], 'licencia': m.get('license') or '', 'fuente': m.get('source') or ''}
         t = tr.get(m['id']) or {}
         if t.get('es') and t.get('en') == e['descripcion']: e['descripcion'] = t['es']
+        # (14-dic) Cómo se usa cada uno (como-viper.json: id -> texto), al final de su descripción.
+        cs = como.get(m['id'])
+        if cs and cs not in e['descripcion']: e['descripcion'] = (e['descripcion'].rstrip() + ' ' if e['descripcion'] else '') + 'Cómo se usa: ' + cs
         elif e['descripcion']: say('  VIper sin traducir:', m['id'])
         if aps[1:]: e['tambien'] = aps[1:]
         if foto: e['foto'] = foto
