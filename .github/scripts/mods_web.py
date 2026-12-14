@@ -176,6 +176,33 @@ def idde(s):
     return (s[:40].strip('-') or 'mod') + '-web'
 
 
+def mods_web(mj, estado, tope=100):
+    # (14-dic) Los que no se pueden poner solos (solo se bajan desde la web, traen instaladores o ReShade...) salen
+    # igual en el launcher, en su apartado, con un botón «Ver en la web»: cada uno se lo baja desde su página.
+    # Nada se baja ni se sube aquí. Van en motores.json["modsWeb"] (los launchers viejos y el Admin no lo leen).
+    if '--max' in sys.argv:
+        try: tope = int(sys.argv[sys.argv.index('--max') + 1])
+        except Exception: pass
+    l, ids = [], set()
+    for url, st in estado['mods'].items():
+        if st.get('estado') != 'no se puede' or not st.get('categoria') or not url.startswith(WEB): continue
+        mid = re.sub(r'-web$', '', idde(st.get('titulo') or 'mod'))[:36] + '-pag'
+        while mid in ids: mid += '2'
+        ids.add(mid)
+        d = (st.get('desc') or '').strip()
+        d = (d[:260].rstrip() + ('…' if len(d) > 260 else '')) if d else 'Mod de la web de mods.'
+        e = {'id': mid, 'nombre': (st.get('titulo') or mid)[:60], 'descripcion': d, 'categoria': st['categoria'], 'pagina': url}
+        if st.get('foto', '').startswith('https://'): e['foto'] = st['foto']
+        if st.get('motivo'): e['motivo'] = st['motivo']
+        l.append(e)
+        if len(l) >= tope: break
+    l.sort(key=lambda x: (x['categoria'], x['nombre'].lower()))
+    if l == mj.get('modsWeb'): return False
+    mj['modsWeb'] = l
+    say('modsWeb:', len(l), 'mods para bajar desde la web')
+    return True
+
+
 def norm(s):
     return re.sub(r'[^a-z0-9]', '', (s or '').lower())
 
@@ -210,6 +237,9 @@ def main():
                 if mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado): cambios += 1
             except Exception as e: say('!', tit, e)
     try:
+        if not solo_bw and auto_mods and mods_web(mj, estado): cambios += 1
+    except Exception as e: say('! modsWeb', e)
+    try:
         if not solo_bw and auto_mods and viper(mj): cambios += 1
     except Exception as e: say('! VIper', e)
     try:
@@ -233,14 +263,17 @@ def main():
 
 def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
     def marca(e, **kw):
-        d = {'titulo': tit, 'estado': e, 'mirado': ahora()}
+        d = {'titulo': tit, 'estado': e, 'mirado': ahora(), 'categoria': cat, 'foto': foto}
+        if e == 'no se puede' and desc_v[0]: d['desc'] = desc_v[0]
         d.update(kw); estado['mods'][url] = d
         say('  ' + tit + ': ' + e + (' (' + kw['motivo'] + ')' if kw.get('motivo') else ''))
         return e == 'añadido'
+    desc_v = [(st or {}).get('desc', '')]
     nuevo = not (st and st.get('estado') == 'añadido')
     if not nuevo and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).total_seconds() < 20 * 3600: return False
     if nuevo and norm(tit) in titulos: return marca('ya estaba')
     reps, desc = pagina(url)
+    desc_v[0] = desc
     # Los que traen ReShade (sus binarios no se pueden repartir) no se añaden nunca
     if re.search(r'reshade', tit + ' ' + desc, re.I): return marca('no se puede', motivo='trae ReShade: hay que bajarlo desde la web')
     # El repo del mod: el que más sale, pero antes el que se llama como el mod (la página puede enlazar VISE, Kerosene...).
