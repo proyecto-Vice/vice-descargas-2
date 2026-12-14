@@ -125,7 +125,8 @@
         "web": "https://github.com/nerofrizzy/Whiskey",
         "fuente": "buildwatch"
       },
-      "cacheDe": "vodka"
+      "cacheDe": "vodka",
+      "launcherExe": "whiskey-launcher.exe"
     },
     {
       "id": "aura",
@@ -154,7 +155,8 @@
         "LARP_STREAM_KEEP_SMALL": "128",
         "LARP_COMPILE_RAM_LOW_MB": "1024",
         "LARP_DSTORAGE_CACHE_GB": "20"
-      }
+      },
+      "exeOriginal": "aura.exe"
     }
   ],
   "mods": [

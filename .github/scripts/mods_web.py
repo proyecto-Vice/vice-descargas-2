@@ -400,6 +400,10 @@ def bw_motor(mj, e, viejo=None):
               'descripcion': '%s %s: n.º 1 en BuildWatch (%s). De %s (%s). Añadido solo.' % (e['nombre'], ver, e.get('marca') or '', e['repo'].split('/')[0], lic),
               'auto': {'repo': e['repo'], 'version': e.get('version'), 'web': e.get('web'), 'fuente': 'buildwatch'}})
     b.pop('parches', None)
+    # Para «Su launcher» (Admin): como se llama su exe (su launcher lo busca así) y su launcher, si trae uno.
+    if exe != 'larp.exe': b['exeOriginal'] = exe
+    lan = next((k for k in rel if '/' not in k and k.lower().endswith('-launcher.exe')), None)
+    if lan: b['launcherExe'] = lan
     # Hecho sobre VODKA (lo dice su README): comparte los pipelines ya compilados y la precarga de VODKA.
     try:
         txt = ' '.join(zi.read(rel[k]).decode('utf-8', 'ignore') for k in ('README.md',) if k in rel)
