@@ -446,6 +446,18 @@
         [
           "VIbrant.ini",
           "mods/VIbrant.ini"
+        ],
+        [
+          "Extras/LICENSE.txt",
+          "licenses/VIbrant-LICENSE.txt"
+        ],
+        [
+          "Extras/",
+          "-"
+        ],
+        [
+          "README.txt",
+          "-"
         ]
       ],
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-320256c7e3abc5ac9566d09427f33ab9/photo-8266070e13cbfc53e0c417786b9e77e8.webp"
@@ -472,6 +484,18 @@
         [
           "ReShade.ini",
           "ReShade.ini"
+        ],
+        [
+          "LICENSE",
+          "licenses/hdr-larp-LICENSE.txt"
+        ],
+        [
+          "THIRD_PARTY_NOTICES.txt",
+          "licenses/hdr-larp-THIRD_PARTY_NOTICES.txt"
+        ],
+        [
+          "README.md",
+          "-"
         ]
       ],
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-d66032f862bd09b827af81064d354207/photo-d361d81280201e0f49901e9f54717652.webp"
