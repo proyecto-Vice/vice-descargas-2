@@ -434,7 +434,27 @@
       "estado": "no se puede",
       "mirado": "2026-12-13T22:45:51+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
+    },
+    "https://gta6-mods.fr/es/guilty-pleasure-striper-model-swaper-lucia-swaper/": {
+      "titulo": "Guilty Pleasure – Striper Model Swaper – Lucia Swaper",
+      "estado": "no se puede",
+      "mirado": "2026-12-14T12:39:09+00:00",
+      "motivo": "sin GitHub: solo se baja desde la web"
+    },
+    "https://gta6-mods.fr/es/cptntrainer-modmenu-gta-6/": {
+      "titulo": "CptnTrainer – ModMenu GTA 6",
+      "estado": "añadido",
+      "mirado": "2026-12-14T12:39:22+00:00",
+      "id": "cptntrainer-modmenu-gta-6-web",
+      "repo": "CptnMathh/CptnTrainer",
+      "tag": "Release-v3.2.6"
+    },
+    "https://gta6-mods.fr/es/heavy-weight/": {
+      "titulo": "Heavy Weight",
+      "estado": "no se puede",
+      "mirado": "2026-12-14T12:39:24+00:00",
+      "motivo": "sin GitHub: solo se baja desde la web"
     }
   },
-  "mirado": "2026-12-13T22:46:47+00:00"
+  "mirado": "2026-12-14T12:40:18+00:00"
 }
