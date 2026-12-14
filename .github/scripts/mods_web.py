@@ -601,7 +601,7 @@ def buildwatch(mj):
     # Los motores que se añadieron solos se actualizan cuando su autor saca otra versión.
     for b in (mj.get('botones', []) if auto_mot else []):
         a = b.get('auto') or {}
-        if not a.get('repo'): continue
+        if not a.get('repo') or b.get('fijo'): continue  # «fijo»: versión elegida a mano (AURA para GTX), no se toca
         try:
             r, asset = release(a['repo'])
             if not r or not asset or r.get('tag_name') == a.get('version'): continue

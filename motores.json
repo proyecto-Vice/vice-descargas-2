@@ -131,13 +131,18 @@
    "color": "#FFD23C",
    "tipo": "motor",
    "marca": "NVIDIA",
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-aura-1.1.0-amd.zip",
-   "sha": "2b57f4876ac731fd698723d096dd388326980981361ea1377f50328165ac2dc2",
-   "tam": 143380083,
-   "fecha": "2026-12-14T16:09:16+00:00",
-   "descripcion": "AURA 1.1.0-amd: n.º 1 en BuildWatch (NVIDIA). De nogueiraaaabb (GPL-3.0). Añadido solo.",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-aura-1.1.0.zip",
+   "sha": "b928e41eaba28ed971deb548f602b40af596b47426bea7f1ddb806dd3f8dc5f0",
+   "tam": 331078352,
+   "fecha": "2026-12-14T14:09:57+00:00",
    "acceso": "AURA",
-   "exeOriginal": "aura.exe",
+   "descripcion": "AURA 1.1.0: hecha para NVIDIA GTX serie 16 (sin RT por hardware): trazado de rayos por software, luz de interiores sin RT y menos cierres. De nogueiraaaabb (GPL-3.0).",
+   "auto": {
+    "repo": "nogueiraaaabb/aura",
+    "version": "v1.1.0",
+    "web": "https://github.com/nogueiraaaabb/aura",
+    "fuente": "buildwatch"
+   },
    "env": {
     "LARP_SOFT_RT": "1",
     "LARP_SOFT_RT_MISS": "1",
@@ -148,12 +153,7 @@
     "LARP_COMPILE_RAM_LOW_MB": "1024",
     "LARP_DSTORAGE_CACHE_GB": "20"
    },
-   "auto": {
-    "repo": "nogueiraaaabb/aura",
-    "version": "v1.1.0-amd",
-    "web": "https://github.com/nogueiraaaabb/aura",
-    "fuente": "buildwatch"
-   }
+   "fijo": true
   },
   {
    "id": "vodka072",
