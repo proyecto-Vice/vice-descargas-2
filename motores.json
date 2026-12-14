@@ -840,7 +840,7 @@
     {
       "id": "flying-cars",
       "nombre": "Flying Cars (coches que vuelan)",
-      "descripcion": "Solo versiones larp. Los coches vuelan con física de avión. Viene apagado: dentro de un coche pulsa Ctrl+Mayús+U (o 3 veces flecha derecha, o en el mando ←, →, ←, →, ↓) y sale «Cheat activated»; igual para apagarlo. No va mientras se compilan los pipelines. Necesita VISE (se activa solo).",
+      "descripcion": "Solo versiones larp. Los coches vuelan con física de avión. Viene apagado. Cómo activarlo: pulsa Ctrl+Mayús+U o escribe RIPAZHA (mando: ←, →, ←, →, ↓ en la cruceta, o dentro de un coche → tres veces); sale «Cheat activated». Para volar: coge más de 60 km/h y sube el morro con flecha abajo o Num5 (flecha arriba o Num8 lo baja). Lo mismo lo apaga. Necesita VISE (se activa solo).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/iMex6K/FlyingCarsGTAVI/releases/download/v1.1.0/FlyingCars-1.1.0.zip",
