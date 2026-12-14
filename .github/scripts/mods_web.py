@@ -180,7 +180,10 @@ def subir(nombre, b):
     if PRUEBA: return 'https://prueba/' + nombre
     p = os.path.join(os.environ.get('RUNNER_TEMP') or os.environ.get('TEMP') or '/tmp', nombre)
     open(p, 'wb').write(b)
-    r = subprocess.run(['gh', 'release', 'upload', 'motores', p, '-R', REPO, '--clobber'], capture_output=True, text=True)
+    try: r = subprocess.run(['gh', 'release', 'upload', 'motores', p, '-R', REPO, '--clobber'], capture_output=True, text=True)
+    finally:
+        try: os.remove(p)  # (14-dic) en el PC de quien lo pasa no se queda nada: subido y borrado
+        except OSError: pass
     if r.returncode != 0: raise Exception('no se pudo subir ' + nombre + ': ' + r.stderr.strip())
     return 'https://github.com/%s/releases/download/motores/%s' % (REPO, nombre)
 
