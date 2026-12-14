@@ -130,7 +130,21 @@ def preparar(nombre, b):
     leer = (lambda i: z.read(i)) if z else (lambda i: b)
     nombres = [n for n, _ in files]
     if any(re.search(r'\.(exe|msi|bat|cmd|ps1|vbs|scr)$', n, re.I) for n in nombres):
-        return None, None, 'trae programas o instaladores'
+        # (14-dic) Con instalador: se pone entero en instaladores/<carpeta> del motor; el launcher NO lo ejecuta: al
+        # activarlo avisa y abre su carpeta con el instalador marcado para que cada uno lo pase si se fía.
+        if any(re.search(r'\.(scr|vbs)$', n, re.I) for n in nombres): return None, None, 'trae programas raros (.scr/.vbs)'
+        if not z: return None, None, 'es un programa suelto'
+        base = re.sub(r'[^A-Za-z0-9_-]+', '-', os.path.splitext(nombre)[0])[:40].strip('-') or 'mod'
+        pre = os.path.commonprefix(nombres); pre = pre[:pre.rfind('/') + 1] if '/' in pre else ''
+        inst = sorted([n[len(pre):] for n in nombres if re.search(r'\.(exe|msi|bat|cmd|ps1)$', n, re.I)],
+                      key=lambda n: (0 if re.search(r'setup|install', n, re.I) else 1, n.count('/'), 0 if n.lower().endswith(('.cmd', '.bat', '.exe')) else 1))
+        out = io.BytesIO()
+        with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as o:
+            for n, i in files:
+                r = n[len(pre):]
+                if not r or r.startswith('/') or '..' in r.split('/'): continue
+                o.writestr('instaladores/' + base + '/' + r, leer(i))
+        return out.getvalue(), [], {'instalador': 'instaladores/' + base + '/' + inst[0]}
     if any(CARGADORES.search(n) for n in nombres):
         return None, None, 'trae un cargador que choca con otros mods'
     if any(re.search(r'\.(rpf|pak|ucas|utoc)$', n, re.I) for n in nombres):
@@ -290,7 +304,8 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
     if not nuevo and st.get('tag') == rel['tag_name']:
         st['mirado'] = ahora(); return False
     zb, req, motivo = preparar(asset['name'], get(asset['browser_download_url'], raw=True))
-    if motivo: return marca('no se puede', repo=repo, tag=rel['tag_name'], motivo=motivo)
+    inst = motivo.get('instalador') if isinstance(motivo, dict) else None
+    if motivo and not inst: return marca('no se puede', repo=repo, tag=rel['tag_name'], motivo=motivo)
     mid = st['id'] if not nuevo else idde(tit)
     if nuevo:
         while any(m['id'] == mid for m in mods): mid += '2'
@@ -305,6 +320,13 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
               'fecha': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'categoria': cat, 'foto': foto,
               'origen': {'web': url, 'repo': repo, 'tag': rel['tag_name']}})
     if req: e['requiere'] = req
+    if inst:
+        e['instalador'] = True
+        e['descripcion'] = d + ' ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.'
+        e['alActivar'] = {'texto': '⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\n'
+                          'Si te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.', 'abrir': inst}
+    else:
+        e.pop('instalador', None); e.pop('alActivar', None)
     if re.search(r'\b(menu|menú|trainer)\b', tit, re.I): e['tambien'] = ['Menús']
     conocidos.add(repo.lower()); titulos.add(norm(tit))
     return marca('añadido', id=mid, repo=repo, tag=rel['tag_name'])
