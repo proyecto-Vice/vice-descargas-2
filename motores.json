@@ -103,7 +103,7 @@
       "acceso": "VODKA",
       "buildwatch": {
         "nota": 94,
-        "nueva": false,
+        "nueva": true,
         "nombre": "vodka (0.7)"
       }
     },
@@ -124,11 +124,6 @@
         "version": "v0.1.1",
         "web": "https://github.com/nerofrizzy/Whiskey",
         "fuente": "buildwatch"
-      },
-      "buildwatch": {
-        "nota": 94,
-        "nueva": true,
-        "nombre": "whiskey"
       },
       "cacheDe": "vodka"
     }
@@ -2515,6 +2510,6 @@
         "desc": "CNF fork (v1.3.4 RC) with 85 shader replacements and KB+M support — 25.2 Avg FPS at native 1440p (RT On, FG Off, 0 dropped pipeline frames)."
       }
     ],
-    "fecha": "2026-12-13T22:41:55+00:00"
+    "fecha": "2026-12-14T10:13:51+00:00"
   }
 }
