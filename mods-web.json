@@ -506,21 +506,19 @@
     },
     "https://gta6-mods.fr/es/palmshift-car-marketplace/": {
       "titulo": "Palmshift – Car marketplace",
-      "estado": "añadido",
+      "estado": "ya estaba",
       "mirado": "2026-12-14T20:11:02+00:00",
       "categoria": "Scripts",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-46039849312412c8c245b976d005f140/photo-9e57e9a77d1b40689ce41756405be6b8.webp",
-      "id": "palmshift-car-marketplace-web",
       "repo": "Piixell/Palmshift",
       "tag": "v0.1.1"
     },
     "https://gta6-mods.fr/es/garage-lens-vehicle-previews-for-scooter-bros/": {
       "titulo": "Garage Lens – Vehicle Previews for Scooter Bros",
-      "estado": "añadido",
+      "estado": "ya estaba",
       "mirado": "2026-12-14T20:11:12+00:00",
       "categoria": "Scripts",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-886/gallery-a90869783e6badabecaf72dadc3f31b3/photo-87558d29fdbc6c39771398d785285921.webp",
-      "id": "garage-lens-vehicle-previews-for-scooter-web",
       "repo": "GreyTheImp/Garage-Lens",
       "tag": "v0.4.1"
     },
@@ -561,11 +559,10 @@
     },
     "https://gta6-mods.fr/es/chiev-vi-story-mode-mod-menu-trainer/": {
       "titulo": "Chiev VI – Story Mode Mod Menu & Trainer",
-      "estado": "añadido",
+      "estado": "ya estaba",
       "mirado": "2026-12-14T20:10:47+00:00",
       "categoria": "Scripts",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-359/gallery-9cbda946c5885bd387b5159d62fc9258/photo-78bb5aaf0f5365540d064852a4582398.webp",
-      "id": "chiev-vi-story-mode-mod-menu-trainer-web",
       "repo": "Lechefdev/chiev-vi",
       "tag": "v0.7.5"
     },
@@ -620,11 +617,10 @@
     },
     "https://gta6-mods.fr/es/revived-multiplayer/": {
       "titulo": "ReVIved Multiplayer",
-      "estado": "añadido",
+      "estado": "ya estaba",
       "mirado": "2026-12-14T20:10:31+00:00",
       "categoria": "Scripts",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-a526bae6be14dc481c7624c0702378be/photo-3551e24ff840c95648b2c71a5dc4287c.webp",
-      "id": "revived-multiplayer-web",
       "repo": "ReVIvedMP/ReVIved-MP",
       "tag": "v0.1.148"
     },

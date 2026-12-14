@@ -1830,30 +1830,6 @@
    }
   },
   {
-   "id": "revived-multiplayer-web",
-   "nombre": "ReVIved Multiplayer",
-   "descripcion": "Solo versiones larp. Re de revived, VI de GTA VI, MP de multijugador. ReVIvedMP es el multijugador para GTA VI (compilación de Xbox 1.0.2.1) que se ejecuta en PC mediante la compilación larp (GPL-3.0-or-later, un fork de VIctory de Marvisak)… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
-   "destino": "motor",
-   "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-revived-multiplayer-web-20261214201029.zip",
-   "sha": "b023162b80666466ff56149f4389222276a73edbe78d23a5e8d67b9ea2dbd3f6",
-   "tam": 3102713,
-   "archivo": "mod-revived-multiplayer-web-20261214201029.zip",
-   "fecha": "2026-12-14T20:10:31Z",
-   "categoria": "Scripts",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-a526bae6be14dc481c7624c0702378be/photo-3551e24ff840c95648b2c71a5dc4287c.webp",
-   "origen": {
-    "web": "https://gta6-mods.fr/es/revived-multiplayer/",
-    "repo": "ReVIvedMP/ReVIved-MP",
-    "tag": "v0.1.148"
-   },
-   "instalador": true,
-   "alActivar": {
-    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
-    "abrir": "instaladores/ReVIved-0-1-148-server-windows-x86_64/Install-Server.cmd"
-   }
-  },
-  {
    "id": "mission-moments-replay-web",
    "nombre": "Mission & Moments Replay",
    "descripcion": "Solo versiones larp. Vuelve a jugar tus misiones de historia terminadas en LarpCity o Vodka, desde el principio o desde tu parte favorita. El modo historia no tiene menú de repetición. Este mod añade uno. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
@@ -1875,81 +1851,6 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/vicerpf-v0-3-4-windows-arm64/vicerpf.exe"
-   }
-  },
-  {
-   "id": "chiev-vi-story-mode-mod-menu-trainer-web",
-   "nombre": "Chiev VI – Story Mode Mod Menu & Trainer",
-   "descripcion": "Solo versiones larp. Chiev VI es un entrenador de modo historia gratuito y de código abierto para ScriptHook VI. Un solo menú con todo: vehículos, armas, poderes del jugador, policía, atuendos, teletransportes, hora y clima, y el mundo que t… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
-   "destino": "motor",
-   "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-chiev-vi-story-mode-mod-menu-trainer-web-20261214201045.zip",
-   "sha": "d85403ea433dfe1cd6ac4d33a084bfe75879a26cb3973ac30bd19f36713ef1cd",
-   "tam": 5064575,
-   "archivo": "mod-chiev-vi-story-mode-mod-menu-trainer-web-20261214201045.zip",
-   "fecha": "2026-12-14T20:10:47Z",
-   "categoria": "Scripts",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-359/gallery-9cbda946c5885bd387b5159d62fc9258/photo-78bb5aaf0f5365540d064852a4582398.webp",
-   "origen": {
-    "web": "https://gta6-mods.fr/es/chiev-vi-story-mode-mod-menu-trainer/",
-    "repo": "Lechefdev/chiev-vi",
-    "tag": "v0.7.5"
-   },
-   "instalador": true,
-   "alActivar": {
-    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
-    "abrir": "instaladores/Chiev-VI-v0-7-5/Chiev-VI-Setup.exe"
-   },
-   "tambien": [
-    "Menús"
-   ]
-  },
-  {
-   "id": "palmshift-car-marketplace-web",
-   "nombre": "Palmshift – Car marketplace",
-   "descripcion": "Solo versiones larp. Un mercado de coches en la palma de tu mano. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
-   "destino": "motor",
-   "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-palmshift-car-marketplace-web-20261214201059.zip",
-   "sha": "dea3cad8f063f65831ace72498c0dcb6401910388dc68dd2324c2b2fed578b25",
-   "tam": 17394873,
-   "archivo": "mod-palmshift-car-marketplace-web-20261214201059.zip",
-   "fecha": "2026-12-14T20:11:02Z",
-   "categoria": "Scripts",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-46039849312412c8c245b976d005f140/photo-9e57e9a77d1b40689ce41756405be6b8.webp",
-   "origen": {
-    "web": "https://gta6-mods.fr/es/palmshift-car-marketplace/",
-    "repo": "Piixell/Palmshift",
-    "tag": "v0.1.1"
-   },
-   "instalador": true,
-   "alActivar": {
-    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
-    "abrir": "instaladores/Palmshift-0-1-1-win64/Install.cmd"
-   }
-  },
-  {
-   "id": "garage-lens-vehicle-previews-for-scooter-web",
-   "nombre": "Garage Lens – Vehicle Previews for Scooter Bros",
-   "descripcion": "Solo versiones larp. Consulta qué coche o moto estás a punto de llamar en Scooter Bros. Abre la aplicación en el teléfono del juego y desplázate por tu garaje. Garage Lens muestra una vista previa del vehículo resaltado en el lado izquierdo… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
-   "destino": "motor",
-   "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-garage-lens-vehicle-previews-for-scooter-web-20261214201107.zip",
-   "sha": "12a7d8e541950ce710936896a3b6bdd14896c0fe41f6251be843d24d2885ed79",
-   "tam": 53193424,
-   "archivo": "mod-garage-lens-vehicle-previews-for-scooter-web-20261214201107.zip",
-   "fecha": "2026-12-14T20:11:12Z",
-   "categoria": "Scripts",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-886/gallery-a90869783e6badabecaf72dadc3f31b3/photo-87558d29fdbc6c39771398d785285921.webp",
-   "origen": {
-    "web": "https://gta6-mods.fr/es/garage-lens-vehicle-previews-for-scooter-bros/",
-    "repo": "GreyTheImp/Garage-Lens",
-    "tag": "v0.4.1"
-   },
-   "instalador": true,
-   "alActivar": {
-    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
-    "abrir": "instaladores/Garage-Lens-0-4-1-manual/installer/build.ps1"
    }
   },
   {
