@@ -23,12 +23,17 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -I .github/scripts/mods_web.py --buildwatch
+      - name: Versiones de VODKA (para la rueda de versiones del launcher, sin el límite de la API)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api "repos/skuza-oss/vodka/releases?per_page=60" --jq '[.[] | select(.draft|not) | {tag: (.tag_name|ltrimstr("v")), fecha: .published_at} + ([.assets[] | select(.name=="vodka-win64.zip" and .digest!=null) | {url: .browser_download_url, sha: (.digest|ltrimstr("sha256:")), tam: .size}][0] // {}) | select(.sha!=null)]' > vv.json && [ -s vv.json ] && [ "$(head -c1 vv.json)" = "[" ] && mv vv.json vodka-versiones.json || rm -f vv.json
       - name: Guardar
         run: |
-          if [ -n "$(git status --porcelain motores.json)" ]; then
+          if [ -n "$(git status --porcelain motores.json vodka-versiones.json)" ]; then
             git config user.name santhysanthy
             git config user.email 152785723+santhysanthy@users.noreply.github.com
-            git add motores.json
+            git add motores.json vodka-versiones.json
             git commit -m "BuildWatch: revisión"
             git pull --rebase --autostash origin main
             git push
