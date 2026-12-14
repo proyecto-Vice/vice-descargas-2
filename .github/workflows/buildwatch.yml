@@ -1,4 +1,4 @@
-# Cada 2 horas: mira BuildWatch, añade solo el motor n.º 1 nuevo (si está en GitHub, tiene licencia y es de la familia larp),
+# Cada 2 horas: pone la versión nueva de los mods que vienen del GitHub de su autor, mira BuildWatch, añade solo el motor n.º 1 nuevo (si está en GitHub, tiene licencia y es de la familia larp),
 # actualiza los que se añadieron solos y pone a cada motor su nota y cuál es el más nuevo (ver .github/scripts/mods_web.py).
 name: BuildWatch
 on:

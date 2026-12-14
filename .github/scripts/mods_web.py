@@ -210,6 +210,9 @@ def main():
     try:
         if buildwatch(mj): cambios += 1
     except Exception as e: say('! BuildWatch', e)
+    try:
+        if fuentes(mj): cambios += 1
+    except Exception as e: say('! Autores', e)
     say('cambios:', cambios)
     if PRUEBA: return
     if not solo_bw:
@@ -427,6 +430,31 @@ def bw_notas(mj, projects):
             if n: b['buildwatch'] = n
             else: b.pop('buildwatch', None)
             cambio = True
+    return cambio
+
+
+def fuentes(mj):
+    """Mods que se actualizan desde el GitHub de su autor (fuenteId): la versión nueva se pone aquí, con su SHA-256,
+    para que el launcher no tenga que preguntar a GitHub (sin cuenta solo deja 60 consultas por hora)."""
+    cambio = False
+    for x in mj.get('mods', []):
+        fid = x.get('fuenteId')
+        if not fid or not re.fullmatch(r'[0-9]+', str(fid)): continue
+        try:
+            s = get('https://api.github.com/repositories/%s/releases/latest' % fid, api=True)
+            if not s: continue
+            r = json.loads(s)
+            tag = r.get('tag_name')
+            if not tag or tag == x.get('fuenteVersion'): continue
+            want = re.compile(x.get('fuenteZip') or r'\.zip$', re.I)
+            a = next((a for a in r.get('assets', []) if want.search(a['name'])), None)
+            dg = (a or {}).get('digest') or ''
+            if not a or not dg.startswith('sha256:') or not re.fullmatch(r'[0-9a-f]{64}', dg[7:]): continue
+            if not a['browser_download_url'].startswith('https://github.com/'): continue
+            x.update({'url': a['browser_download_url'], 'sha': dg[7:], 'tam': a['size'], 'fuenteVersion': tag, 'fecha': ahora()})
+            say('Autor:', x.get('nombre'), 'actualizado a', tag)
+            cambio = True
+        except Exception as ex: say('! Autor: no se pudo mirar', x.get('nombre'), ex)
     return cambio
 
 
