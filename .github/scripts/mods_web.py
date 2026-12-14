@@ -241,6 +241,8 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
     if not nuevo and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).total_seconds() < 20 * 3600: return False
     if nuevo and norm(tit) in titulos: return marca('ya estaba')
     reps, desc = pagina(url)
+    # Los que traen ReShade (sus binarios no se pueden repartir) no se añaden nunca
+    if re.search(r'reshade', tit + ' ' + desc, re.I): return marca('no se puede', motivo='trae ReShade: hay que bajarlo desde la web')
     # El repo del mod: el que más sale, pero antes el que se llama como el mod (la página puede enlazar VISE, Kerosene...).
     reps = sorted(reps.items(), key=lambda x: -(x[1] + (1000 if norm(x[0].split('/')[1]) in norm(tit) or norm(tit) in norm(x[0].split('/')[1]) else 0)))
     if not reps: return marca('no se puede', motivo='sin GitHub: solo se baja desde la web')
