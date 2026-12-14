@@ -1553,7 +1553,7 @@
    "fecha": "2026-12-14T16:38:09Z",
    "descripcion": "Solo versiones larp. Monopatín en el juego, con trucos y barandillas. Necesita tu ISO de Skate 3 (Xbox 360) y pasar su instalador una vez (15-25 min): al activarlo, el launcher abre la carpeta con Setup.cmd marcado; dale doble clic con el juego cerrado y sigue sus pasos. Cómo se usa: mantén LB para ver las teclas; LB + cruceta derecha abre el menú del skate. Necesita VISE (se activa solo).",
    "alActivar": {
-    "texto": "El skate necesita pasar su instalador una vez (15-25 minutos) y tu ISO de Skate 3 de Xbox 360.\n\n1. Cierra el juego.\n2. Dale doble clic a Setup.cmd (se abre su carpeta).\n3. Elige la carpeta de GTA VI, la ISO de Skate 3 y la carpeta de VISE (la del motor), pulsa Next.\n4. En «Downloads» baja lo que pide y pulsa Install. Espera a «All set».",
+    "texto": "El skate necesita tu ISO de Skate 3 de Xbox 360 y pasar su instalador una vez (15-25 minutos).\n\n1. Cierra el juego.\n2. Dale doble clic a Setup.cmd (ya está marcado en la carpeta que se abre).\n3. Elige la carpeta del juego, tu ISO de Skate 3 y la carpeta del motor; pulsa Next.\n4. Pulsa Install y espera a «All set».\n\nLuego abre el juego con JUGAR.",
     "abrir": "plugins/Setup.cmd"
    },
    "extras": [
