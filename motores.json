@@ -266,7 +266,7 @@
       "sha": "fe1ea250ff785b691837e513057045b210b65e29a9427b3563756651e3cb0782",
       "tam": 87702223,
       "fecha": "2026-12-14T14:06:59+00:00",
-      "descripcion": "Solo versiones larp. F2: menú (v4.2.5). F6: ir al punto marcado en el mapa. F3: VPN, tu IP, «Crear partida» y «Unirme» para jugar con amigos.",
+      "descripcion": "Solo versiones larp. F2: menú (coches, armas, jugador, mundo). F6: ir al punto marcado en el mapa. F3: VPN, tu IP, «Crear partida» y «Unirme» para jugar con amigos (los dos con este mod activado). Se actualiza solo.",
       "ini": [
         {
           "archivo": "menyooStuff/menyooConfig.ini",
@@ -343,7 +343,8 @@
       "archivo": "mod-vi-radio-223b5e-20261213144455.zip",
       "fecha": "2026-12-13T14:44:58Z",
       "categoria": "Scripts",
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-b72495be708fc9b89d06d30505634fd5/photo-bd11a1e5255a677aae4ef8f03dadd630.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-b72495be708fc9b89d06d30505634fd5/photo-bd11a1e5255a677aae4ef8f03dadd630.webp",
+      "descripcion": "Solo versiones larp. Pone tu Spotify como emisora de la radio del juego. Cómo se usa: abre la app de Spotify del PC y pon música; en el juego súbete a un coche y elige la emisora Spotify en la ruleta de la radio (mantén cruceta izquierda en el mando). La radio del juego baja el volumen de Spotify mientras suena."
     },
     {
       "id": "vise",
@@ -426,7 +427,7 @@
     {
       "id": "vibrant",
       "nombre": "VIbrant (luces y color)",
-      "descripcion": "Solo versiones larp. Más color y mejores luces de coches, farolas y sirenas. Se ajusta en VIbrant.ini (carpeta mods).",
+      "descripcion": "Solo versiones larp. Luces de emergencia: hace que las luces rojas y azules de los coches de policía y emergencias iluminen la calle, los edificios y los coches de alrededor. Solo se nota en coches con sirena. Cómo se usa: súbete a un coche de policía y pulsa el botón de la sirena del juego (una vez: solo luces, otra: persecución con sirena, otra: apagado). Fin: siguiente patrón de luces, AvPág: el anterior. Abajo a la derecha sale su panel (necesita Pantalla en ventana o sin bordes). Se ajusta en mods\\VIbrant.ini.",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/properrrr/VIbrant/releases/download/v0.13.6/VIbrant-v0.13.6.zip",
@@ -452,7 +453,7 @@
     {
       "id": "hdr-larp",
       "nombre": "HDR Larp (necesita ReShade)",
-      "descripcion": "Solo versiones larp. HDR de verdad para pantallas HDR. Es un add-on de ReShade: instala ReShade (con add-ons) desde reshade.me en la carpeta del motor.",
+      "descripcion": "Solo versiones larp. HDR de verdad para pantallas HDR. Necesita ReShade, que tienes que instalar tú: baja en reshade.me la versión «with full add-on support», ábrela, elige el larp.exe de la carpeta de la fork (Proyecto-Vice\\motores\\<fork>\\larp.exe) y DirectX 10/11/12. Luego activa el HDR de Windows (Win+Alt+B), en el juego activa HDR en Pantalla, y pulsa Inicio: menú de ReShade, pestaña RenoDX (elige «Reference (RenoDRT)»). ReShade usa dxgi.dll: no va junto a M0, Online ni Iconos de mando.",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/sov87/hdr-larp/releases/download/v1.3.0/hdr-larp-v1.3.0.zip",
@@ -466,7 +467,11 @@
       "mapa": [
         [
           "larp-hdr.addon64",
-          "bin/larp-hdr.addon64"
+          "larp-hdr.addon64"
+        ],
+        [
+          "ReShade.ini",
+          "ReShade.ini"
         ]
       ],
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-d66032f862bd09b827af81064d354207/photo-d361d81280201e0f49901e9f54717652.webp"
@@ -474,7 +479,7 @@
     {
       "id": "modmee",
       "nombre": "Modmee (editor de personaje, F5)",
-      "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo y ropa de Jason y Lucía. F5: abre el editor. Necesita VISE (se activa solo).",
+      "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Los cambios se guardan con tu partida. Necesita VISE (se activa solo).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.31.21/ModmeeCharacterEditor-0.31.21.zip",
@@ -506,7 +511,7 @@
     {
       "id": "protagonist-swap",
       "nombre": "Cambio de protagonista (Mandy, Vicky..., F5)",
-      "descripcion": "Solo versiones larp. Juega con otro personaje en lugar de Lucía o Jason. F5: su menú. No va junto a «Lucía → Mandy».",
+      "descripcion": "Solo versiones larp. Juega con otro personaje en lugar de Lucía o Jason. F5: su menú (mando: RB + cruceta derecha); izquierda/derecha elige personaje, Intro abre la lista con buscador. Después guarda la partida y cárgala una vez. Para volver, elige otra vez a Lucía o Jason. No va junto a «Lucía → Mandy».",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/Sweet-Victory/protagonist-swap-mod/releases/download/alpha-2.2/ProtagonistSwapMod-alpha2.2.zip",
@@ -535,7 +540,7 @@
     {
       "id": "vicemon",
       "nombre": "ViceMon (rendimiento en pantalla)",
-      "descripcion": "Solo versiones larp. FPS, tiempos de fotograma y VRAM en una esquina, y registros de pruebas. Necesita VISE (se activa solo).",
+      "descripcion": "Solo versiones larp. Muestra FPS, tiempo de fotograma, 1 % bajo y VRAM en una esquina. Ctrl+Mayús+M: cambia el estilo (completo, mínimo, oculto). Ctrl+Mayús+C: cambia de esquina. Ctrl+Mayús+R: reinicia los datos. Ctrl+Mayús+B: prueba de rendimiento. Necesita VISE (se activa solo).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/PEVsufferer/ViceMon/releases/download/v1.2.0/ViceMon-v1.2.0-win64.zip",
@@ -560,7 +565,7 @@
     {
       "id": "vicecam",
       "nombre": "ViceCam (cámara libre)",
-      "descripcion": "Solo versiones larp. Cámara libre y de cine con puntos guardados. Necesita VISE (se activa solo).",
+      "descripcion": "Solo versiones larp. Cámara libre y de cine. F11: su menú (mando: LB + RB + Y). F12: cámara libre (mando: L3 + R3); WASD y ratón para moverla. Ctrl+T: llevar al jugador donde está la cámara. Teclas en ViceCam.ini. Necesita VISE (se activa solo). F11 y F12 los usan también Kerosene, TV en directo y No top gradient: no los tengas a la vez.",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/PEVsufferer/ViceCam/releases/download/v1.2.1/ViceCam-v1.2.1-win64.zip",
@@ -585,7 +590,7 @@
     {
       "id": "imz-map-editor",
       "nombre": "IMZ Map Editor (editor de mapas)",
-      "descripcion": "Solo versiones larp. Pon objetos, coches y personas en el mapa y guárdalo. Necesita Kerosene (se activa solo, trae ViceHook).",
+      "descripcion": "Solo versiones larp. Pon objetos, coches y personas en el mapa y guárdalo. F1: abre o cierra el editor. WASD, Q/E y ratón: mover la cámara (Mayús más rápido). Clic izquierdo o F: poner o elegir. Supr: borrar. Ctrl+Z deshacer, Ctrl+S guardar. H: esconder el menú. Necesita Kerosene (se activa solo, trae ViceHook).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/TheImZguy/IMZMapEditor/releases/download/v1.0.2/IMZMapEditor-v1.0.2.zip",
@@ -614,7 +619,7 @@
     {
       "id": "home-sweet-home",
       "nombre": "Home Sweet Home (casas)",
-      "descripcion": "Solo versiones larp. Casas y pisos donde entrar y vivir. Necesita Kerosene (se activa solo, trae ViceHook).",
+      "descripcion": "Solo versiones larp. Recupera la casa de Key Lento por dentro y por fuera para volver a usarla. Cómo se usa: ve cerca de la casa y pulsa Ctrl+Mayús+F8. Ctrl+Mayús+F11: lo apaga hasta que cierres el juego. Necesita Kerosene (se activa solo, trae ViceHook).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/sjackp/Home-Sweet-Home/releases/download/v0.1.0/HomeSweetHome-v0.1.0-AmericasLauncher.zip",
@@ -643,7 +648,7 @@
     {
       "id": "openvault",
       "nombre": "OpenVault (cámara del banco abierta)",
-      "descripcion": "Solo versiones larp. Deja abierta la puerta de la cámara acorazada del banco. Necesita VISE (se activa solo).",
+      "descripcion": "Solo versiones larp. Deja abierta la puerta de la cámara acorazada del banco. No tiene teclas: funciona solo al acercarte a la puerta (a menos de 10 metros). Necesita VISE (se activa solo).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-5/OpenVault-0.1.0-build5.zip",
@@ -672,7 +677,7 @@
     {
       "id": "karma-control",
       "nombre": "Karma Control",
-      "descripcion": "Solo versiones larp. Mira y cambia tu karma desde el menú de VISE (F4 › Extensions › Karma). Necesita VISE (se activa solo).",
+      "descripcion": "Solo versiones larp. Mira y cambia tu karma. Cómo se usa: carga tu partida, pulsa F4 (menú de VISE) › Extensions › Karma; ahí subes, bajas o eliges un nivel. Necesita VISE (se activa solo).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/fartcannon420/karma-control/releases/download/v1.0.0/KarmaControl-1.0.0.zip",
@@ -692,7 +697,7 @@
     {
       "id": "quicksilver",
       "nombre": "QuicksilverVI (cámara lenta y poderes)",
-      "descripcion": "Solo versiones larp. Ralentiza el tiempo mientras tú te mueves normal, con poderes opcionales. Teclas en quicksilver.ini. Necesita VISE (se activa solo).",
+      "descripcion": "Solo versiones larp. Ralentiza el tiempo mientras tú te mueves normal (como un superhéroe veloz). E: activa o quita la cámara lenta (mando: mantén A y pulsa cruceta izquierda). Con ella puedes correr sobre el agua. Teclas y poderes en quicksilver.ini. Necesita VISE (se activa solo).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/ApolloVulpez/QuicksilverVI/releases/download/v0.2.0/QuicksilverVI-0.2.0.zip",
@@ -721,7 +726,7 @@
     {
       "id": "x3gps",
       "nombre": "x3GPS (rutas de GPS y zoom del minimapa)",
-      "descripcion": "Solo versiones larp. El GPS hace rutas con sentido y puedes acercar o alejar el minimapa.",
+      "descripcion": "Solo versiones larp. El GPS hace rutas con sentido (sin vueltas raras) y puedes acercar o alejar el minimapa. Inicio: abre su menú (flechas e Intro para elegir); se guarda solo en x3gps.ini.",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.1.0/x3GPS-v0.1.0.zip",
@@ -754,7 +759,7 @@
     {
       "id": "vimenu",
       "nombre": "VImenu (menú de trucos)",
-      "descripcion": "Solo versiones larp. Modo dios, supersalto, armas, tiempo, clima y teletransporte. Necesita VISE (se activa solo).",
+      "descripcion": "Solo versiones larp. Menú de trucos: modo dios, supersalto, armas, coches antigravedad, tiempo, clima y teletransporte. F7: lo abre (mando: RB + X). Intro elegir, Esc volver, Q/E cambiar de pestaña, F3 buscar. Ctrl+Mayús+N: noclip (volar). Necesita VISE (se activa solo).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/PEVsufferer/VImenu/releases/download/v1.2.1/VImenu-v1.2.1-win64.zip",
@@ -783,7 +788,7 @@
     {
       "id": "yt-playlist-radio",
       "nombre": "YT Playlist Radio (radio con tus listas)",
-      "descripcion": "Solo versiones larp. Una emisora con tus listas de YouTube: pon el enlace en plugins\\(carpeta de la radio)\\youtube.txt. Necesita VISE (se activa solo).",
+      "descripcion": "Solo versiones larp. Una emisora con tus listas de YouTube. Cómo se usa: en plugins\\gta6-custom-radio\\youtube.txt pon una línea por lista: Nombre=enlace de la lista (que tenga /playlist?list=). En el juego súbete a un coche y elige YT Playlist Radio en la ruleta; F8 la enciende o apaga. Necesita VISE (se activa solo).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/dkznnsx/yt-playlist-radio/releases/download/v1.1.0/YT-Playlist-Radio-v1.1.0.zip",
@@ -814,7 +819,7 @@
     {
       "id": "palmline",
       "nombre": "Palmline (menú de trucos, F8)",
-      "descripcion": "Solo versiones larp. Menú de trucos con coches, armas, jugador y mundo. F8: lo abre.",
+      "descripcion": "Solo versiones larp. Menú de trucos con coches, armas, jugador, ropa, mundo y teletransporte. F8: lo abre (mando: RB + cruceta izquierda). Flechas para moverte, Q/E cambiar de pestaña, Tab buscar. Mantén F6 y pulsa 1, 2 o 3: modos rápidos (Conducir, Caos, Calma). Teclas en Menú › Keys.",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/Raxu14/palmline/releases/download/v0.2.1/palmline-0.2.1-c5cd4f6.zip",
@@ -845,7 +850,7 @@
     {
       "id": "leonida-undead",
       "nombre": "Leonida Undead (modo zombis)",
-      "descripcion": "Solo versiones larp. Oleadas de zombis con armas, mejoras y puntos. Necesita Kerosene (se activa solo, trae ViceHook).",
+      "descripcion": "Solo versiones larp. Modo zombis por oleadas con armas, caja misteriosa y puntos. Cómo se usa: carga tu partida, pulsa F4, elige «Start zombie mode» y una zona. Flechas para moverte por el menú. Abrir el menú pausa a los zombis. Necesita Kerosene (se activa solo, trae ViceHook). F4 lo usa también VISE: no los tengas a la vez.",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.3.0/LeonidaUndead-v1.3.0.zip",
@@ -922,7 +927,7 @@
     {
       "id": "rising-ocean",
       "nombre": "Rising Ocean (tsunami e inundación)",
-      "descripcion": "Solo versiones larp. Sube el nivel del mar e inunda Leonida. Se ajusta en rising-ocean.ini (carpeta mods).",
+      "descripcion": "Solo versiones larp. Sube el nivel del mar e inunda Leonida, con tsunamis. F6: su menú (mando: L1 + cruceta abajo). Flechas para elegir y ajustar (Mayús: de 10 en 10), Intro o Espacio para activar. F5 con el menú cerrado: parar o seguir. Apagado no gasta FPS.",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/FabulousHotdog/GTA6FLOODMOD/releases/download/Mod/RisingOceanMod.zip",
@@ -938,7 +943,7 @@
     {
       "id": "persistent-bodyguard",
       "nombre": "Persistent Bodyguard (guardaespaldas)",
-      "descripcion": "Solo versiones larp. Guardaespaldas que te siguen siempre, con su propio menú. Necesita Kerosene (se activa solo, trae ViceHook).",
+      "descripcion": "Solo versiones larp. Guardaespaldas que te siguen siempre. F3: su menú (contratar, elegir modelo, poner un guardia en un sitio, despedirlos). Flechas para moverte. Las teclas se cambian en su .ini. Necesita Kerosene (se activa solo, trae ViceHook).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/affifuddin-hazam/persistent-bodyguard/releases/download/v1.0.2/PersistentBodyguard-v1.0.2.zip",
@@ -957,7 +962,7 @@
     {
       "id": "vicenet",
       "nombre": "ViceNet (personas con IA)",
-      "descripcion": "Solo versiones larp. Las personas de la calle hablan y reaccionan con IA, con un panel en el navegador. Necesita VISE (se activa solo).",
+      "descripcion": "Solo versiones larp. Las personas de la calle hablan y reaccionan con IA. Necesita una clave de IA tuya (por ejemplo de openrouter.ai, de pago): la primera vez sale un asistente en el navegador para ponerla. En el juego: F3 y escribes a la persona que tienes delante, o mantén N y habla. Necesita VISE (se activa solo).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/trevaun23/ViceNET/releases/download/2.1.20/ViceNet-2.1.20-vise.zip",
@@ -977,7 +982,7 @@
     {
       "id": "scripthook-vi",
       "nombre": "ScriptHook VI",
-      "descripcion": "Solo versiones larp. Cargador de scripts (.asi, Lua, JavaScript y .NET) con un entrenador de ejemplo. Lo necesitan algunos mods de la web.",
+      "descripcion": "Solo versiones larp. Cargador de scripts (.asi, Lua, JavaScript y .NET) que necesitan algunos mods de la web. Trae un entrenador de ejemplo: F4 lo abre. No hace falta tocarlo: actívalo si un mod lo pide.",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/modpapi/scripthook-vi/releases/download/v0.7.0/scripthook-vi-0.7.0-mods-folder.zip",
@@ -993,7 +998,7 @@
     {
       "id": "vicemenu",
       "nombre": "ViceMenu (menú de ViceHook, F4)",
-      "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre. Necesita Kerosene (se activa solo, trae ViceHook).",
+      "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.9.1/ViceHook-0.9.1-windows-x64.zip",
@@ -1071,7 +1076,7 @@
     {
       "id": "lightbar",
       "nombre": "Luces y sirena por fases (Lightbar)",
-      "descripcion": "Solo versiones larp. Luces de emergencia y sirena en fases para los coches con sirena. Necesita VISE (se activa solo).",
+      "descripcion": "Solo versiones larp. Luces y sirena por fases en los coches con sirena. Usa el botón de sirena del juego: 1.ª vez solo luces (sin sonido), 2.ª luces y sirena, 3.ª apagado. Funciona con teclado y mando. Necesita VISE (se activa solo).",
       "destino": "motor",
       "activo": false,
       "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-lightbar-20261213183259.zip",
@@ -1274,7 +1279,7 @@
     {
       "id": "deezer-radio-web",
       "nombre": "Deezer Radio",
-      "descripcion": "Solo versiones larp. Mod de la web de mods. Necesita Kerosene (se activa solo, trae ViceHook).",
+      "descripcion": "Solo versiones larp. Pone tu Deezer como emisora de la radio del juego. Cómo se usa: abre la app de Deezer del PC y pon música; en el juego súbete a un coche y elige la emisora Deezer en la ruleta de la radio (mantén cruceta izquierda en el mando). Necesita Kerosene (se activa solo, trae ViceHook).",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-deezer-radio-web-20261213215408.zip",
@@ -1296,7 +1301,7 @@
     {
       "id": "cptntrainer-modmenu-gta-6-web",
       "nombre": "CptnTrainer – ModMenu GTA 6",
-      "descripcion": "Solo versiones larp. DISCORD : https://discord.gg/3skm5dxXZqGITHUB : https://github.com/CptnMathh/CptnTrainer",
+      "descripcion": "Solo versiones larp. Menú de trucos en español (jugador, armas, coches, mundo, teletransporte, dinero, cámara). F4 o Insert: lo abre (mando: RB + A). F6 + 1, 2 o 3 con el menú cerrado: modos rápidos (Conducir, Caos, Calma). H en una línea la guarda en favoritos. Choca con las teclas de VISE (F4/Insert): mejor no tenerlos a la vez.",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-cptntrainer-modmenu-gta-6-web-20261214123918.zip",
