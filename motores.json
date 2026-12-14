@@ -317,7 +317,7 @@
     {
       "id": "vise",
       "nombre": "VISE (cargador de mods, F4)",
-      "descripcion": "Solo versiones larp. Lo necesitan muchos mods (se activa solo con ellos). F4: su menú. Coordenadas abajo a la izquierda: en el menú pulsa Ctrl+F, escribe «telemetry» y activa «Live Telemetry HUD». Velocímetro: busca «speedometer» y activa «Speedometer HUD» (KM/H o MPH); sale al ir en coche. Se quedan guardados. No puede ir a la vez que Kerosene: los dos usan el mismo archivo.",
+      "descripcion": "Solo versiones larp. Lo necesitan muchos mods (se activa solo con ellos). F4: su menú. Coordenadas abajo a la izquierda: en el menú pulsa Ctrl+F, escribe «telemetry» y activa «Live Telemetry HUD». Velocímetro: busca «speedometer» y activa «Speedometer HUD» (KM/H o MPH); sale al ir en coche y se queda guardado. No puede ir a la vez que Kerosene: los dos usan el mismo archivo.",
       "destino": "motor",
       "activo": true,
       "url": "https://github.com/letilav0/VISE/releases/download/v0.5.0/VISE-Runner-Bundle-0.5.0-windows-x64.zip",
