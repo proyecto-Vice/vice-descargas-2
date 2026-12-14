@@ -551,7 +551,7 @@
   {
    "id": "modmee",
    "nombre": "Modmee (editor de personaje, F5)",
-   "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Los cambios se guardan con tu partida. Necesita VISE (se activa solo).",
+   "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
    "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.31.21/ModmeeCharacterEditor-0.31.21.zip",
@@ -578,7 +578,16 @@
    "tecla": {
     "def": "F5",
     "remap": true
-   }
+   },
+   "conservar": [
+    "plugins/modmee_character*.txt",
+    "plugins/modmee_controls_072b3ff4.txt",
+    "plugins/modmee.ini",
+    "plugins/modmee_saved",
+    "plugins/modmee_npc_*",
+    "plugins/modmee_language.tsv",
+    "plugins/modmee_thumbs"
+   ]
   },
   {
    "id": "protagonist-swap",
