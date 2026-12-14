@@ -205,7 +205,7 @@ def main():
             st = estado['mods'].get(url)
             # los que no se podían se vuelven a mirar cada semana (puede que el autor saque release)
             if st and st.get('estado') == 'ya estaba': continue
-            if st and st.get('estado') == 'no se puede' and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).days < 7: continue
+            if st and st.get('estado') == 'no se puede' and '--todo' not in sys.argv and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).days < 7: continue
             try:
                 if mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado): cambios += 1
             except Exception as e: say('!', tit, e)
