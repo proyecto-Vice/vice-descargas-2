@@ -134,15 +134,15 @@
       "color": "#FFD23C",
       "tipo": "motor",
       "marca": "NVIDIA",
-      "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-aura-1.1.0.zip",
-      "sha": "b928e41eaba28ed971deb548f602b40af596b47426bea7f1ddb806dd3f8dc5f0",
-      "tam": 331078352,
-      "fecha": "2026-12-14T14:09:57+00:00",
+      "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-aura-1.1.0-amd.zip",
+      "sha": "2b57f4876ac731fd698723d096dd388326980981361ea1377f50328165ac2dc2",
+      "tam": 143380083,
+      "fecha": "2026-12-14T16:09:16+00:00",
       "acceso": "AURA",
-      "descripcion": "AURA 1.1.0: hecha para NVIDIA GTX serie 16 (sin RT por hardware): trazado de rayos por software, luz de interiores sin RT y menos cierres. De nogueiraaaabb (GPL-3.0).",
+      "descripcion": "AURA 1.1.0-amd: n.º 1 en BuildWatch (NVIDIA). De nogueiraaaabb (GPL-3.0). Añadido solo.",
       "auto": {
         "repo": "nogueiraaaabb/aura",
-        "version": "v1.1.0",
+        "version": "v1.1.0-amd",
         "web": "https://github.com/nogueiraaaabb/aura",
         "fuente": "buildwatch"
       },
@@ -200,10 +200,10 @@
       "descripcion": "Solo versiones larp. Insert: menú de rendimiento (DLSS/FSR, ajustes). F3: entrenador (F4 es del Kerosene).",
       "destino": "motor",
       "activo": true,
-      "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v2.0.3/M0-Mod-Menu-v2.0.3-Manual-Windows-x64.zip",
-      "sha": "e3ad503e0f4f076ad4c9d828ea6072f5e7be9645647833c6b9cc092624af1254",
-      "tam": 2567653,
-      "fecha": "2026-12-14T14:06:58+00:00",
+      "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v2.0.5/M0-Mod-Menu-v2.0.5-Manual-Windows-x64.zip",
+      "sha": "fa4f15661539b10a85abbad00585e114d0be8a8bb43d440521b9029b9c096b22",
+      "tam": 2336122,
+      "fecha": "2026-12-14T16:09:17+00:00",
       "archivo": "mod-m0-mod-menu-20261213132822.zip",
       "ini": [
         {
@@ -229,7 +229,7 @@
           "bin/M0ModMenu/"
         ]
       ],
-      "fuenteVersion": "v2.0.3",
+      "fuenteVersion": "v2.0.5",
       "categoria": "Menús",
       "tecla": {
         "archivo": "M0ModMenu/M0Config.ini",
@@ -1381,6 +1381,72 @@
         "def": "F4",
         "remap": true
       }
+    },
+    {
+      "id": "no-honor-web",
+      "nombre": "No Honor",
+      "descripcion": "Solo versiones larp. Mod de la web de mods. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-no-honor-web-20261214160342.zip",
+      "sha": "5e8e4c6bee3a021b7c2199afe8edef61835e98546e93037c68f568b0319e3dc2",
+      "tam": 6592,
+      "archivo": "mod-no-honor-web-20261214160342.zip",
+      "fecha": "2026-12-14T16:03:48Z",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-3cfebee6bfb06a9f24af982ae35fe054/photo-b6fbd8d9172c2bf1e63f9756810cd96a.webp",
+      "origen": {
+        "web": "https://gta6-mods.fr/es/no-honor/",
+        "repo": "noburuboer/gta6-no-honor",
+        "tag": "v1.0.0"
+      },
+      "requiere": [
+        "vise"
+      ]
+    },
+    {
+      "id": "honor-editor-web",
+      "nombre": "Honor Editor",
+      "descripcion": "Solo versiones larp. Mod de la web de mods. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-honor-editor-web-20261214160358.zip",
+      "sha": "dcc48a9500eda80114f5bd1855ef9d50847f691711902bafca139ab5999e3800",
+      "tam": 6625,
+      "archivo": "mod-honor-editor-web-20261214160358.zip",
+      "fecha": "2026-12-14T16:04:05Z",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-74bd3ac15d54c27491c1b66e3bf84435/photo-bba050f050d0bf19aa90e5be8a0b7929.webp",
+      "origen": {
+        "web": "https://gta6-mods.fr/es/honor-editor/",
+        "repo": "noburuboer/gta6-honor-editor",
+        "tag": "v1.0.0"
+      },
+      "requiere": [
+        "vise"
+      ]
+    },
+    {
+      "id": "gps-heads-up-display-web",
+      "nombre": "GPS Heads-Up Display",
+      "descripcion": "Solo versiones larp. Stop squinting at the minimap. GPS HUD paints your route right onto the streets of Vice City: a trail of glowing chevrons on the road ahead that shows you where to go, through every turn, junction and highway ramp. Necesita VISE (se activa solo).",
+      "destino": "motor",
+      "activo": true,
+      "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gps-heads-up-display-web-20261214160428.zip",
+      "sha": "c213ecfde753d780edb6da676206a3f008c5f27f061bad50ac4576809c0ff8b8",
+      "tam": 177958,
+      "archivo": "mod-gps-heads-up-display-web-20261214160428.zip",
+      "fecha": "2026-12-14T16:04:30Z",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-916/gallery-9882529146e305ca57d840f1220a0c78/photo-91809c9a8452bd6927a8f4691c7ed295.webp",
+      "origen": {
+        "web": "https://gta6-mods.fr/es/gps-heads-up-display/",
+        "repo": "garuspl/gta6-gps-hud",
+        "tag": "v1.3.0"
+      },
+      "requiere": [
+        "vise"
+      ]
     }
   ],
   "viper": {
@@ -1631,25 +1697,6 @@
         "foto": "https://viper-mods.com/mods/viper-fps-thumb.png?v=1.0.0"
       },
       {
-        "id": "leonida-first-response",
-        "nombre": "Leonida First Response (LFR)",
-        "version": "0.3.7",
-        "autor": "VIper Team",
-        "descripcion": "Carrera de policía con llamadas al 911. Ponte el uniforme, saca coches de policía, SWAT, bomberos y ambulancia, haz controles de tráfico, detén y ficha sospechosos, atiende avisos y pide refuerzos. Fuera de servicio, marca el 911 (9) y una patrulla viene de verdad; pulsa 9 dos veces para mandarla a tu punto marcado. Llamar nunca te da estrellas. Cómo se usa: Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ahí empiezas el servicio, el uniforme y los coches. La tecla 9 llama al 911.",
-        "archivo": "viper_lfr.dll",
-        "url": "https://viper-mods.com/mods/viper_lfr.dll?v=0.3.7",
-        "sha": "33d759e37d1d6b9ed40b984efad1afc5b3714d689c75316188f53193866a3905",
-        "tam": 857600,
-        "categoria": "Vehículos",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-leonida-first-response",
-        "tambien": [
-          "Rol, policía y crimen",
-          "Herramientas y mapas"
-        ],
-        "foto": "https://viper-mods.com/thumbnails/leonida-first-response.jpg?v=0.3.7"
-      },
-      {
         "id": "safehouses",
         "nombre": "Safehouses",
         "version": "0.2.7",
@@ -1671,6 +1718,25 @@
         "foto": "https://viper-mods.com/thumbnails/safehouses.jpg?v=0.2.7"
       },
       {
+        "id": "leonida-first-response",
+        "nombre": "Leonida First Response (LFR)",
+        "version": "0.3.7",
+        "autor": "VIper Team",
+        "descripcion": "Carrera de policía con llamadas al 911. Ponte el uniforme, saca coches de policía, SWAT, bomberos y ambulancia, haz controles de tráfico, detén y ficha sospechosos, atiende avisos y pide refuerzos. Fuera de servicio, marca el 911 (9) y una patrulla viene de verdad; pulsa 9 dos veces para mandarla a tu punto marcado. Llamar nunca te da estrellas. Cómo se usa: Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ahí empiezas el servicio, el uniforme y los coches. La tecla 9 llama al 911.",
+        "archivo": "viper_lfr.dll",
+        "url": "https://viper-mods.com/mods/viper_lfr.dll?v=0.3.7",
+        "sha": "33d759e37d1d6b9ed40b984efad1afc5b3714d689c75316188f53193866a3905",
+        "tam": 857600,
+        "categoria": "Vehículos",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-leonida-first-response",
+        "tambien": [
+          "Rol, policía y crimen",
+          "Herramientas y mapas"
+        ],
+        "foto": "https://viper-mods.com/thumbnails/leonida-first-response.jpg?v=0.3.7"
+      },
+      {
         "id": "remove-flight-ceiling",
         "nombre": "Aircraft Tools",
         "version": "0.6.3",
@@ -1688,21 +1754,6 @@
           "FPS y rendimiento"
         ],
         "foto": "https://viper-mods.com/thumbnails/remove-flight-ceiling.jpg?v=0.6.3"
-      },
-      {
-        "id": "squirtles-viper-trainer",
-        "nombre": "Squirtles VIper Trainer",
-        "version": "1.0.0",
-        "autor": "Squirtles",
-        "descripcion": "Menú de trucos Squirtles VIper Trainer.",
-        "archivo": "squirtles_viper_boot.dll",
-        "url": "https://viper-mods.com/mods/squirtles_viper_boot.dll?v=1.0.0",
-        "sha": "d852cd4ddd254fe5486666891e4e1ae014fba9c65b5790fa7fc25d8188e18773",
-        "tam": 234496,
-        "categoria": "Trainers y menús",
-        "licencia": "",
-        "fuente": "",
-        "foto": "https://viper-mods.com/thumbnails/squirtles-viper-trainer.png?v=1.0.0"
       },
       {
         "id": "vehicle-tracker-remover",
@@ -1723,6 +1774,21 @@
         "foto": "https://viper-mods.com/thumbnails/vehicle-tracker-remover.jpg?v=0.2.6"
       },
       {
+        "id": "squirtles-viper-trainer",
+        "nombre": "Squirtles VIper Trainer",
+        "version": "1.0.0",
+        "autor": "Squirtles",
+        "descripcion": "Menú de trucos Squirtles VIper Trainer.",
+        "archivo": "squirtles_viper_boot.dll",
+        "url": "https://viper-mods.com/mods/squirtles_viper_boot.dll?v=1.0.0",
+        "sha": "d852cd4ddd254fe5486666891e4e1ae014fba9c65b5790fa7fc25d8188e18773",
+        "tam": 234496,
+        "categoria": "Trainers y menús",
+        "licencia": "",
+        "fuente": "",
+        "foto": "https://viper-mods.com/thumbnails/squirtles-viper-trainer.png?v=1.0.0"
+      },
+      {
         "id": "max-fitness-stats",
         "nombre": "Max Fitness Stats",
         "version": "0.2.11",
@@ -1738,23 +1804,19 @@
         "foto": "https://viper-mods.com/thumbnails/max-fitness-stats.jpg?v=0.2.11"
       },
       {
-        "id": "bank-balance-editor",
-        "nombre": "Bank Balance Editor",
-        "version": "0.1.10",
-        "autor": "VIper Team",
-        "descripcion": "Cambia el dinero del banco de Jason y Lucía (hasta 2.000.000.000 $), sube el límite de 20.000 $ en efectivo, recarga la cartera o ponle una cantidad exacta (0, 10.000, 100.000, 1 millón, 10 millones o la mitad del límite) y edita el alijo del escondite. Cómo se usa: Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ahí eliges la cantidad del banco o de la cartera.",
-        "archivo": "viper_bank_balance_editor.dll",
-        "url": "https://viper-mods.com/mods/viper_bank_balance_editor.dll?v=0.1.10",
-        "sha": "ab5830b61a012450593dbf12b37ce672b8942a239ae35830c3eae69b95ffd32c",
-        "tam": 691200,
-        "categoria": "Trainers y menús",
+        "id": "controls",
+        "nombre": "Controls",
+        "version": "0.1.3",
+        "autor": "Edit by Anna for (Viper Mods)",
+        "descripcion": "Controles de teclado y ratón de verdad, con ajustes de la cámara con el ratón. Asigna teclas y botones a las acciones del propio juego con tres distribuciones, avisos de teclas en pantalla, y sensibilidad, aceleración, ayuda al apuntar, ganancia vertical, suavizado, zona muerta e invertir eje Y en el panel de ajustes. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. Las teclas, la sensibilidad del ratón y el resto se cambian en su panel de ajustes de VIper.",
+        "archivo": "viper_kbm.dll",
+        "url": "https://viper-mods.com/mods/viper_kbm.dll?v=0.1.3",
+        "sha": "f52a4e16402d90e02e1d602c915257799899e6926174375086372217b2889771",
+        "tam": 1040384,
+        "categoria": "Mandos y controles",
         "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-bank-balance-editor",
-        "tambien": [
-          "Rol, policía y crimen",
-          "FPS y rendimiento"
-        ],
-        "foto": "https://viper-mods.com/thumbnails/bank-balance-editor.jpg?v=0.1.10"
+        "fuente": "https://github.com/viper-mods/mod-controls",
+        "foto": "https://viper-mods.com/thumbnails/controls.png?v=0.1.3"
       },
       {
         "id": "kyoda-s-better-bodyguard",
@@ -1775,19 +1837,23 @@
         "foto": "https://viper-mods.com/thumbnails/kyoda-s-better-bodyguard.jpg?v=1.1.1"
       },
       {
-        "id": "controls",
-        "nombre": "Controls",
-        "version": "0.1.3",
-        "autor": "Edit by Anna for (Viper Mods)",
-        "descripcion": "Controles de teclado y ratón de verdad, con ajustes de la cámara con el ratón. Asigna teclas y botones a las acciones del propio juego con tres distribuciones, avisos de teclas en pantalla, y sensibilidad, aceleración, ayuda al apuntar, ganancia vertical, suavizado, zona muerta e invertir eje Y en el panel de ajustes. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. Las teclas, la sensibilidad del ratón y el resto se cambian en su panel de ajustes de VIper.",
-        "archivo": "viper_kbm.dll",
-        "url": "https://viper-mods.com/mods/viper_kbm.dll?v=0.1.3",
-        "sha": "f52a4e16402d90e02e1d602c915257799899e6926174375086372217b2889771",
-        "tam": 1040384,
-        "categoria": "Mandos y controles",
+        "id": "bank-balance-editor",
+        "nombre": "Bank Balance Editor",
+        "version": "0.1.10",
+        "autor": "VIper Team",
+        "descripcion": "Cambia el dinero del banco de Jason y Lucía (hasta 2.000.000.000 $), sube el límite de 20.000 $ en efectivo, recarga la cartera o ponle una cantidad exacta (0, 10.000, 100.000, 1 millón, 10 millones o la mitad del límite) y edita el alijo del escondite. Cómo se usa: Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ahí eliges la cantidad del banco o de la cartera.",
+        "archivo": "viper_bank_balance_editor.dll",
+        "url": "https://viper-mods.com/mods/viper_bank_balance_editor.dll?v=0.1.10",
+        "sha": "ab5830b61a012450593dbf12b37ce672b8942a239ae35830c3eae69b95ffd32c",
+        "tam": 691200,
+        "categoria": "Trainers y menús",
         "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-controls",
-        "foto": "https://viper-mods.com/thumbnails/controls.png?v=0.1.3"
+        "fuente": "https://github.com/viper-mods/mod-bank-balance-editor",
+        "tambien": [
+          "Rol, policía y crimen",
+          "FPS y rendimiento"
+        ],
+        "foto": "https://viper-mods.com/thumbnails/bank-balance-editor.jpg?v=0.1.10"
       },
       {
         "id": "fpv-drone",
@@ -1853,6 +1919,24 @@
         "foto": "https://viper-mods.com/thumbnails/weather-fix.jpg?v=0.2.1"
       },
       {
+        "id": "mission-selector",
+        "nombre": "Mission Selector",
+        "version": "0.1.8",
+        "autor": "VIper Team",
+        "descripcion": "Ve directo a las marcas de misiones activas, teletranspórtate a los puntos de cada capítulo, empieza o repite misiones de la historia y salta o cancela misiones atascadas. Cómo se usa: Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ahí eliges misión, capítulo o saltar una atascada.",
+        "archivo": "viper_mission_selector.dll",
+        "url": "https://viper-mods.com/mods/viper_mission_selector.dll?v=0.1.8",
+        "sha": "f1ff4e36a3532cebd557943a86ac9a4d5ae931745bfe2ba4b881bde3ff7975f5",
+        "tam": 705536,
+        "categoria": "Trainers y menús",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-mission-selector",
+        "tambien": [
+          "Herramientas y mapas"
+        ],
+        "foto": "https://viper-mods.com/thumbnails/mission-selector.jpg?v=0.1.8"
+      },
+      {
         "id": "weapon-cycle",
         "nombre": "Weapon Loadout Switcher",
         "version": "0.1.9",
@@ -1870,24 +1954,6 @@
           "Herramientas y mapas"
         ],
         "foto": "https://viper-mods.com/thumbnails/weapon-cycle.jpg?v=0.1.9"
-      },
-      {
-        "id": "mission-selector",
-        "nombre": "Mission Selector",
-        "version": "0.1.8",
-        "autor": "VIper Team",
-        "descripcion": "Ve directo a las marcas de misiones activas, teletranspórtate a los puntos de cada capítulo, empieza o repite misiones de la historia y salta o cancela misiones atascadas. Cómo se usa: Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ahí eliges misión, capítulo o saltar una atascada.",
-        "archivo": "viper_mission_selector.dll",
-        "url": "https://viper-mods.com/mods/viper_mission_selector.dll?v=0.1.8",
-        "sha": "f1ff4e36a3532cebd557943a86ac9a4d5ae931745bfe2ba4b881bde3ff7975f5",
-        "tam": 705536,
-        "categoria": "Trainers y menús",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-mission-selector",
-        "tambien": [
-          "Herramientas y mapas"
-        ],
-        "foto": "https://viper-mods.com/thumbnails/mission-selector.jpg?v=0.1.8"
       },
       {
         "id": "crime-syndicate",
@@ -1961,6 +2027,25 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
+        "id": "dualsense-options",
+        "nombre": "PlayStation Controller (DualSense)",
+        "version": "0.3.9",
+        "autor": "VIper Community",
+        "descripcion": "Todo para jugar con un mando de PS5 o PS4 en un menú (su tecla se pone en Key Bindings del launcher de VIper). Gatillos adaptativos y vibración: quita el tope del R2 al conducir (o apaga el R2 conduciendo, o deja el efecto del juego) manteniendo el tacto de la carretera en el R2 (baches, bordillos, firme), el peso del pedal y la vibración del motor…",
+        "archivo": "viper_dualsense_options.dll",
+        "url": "https://viper-mods.com/mods/viper_dualsense_options.dll?v=0.3.9",
+        "sha": "57d97dc57b462ef8a4a85fffd64f51427c9802dcb54bef7b74648b32aae3fd82",
+        "tam": 855040,
+        "categoria": "Vehículos",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-dualsense-options",
+        "tambien": [
+          "Armas",
+          "Mandos y controles"
+        ],
+        "foto": "https://viper-mods.com/assets/home-hero.jpg"
+      },
+      {
         "id": "no-hunger",
         "nombre": "No Hunger",
         "version": "0.2.8",
@@ -1976,20 +2061,19 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
-        "id": "dualsense-options",
-        "nombre": "PlayStation Controller (DualSense)",
-        "version": "0.3.9",
+        "id": "hostage-shield",
+        "nombre": "Hostage Shield (Grab, Throw & Shoot)",
+        "version": "0.1.12",
         "autor": "VIper Community",
-        "descripcion": "Todo para jugar con un mando de PS5 o PS4 en un menú (su tecla se pone en Key Bindings del launcher de VIper). Gatillos adaptativos y vibración: quita el tope del R2 al conducir (o apaga el R2 conduciendo, o deja el efecto del juego) manteniendo el tacto de la carretera en el R2 (baches, bordillos, firme), el peso del pedal y la vibración del motor…",
-        "archivo": "viper_dualsense_options.dll",
-        "url": "https://viper-mods.com/mods/viper_dualsense_options.dll?v=0.3.9",
-        "sha": "57d97dc57b462ef8a4a85fffd64f51427c9802dcb54bef7b74648b32aae3fd82",
-        "tam": 855040,
-        "categoria": "Vehículos",
+        "descripcion": "Coge a cualquier NPC o policía cercano como escudo humano en el mundo libre (2, o L1/LB + Triángulo/Y en el mando), desarma a los rehenes armados al cogerlos, apunta y dispara a los enemigos mientras lo sujetas (con dificultad de escape ajustable y el rehén parando balas), empújalo hacia delante (3, o L1/LB + Círculo/B) o remátalo (4, o L1/LB + Cuadrado/X)…",
+        "archivo": "viper_hostage_shield.dll",
+        "url": "https://viper-mods.com/mods/viper_hostage_shield.dll?v=0.1.12",
+        "sha": "15f625715194cd1d5bd2d595f0548065299d0b27a4d19d496a47120519139063",
+        "tam": 762880,
+        "categoria": "Jugabilidad y combate",
         "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-dualsense-options",
+        "fuente": "https://github.com/viper-mods/mod-hostage-shield",
         "tambien": [
-          "Armas",
           "Mandos y controles"
         ],
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
@@ -2015,24 +2099,6 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
-        "id": "hostage-shield",
-        "nombre": "Hostage Shield (Grab, Throw & Shoot)",
-        "version": "0.1.12",
-        "autor": "VIper Community",
-        "descripcion": "Coge a cualquier NPC o policía cercano como escudo humano en el mundo libre (2, o L1/LB + Triángulo/Y en el mando), desarma a los rehenes armados al cogerlos, apunta y dispara a los enemigos mientras lo sujetas (con dificultad de escape ajustable y el rehén parando balas), empújalo hacia delante (3, o L1/LB + Círculo/B) o remátalo (4, o L1/LB + Cuadrado/X)…",
-        "archivo": "viper_hostage_shield.dll",
-        "url": "https://viper-mods.com/mods/viper_hostage_shield.dll?v=0.1.12",
-        "sha": "15f625715194cd1d5bd2d595f0548065299d0b27a4d19d496a47120519139063",
-        "tam": 762880,
-        "categoria": "Jugabilidad y combate",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-hostage-shield",
-        "tambien": [
-          "Mandos y controles"
-        ],
-        "foto": "https://viper-mods.com/assets/home-hero.jpg"
-      },
-      {
         "id": "dive-and-shoot",
         "nombre": "Dive & Shoot (Max Payne Shootdodge)",
         "version": "0.1.16",
@@ -2049,6 +2115,24 @@
           "Armas",
           "Música y radio",
           "Mandos y controles"
+        ],
+        "foto": "https://viper-mods.com/assets/home-hero.jpg"
+      },
+      {
+        "id": "partner-loot",
+        "nombre": "Partner Interactions",
+        "version": "0.2.7",
+        "autor": "VIper Community",
+        "descripcion": "Todo lo que haces con tu pareja (Lucía, Jason o un acompañante) en un menú. Saquear (7): mándala a coger dinero, objetos, vitrinas de joyas rotas y botín de interiores cerca, con saqueo automático al robar, radio de búsqueda y reagrupar o parar al instante. Bofetada y relación (8): una bofetada de broma con animaciones del juego y reacciones según cómo os llevéis…",
+        "archivo": "viper_partner_loot.dll",
+        "url": "https://viper-mods.com/mods/viper_partner_loot.dll?v=0.2.7",
+        "sha": "7b7024e4b8143c0f9c1ecfd19e8d7168d1de2b0161575d801aa92c726143d05d",
+        "tam": 728576,
+        "categoria": "Jugabilidad y combate",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-partner-loot",
+        "tambien": [
+          "Cooperativo"
         ],
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
@@ -2071,20 +2155,24 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
-        "id": "partner-loot",
-        "nombre": "Partner Interactions",
-        "version": "0.2.7",
+        "id": "couch-coop",
+        "nombre": "Couch Co-op",
+        "version": "0.1.12",
         "autor": "VIper Community",
-        "descripcion": "Todo lo que haces con tu pareja (Lucía, Jason o un acompañante) en un menú. Saquear (7): mándala a coger dinero, objetos, vitrinas de joyas rotas y botín de interiores cerca, con saqueo automático al robar, radio de búsqueda y reagrupar o parar al instante. Bofetada y relación (8): una bofetada de broma con animaciones del juego y reacciones según cómo os llevéis…",
-        "archivo": "viper_partner_loot.dll",
-        "url": "https://viper-mods.com/mods/viper_partner_loot.dll?v=0.2.7",
-        "sha": "7b7024e4b8143c0f9c1ecfd19e8d7168d1de2b0161575d801aa92c726143d05d",
-        "tam": 728576,
-        "categoria": "Jugabilidad y combate",
+        "descripcion": "Cooperativo local para 2 jugadores en la misma pantalla, al estilo San Andreas. El jugador 2 maneja a Jason o Lucía con un segundo mando de cualquier tipo (Xbox, PlayStation/DualSense o uno de cada; o el teclado con IJKL), con opción para usar teclado y ratón más un mando. Moverse, correr, apuntar y disparar con mira en pantalla y fijar objetivo, golpes cuerpo a cuerpo de verdad…",
+        "archivo": "viper_couch_coop.dll",
+        "url": "https://viper-mods.com/mods/viper_couch_coop.dll?v=0.1.12",
+        "sha": "4b8754dbdaa910b6d0ffc18419fb5ee23e25a77f77cf88611c0ac533688780fb",
+        "tam": 774144,
+        "categoria": "Vehículos",
         "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-partner-loot",
+        "fuente": "https://github.com/viper-mods/mod-couch-coop",
         "tambien": [
-          "Cooperativo"
+          "Jugabilidad y combate",
+          "VR y cámara",
+          "Cooperativo",
+          "Armas",
+          "Mandos y controles"
         ],
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
@@ -2124,28 +2212,6 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
-        "id": "couch-coop",
-        "nombre": "Couch Co-op",
-        "version": "0.1.12",
-        "autor": "VIper Community",
-        "descripcion": "Cooperativo local para 2 jugadores en la misma pantalla, al estilo San Andreas. El jugador 2 maneja a Jason o Lucía con un segundo mando de cualquier tipo (Xbox, PlayStation/DualSense o uno de cada; o el teclado con IJKL), con opción para usar teclado y ratón más un mando. Moverse, correr, apuntar y disparar con mira en pantalla y fijar objetivo, golpes cuerpo a cuerpo de verdad…",
-        "archivo": "viper_couch_coop.dll",
-        "url": "https://viper-mods.com/mods/viper_couch_coop.dll?v=0.1.12",
-        "sha": "4b8754dbdaa910b6d0ffc18419fb5ee23e25a77f77cf88611c0ac533688780fb",
-        "tam": 774144,
-        "categoria": "Vehículos",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-couch-coop",
-        "tambien": [
-          "Jugabilidad y combate",
-          "VR y cámara",
-          "Cooperativo",
-          "Armas",
-          "Mandos y controles"
-        ],
-        "foto": "https://viper-mods.com/assets/home-hero.jpg"
-      },
-      {
         "id": "fps-booster",
         "nombre": "FPS Booster",
         "version": "0.1.0",
@@ -2159,6 +2225,24 @@
         "licencia": "",
         "fuente": "",
         "foto": "https://viper-mods.com/thumbnails/fps-booster.jpg?v=0.1.0"
+      },
+      {
+        "id": "open-carry",
+        "nombre": "Open Carry (No Police for Carrying Guns)",
+        "version": "0.1.6",
+        "autor": "VIper Community",
+        "descripcion": "Los dependientes y la gente no se asustan ni llaman al 911 cuando llevas armas tranquilamente en la calle o en tiendas. Todo vuelve a la normalidad si disparas, apuntas a alguien, atacas, causas explosiones o ya tienes estrellas. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. Puedes llevar el arma en la mano por la calle y en tiendas sin que llamen a la policía.",
+        "archivo": "viper_open_carry.dll",
+        "url": "https://viper-mods.com/mods/viper_open_carry.dll?v=0.1.6",
+        "sha": "d33ef6f30bf06114ff7edfab1da7c2c8fc1f7ad939e0a9d45a023b450fb4235b",
+        "tam": 640512,
+        "categoria": "Jugabilidad y combate",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-open-carry",
+        "tambien": [
+          "Armas"
+        ],
+        "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
         "id": "encrypted-trainer",
@@ -2177,24 +2261,6 @@
           "Vehículos",
           "Jugabilidad y combate",
           "VR y cámara",
-          "Armas"
-        ],
-        "foto": "https://viper-mods.com/assets/home-hero.jpg"
-      },
-      {
-        "id": "open-carry",
-        "nombre": "Open Carry (No Police for Carrying Guns)",
-        "version": "0.1.6",
-        "autor": "VIper Community",
-        "descripcion": "Los dependientes y la gente no se asustan ni llaman al 911 cuando llevas armas tranquilamente en la calle o en tiendas. Todo vuelve a la normalidad si disparas, apuntas a alguien, atacas, causas explosiones o ya tienes estrellas. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. Puedes llevar el arma en la mano por la calle y en tiendas sin que llamen a la policía.",
-        "archivo": "viper_open_carry.dll",
-        "url": "https://viper-mods.com/mods/viper_open_carry.dll?v=0.1.6",
-        "sha": "d33ef6f30bf06114ff7edfab1da7c2c8fc1f7ad939e0a9d45a023b450fb4235b",
-        "tam": 640512,
-        "categoria": "Jugabilidad y combate",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-open-carry",
-        "tambien": [
           "Armas"
         ],
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
@@ -2275,21 +2341,6 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
-        "id": "better-snapmatic",
-        "nombre": "Photo & Screenshot",
-        "version": "0.2.10",
-        "autor": "VIper Community",
-        "descripcion": "Capturas a resolución completa en PNG o BMP a la carpeta que elijas (Pausa), fotos de Snapmatic (X) y Reels (Num *) publicados en el perfil de Jason o Lucía con reacciones de contactos y galería, e imagen limpia sin desenfoque ni viñeta (Num .). Cada parte se puede encender o apagar.",
-        "archivo": "viper_better_snapmatic.dll",
-        "url": "https://viper-mods.com/mods/viper_better_snapmatic.dll?v=0.2.10",
-        "sha": "37c0d673c8428c33eb6de683b2016ba93476fc5ffba0eff542bd8a9da8fa9c94",
-        "tam": 694784,
-        "categoria": "VR y cámara",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-better-snapmatic",
-        "foto": "https://viper-mods.com/assets/home-hero.jpg"
-      },
-      {
         "id": "weaponized-aircraft",
         "nombre": "Weaponized Aircrafts",
         "version": "0.1.1",
@@ -2305,6 +2356,21 @@
         "tambien": [
           "Armas"
         ],
+        "foto": "https://viper-mods.com/assets/home-hero.jpg"
+      },
+      {
+        "id": "better-snapmatic",
+        "nombre": "Photo & Screenshot",
+        "version": "0.2.10",
+        "autor": "VIper Community",
+        "descripcion": "Capturas a resolución completa en PNG o BMP a la carpeta que elijas (Pausa), fotos de Snapmatic (X) y Reels (Num *) publicados en el perfil de Jason o Lucía con reacciones de contactos y galería, e imagen limpia sin desenfoque ni viñeta (Num .). Cada parte se puede encender o apagar.",
+        "archivo": "viper_better_snapmatic.dll",
+        "url": "https://viper-mods.com/mods/viper_better_snapmatic.dll?v=0.2.10",
+        "sha": "37c0d673c8428c33eb6de683b2016ba93476fc5ffba0eff542bd8a9da8fa9c94",
+        "tam": 694784,
+        "categoria": "VR y cámara",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-better-snapmatic",
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
@@ -2397,6 +2463,24 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
+        "id": "viper-vr-motion",
+        "nombre": "VIper VR Motion Controls (experimental)",
+        "version": "0.1.4",
+        "autor": "VIper Community",
+        "descripcion": "Complemento experimental para VIper VR: juega con los mandos de movimiento de Quest/Touch. Sticks, gatillos, agarres y botones funcionan como un mando de Xbox, con botones que se pueden cambiar y opción para zurdos. Armas apuntando con la mano (experimental). Necesita VIper VR 0.3.12 o más nuevo.",
+        "archivo": "viper_vr_motion.dll",
+        "url": "https://viper-mods.com/mods/viper_vr_motion.dll?v=0.1.4",
+        "sha": "b41da653b15b42e92ed3ad0dd02da4b32ad71d550e735781d527460fff428e5e",
+        "tam": 667648,
+        "categoria": "VR y cámara",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-viper-vr-motion",
+        "tambien": [
+          "Mandos y controles"
+        ],
+        "foto": "https://viper-mods.com/assets/home-hero.jpg"
+      },
+      {
         "id": "screenshot-mod",
         "nombre": "Screenshot Mod",
         "version": "0.1.0",
@@ -2412,24 +2496,6 @@
         "tambien": [
           "VR y cámara",
           "Herramientas y mapas"
-        ],
-        "foto": "https://viper-mods.com/assets/home-hero.jpg"
-      },
-      {
-        "id": "viper-vr-motion",
-        "nombre": "VIper VR Motion Controls (experimental)",
-        "version": "0.1.4",
-        "autor": "VIper Community",
-        "descripcion": "Complemento experimental para VIper VR: juega con los mandos de movimiento de Quest/Touch. Sticks, gatillos, agarres y botones funcionan como un mando de Xbox, con botones que se pueden cambiar y opción para zurdos. Armas apuntando con la mano (experimental). Necesita VIper VR 0.3.12 o más nuevo.",
-        "archivo": "viper_vr_motion.dll",
-        "url": "https://viper-mods.com/mods/viper_vr_motion.dll?v=0.1.4",
-        "sha": "b41da653b15b42e92ed3ad0dd02da4b32ad71d550e735781d527460fff428e5e",
-        "tam": 667648,
-        "categoria": "VR y cámara",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-viper-vr-motion",
-        "tambien": [
-          "Mandos y controles"
         ],
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
@@ -2500,21 +2566,6 @@
         "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
-        "id": "euphoria-highfall",
-        "nombre": "Euphoria Highfall & Restored Behaviors",
-        "version": "0.1.0",
-        "autor": "VIper Community",
-        "descripcion": "Recupera las caídas Euphoria clásicas: al saltar o caer de tejados, puentes y edificios el personaje agita brazos y piernas en el aire en vez de la caída enlatada. Incluye un submenú con comportamientos de física raros y ocultos del juego (arrastrado, disparado, golpes, empujones, caídas, equilibrio, muñeco de trapo interactivo…). Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. Se ve al saltar o caer desde alto. Los comportamientos raros están en su menú (F5 a F12).",
-        "archivo": "viper_euphoria_highfall.dll",
-        "url": "https://viper-mods.com/mods/viper_euphoria_highfall.dll?v=0.1.0",
-        "sha": "3af540d3b812086fc80c75c371107589c4b5107730efa7cfb6fc8b136998a33b",
-        "tam": 691712,
-        "categoria": "FPS y rendimiento",
-        "licencia": "GPL-3.0-or-later",
-        "fuente": "https://github.com/viper-mods/mod-euphoria-highfall",
-        "foto": "https://viper-mods.com/assets/home-hero.jpg"
-      },
-      {
         "id": "gta6-nude",
         "nombre": "GTA6 NUDE",
         "version": "0.1.0",
@@ -2528,6 +2579,21 @@
         "licencia": "",
         "fuente": "https://github.com/KinGTwiTchY/mod-bare",
         "foto": "https://viper-mods.com/thumbnails/gta6-nude.jpg?v=0.1.0"
+      },
+      {
+        "id": "euphoria-highfall",
+        "nombre": "Euphoria Highfall & Restored Behaviors",
+        "version": "0.1.0",
+        "autor": "VIper Community",
+        "descripcion": "Recupera las caídas Euphoria clásicas: al saltar o caer de tejados, puentes y edificios el personaje agita brazos y piernas en el aire en vez de la caída enlatada. Incluye un submenú con comportamientos de física raros y ocultos del juego (arrastrado, disparado, golpes, empujones, caídas, equilibrio, muñeco de trapo interactivo…). Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. Se ve al saltar o caer desde alto. Los comportamientos raros están en su menú (F5 a F12).",
+        "archivo": "viper_euphoria_highfall.dll",
+        "url": "https://viper-mods.com/mods/viper_euphoria_highfall.dll?v=0.1.0",
+        "sha": "3af540d3b812086fc80c75c371107589c4b5107730efa7cfb6fc8b136998a33b",
+        "tam": 691712,
+        "categoria": "FPS y rendimiento",
+        "licencia": "GPL-3.0-or-later",
+        "fuente": "https://github.com/viper-mods/mod-euphoria-highfall",
+        "foto": "https://viper-mods.com/assets/home-hero.jpg"
       },
       {
         "id": "universal-wheel",
@@ -2611,7 +2677,7 @@
         ]
       }
     ],
-    "fecha": "2026-12-14T12:40:07+00:00"
+    "fecha": "2026-12-14T16:08:35+00:00"
   },
   "movido": "proyecto-Vice/vice-descargas-2",
   "buildwatch": {
@@ -2630,6 +2696,6 @@
         "desc": "CNF fork (v1.3.4 RC) with 85 shader replacements and KB+M support — 25.2 Avg FPS at native 1440p (RT On, FG Off, 0 dropped pipeline frames)."
       }
     ],
-    "fecha": "2026-12-14T10:13:51+00:00"
+    "fecha": "2026-12-14T16:09:16+00:00"
   }
 }
