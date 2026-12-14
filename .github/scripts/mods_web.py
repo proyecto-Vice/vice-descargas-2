@@ -283,7 +283,9 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
         d = {'titulo': tit, 'estado': e, 'mirado': ahora(), 'categoria': cat, 'foto': foto}
         if e == 'no se puede' and desc_v[0]: d['desc'] = desc_v[0]
         d.update(kw); estado['mods'][url] = d
-        say('  ' + tit + ': ' + e + (' (' + kw['motivo'] + ')' if kw.get('motivo') else ''))
+        # (14-dic) Los de la web van igual al launcher: «Bajar en la web» y luego «Instalar lo bajado».
+        if e == 'no se puede' and kw.get('categoria', True): say('  ' + tit + ': en el launcher para bajar desde la web (' + kw.get('motivo', '') + ')')
+        else: say('  ' + tit + ': ' + e + (' (' + kw['motivo'] + ')' if kw.get('motivo') else ''))
         return e == 'añadido'
     desc_v = [(st or {}).get('desc', '')]
     nuevo = not (st and st.get('estado') == 'añadido')
@@ -295,7 +297,7 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
     if re.search(r'reshade', tit + ' ' + desc, re.I): return marca('no se puede', motivo='trae ReShade: hay que bajarlo desde la web')
     # El repo del mod: el que más sale, pero antes el que se llama como el mod (la página puede enlazar VISE, Kerosene...).
     reps = sorted(reps.items(), key=lambda x: -(x[1] + (1000 if norm(x[0].split('/')[1]) in norm(tit) or norm(tit) in norm(x[0].split('/')[1]) else 0)))
-    if not reps: return marca('no se puede', motivo='sin GitHub: solo se baja desde la web')
+    if not reps: return marca('no se puede', motivo='sin GitHub')
     repo = None
     for r, n in reps[:4]:
         info = get('https://api.github.com/repos/' + r, api=True)
