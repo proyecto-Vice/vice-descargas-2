@@ -11,13 +11,13 @@
     "https://gta6-mods.fr/es/sprint-indoors-hotel-fast-travel/": {
       "titulo": "Sprint Indoors & Hotel Fast Travel",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:02:49+00:00",
+      "mirado": "2026-12-14T19:39:18+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/hot-reload-allows-hot-swapping-of-mods-while-game-is-running/": {
       "titulo": "Hot Reload (allows hot swapping of mods while game is running)",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:02:51+00:00",
+      "mirado": "2026-12-14T19:39:22+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/vicehook-gta-vi-script-hook-asi-loader-and-trainer/": {
@@ -29,7 +29,7 @@
     "https://gta6-mods.fr/es/lootgoblin-tracker/": {
       "titulo": "LootGoblin Tracker",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:02:54+00:00",
+      "mirado": "2026-12-14T19:39:25+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/vicemon-performance-overlay/": {
@@ -58,7 +58,7 @@
     "https://gta6-mods.fr/es/leonida-vr/": {
       "titulo": "Leonida VR",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:02:58+00:00",
+      "mirado": "2026-12-14T19:39:29+00:00",
       "repo": "Daniel-191/Leonida-VR",
       "motivo": "sin release descargable"
     },
@@ -77,19 +77,19 @@
     "https://gta6-mods.fr/es/worldforge-vi-in-game-map-editor/": {
       "titulo": "WorldForge VI – In-Game Map Editor",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:03:00+00:00",
+      "mirado": "2026-12-14T19:39:31+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/too-much-baggage-stash-bag-customization/": {
       "titulo": "Too Much Baggage – Stash Bag Customization",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:03:07+00:00",
+      "mirado": "2026-12-14T19:39:37+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/vicky-love/": {
       "titulo": "Vicky Love",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:03:12+00:00",
+      "mirado": "2026-12-14T19:39:40+00:00",
       "repo": "Cosatal/Vicky-Love",
       "motivo": "sin release descargable"
     },
@@ -101,32 +101,31 @@
     },
     "https://gta6-mods.fr/es/player-swap/": {
       "titulo": "Player swap",
-      "estado": "no se puede",
-      "mirado": "2026-12-14T16:03:14+00:00",
-      "motivo": "sin GitHub: solo se baja desde la web"
+      "estado": "ya estaba",
+      "mirado": "2026-12-14T19:39:40+00:00"
     },
     "https://gta6-mods.fr/es/jason-8k-ultra-hd-character-textures/": {
       "titulo": "Jason 8K – Ultra HD Character Textures",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:03:17+00:00",
+      "mirado": "2026-12-14T19:39:44+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/rising-ocean-tsunami-flood-mod/": {
       "titulo": "Rising Ocean & Tsunami Flood Mod",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:48+00:00",
+      "mirado": "2026-12-14T19:40:49+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/meritline-achievement-experience-on-pc/": {
       "titulo": "Meritline – Achievement experience on PC",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:50+00:00",
+      "mirado": "2026-12-14T19:40:51+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/vice-menu/": {
       "titulo": "VICE Menu",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:52+00:00",
+      "mirado": "2026-12-14T19:40:54+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/openvault/": {
@@ -155,7 +154,7 @@
     "https://gta6-mods.fr/es/persistent-bodyguard/": {
       "titulo": "Persistent Bodyguard",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:54+00:00",
+      "mirado": "2026-12-14T19:40:56+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/x3gps-gps-routes-that-make-sense-minimap-zoom/": {
@@ -167,14 +166,14 @@
     "https://gta6-mods.fr/es/leonida-patrol/": {
       "titulo": "Leonida Patrol",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:58+00:00",
+      "mirado": "2026-12-14T19:41:01+00:00",
       "repo": "Zockernext/leonida-patrol",
       "motivo": "sin release descargable"
     },
     "https://gta6-mods.fr/es/truekeys/": {
       "titulo": "Truekeys",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:05:03+00:00",
+      "mirado": "2026-12-14T19:41:07+00:00",
       "repo": "FiveNine/truekeys",
       "tag": "v0.4.4",
       "motivo": "trae programas o instaladores"
@@ -182,20 +181,20 @@
     "https://gta6-mods.fr/es/florinida-fr/": {
       "titulo": "Florinida FR",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:05:07+00:00",
+      "mirado": "2026-12-14T19:41:10+00:00",
       "repo": "ItsMK1/florinida-fr",
       "motivo": "sin release descargable"
     },
     "https://gta6-mods.fr/es/dispatch-life/": {
       "titulo": "Dispatch Life",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:05:10+00:00",
+      "mirado": "2026-12-14T19:41:12+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/manual-6-semi-realistic-manual-gearbox/": {
       "titulo": "Manual 6 – Semi-realistic manual gearbox",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:05:15+00:00",
+      "mirado": "2026-12-14T19:41:15+00:00",
       "repo": "jackonick/Manual-6",
       "motivo": "sin release descargable"
     },
@@ -214,7 +213,7 @@
     "https://gta6-mods.fr/es/gorevi/": {
       "titulo": "GoreVI + Brutal Fistfights – Violence Overhaul",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:11+00:00",
+      "mirado": "2026-12-14T19:41:33+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/hdr-larp/": {
@@ -226,25 +225,25 @@
     "https://gta6-mods.fr/es/revision-completa-de-graficos-de-leonida-visuals/": {
       "titulo": "Leonida Visuals – Complete Graphics Overhaul",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:14+00:00",
+      "mirado": "2026-12-14T19:41:35+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/pyrofx-enhanced-explosions/": {
       "titulo": "PyroFX – Enhanced Explosions",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:16+00:00",
+      "mirado": "2026-12-14T19:41:38+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/atmosphere-overhaul-enhanced-volumetric-clouds/": {
       "titulo": "Atmosphere Overhaul – Enhanced Volumetric Clouds",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:18+00:00",
+      "mirado": "2026-12-14T19:41:40+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/aquavision-8k-ultra-hd-water-overhaul/": {
       "titulo": "AquaVision 8K – Ultra HD Water Overhaul",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:21+00:00",
+      "mirado": "2026-12-14T19:41:42+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/home-sweet-home/": {
@@ -256,133 +255,133 @@
     "https://gta6-mods.fr/es/open-all-interiors/": {
       "titulo": "Open All Interiors",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:28+00:00",
+      "mirado": "2026-12-14T19:41:48+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/sunset-international-raceway-add-on-map/": {
       "titulo": "Sunset International Raceway [Add-On Map]",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:32+00:00",
+      "mirado": "2026-12-14T19:41:50+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/complemento-de-interior-del-restaurante-palm-royale/": {
       "titulo": "Palm Royale Restaurant [Add-On Interior]",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:35+00:00",
+      "mirado": "2026-12-14T19:41:52+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/oceanview-residence-add-on/": {
       "titulo": "Oceanview Residence",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:37+00:00",
+      "mirado": "2026-12-14T19:41:55+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/leonida-regional-express-add-on-train/": {
       "titulo": "Leonida Regional Express [Add-On Train]",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:42+00:00",
+      "mirado": "2026-12-14T19:41:59+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/titan-320-excavator-add-on/": {
       "titulo": "Titan 320 Excavator [Add-On]",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:44+00:00",
+      "mirado": "2026-12-14T19:42:03+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/nomad-24-travel-trailer/": {
       "titulo": "Nomad 24 Travel Trailer",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:49+00:00",
+      "mirado": "2026-12-14T19:42:05+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/guardian-6x6-apc-add-on/": {
       "titulo": "Guardian 6×6 APC [Add-On]",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:51+00:00",
+      "mirado": "2026-12-14T19:42:07+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/lamborghini-aventador-2020/": {
       "titulo": "Lamborghini Aventador 2020",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:54+00:00",
+      "mirado": "2026-12-14T19:42:09+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/aeroliner-200-add-on/": {
       "titulo": "AeroLiner 200 [Add-On]",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:58+00:00",
+      "mirado": "2026-12-14T19:42:12+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/tempest-900r-add-on/": {
       "titulo": "Tempest 900R [Add-On]",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:07:03+00:00",
+      "mirado": "2026-12-14T19:42:14+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/m109a7-self-propelled-howitzer-add-on/": {
       "titulo": "M109A7 Self-Propelled Howitzer [Add-On]",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:07:08+00:00",
+      "mirado": "2026-12-14T19:42:16+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/mercedes-benz-amg-gt-r-2017/": {
       "titulo": "Mercedes-Benz AMG GT R 2017",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:07:10+00:00",
+      "mirado": "2026-12-14T19:42:18+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/vortex-cityliner-x12/": {
       "titulo": "Vortex Cityliner X12",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:07:14+00:00",
+      "mirado": "2026-12-14T19:42:22+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/marlin-52-sport-yacht-add-on-replace/": {
       "titulo": "Marlin 52 Sport Yacht [Add-On / Replace]",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:07:19+00:00",
+      "mirado": "2026-12-14T19:42:26+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/hvx-9-sparrow/": {
       "titulo": "HVX-9 Sparrow",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:07:32+00:00",
+      "mirado": "2026-12-14T19:42:30+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/classic-wood-furniture-for-pump-shotgun/": {
       "titulo": "Classic Wood Furniture for Pump Shotgun",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:07:39+00:00",
+      "mirado": "2026-12-14T19:42:34+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/photon-light-saber/": {
       "titulo": "Photon Light Saber",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:07:41+00:00",
+      "mirado": "2026-12-14T19:42:37+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/longshot-xr-50-precision-rifle/": {
       "titulo": "Longshot XR-50 Precision Rifle",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:07:46+00:00",
+      "mirado": "2026-12-14T19:42:40+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/lamborghini-aventador-police-skin/": {
       "titulo": "Lamborghini Aventador Police Skin",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:07:54+00:00",
+      "mirado": "2026-12-14T19:42:45+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/enable-japanese-language-setting/": {
       "titulo": "Enable Japanese language setting",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:08:06+00:00",
+      "mirado": "2026-12-14T19:42:55+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/palmshift-car-marketplace/": {
       "titulo": "Palmshift – Car marketplace",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:40+00:00",
+      "mirado": "2026-12-14T19:40:42+00:00",
       "repo": "Piixell/Palmshift",
       "tag": "v0.1.1",
       "motivo": "trae programas o instaladores"
@@ -390,7 +389,7 @@
     "https://gta6-mods.fr/es/garage-lens-vehicle-previews-for-scooter-bros/": {
       "titulo": "Garage Lens – Vehicle Previews for Scooter Bros",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:45+00:00",
+      "mirado": "2026-12-14T19:40:47+00:00",
       "repo": "GreyTheImp/Garage-Lens",
       "tag": "v0.4.1",
       "motivo": "trae programas o instaladores"
@@ -398,25 +397,25 @@
     "https://gta6-mods.fr/es/real-brands/": {
       "titulo": "Real Brands",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:32+00:00",
+      "mirado": "2026-12-14T19:40:34+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/morality-tweak/": {
       "titulo": "Morality Tweak",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:35+00:00",
+      "mirado": "2026-12-14T19:40:38+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/audacity-6-modloader/": {
       "titulo": "Audacity 6 – Modloader",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:02:47+00:00",
+      "mirado": "2026-12-14T19:39:14+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/deezer-radio/": {
       "titulo": "Deezer Radio",
       "estado": "añadido",
-      "mirado": "2026-12-13T21:54:09+00:00",
+      "mirado": "2026-12-14T19:40:32+00:00",
       "id": "deezer-radio-web",
       "repo": "Johan0o0/GTA-VI-Deezer-Radio",
       "tag": "v0.4.0"
@@ -424,7 +423,7 @@
     "https://gta6-mods.fr/es/chiev-vi-story-mode-mod-menu-trainer/": {
       "titulo": "Chiev VI – Story Mode Mod Menu & Trainer",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:24+00:00",
+      "mirado": "2026-12-14T19:40:29+00:00",
       "repo": "Lechefdev/chiev-vi",
       "tag": "v0.7.5",
       "motivo": "trae programas o instaladores"
@@ -440,7 +439,7 @@
     "https://gta6-mods.fr/es/guilty-pleasure-striper-model-swaper-lucia-swaper/": {
       "titulo": "Guilty Pleasure – Striper Model Swaper – Lucia Swaper",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:03:05+00:00",
+      "mirado": "2026-12-14T19:39:35+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/cptntrainer-modmenu-gta-6/": {
@@ -453,36 +452,35 @@
     },
     "https://gta6-mods.fr/es/heavy-weight/": {
       "titulo": "Heavy Weight",
-      "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:19+00:00",
-      "motivo": "sin GitHub: solo se baja desde la web"
+      "estado": "ya estaba",
+      "mirado": "2026-12-14T19:40:25+00:00"
     },
     "https://gta6-mods.fr/es/extended-shops/": {
       "titulo": "Extended Shops",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:03:28+00:00",
+      "mirado": "2026-12-14T19:40:13+00:00",
       "repo": "iMex6K/ExtendedShops",
-      "tag": "v1.0.21",
+      "tag": "v1.0.22",
       "motivo": "trae programas o instaladores"
     },
     "https://gta6-mods.fr/es/core-drug-dealer/": {
       "titulo": "Core Drug Dealer",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:03:30+00:00",
+      "mirado": "2026-12-14T19:40:15+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/revived-multiplayer/": {
       "titulo": "ReVIved Multiplayer",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:03:35+00:00",
+      "mirado": "2026-12-14T19:40:19+00:00",
       "repo": "ReVIvedMP/ReVIved-MP",
-      "tag": "v0.1.134",
+      "tag": "v0.1.147",
       "motivo": "trae programas o instaladores"
     },
     "https://gta6-mods.fr/es/vi-radio-apple-music-edition/": {
       "titulo": "VI Radio – Apple Music Edition",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:03:37+00:00",
+      "mirado": "2026-12-14T19:40:21+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/no-honor/": {
@@ -503,18 +501,15 @@
     },
     "https://gta6-mods.fr/es/4playerscoop/": {
       "titulo": "4PlayersCoop",
-      "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:11+00:00",
-      "repo": "vyksav/4PlayersCoop",
-      "tag": "v1.1.0",
-      "motivo": "trae programas o instaladores"
+      "estado": "ya estaba",
+      "mirado": "2026-12-14T19:40:21+00:00"
     },
     "https://gta6-mods.fr/es/mission-moments-replay/": {
       "titulo": "Mission & Moments Replay",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:04:17+00:00",
+      "mirado": "2026-12-14T19:40:25+00:00",
       "repo": "0x000NULL/vicerpf",
-      "tag": "v0.3.3",
+      "tag": "v0.3.4",
       "motivo": "trae programas o instaladores"
     },
     "https://gta6-mods.fr/es/gta-vi-spotify-radio/": {
@@ -538,7 +533,7 @@
     "https://gta6-mods.fr/es/no-quick-swap-removes-weapon-quick-swapping-while-aiming/": {
       "titulo": "No Quick Swap (Removes weapon quick swapping while aiming)",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:05:29+00:00",
+      "mirado": "2026-12-14T19:41:19+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/yt-playlist-radio/": {
@@ -550,7 +545,7 @@
     "https://gta6-mods.fr/es/emergency-lights-and-siren-in-stages/": {
       "titulo": "Emergency lights and siren in stages",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:05:35+00:00",
+      "mirado": "2026-12-14T19:41:23+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/vimenu-single-player-mod-menu-sandbox-trainer/": {
@@ -567,11 +562,8 @@
     },
     "https://gta6-mods.fr/es/vise-skate/": {
       "titulo": "Vise Skate",
-      "estado": "no se puede",
-      "mirado": "2026-12-14T16:05:46+00:00",
-      "repo": "xdyujx/vise-skate",
-      "tag": "v0.14.0",
-      "motivo": "trae programas o instaladores"
+      "estado": "ya estaba",
+      "mirado": "2026-12-14T19:41:23+00:00"
     },
     "https://gta6-mods.fr/es/vicenet-ai-npcs/": {
       "titulo": "ViceNet – AI NPCs",
@@ -593,32 +585,31 @@
     },
     "https://gta6-mods.fr/es/jasonpiss/": {
       "titulo": "JasonPiss",
-      "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:02+00:00",
-      "motivo": "sin GitHub: solo se baja desde la web"
+      "estado": "ya estaba",
+      "mirado": "2026-12-14T19:41:23+00:00"
     },
     "https://gta6-mods.fr/es/vcpdfr-leonida-police-response/": {
       "titulo": "VCPDFR Leonida Police Response",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:05+00:00",
+      "mirado": "2026-12-14T19:41:25+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/brutal-fistfights-standalone/": {
       "titulo": "Brutal Fistfights (Standalone)",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:09+00:00",
+      "mirado": "2026-12-14T19:41:31+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/real-places/": {
       "titulo": "Real Places",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:06:25+00:00",
+      "mirado": "2026-12-14T19:41:46+00:00",
       "motivo": "sin GitHub: solo se baja desde la web"
     },
     "https://gta6-mods.fr/es/gta-vi-lithuanian-translation/": {
       "titulo": "GTA VI Lithuanian Translation",
       "estado": "no se puede",
-      "mirado": "2026-12-14T16:08:01+00:00",
+      "mirado": "2026-12-14T19:42:52+00:00",
       "repo": "pauliusmed/gta-kaunas-2",
       "tag": "v0.4.15",
       "motivo": "trae programas o instaladores"
@@ -626,9 +617,41 @@
     "https://gta6-mods.fr/es/dlss-5-for-larp/": {
       "titulo": "DLSS 5 for Larp",
       "estado": "no se puede",
-      "mirado": "2026-12-14T19:30:00+00:00",
+      "mirado": "2026-12-14T19:41:29+00:00",
       "motivo": "trae ReShade: hay que bajarlo desde la web"
+    },
+    "https://gta6-mods.fr/es/taxi-leonida/": {
+      "titulo": "Taxi Leonida",
+      "estado": "no se puede",
+      "mirado": "2026-12-14T19:39:59+00:00",
+      "motivo": "sin GitHub: solo se baja desde la web"
+    },
+    "https://gta6-mods.fr/es/fight-club-mod/": {
+      "titulo": "Fight Club Mod",
+      "estado": "no se puede",
+      "mirado": "2026-12-14T19:40:01+00:00",
+      "motivo": "sin GitHub: solo se baja desde la web"
+    },
+    "https://gta6-mods.fr/es/leonida-voices/": {
+      "titulo": "Leonida Voices",
+      "estado": "no se puede",
+      "mirado": "2026-12-14T19:40:05+00:00",
+      "repo": "ssyst3mfr/leonida-voices",
+      "tag": "v1.1.3",
+      "motivo": "trae programas o instaladores"
+    },
+    "https://gta6-mods.fr/es/vise-street-scene/": {
+      "titulo": "VISE Street Scene",
+      "estado": "no se puede",
+      "mirado": "2026-12-14T19:40:07+00:00",
+      "motivo": "sin GitHub: solo se baja desde la web"
+    },
+    "https://gta6-mods.fr/es/vicecircuit/": {
+      "titulo": "ViceCircuit",
+      "estado": "no se puede",
+      "mirado": "2026-12-14T19:40:09+00:00",
+      "motivo": "sin GitHub: solo se baja desde la web"
     }
   },
-  "mirado": "2026-12-14T16:09:31+00:00"
+  "mirado": "2026-12-14T19:45:39+00:00"
 }
