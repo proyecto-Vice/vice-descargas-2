@@ -2272,6 +2272,24 @@
     "foto": "https://viper-mods.com/thumbnails/controls.png?v=0.1.3"
    },
    {
+    "id": "kyoda-s-better-bodyguard",
+    "nombre": "Kyoda's Better Bodyguard",
+    "version": "1.1.1",
+    "autor": "Kyoda (@whereskyoda)",
+    "descripcion": "Menú completo de guardaespaldas (F3): llama a uno entre los 1.664 personajes del juego (con buscador), copia a alguien cercano o recluta al más cercano. Van armados, son invencibles, no huyen, te siguen a pie y en coche y te defienden. Órdenes (seguir, esperar, atacar, volver, despedir), lista de guardias y opciones (invencibles, no huir, mantener posición, francotiradores, formación).",
+    "archivo": "viper_bodyguard_menu.dll",
+    "url": "https://viper-mods.com/mods/viper_bodyguard_menu.dll?v=1.1.1",
+    "sha": "b892bf92b7032d21eab77b4017b2ed646a2ccba6874af455517e922b29af1344",
+    "tam": 401408,
+    "categoria": "Vehículos",
+    "licencia": "",
+    "fuente": "",
+    "tambien": [
+     "Jugabilidad y combate"
+    ],
+    "foto": "https://viper-mods.com/thumbnails/kyoda-s-better-bodyguard.jpg?v=1.1.1"
+   },
+   {
     "id": "bank-balance-editor",
     "nombre": "Bank Balance Editor",
     "version": "0.1.10",
@@ -2289,24 +2307,6 @@
      "FPS y rendimiento"
     ],
     "foto": "https://viper-mods.com/thumbnails/bank-balance-editor.jpg?v=0.1.10"
-   },
-   {
-    "id": "kyoda-s-better-bodyguard",
-    "nombre": "Kyoda's Better Bodyguard",
-    "version": "1.1.1",
-    "autor": "Kyoda (@whereskyoda)",
-    "descripcion": "Menú completo de guardaespaldas (F3): llama a uno entre los 1.664 personajes del juego (con buscador), copia a alguien cercano o recluta al más cercano. Van armados, son invencibles, no huyen, te siguen a pie y en coche y te defienden. Órdenes (seguir, esperar, atacar, volver, despedir), lista de guardias y opciones (invencibles, no huir, mantener posición, francotiradores, formación).",
-    "archivo": "viper_bodyguard_menu.dll",
-    "url": "https://viper-mods.com/mods/viper_bodyguard_menu.dll?v=1.1.1",
-    "sha": "b892bf92b7032d21eab77b4017b2ed646a2ccba6874af455517e922b29af1344",
-    "tam": 401408,
-    "categoria": "Vehículos",
-    "licencia": "",
-    "fuente": "",
-    "tambien": [
-     "Jugabilidad y combate"
-    ],
-    "foto": "https://viper-mods.com/thumbnails/kyoda-s-better-bodyguard.jpg?v=1.1.1"
    },
    {
     "id": "fpv-drone",
@@ -2354,6 +2354,25 @@
     "foto": "https://viper-mods.com/thumbnails/weather-fix.jpg?v=0.2.1"
    },
    {
+    "id": "crime-syndicate",
+    "nombre": "Crime Syndicate",
+    "version": "0.6.4",
+    "autor": "VIper Community",
+    "descripcion": "Dirige tu propia banda con un móvil SYNDICATE OS en 3D en la mano (cruceta arriba o flecha arriba para abrirlo, LB/RB o Q/E para las pestañas, A/X/Intro para elegir, B/Círculo/Retroceso para cerrar; también tiene el menú de siempre). Recluta hasta 96 soldados, pide refuerzos y haz golpes de alto riesgo (el del yate y el del avión militar)…",
+    "archivo": "viper_crime_syndicate.dll",
+    "url": "https://viper-mods.com/mods/viper_crime_syndicate.dll?v=0.6.4",
+    "sha": "9516385138eff4fa1de29381c4effe79564fe7bbfda296736dee1054cd50c9f5",
+    "tam": 1739264,
+    "categoria": "Trainers y menús",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-crime-syndicate",
+    "tambien": [
+     "Jugabilidad y combate",
+     "Rol, policía y crimen"
+    ],
+    "foto": "https://viper-mods.com/thumbnails/crime-syndicate.jpg?v=0.6.4"
+   },
+   {
     "id": "manual-transmission",
     "nombre": "Manual Transmission",
     "version": "0.4.21",
@@ -2388,25 +2407,6 @@
      "Herramientas y mapas"
     ],
     "foto": "https://viper-mods.com/thumbnails/mission-selector.jpg?v=0.1.8"
-   },
-   {
-    "id": "crime-syndicate",
-    "nombre": "Crime Syndicate",
-    "version": "0.6.4",
-    "autor": "VIper Community",
-    "descripcion": "Dirige tu propia banda con un móvil SYNDICATE OS en 3D en la mano (cruceta arriba o flecha arriba para abrirlo, LB/RB o Q/E para las pestañas, A/X/Intro para elegir, B/Círculo/Retroceso para cerrar; también tiene el menú de siempre). Recluta hasta 96 soldados, pide refuerzos y haz golpes de alto riesgo (el del yate y el del avión militar)…",
-    "archivo": "viper_crime_syndicate.dll",
-    "url": "https://viper-mods.com/mods/viper_crime_syndicate.dll?v=0.6.4",
-    "sha": "9516385138eff4fa1de29381c4effe79564fe7bbfda296736dee1054cd50c9f5",
-    "tam": 1739264,
-    "categoria": "Trainers y menús",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-crime-syndicate",
-    "tambien": [
-     "Jugabilidad y combate",
-     "Rol, policía y crimen"
-    ],
-    "foto": "https://viper-mods.com/thumbnails/crime-syndicate.jpg?v=0.6.4"
    },
    {
     "id": "weapon-cycle",
@@ -2532,26 +2532,6 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
-    "id": "dive-and-shoot",
-    "nombre": "Dive & Shoot (Max Payne Shootdodge)",
-    "version": "0.1.17",
-    "autor": "VIper Community",
-    "descripcion": "Salto en cámara lenta al estilo Max Payne y voltereta táctica de 360° disparando. Se hace con Apuntar + Saltar (clic derecho + Espacio, LT+A o L2+X), Correr + Apuntar + Saltar, o la tecla 1 (se puede cambiar), hacia delante, a los lados o hacia atrás, disparando balas de verdad con tu arma hacia la mira (con el sonido, el fogonazo y las trazadoras del juego)…",
-    "archivo": "viper_dive_and_shoot.dll",
-    "url": "https://viper-mods.com/mods/viper_dive_and_shoot.dll?v=0.1.17",
-    "sha": "8905c1bc564ab5465c11ba8a7173c68d5da2eed62251d6a261ef6a1098dfc4ca",
-    "tam": 739328,
-    "categoria": "Jugabilidad y combate",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-dive-and-shoot",
-    "tambien": [
-     "Armas",
-     "Música y radio",
-     "Mandos y controles"
-    ],
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
     "id": "paired-anim-player",
     "nombre": "Paired Anim Player",
     "version": "0.1.6",
@@ -2568,6 +2548,26 @@
      "Jugabilidad y combate",
      "Cooperativo",
      "Herramientas y mapas"
+    ],
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
+    "id": "dive-and-shoot",
+    "nombre": "Dive & Shoot (Max Payne Shootdodge)",
+    "version": "0.1.17",
+    "autor": "VIper Community",
+    "descripcion": "Salto en cámara lenta al estilo Max Payne y voltereta táctica de 360° disparando. Se hace con Apuntar + Saltar (clic derecho + Espacio, LT+A o L2+X), Correr + Apuntar + Saltar, o la tecla 1 (se puede cambiar), hacia delante, a los lados o hacia atrás, disparando balas de verdad con tu arma hacia la mira (con el sonido, el fogonazo y las trazadoras del juego)…",
+    "archivo": "viper_dive_and_shoot.dll",
+    "url": "https://viper-mods.com/mods/viper_dive_and_shoot.dll?v=0.1.17",
+    "sha": "8905c1bc564ab5465c11ba8a7173c68d5da2eed62251d6a261ef6a1098dfc4ca",
+    "tam": 739328,
+    "categoria": "Jugabilidad y combate",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-dive-and-shoot",
+    "tambien": [
+     "Armas",
+     "Música y radio",
+     "Mandos y controles"
     ],
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
@@ -2608,6 +2608,21 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
+    "id": "fps-balance",
+    "nombre": "fps balance",
+    "version": "0.1.0",
+    "autor": "robinioheimer",
+    "descripcion": "Equilibra los FPS. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada.",
+    "archivo": "viper_fps_balance.dll",
+    "url": "https://viper-mods.com/mods/viper_fps_balance.dll?v=0.1.0",
+    "sha": "6680eb83848dbbda50e18f4e104664b19a14d27386b6c3dfe3bbad1d6f30d4c9",
+    "tam": 246784,
+    "categoria": "FPS y rendimiento",
+    "licencia": "",
+    "fuente": "",
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
     "id": "couch-coop",
     "nombre": "Couch Co-op",
     "version": "0.1.12",
@@ -2627,21 +2642,6 @@
      "Armas",
      "Mandos y controles"
     ],
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
-    "id": "fps-balance",
-    "nombre": "fps balance",
-    "version": "0.1.0",
-    "autor": "robinioheimer",
-    "descripcion": "Equilibra los FPS. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada.",
-    "archivo": "viper_fps_balance.dll",
-    "url": "https://viper-mods.com/mods/viper_fps_balance.dll?v=0.1.0",
-    "sha": "6680eb83848dbbda50e18f4e104664b19a14d27386b6c3dfe3bbad1d6f30d4c9",
-    "tam": 246784,
-    "categoria": "FPS y rendimiento",
-    "licencia": "",
-    "fuente": "",
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
@@ -2698,6 +2698,24 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
+    "id": "wheel-support",
+    "nombre": "Wheel Support",
+    "version": "0.1.0",
+    "autor": "NoclipFPV (@noclip2993)",
+    "descripcion": "Soporte de volante con force feedback y freno de mano externo (por ahora G920; el G29 llegará pronto). Cómo se usa: Conecta el volante (Logitech G920) antes de abrir el juego y conduce como siempre. Ajustes en su panel de VIper.",
+    "archivo": "viper_wheel_support.dll",
+    "url": "https://viper-mods.com/mods/viper_wheel_support.dll?v=0.1.0",
+    "sha": "e83027d58e8b90ceea0ae9820a688fd66994e294a1be15534ad7385c2fd08960",
+    "tam": 339456,
+    "categoria": "Vehículos",
+    "licencia": "",
+    "fuente": "",
+    "tambien": [
+     "Mandos y controles"
+    ],
+    "foto": "https://viper-mods.com/thumbnails/wheel-support.jpeg?v=0.1.0"
+   },
+   {
     "id": "encrypted-trainer",
     "nombre": "Encrypted GTA VI Trainer",
     "version": "0.1.0",
@@ -2717,24 +2735,6 @@
      "Armas"
     ],
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
-    "id": "wheel-support",
-    "nombre": "Wheel Support",
-    "version": "0.1.0",
-    "autor": "NoclipFPV (@noclip2993)",
-    "descripcion": "Soporte de volante con force feedback y freno de mano externo (por ahora G920; el G29 llegará pronto). Cómo se usa: Conecta el volante (Logitech G920) antes de abrir el juego y conduce como siempre. Ajustes en su panel de VIper.",
-    "archivo": "viper_wheel_support.dll",
-    "url": "https://viper-mods.com/mods/viper_wheel_support.dll?v=0.1.0",
-    "sha": "e83027d58e8b90ceea0ae9820a688fd66994e294a1be15534ad7385c2fd08960",
-    "tam": 339456,
-    "categoria": "Vehículos",
-    "licencia": "",
-    "fuente": "",
-    "tambien": [
-     "Mandos y controles"
-    ],
-    "foto": "https://viper-mods.com/thumbnails/wheel-support.jpeg?v=0.1.0"
    },
    {
     "id": "local-music-player-auto",
@@ -3134,13 +3134,13 @@
    {
     "id": "viper-phone-os",
     "nombre": "VIper Phone OS",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "autor": "VIper Community",
-    "descripcion": "Interactive 3D in-hand Phone OS homescreen for GTA VI. Adds an iOS/GTA-style App Grid directly on Jason & Lucia's 3D phone with a built-in Quick Trainer app (teleport to waypoint, heal/armor, wanted/godmode, vehicle repair/spawn, weather, time, super run & jump), dynamic Mod Hub auto-discovering all installed VIper mods & menus via the VIper bus, full hosted web-app launching for SYNDICATE OS and ",
+    "descripcion": "Interactive 3D in-hand Phone OS homescreen for GTA VI. Adds an iOS/GTA-style App Grid directly on Jason & Lucia's 3D phone with a built-in Quick Trainer app (teleport to waypoint, heal/armor, wanted/godmode, vehicle repair/spawn, weather, time, super run & jump), dynamic Mod Hub auto-discovering all installed VIper mods & menus via the VIper bus, full hosted web-app & loopback external companion a",
     "archivo": "viper_phone_os.dll",
-    "url": "https://viper-mods.com/mods/viper_phone_os.dll?v=0.1.0",
-    "sha": "edaca53e1b4032e1eb976f2c889514900337c7d47c1436c492475a1877ec66b8",
-    "tam": 806400,
+    "url": "https://viper-mods.com/mods/viper_phone_os.dll?v=0.1.1",
+    "sha": "499625dd7763b6da854ff2b7f26664a4cd0d23315c307158a249234f772d6018",
+    "tam": 817152,
     "categoria": "Trainers y menús",
     "licencia": "GPL-3.0-or-later",
     "fuente": "https://github.com/viper-mods/mod-viper-phone-os",
@@ -3185,7 +3185,7 @@
     ]
    }
   ],
-  "fecha": "2026-12-14T20:13:39+00:00"
+  "fecha": "2026-12-14T20:30:24+00:00"
  },
  "movido": "proyecto-Vice/vice-descargas-2",
  "buildwatch": {
@@ -3205,7 +3205,7 @@
    "categoria": "Armas",
    "pagina": "https://gta6-mods.fr/es/classic-wood-furniture-for-pump-shotgun/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/4028-classic-wood-furniture-for-pump-shotgun/attachment-4022-9b4413eefa63e35ef585-pompe_835.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "longshot-xr-50-precision-rifle-pag",
@@ -3214,7 +3214,7 @@
    "categoria": "Armas",
    "pagina": "https://gta6-mods.fr/es/longshot-xr-50-precision-rifle/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3884-longshot-xr-50-precision-rifle/attachment-3876-ebe1ddbf761e226253b2-sniper_789.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "photon-light-saber-pag",
@@ -3223,7 +3223,7 @@
    "categoria": "Armas",
    "pagina": "https://gta6-mods.fr/es/photon-light-saber/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3984-photon-light-saber/attachment-3978-3f8b2c4684c8bbdfe6b7-sabre_276.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "aquavision-8k-ultra-hd-water-overhau-pag",
@@ -3232,7 +3232,7 @@
    "categoria": "Gráficos",
    "pagina": "https://gta6-mods.fr/es/aquavision-8k-ultra-hd-water-overhaul/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3850-aquavision-8k-ultra-hd-water-overhaul/attachment-3843-c2ff8c44549bdb49fa68-eau_358.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "atmosphere-overhaul-enhanced-volumet-pag",
@@ -3241,7 +3241,7 @@
    "categoria": "Gráficos",
    "pagina": "https://gta6-mods.fr/es/atmosphere-overhaul-enhanced-volumetric-clouds/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3928-atmosphere-overhaul-enhanced-volumetric-clouds/attachment-3921-6bce02a478e0a3445afe-nuage_21.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "brutal-fistfights-standalone-pag",
@@ -3250,7 +3250,7 @@
    "categoria": "Gráficos",
    "pagina": "https://gta6-mods.fr/es/brutal-fistfights-standalone/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-711/gallery-d57a77109c9b5d381ad8323a49b2a5b3/photo-16a21707d1a167d7b6608a8eff3682c9.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "dlss-5-for-larp-pag",
@@ -3268,7 +3268,7 @@
    "categoria": "Gráficos",
    "pagina": "https://gta6-mods.fr/es/gorevi/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-711/gallery-8f128ae6926dc7c85ba15976746dacb3/photo-583d1c25a8edc613e2c984dc6e92fc64.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "leonida-visuals-complete-graphics-ov-pag",
@@ -3277,7 +3277,7 @@
    "categoria": "Gráficos",
    "pagina": "https://gta6-mods.fr/es/revision-completa-de-graficos-de-leonida-visuals/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/4838-leonida-visuals-complete-graphics-overhaul/attachment-4823-6228d20d051a8c0dd2c0-graphique-1_196.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "pyrofx-enhanced-explosions-pag",
@@ -3286,7 +3286,7 @@
    "categoria": "Gráficos",
    "pagina": "https://gta6-mods.fr/es/pyrofx-enhanced-explosions/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/4003-pyrofx-enhanced-explosions/attachment-3995-af55e7ed8ad060b3eacb-explosion_590.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "audacity-6-modloader-pag",
@@ -3295,7 +3295,7 @@
    "categoria": "Herramientas",
    "pagina": "https://gta6-mods.fr/es/audacity-6-modloader/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-964a6f15e215eee6e3008c1618b83824/photo-b89c47d2ee42a21514eb2860a547b663.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "hot-reload-allows-hot-swapping-of-mo-pag",
@@ -3304,7 +3304,7 @@
    "categoria": "Herramientas",
    "pagina": "https://gta6-mods.fr/es/hot-reload-allows-hot-swapping-of-mods-while-game-is-running/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-547/gallery-fa7ef2f0dd1e61daa1550ab63a43ba78/photo-f1789a2917137f63cf68d4c2ed09d9a2.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "leonida-vr-pag",
@@ -3322,7 +3322,7 @@
    "categoria": "Herramientas",
    "pagina": "https://gta6-mods.fr/es/lootgoblin-tracker/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-912e56652c7dd9f839882c5fbed9b181/photo-851d7d4a8208986e02548a90d4eaf0ce.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "sprint-indoors-hotel-fast-travel-pag",
@@ -3331,7 +3331,7 @@
    "categoria": "Herramientas",
    "pagina": "https://gta6-mods.fr/es/sprint-indoors-hotel-fast-travel/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-770/gallery-ed0954d4bd59d43c1e25aa9e77b26367/photo-8b14eea0e112f04e3d3ad62f0f8f7a3e.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "worldforge-vi-in-game-map-editor-pag",
@@ -3340,7 +3340,7 @@
    "categoria": "Herramientas",
    "pagina": "https://gta6-mods.fr/es/worldforge-vi-in-game-map-editor/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3965-worldforge-vi-in-game-map-editor/attachment-3961-170f17a6a9f9f900ffc0-map-editor.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "guilty-pleasure-striper-model-swaper-pag",
@@ -3349,7 +3349,7 @@
    "categoria": "Jugador",
    "pagina": "https://gta6-mods.fr/es/guilty-pleasure-striper-model-swaper-lucia-swaper/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1008/gallery-8f3e9955e4a5e1978a82bd570befd720/photo-b5a8c187c9d53bc29f3edc37e5ae023c.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "jason-8k-ultra-hd-character-textures-pag",
@@ -3358,7 +3358,7 @@
    "categoria": "Jugador",
    "pagina": "https://gta6-mods.fr/es/jason-8k-ultra-hd-character-textures/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3949-jason-8k-ultra-hd-character-textures/attachment-3942-f724378cb1617650af86-jason.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "too-much-baggage-stash-bag-customiza-pag",
@@ -3367,7 +3367,7 @@
    "categoria": "Jugador",
    "pagina": "https://gta6-mods.fr/es/too-much-baggage-stash-bag-customization/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-e40e3c7433cc5cfa04840c602e2beb26/photo-f15469aecf30edfcae142a60a4a8ec08.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "vicky-love-pag",
@@ -3385,7 +3385,7 @@
    "categoria": "Mapas",
    "pagina": "https://gta6-mods.fr/es/oceanview-residence-add-on/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3565-oceanview-residence-add-on/attachment-3558-0d56a0b7519a55c46db0-building.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "open-all-interiors-pag",
@@ -3394,7 +3394,7 @@
    "categoria": "Mapas",
    "pagina": "https://gta6-mods.fr/es/open-all-interiors/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-502c7bf4a49e2db1e4e23be0b188ee77/photo-939a76beaa88aca4f061625d09e0cc1f.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "palm-royale-restaurant-add-on-interi-pag",
@@ -3403,7 +3403,7 @@
    "categoria": "Mapas",
    "pagina": "https://gta6-mods.fr/es/complemento-de-interior-del-restaurante-palm-royale/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3940-palm-royale-restaurant-add-on-interior/attachment-3930-b3c2c291ba11a92dc312-interior.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "real-places-pag",
@@ -3412,7 +3412,7 @@
    "categoria": "Mapas",
    "pagina": "https://gta6-mods.fr/es/real-places/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-893/gallery-d5749eb40cf454a0fc5e9b3be471c055/photo-6b35ab8f4960d272afd4b5c406c8dafc.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "sunset-international-raceway-add-on--pag",
@@ -3421,7 +3421,7 @@
    "categoria": "Mapas",
    "pagina": "https://gta6-mods.fr/es/sunset-international-raceway-add-on-map/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/4018-sunset-international-raceway-add-on-map/attachment-4009-5ae9a914475dc6c19ecf-circuit_638.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "lamborghini-aventador-police-skin-pag",
@@ -3430,7 +3430,7 @@
    "categoria": "Pinturas",
    "pagina": "https://gta6-mods.fr/es/lamborghini-aventador-police-skin/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/4085-lamborghini-aventador-police-skin/attachment-4078-fbc50692cc9068f3cfd5-lambo-police_737.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "core-drug-dealer-pag",
@@ -3439,7 +3439,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/core-drug-dealer/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1059/gallery-5644346d23cb9e6d10fa4b6b0b2f1333/photo-717d98cb7306fe41ac025e36af74160a.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "dispatch-life-pag",
@@ -3448,7 +3448,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/dispatch-life/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-553/gallery-50ef2f7727472919ff12d0cab738db53/photo-0cd324a0fa2a6d261030d0824c3634e2.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "emergency-lights-and-siren-in-stages-pag",
@@ -3457,7 +3457,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/emergency-lights-and-siren-in-stages/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-7832d66203746db84b2677784a49c522/photo-c7b011e1f4bee3918a3fdb7dcf889b1b.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "fight-club-mod-pag",
@@ -3466,7 +3466,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/fight-club-mod/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-7152ca74e6b251afd21333b620f8d403/photo-d94d27243bbe359e203a3b2aa0e08f42.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "florinida-fr-pag",
@@ -3502,7 +3502,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/meritline-achievement-experience-on-pc/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-2832f7c0e9b0f943094f6926ce2891ed/photo-1e16bd0e6ad4cd3d2f3906e26796ec54.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "morality-tweak-pag",
@@ -3511,7 +3511,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/morality-tweak/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-893/gallery-4aca806eff94265c176d4d04c06d6a01/photo-f5b2600054a675b6b663381b92995d49.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "no-quick-swap-removes-weapon-quick-s-pag",
@@ -3520,7 +3520,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/no-quick-swap-removes-weapon-quick-swapping-while-aiming/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-547/gallery-1587886fc54060dd269fc2754951b4b6/photo-60b3706e6615f709817874b1e1a8d28f.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "persistent-bodyguard-pag",
@@ -3529,7 +3529,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/persistent-bodyguard/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-0c49a7b1a0f94ca693b269e6cd02ffaa/photo-16b399918e9df1a01ce84259e96bc22c.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "real-brands-pag",
@@ -3538,7 +3538,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/real-brands/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-893/gallery-e7d2140a32a24a64e6455da42ff8ee56/photo-208b7c4b2aa527e47d5f96b8247cce9f.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "rising-ocean-tsunami-flood-mod-pag",
@@ -3547,7 +3547,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/rising-ocean-tsunami-flood-mod/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-95af84b3d3976dc2d220ec2fb933cf1a/photo-b7b451453e7a404f5a35ba3e06200516.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "taxi-leonida-pag",
@@ -3556,7 +3556,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/taxi-leonida/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-e90af849dca57ef1e9a5a8b8762a0b40/photo-6cbc3e3d3b99eddfb13421500559e060.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "vcpdfr-leonida-police-response-pag",
@@ -3565,7 +3565,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/vcpdfr-leonida-police-response/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3907-vcpdfr-leonida-police-response/attachment-3902-ce78dfd85c39d4c3d4ac-lspdfr2-1.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "vi-radio-apple-music-edition-pag",
@@ -3574,7 +3574,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/vi-radio-apple-music-edition/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-08afdcbd172bff7770ed7b042ffb6597/photo-d4e6e7b18aca8c55109edaa0584083d7.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "vice-menu-pag",
@@ -3583,7 +3583,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/vice-menu/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-2c4bb72933fa98adbb0e285315c965bf/photo-7f7f984399909b69b04e6b2141c41aef.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "vicecircuit-pag",
@@ -3592,7 +3592,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/vicecircuit/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1042/gallery-aca7faebc784db3c1888ff0a49840690/photo-918b62728d3eb8bda4d0e2949e784f9d.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "vise-street-scene-pag",
@@ -3601,7 +3601,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/vise-street-scene/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-5d06ba6a8fbe75241188bc84c74cf994/photo-2e9632789cbb2c580849c6ccfe695d0c.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "enable-japanese-language-setting-pag",
@@ -3610,7 +3610,7 @@
    "categoria": "Varios",
    "pagina": "https://gta6-mods.fr/es/enable-japanese-language-setting/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-644/gallery-eaa4333e549d7bf4c7671e7f6457c35d/photo-6a5facef5cdf46239ca6f7308fa6927e.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "aeroliner-200-add-on-pag",
@@ -3619,7 +3619,7 @@
    "categoria": "Vehículos",
    "pagina": "https://gta6-mods.fr/es/aeroliner-200-add-on/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3917-aeroliner-200-add-on/attachment-3909-a165f13b93d654ac5ca6-plane.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "guardian-6-6-apc-add-on-pag",
@@ -3628,7 +3628,7 @@
    "categoria": "Vehículos",
    "pagina": "https://gta6-mods.fr/es/guardian-6x6-apc-add-on/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3976-guardian-6x6-apc-add-on/attachment-3967-0fbb602352da65cea4f1-military.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "hvx-9-sparrow-pag",
@@ -3637,7 +3637,7 @@
    "categoria": "Vehículos",
    "pagina": "https://gta6-mods.fr/es/hvx-9-sparrow/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3503-hvx-9-sparrow/attachment-3493-0c0a09028a524b73f812-helico.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "lamborghini-aventador-2020-pag",
@@ -3646,7 +3646,7 @@
    "categoria": "Vehículos",
    "pagina": "https://gta6-mods.fr/es/lamborghini-aventador-2020/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3959-lamborghini-aventador-2020/attachment-3951-7911b245ad1f7d5278a5-lambo-1.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "leonida-regional-express-add-on-trai-pag",
@@ -3655,7 +3655,7 @@
    "categoria": "Vehículos",
    "pagina": "https://gta6-mods.fr/es/leonida-regional-express-add-on-train/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/4842-leonida-regional-express-add-on-train/attachment-4840-5610e6346d7241ced3e3-train.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "m109a7-self-propelled-howitzer-add-o-pag",
@@ -3664,7 +3664,7 @@
    "categoria": "Vehículos",
    "pagina": "https://gta6-mods.fr/es/m109a7-self-propelled-howitzer-add-on/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3872-m109a7-self-propelled-howitzer-add-on/attachment-3863-e5e1c26025150fd0ef55-tank_222.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "marlin-52-sport-yacht-add-on-replace-pag",
@@ -3673,7 +3673,7 @@
    "categoria": "Vehículos",
    "pagina": "https://gta6-mods.fr/es/marlin-52-sport-yacht-add-on-replace/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3577-marlin-52-sport-yacht-add-on-replace/attachment-3567-1066a307b06201fb9c94-boat-1.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "mercedes-benz-amg-gt-r-2017-pag",
@@ -3682,7 +3682,7 @@
    "categoria": "Vehículos",
    "pagina": "https://gta6-mods.fr/es/mercedes-benz-amg-gt-r-2017/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3612-mercedes-benz-amg-gt-r-2017/attachment-3596-d12583a9fc81ce7a0934-shot_272.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "nomad-24-travel-trailer-pag",
@@ -3691,7 +3691,7 @@
    "categoria": "Vehículos",
    "pagina": "https://gta6-mods.fr/es/nomad-24-travel-trailer/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3993-nomad-24-travel-trailer/attachment-3986-464954d9c394c19dd7f8-caravane.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "tempest-900r-add-on-pag",
@@ -3700,7 +3700,7 @@
    "categoria": "Vehículos",
    "pagina": "https://gta6-mods.fr/es/tempest-900r-add-on/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3895-tempest-900r-add-on/attachment-3886-284afa08e93ad4828463-moto_788.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "titan-320-excavator-add-on-pag",
@@ -3709,7 +3709,7 @@
    "categoria": "Vehículos",
    "pagina": "https://gta6-mods.fr/es/titan-320-excavator-add-on/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/4775-titan-320-excavator-add-on/attachment-4765-49102d958c100bc56e6c-pelleteuse.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   },
   {
    "id": "vortex-cityliner-x12-pag",
@@ -3718,7 +3718,7 @@
    "categoria": "Vehículos",
    "pagina": "https://gta6-mods.fr/es/vortex-cityliner-x12/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3594-vortex-cityliner-x12/attachment-3585-4d7a7291fad4e2a797cf-bus-1.webp",
-   "motivo": "sin GitHub: solo se baja desde la web"
+   "motivo": "sin GitHub"
   }
  ]
 }
