@@ -1551,9 +1551,9 @@
    "tam": 10982148,
    "archivo": "mod-vise-skate-0-14-8a6e65-20261214163804.zip",
    "fecha": "2026-12-14T16:38:09Z",
-   "descripcion": "Solo versiones larp. Monopatín en el juego, con trucos y barandillas. Necesita tu ISO de Skate 3 (Xbox 360) y pasar su instalador una vez (15-25 min): al activarlo, el launcher abre la carpeta con Setup.cmd marcado; dale doble clic con el juego cerrado y sigue sus pasos. Cómo se usa: mantén LB para ver las teclas; LB + cruceta derecha abre el menú del skate. Necesita VISE (se activa solo).",
+   "descripcion": "Solo versiones larp. Monopatín en el juego, con trucos y barandillas. Necesita tu ISO de Skate 3 (Xbox 360) y pasar su instalador una vez (15-25 min): al activarlo, el launcher abre la carpeta con Setup.cmd marcado; dale doble clic con el juego cerrado y sigue sus pasos. Cómo se usa: mantén LB para ver las teclas; LB + cruceta derecha abre el menú del skate. Necesita VISE (se activa solo). Para jugar: LB + cruceta izquierda (mando) o F4 > Skate (teclado).",
    "alActivar": {
-    "texto": "El skate necesita tu ISO de Skate 3 de Xbox 360 y pasar su instalador una vez (15-25 minutos).\n\n1. Cierra el juego.\n2. Dale doble clic a Setup.cmd (ya está marcado en la carpeta que se abre).\n3. Elige la carpeta del juego, tu ISO de Skate 3 y la carpeta del motor; pulsa Next.\n4. Pulsa Install y espera a «All set».\n\nLuego abre el juego con JUGAR.",
+    "texto": "El skate necesita tu ISO de Skate 3 de Xbox 360 y pasar su instalador una vez (15-25 minutos).\n\n1. Cierra el juego.\n2. Dale doble clic a Setup.cmd (ya está marcado en la carpeta que se abre).\n3. Elige la carpeta del juego, tu ISO de Skate 3 y la carpeta del motor; pulsa Next.\n4. Pulsa Install y espera a «All set».\n\nLuego abre el juego con JUGAR.\n\nPara jugar: con mando, mantén LB y pulsa la cruceta a la izquierda (otra vez para bajarte). Con teclado: F4 (menú de VISE) > Skate.",
     "abrir": "plugins/Setup.cmd"
    },
    "extras": [
