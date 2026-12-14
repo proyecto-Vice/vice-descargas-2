@@ -622,6 +622,12 @@
       "repo": "pauliusmed/gta-kaunas-2",
       "tag": "v0.4.15",
       "motivo": "trae programas o instaladores"
+    },
+    "https://gta6-mods.fr/es/dlss-5-for-larp/": {
+      "titulo": "DLSS 5 for Larp",
+      "estado": "no se puede",
+      "mirado": "2026-12-14T19:30:00+00:00",
+      "motivo": "trae ReShade: hay que bajarlo desde la web"
     }
   },
   "mirado": "2026-12-14T16:09:31+00:00"
