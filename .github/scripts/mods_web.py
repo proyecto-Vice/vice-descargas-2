@@ -215,6 +215,7 @@ def main():
     except Exception as e: say('! BuildWatch', e)
     try:
         if auto_mods and fuentes(mj): cambios += 1
+        if teclas_auto(mj): cambios += 1
     except Exception as e: say('! Autores', e)
     say('cambios:', cambios)
     if PRUEBA: return
@@ -441,6 +442,22 @@ def bw_notas(mj, projects):
             if n: b['buildwatch'] = n
             else: b.pop('buildwatch', None)
             cambio = True
+    return cambio
+
+
+def teclas_auto(mj):
+    """Los mods que se abren con una tecla (la dice su descripción: «F4: su menú», «pulsa F4»...) llevan solos el botón
+    «Tecla para abrir» del launcher: la nueva se cambia con su atajo de teclado (remap), sin tocar sus archivos.
+    No se tocan los que ya tienen tecla ni los marcados con "teclaAuto": false."""
+    cambio = False
+    for x in mj.get('mods', []):
+        if x.get('tecla') or x.get('teclaAuto') is False: continue
+        d = x.get('descripcion') or ''
+        m = re.search(r'(?<![+\w])(F(?:1[0-2]|[1-9]))(?!\w)', d)
+        if not m: continue
+        x['tecla'] = {'def': m.group(1), 'remap': True}
+        say('Tecla:', x.get('nombre'), m.group(1))
+        cambio = True
     return cambio
 
 

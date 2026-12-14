@@ -460,7 +460,8 @@
           "-"
         ]
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-320256c7e3abc5ac9566d09427f33ab9/photo-8266070e13cbfc53e0c417786b9e77e8.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-320256c7e3abc5ac9566d09427f33ab9/photo-8266070e13cbfc53e0c417786b9e77e8.webp",
+      "teclaAuto": false
     },
     {
       "id": "hdr-larp",
@@ -498,7 +499,8 @@
           "-"
         ]
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-d66032f862bd09b827af81064d354207/photo-d361d81280201e0f49901e9f54717652.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-d66032f862bd09b827af81064d354207/photo-d361d81280201e0f49901e9f54717652.webp",
+      "teclaAuto": false
     },
     {
       "id": "modmee",
@@ -584,7 +586,8 @@
       "requiere": [
         "vise"
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-1d6231752a9bf976e61286447c7038ff/photo-db804f7d5119e649a131234acc037e20.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-1d6231752a9bf976e61286447c7038ff/photo-db804f7d5119e649a131234acc037e20.webp",
+      "teclaAuto": false
     },
     {
       "id": "vicecam",
@@ -609,7 +612,11 @@
       "requiere": [
         "vise"
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-d5cd46c68fe01ffaebace5842aa284d4/photo-d5f4912c44f41afcd7148d5685cd79ce.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-d5cd46c68fe01ffaebace5842aa284d4/photo-d5f4912c44f41afcd7148d5685cd79ce.webp",
+      "tecla": {
+        "def": "F11",
+        "remap": true
+      }
     },
     {
       "id": "imz-map-editor",
@@ -638,7 +645,11 @@
       "requiere": [
         "kerosene"
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-ef2814506c1e7505adcc2f2545b7386c/photo-e663e5357c60ce006e6e92f8f270af4d.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-ef2814506c1e7505adcc2f2545b7386c/photo-e663e5357c60ce006e6e92f8f270af4d.webp",
+      "tecla": {
+        "def": "F1",
+        "remap": true
+      }
     },
     {
       "id": "home-sweet-home",
@@ -667,7 +678,8 @@
       "requiere": [
         "kerosene"
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-01c296f8b914e8d1e11cbf066e185dff/photo-a059af43d74f2df90b6dd7b8749e535a.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-01c296f8b914e8d1e11cbf066e185dff/photo-a059af43d74f2df90b6dd7b8749e535a.webp",
+      "teclaAuto": false
     },
     {
       "id": "openvault",
@@ -696,7 +708,8 @@
       "requiere": [
         "vise"
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-a0e7f977f1ab40c905844b1e7adccf12/photo-e27def0675542d51625f3ff667054b4a.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-a0e7f977f1ab40c905844b1e7adccf12/photo-e27def0675542d51625f3ff667054b4a.webp",
+      "teclaAuto": false
     },
     {
       "id": "karma-control",
@@ -716,7 +729,8 @@
       "requiere": [
         "vise"
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-112719ba0d18390c1cf2cdac21c4ccf4/photo-2845de0d50bc98e9551b55b63c943499.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-112719ba0d18390c1cf2cdac21c4ccf4/photo-2845de0d50bc98e9551b55b63c943499.webp",
+      "teclaAuto": false
     },
     {
       "id": "quicksilver",
@@ -745,7 +759,8 @@
       "requiere": [
         "vise"
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-fd373d65fc547eed377c3f48090d7a41/photo-61760fe960ef1b1b1cbd41e803e2cf21.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-fd373d65fc547eed377c3f48090d7a41/photo-61760fe960ef1b1b1cbd41e803e2cf21.webp",
+      "teclaAuto": false
     },
     {
       "id": "x3gps",
@@ -895,7 +910,11 @@
       "requiere": [
         "kerosene"
       ],
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-218054b6939a47b2eb5930f1b881c91b/photo-f9add4f88886f7bc959e063fc3cfdae5.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-218054b6939a47b2eb5930f1b881c91b/photo-f9add4f88886f7bc959e063fc3cfdae5.webp",
+      "tecla": {
+        "def": "F4",
+        "remap": true
+      }
     },
     {
       "id": "flying-cars",
@@ -962,7 +981,11 @@
       "fuenteZip": "^RisingOceanMod\\.zip$",
       "fuenteVersion": "Mod",
       "categoria": "Scripts",
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-95af84b3d3976dc2d220ec2fb933cf1a/photo-b7b451453e7a404f5a35ba3e06200516.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-95af84b3d3976dc2d220ec2fb933cf1a/photo-b7b451453e7a404f5a35ba3e06200516.webp",
+      "tecla": {
+        "def": "F6",
+        "remap": true
+      }
     },
     {
       "id": "persistent-bodyguard",
@@ -981,7 +1004,11 @@
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-0c49a7b1a0f94ca693b269e6cd02ffaa/photo-16b399918e9df1a01ce84259e96bc22c.webp",
       "requiere": [
         "kerosene"
-      ]
+      ],
+      "tecla": {
+        "def": "F3",
+        "remap": true
+      }
     },
     {
       "id": "vicenet",
@@ -1001,7 +1028,11 @@
       "aplanar": true,
       "requiere": [
         "vise"
-      ]
+      ],
+      "tecla": {
+        "def": "F3",
+        "remap": true
+      }
     },
     {
       "id": "scripthook-vi",
@@ -1017,7 +1048,11 @@
       "fuenteZip": "^scripthook-vi-.*-mods-folder\\.zip$",
       "fuenteVersion": "v0.7.0",
       "categoria": "Herramientas",
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-488a467896134e7c35be0908f0c2a5ba/photo-6b24a349c6115400bcd9ff0058374fc3.webp"
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-488a467896134e7c35be0908f0c2a5ba/photo-6b24a349c6115400bcd9ff0058374fc3.webp",
+      "tecla": {
+        "def": "F4",
+        "remap": true
+      }
     },
     {
       "id": "vicemenu",
@@ -1095,7 +1130,8 @@
         "no-top-gradient"
       ],
       "grupo": "No top gradient",
-      "variante": "Siempre quitado"
+      "variante": "Siempre quitado",
+      "teclaAuto": false
     },
     {
       "id": "lightbar",
@@ -1114,7 +1150,8 @@
       ],
       "origen": {
         "repo": "keiranross/lightbar"
-      }
+      },
+      "teclaAuto": false
     },
     {
       "id": "controller-icons-xbox",
@@ -1339,6 +1376,10 @@
         "web": "https://gta6-mods.fr/es/cptntrainer-modmenu-gta-6/",
         "repo": "CptnMathh/CptnTrainer",
         "tag": "Release-v3.2.6"
+      },
+      "tecla": {
+        "def": "F4",
+        "remap": true
       }
     }
   ],
