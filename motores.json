@@ -1565,7 +1565,19 @@
    "tecla": {
     "def": "F4",
     "remap": true
-   }
+   },
+   "fuenteId": "1490635784",
+   "fuenteZip": "^vise\\-skate\\-.*\\.zip$",
+   "fuenteVersion": "v0.14.0",
+   "origen": {
+    "repo": "xdyujx/vise-skate"
+   },
+   "mapa": [
+    [
+     "",
+     "bin/plugins/"
+    ]
+   ]
   },
   {
    "id": "garage-lens-0-4-1-window-14f09e",
@@ -1708,7 +1720,13 @@
      "licenses/palmshift-LICENSE"
     ]
    ],
-   "teclaAuto": false
+   "teclaAuto": false,
+   "fuenteId": "1494711473",
+   "fuenteZip": "^Palmshift\\-.*\\.zip$",
+   "fuenteVersion": "v0.1.1",
+   "origen": {
+    "repo": "Piixell/Palmshift"
+   }
   },
   {
    "id": "brutal-fistfights-vi-v0-656600",
