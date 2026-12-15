@@ -2195,6 +2195,71 @@
    "conservar": [
     "mods/pandamart.ini"
    ]
+  },
+  {
+   "id": "vimp",
+   "nombre": "VIMP (servidores públicos, F8)",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/Vice-City-Multiplayer/VIMP/releases/download/v0.10.1/VIMP-0.10.1.zip",
+   "sha": "26bb00aa87273c609dc2d31d0a7720af5552a1ce3e2622580702192d42312755",
+   "tam": 86242523,
+   "fecha": "2026-12-13T23:43:46Z",
+   "descripcion": "Solo VODKA. Multijugador con servidores públicos: en el juego pulsa F8 para ver la lista de servidores (jugadores, modo, ping), elige uno y dale a Join. También favoritos, historial y conexión directa. Usa ViceHook (se activa solo). Al unirte, el servidor puede pedir sus propios mods: tus mods se apartan mientras juegas en él. Se actualiza solo.",
+   "categoria": "Menús",
+   "requiere": [
+    "vicemenu"
+   ],
+   "fuenteId": "1494361362",
+   "fuenteZip": "^VIMP-[0-9].*\\.zip$",
+   "fuenteVersion": "v0.10.1",
+   "aplanar": true,
+   "mapa": [
+    [
+     "mod/VIMP.asi",
+     "mods/VIMP.asi"
+    ],
+    [
+     "LICENSE",
+     "mods/VIMP/LICENSE"
+    ],
+    [
+     "NOTICE",
+     "mods/VIMP/NOTICE"
+    ],
+    [
+     "app/",
+     "-"
+    ],
+    [
+     "node/",
+     "-"
+    ],
+    [
+     "server",
+     "-"
+    ],
+    [
+     "web/",
+     "-"
+    ],
+    [
+     "vicehook/",
+     "-"
+    ],
+    [
+     "Dedicated",
+     "-"
+    ],
+    [
+     "VIMP (console)",
+     "-"
+    ],
+    [
+     "VIMP.vbs",
+     "-"
+    ]
+   ]
   }
  ],
  "viper": {
