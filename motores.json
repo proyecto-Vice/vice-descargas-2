@@ -556,13 +556,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.36.0/ModmeeCharacterEditor-0.36.0.zip",
-   "sha": "3c159a7a11ae05884bf691f338a9a4a8af200b50157d983c2d9a2b853edce17c",
-   "tam": 6623475,
-   "fecha": "2026-12-15T17:09:16+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.36.1/ModmeeCharacterEditor-0.36.1.zip",
+   "sha": "3f0ad4ff02eb4d6f5d27690c7ea38b80eab7c0b68b05f036b95fb20a32a41545",
+   "tam": 6727952,
+   "fecha": "2026-12-15T17:15:13+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.36.0",
+   "fuenteVersion": "v0.36.1",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -1974,6 +1974,142 @@
    "requiere": [
     "kerosene"
    ]
+  },
+  {
+   "id": "lootgoblin-tracker-web",
+   "nombre": "LootGoblin Tracker",
+   "descripcion": "Solo versiones larp. Rastreador automático de finalización al 100 % local y mapa interactivo de Leonida en HiDPI para VODKA y LARPCity: no requiere CLI. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-lootgoblin-tracker-web-20261215171045.zip",
+   "sha": "851c29559db0b24f9c6d09e27653181fda325f17caf9ca4e319ce51c3f454691",
+   "tam": 114775333,
+   "archivo": "mod-lootgoblin-tracker-web-20261215171045.zip",
+   "fecha": "2026-12-15T17:10:56Z",
+   "categoria": "Herramientas",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-912e56652c7dd9f839882c5fbed9b181/photo-851d7d4a8208986e02548a90d4eaf0ce.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/lootgoblin-tracker/",
+    "repo": "Matotoru/LootGoblinTracker",
+    "tag": "v1.4.0"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/LootGoblinTracker-Portable/LootGoblinTracker.exe"
+   }
+  },
+  {
+   "id": "vicehustling-web",
+   "nombre": "VICEHUSTLING",
+   "descripcion": "Solo versiones larp. VICEHUSTLING — el mod de tráfico de drogas para GTA VIConstruye un imperio de tráfico en modo libre. Compra al por mayor al Plug y desglósalo. Cocina tu propio producto y cultiva tu propia marihuana en casas trampa que s… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-vicehustling-web-20261215171150.zip",
+   "sha": "d9ed98c09ff378a4cc1ab3c25a0c3d4d86ecece35da0a5c499dcd55a6a026b48",
+   "tam": 980872,
+   "archivo": "mod-vicehustling-web-20261215171150.zip",
+   "fecha": "2026-12-15T17:11:51Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1145/gallery-8e338fe3d7b8bc9c6e3ebaca1170b8bf/photo-b3870f59e75b1d632c767ad11ef98472.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/vicehustling/",
+    "repo": "Sylvester404/VICEHUSTLING",
+    "tag": "1.3.1"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/VICEHUSTLING-1-3-1/Install.bat"
+   }
+  },
+  {
+   "id": "taxi-leonida-web",
+   "nombre": "Taxi Leonida",
+   "descripcion": "Solo versiones larp. Una carrera de taxista en modo historia para GTA VI, creada con VISE. Recoge pasajeros NPC, llévalos hasta paradas junto a la acera, gana dinero del juego y desbloquea tarifas más difíciles a medida que acumulas una rach… Necesita VISE (se activa solo).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-taxi-leonida-web-20261215171206.zip",
+   "sha": "3fbcfb770acf5bb98c8ec0c4b8bcd6f0b350d2bcec188d9ee433b9c4c005f16f",
+   "tam": 42748,
+   "archivo": "mod-taxi-leonida-web-20261215171206.zip",
+   "fecha": "2026-12-15T17:12:07Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-e90af849dca57ef1e9a5a8b8762a0b40/photo-6cbc3e3d3b99eddfb13421500559e060.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/taxi-leonida/",
+    "repo": "v3ry/taxi-leonida",
+    "tag": "v1.6.2"
+   },
+   "requiere": [
+    "vise"
+   ]
+  },
+  {
+   "id": "vise-street-scene-web",
+   "nombre": "VISE Street Scene",
+   "descripcion": "Solo versiones larp. Carreras callejeras de recorrido libre para GTA VI, como un script para VISE. Necesita VISE (se activa solo).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-vise-street-scene-web-20261215171221.zip",
+   "sha": "41d287b203eea1ab5392cb8e51e4d9189700fdd2f6e3f572d061797812c5aa4d",
+   "tam": 160137,
+   "archivo": "mod-vise-street-scene-web-20261215171221.zip",
+   "fecha": "2026-12-15T17:12:22Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-5d06ba6a8fbe75241188bc84c74cf994/photo-2e9632789cbb2c580849c6ccfe695d0c.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/vise-street-scene/",
+    "repo": "null-pointer-it/vise-street-scene",
+    "tag": "v1.3.0"
+   },
+   "requiere": [
+    "vise"
+   ]
+  },
+  {
+   "id": "vice-menu-web",
+   "nombre": "VICE Menu",
+   "descripcion": "Solo versiones larp. Un menú de mods para el modo historia de GTA VI (compilación de Xbox Series 1.0.2.1) ejecutándose en un port para PC como Vodka o larp. Solo sin conexión. Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-vice-menu-web-20261215171307.zip",
+   "sha": "20e4bc0931ab252054972f0bc6bcdb26ea8c4f79c776240e8bdc061f0712dde0",
+   "tam": 2797951,
+   "archivo": "mod-vice-menu-web-20261215171307.zip",
+   "fecha": "2026-12-15T17:13:09Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-2c4bb72933fa98adbb0e285315c965bf/photo-7f7f984399909b69b04e6b2141c41aef.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/vice-menu/",
+    "repo": "Exanety/vice-menu",
+    "tag": "v1.0.0"
+   },
+   "requiere": [
+    "kerosene"
+   ],
+   "tambien": [
+    "Menús"
+   ]
+  },
+  {
+   "id": "dispatch-life-web",
+   "nombre": "Dispatch Life",
+   "descripcion": "Solo versiones larp. Trabajos, concesionarios de coches y un garaje para el modo historia de GTA VI en Larp. Hecho por HUKZSH.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-dispatch-life-web-20261215171326.zip",
+   "sha": "ead22f4f8944c7b22d044607f382a2c2078e04ed7ad348119ad51d25dc3f5c55",
+   "tam": 417094,
+   "archivo": "mod-dispatch-life-web-20261215171326.zip",
+   "fecha": "2026-12-15T17:13:27Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-553/gallery-50ef2f7727472919ff12d0cab738db53/photo-0cd324a0fa2a6d261030d0824c3634e2.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/dispatch-life/",
+    "repo": "HUKZSH/Dispatch-Life",
+    "tag": "v4.3.0"
+   }
   }
  ],
  "viper": {
@@ -3474,15 +3610,6 @@
    "motivo": "sin release descargable"
   },
   {
-   "id": "lootgoblin-tracker-pag",
-   "nombre": "LootGoblin Tracker",
-   "descripcion": "Rastreador automático de finalización al 100 % local y mapa interactivo de Leonida en HiDPI para VODKA y LARPCity: no requiere CLI.",
-   "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/lootgoblin-tracker/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-912e56652c7dd9f839882c5fbed9b181/photo-851d7d4a8208986e02548a90d4eaf0ce.webp",
-   "motivo": "sin GitHub"
-  },
-  {
    "id": "scripthook-vi-native-script-runtim-pag",
    "nombre": "ScriptHook VI – Native Script Runtime",
    "descripcion": "Mod de la web de mods.",
@@ -3520,8 +3647,8 @@
   },
   {
    "id": "guilty-pleasure-striper-model-swap-pag",
-   "nombre": "Guilty Pleasure – Striper Model Swaper – Lucia Swaper",
-   "descripcion": "Usa solo 1. El trainer tiene una función extra. El código fuente está dentro para ambos.El mod te permite cambiar a Lucia por Mandy o Vicky, permite intercambiar principalmente a las bailarinas del Strip Club por Vicky, Mandy y Lucia. El trainer añade un Jason…",
+   "nombre": "Guilty Pleasure – Striper Model Swaper",
+   "descripcion": "Usa solo 1. El entrenador tiene una función extra. La fuente está dentro para ambos.Permite intercambiar principalmente a las bailarinas de Strip Club por Vicky, Mandy y Lucia. El entrenador añade un Jason un poco con errores como bailarina.",
    "categoria": "Jugador",
    "pagina": "https://gta6-mods.fr/es/guilty-pleasure-striper-model-swaper-lucia-swaper/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1008/gallery-8f3e9955e4a5e1978a82bd570befd720/photo-b5a8c187c9d53bc29f3edc37e5ae023c.webp",
@@ -3575,15 +3702,6 @@
    "muestra": true
   },
   {
-   "id": "open-all-interiors-pag",
-   "nombre": "Open All Interiors",
-   "descripcion": "Un mod para LARP: ve a cualquier lugar del mundo del juego. Versión V1.",
-   "categoria": "Mapas",
-   "pagina": "https://gta6-mods.fr/es/open-all-interiors/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-502c7bf4a49e2db1e4e23be0b188ee77/photo-939a76beaa88aca4f061625d09e0cc1f.webp",
-   "motivo": "sin GitHub"
-  },
-  {
    "id": "palm-royale-restaurant-add-on-inte-pag",
    "nombre": "Palm Royale Restaurant [Add-On Interior]",
    "descripcion": "El Palm Royale Restaurant añade un interior de restaurante de lujo completamente nuevo a GTA VI, diseñado para escenas de cenas exclusivas, roleplay de vida nocturna y capturas cinematográficas.",
@@ -3596,7 +3714,7 @@
   {
    "id": "real-places-pag",
    "nombre": "Real Places",
-   "descripcion": "Play GTA VI with the real Florida names on your map! Vice City becomes Miami, Leonida becomes Florida, Vice-Dale County becomes Miami-Dade County, and much more.",
+   "descripcion": "¡Juega a GTA VI con los nombres reales de Florida en tu mapa! Vice City pasa a ser Miami, Leonida pasa a ser Florida, el condado de Vice-Dale pasa a ser el condado de Miami-Dade, y mucho más.",
    "categoria": "Mapas",
    "pagina": "https://gta6-mods.fr/es/real-places/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-893/gallery-d5749eb40cf454a0fc5e9b3be471c055/photo-6b35ab8f4960d272afd4b5c406c8dafc.webp",
@@ -3629,15 +3747,6 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/core-drug-dealer/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1059/gallery-5644346d23cb9e6d10fa4b6b0b2f1333/photo-717d98cb7306fe41ac025e36af74160a.webp",
-   "motivo": "sin GitHub"
-  },
-  {
-   "id": "dispatch-life-pag",
-   "nombre": "Dispatch Life",
-   "descripcion": "Trabajos, concesionarios de coches y un garaje para el modo historia de GTA VI en Larp. Hecho por HUKZSH.",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/dispatch-life/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-553/gallery-50ef2f7727472919ff12d0cab738db53/photo-0cd324a0fa2a6d261030d0824c3634e2.webp",
    "motivo": "sin GitHub"
   },
   {
@@ -3724,19 +3833,10 @@
   {
    "id": "no-quick-swap-removes-weapon-quick-pag",
    "nombre": "No Quick Swap (Removes weapon quick swapping while aiming)",
-   "descripcion": "No Quick Swap (Disable Aim + Triangle / Y Quick Weapon Swap)=============================================================",
+   "descripcion": "Sin cambio rápido (Desactiva el cambio rápido de arma con Apuntar + Triángulo / Y)=============================================================",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/no-quick-swap-removes-weapon-quick-swapping-while-aiming/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-547/gallery-1587886fc54060dd269fc2754951b4b6/photo-60b3706e6615f709817874b1e1a8d28f.webp",
-   "motivo": "sin GitHub"
-  },
-  {
-   "id": "persistent-bodyguard-pag",
-   "nombre": "Persistent Bodyguard",
-   "descripcion": "Mod de la web de mods.",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/persistent-bodyguard/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-0c49a7b1a0f94ca693b269e6cd02ffaa/photo-16b399918e9df1a01ce84259e96bc22c.webp",
    "motivo": "sin GitHub"
   },
   {
@@ -3760,19 +3860,10 @@
   {
    "id": "save-vehicles-and-trailers-anywher-pag",
    "nombre": "Save Vehicles and Trailers anywhere in the World!",
-   "descripcion": "Let’s you save cars and trailers anywhere, it saves mods (I haven’t tested mod-shop mods properly, but there should be no issue as long as you « save preset » within WorldSmith after each car you mod), as well as the boats on the trailers. However you need to…",
+   "descripcion": "Te permite guardar coches y remolques en cualquier lugar, guarda los mods del taller de mods y del trainer, pero tienes que « guardar preajuste » en WorldSmith después de cada coche que modifiques), así como las lanchas en los remolques. Sin embargo, tienes qu…",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/save-vehicles-and-trailers-anywhere/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-985/gallery-6639dc4611b92aaeec5601a0244184e0/photo-2c4d987ccd4a77b55d18a15d6a6ff1a0.webp",
-   "motivo": "sin GitHub"
-  },
-  {
-   "id": "taxi-leonida-pag",
-   "nombre": "Taxi Leonida",
-   "descripcion": "Una carrera de taxista en modo historia para GTA VI, creada con VISE. Recoge pasajeros NPC, llévalos hasta paradas junto a la acera, gana dinero del juego y desbloquea tarifas más difíciles a medida que acumulas una racha.",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/taxi-leonida/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-e90af849dca57ef1e9a5a8b8762a0b40/photo-6cbc3e3d3b99eddfb13421500559e060.webp",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-985/gallery-6639dc4611b92aaeec5601a0244184e0/photo-7173d2c124323e13bc0347695e8fc362.webp",
    "motivo": "sin GitHub"
   },
   {
@@ -3804,15 +3895,6 @@
    "motivo": "sin GitHub"
   },
   {
-   "id": "vice-menu-pag",
-   "nombre": "VICE Menu",
-   "descripcion": "Un menú de mods para el modo historia de GTA VI (compilación de Xbox Series 1.0.2.1) ejecutándose en un port para PC como Vodka o larp. Solo sin conexión.",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/vice-menu/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-2c4bb72933fa98adbb0e285315c965bf/photo-7f7f984399909b69b04e6b2141c41aef.webp",
-   "motivo": "sin GitHub"
-  },
-  {
    "id": "vice-unbound-removes-the-altitude-pag",
    "nombre": "Vice Unbound – Removes the altitude ceiling",
    "descripcion": "Elimina el límite de altitud para las aeronaves y el límite del mapa en GTA VI.",
@@ -3824,19 +3906,10 @@
   {
    "id": "vicecircuit-pag",
    "nombre": "ViceCircuit",
-   "descripcion": "Convierte las calles de Vice City y los caminos secundarios de Leonida en tu propio circuito de carreras.",
+   "descripcion": "Vice Circuit – Custom Racing & Time Trials",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/vicecircuit/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1042/gallery-aca7faebc784db3c1888ff0a49840690/photo-918b62728d3eb8bda4d0e2949e784f9d.webp",
-   "motivo": "sin GitHub"
-  },
-  {
-   "id": "vicehustling-pag",
-   "nombre": "VICEHUSTLING",
-   "descripcion": "VICEHUSTLING — el mod de tráfico de drogas para GTA VIConstruye un imperio de tráfico en modo libre. Compra al por mayor al Plug y desglósalo. Cocina tu propio producto y cultiva tu propia marihuana en casas trampa que sean tuyas. Vende a clientes que te escri…",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/vicehustling/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1145/gallery-8e338fe3d7b8bc9c6e3ebaca1170b8bf/photo-b3870f59e75b1d632c767ad11ef98472.webp",
    "motivo": "sin GitHub"
   },
   {
@@ -3847,15 +3920,6 @@
    "pagina": "https://gta6-mods.fr/es/vicejobs/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1256/gallery-33517159b3b433a9ca97d47958ba59fb/photo-e7b32360f96e38769631ccd89e9de0a3.webp",
    "motivo": "no trae ningún .asi, .dll ni script"
-  },
-  {
-   "id": "vise-street-scene-pag",
-   "nombre": "VISE Street Scene",
-   "descripcion": "Carreras callejeras de recorrido libre para GTA VI, como un script para VISE.",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/vise-street-scene/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-5d06ba6a8fbe75241188bc84c74cf994/photo-2e9632789cbb2c580849c6ccfe695d0c.webp",
-   "motivo": "sin GitHub"
   },
   {
    "id": "enable-japanese-language-setting-pag",
