@@ -145,7 +145,7 @@ def necesita(b):
     return None
 
 
-def preparar(nombre, b):
+def preparar(nombre, b, extras=()):
     # -> (zip en el orden del launcher, requiere[], motivo si no se puede)
     z = None
     if nombre.lower().endswith('.zip'):
@@ -154,7 +154,13 @@ def preparar(nombre, b):
         files = [(i.filename.replace('\\', '/'), i) for i in z.infolist() if not i.is_dir()]
     else:
         files = [(nombre, None)]
-    leer = (lambda i: z.read(i)) if z else (lambda i: b)
+    leer0 = (lambda i: z.read(i)) if z else (lambda i: b)
+    # (15-dic) .asi/.dll sueltos de la misma release (p. ej. ViceJobs: el script en un .zip y su ViceJobsBank.asi aparte)
+    tops = set(n.split('/')[0] for n, _ in files if '/' in n)
+    pre0 = (tops.pop() + '/') if len(tops) == 1 and all('/' in n for n, _ in files) else ''
+    if pre0.lower() in ('scripts/', 'plugins/', 'mods/', 'bin/'): pre0 = ''
+    for en, eb in extras: files.append((pre0 + en, ('extra', eb)))
+    leer = lambda i: i[1] if isinstance(i, tuple) and i and i[0] == 'extra' else leer0(i)
     nombres = [n for n, _ in files]
     if any(re.search(r'\.(exe|msi|bat|cmd|ps1|vbs|scr)$', n, re.I) for n in nombres):
         # (14-dic) Con instalador: se pone entero en instaladores/<carpeta> del motor; el launcher NO lo ejecuta: al
@@ -177,17 +183,18 @@ def preparar(nombre, b):
     if any(re.search(r'\.(rpf|pak|ucas|utoc)$', n, re.I) for n in nombres):
         return None, None, 'trae archivos de datos del juego'
     utiles = [(n, i) for n, i in files if re.search(r'\.(asi|dll|luau|lua|ini|json|txt|cfg|toml|png|jpg|webp|wav|ogg|mp3)$', n, re.I)]
-    codigo = [(n, i) for n, i in utiles if re.search(r'\.(asi|dll|luau)$', n, re.I)]
+    codigo = [(n, i) for n, i in utiles if re.search(r'\.(asi|dll|luau|lua)$', n, re.I)]
     if not codigo: return None, None, 'no trae ningún .asi, .dll ni script'
     pre = os.path.commonprefix([n for n, _ in utiles])
     pre = pre[:pre.rfind('/') + 1] if '/' in pre else ''
     req = set()
     for n, i in codigo:
         if n.lower().endswith('.luau'): req.add('vise')
+        elif n.lower().endswith('.lua'): req.add('vicemenu')  # (15-dic) mods Lua de ViceHook (ViceMenu)
         else:
             r = necesita(leer(i))
             if r: req.add(r)
-            elif n.lower().endswith('.asi'): req.add('kerosene')  # .asi suelto: lo carga ViceHook (viene con Kerosene)
+            elif n.lower().endswith('.asi') and not any(x.lower().endswith('.lua') for x, _ in codigo): req.add('kerosene')  # .asi suelto: lo carga ViceHook (viene con Kerosene)
     rel = [(n[len(pre):], i) for n, i in utiles]
     layout = any(n.lower().startswith(('bin/', 'mods/')) for n, _ in rel)
     out = io.BytesIO()
@@ -338,7 +345,12 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
     if not rel: return marca('no se puede', repo=repo, motivo='sin release descargable')
     if not nuevo and st.get('tag') == rel['tag_name']:
         st['mirado'] = ahora(); return False
-    zb, req, motivo = preparar(asset['name'], get(asset['browser_download_url'], raw=True))
+    extras = []
+    if asset['name'].lower().endswith('.zip'):
+        for a2 in rel.get('assets', []):
+            if a2 is not asset and re.search(r'\.(asi|dll)$', a2['name'], re.I) and a2['size'] < 30 * 1024 * 1024:
+                extras.append((a2['name'], get(a2['browser_download_url'], raw=True)))
+    zb, req, motivo = preparar(asset['name'], get(asset['browser_download_url'], raw=True), extras)
     inst = motivo.get('instalador') if isinstance(motivo, dict) else None
     if motivo and not inst: return marca('no se puede', repo=repo, tag=rel['tag_name'], motivo=motivo)
     mid = st['id'] if not nuevo else idde(tit)
@@ -346,7 +358,7 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
         while any(m['id'] == mid for m in mods): mid += '2'
     nombre = 'mod-%s-%s.zip' % (mid, datetime.now(timezone.utc).strftime('%Y%m%d%H%M%S'))
     link = subir(nombre, zb)
-    nota = {'vise': ' Necesita VISE (se activa solo).', 'kerosene': ' Necesita Kerosene (se activa solo, trae ViceHook).'}
+    nota = {'vise': ' Necesita VISE (se activa solo).', 'kerosene': ' Necesita Kerosene (se activa solo, trae ViceHook).', 'vicemenu': ' Necesita ViceMenu (se activa solo).'}
     d = 'Solo versiones larp. ' + ((desc[:220].rstrip() + ('…' if len(desc) > 220 else '')) if desc else 'Mod de la web de mods.') + ''.join(nota[r] for r in req)
     e = next((m for m in mods if m['id'] == mid), None)
     if e is None: e = {'id': mid}; mods.append(e)

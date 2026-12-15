@@ -944,17 +944,6 @@
       "desc": "Love Lock permite cambiar la relación entre Jason y Lucía directamente en el juego. En el menú hay cuatro niveles, del 1/4 al 4/4. Un punto blanco muestra el nivel actual y un resaltado rosa marca tu selección. Puedes recorrer las opciones con calma. El cambio se aplicará tras confirmarlo.",
       "motivo": "sin GitHub"
     },
-    "https://gta6-mods.fr/es/vicejobs/": {
-      "titulo": "ViceJobs",
-      "estado": "no se puede",
-      "mirado": "2026-12-15T17:07:00+00:00",
-      "categoria": "Scripts",
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1256/gallery-33517159b3b433a9ca97d47958ba59fb/photo-e7b32360f96e38769631ccd89e9de0a3.webp",
-      "desc": "ViceJobs añade cuatro trabajos secundarios a GTA VI: conductor de ambulancia, taxista, grúa de embargos y camionero de carga. Sube al vehículo adecuado y toca el claxon: la central te envía una llamada con una ruta GPS y, cuando terminas el trabajo, te pagan en efectivo. Puedes ajustar las distancias y el pago de cada trabajo en ViceMenu.",
-      "repo": "Picerus/ViceJobs",
-      "tag": "v0.7.0",
-      "motivo": "no trae ningún .asi, .dll ni script"
-    },
     "https://gta6-mods.fr/es/show-me-the-logos/": {
       "titulo": "Show Me The Logos",
       "estado": "añadido",
