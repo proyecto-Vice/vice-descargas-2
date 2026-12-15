@@ -873,7 +873,34 @@
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-985/gallery-6639dc4611b92aaeec5601a0244184e0/photo-2c4d987ccd4a77b55d18a15d6a6ff1a0.webp",
       "desc": "Let’s you save cars and trailers anywhere, it saves mods (I haven’t tested mod-shop mods properly, but there should be no issue as long as you « save preset » within WorldSmith after each car you mod), as well as the boats on the trailers. However you need to get in to the boat, mod it, then put it back on the trailer. Here’s how you save vehicles:",
       "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/smokers-menu-beta-testbuild-for-public/": {
+      "titulo": "Smokers Menu (Beta) TestBuild for Public",
+      "estado": "ya estaba",
+      "mirado": "2026-12-15T06:40:25+00:00",
+      "categoria": "Herramientas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-568/gallery-1b32e4a608f419e709773cf9b11234a5/photo-394879ebafdf4c5599059eae76cabe55.webp",
+      "repo": "ACDevkit/Kerosene"
+    },
+    "https://gta6-mods.fr/es/mandys-relove/": {
+      "titulo": "Mandys ReLove",
+      "estado": "añadido",
+      "mirado": "2026-12-15T06:40:32+00:00",
+      "categoria": "Jugador",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1060/gallery-b58ce257e8160ddc7a1051677a69bca4/photo-c687060238718870141316f5b98fa918.webp",
+      "id": "mandys-relove-web",
+      "repo": "Chaneklaus/Mandys-ReLove",
+      "tag": "v1.0.0"
+    },
+    "https://gta6-mods.fr/es/vicehustling/": {
+      "titulo": "VICEHUSTLING",
+      "estado": "no se puede",
+      "mirado": "2026-12-15T06:40:45+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1145/gallery-8e338fe3d7b8bc9c6e3ebaca1170b8bf/photo-b3870f59e75b1d632c767ad11ef98472.webp",
+      "desc": "VICEHUSTLING — el mod de tráfico de drogas para GTA VIConstruye un imperio de tráfico en modo libre. Compra al por mayor al Plug y desglósalo. Cocina tu propio producto y cultiva tu propia marihuana en casas trampa que sean tuyas. Vende a clientes que te escriben y te llaman. Mantente lejos de atracadores, trampas y la policía. Luego quítale el barrio a las bandas de la ciudad, calle por calle.",
+      "motivo": "sin GitHub"
     }
   },
-  "mirado": "2026-12-14T20:56:22+00:00"
+  "mirado": "2026-12-15T06:42:12+00:00"
 }
