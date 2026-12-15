@@ -107,6 +107,7 @@ def buscar_repo(tit):
     Solo se acepta si el nombre del repo coincide con el del mod y su descripción o temas hablan de GTA VI / VISE / Leonida."""
     n = norm(tit)
     if len(n) < 5: return []
+    time.sleep(2.5)  # la búsqueda de GitHub deja 30 por minuto
     try:
         r = get('https://api.github.com/search/repositories?q=' + urllib.parse.quote(tit + ' in:name') + '&per_page=10', api=True)
         items = json.loads(r or '{}').get('items', [])
@@ -276,7 +277,7 @@ def main():
             st = estado['mods'].get(url)
             # los que no se podían se vuelven a mirar cada semana (puede que el autor saque release)
             if st and st.get('estado') == 'ya estaba': continue
-            if st and st.get('estado') == 'no se puede' and '--todo' not in sys.argv and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).days < 7: continue
+            if st and st.get('estado') == 'no se puede' and st.get('motivo') != 'sin GitHub' and '--todo' not in sys.argv and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).days < 7: continue
             try:
                 if mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado): cambios += 1
             except Exception as e: say('!', tit, e)
