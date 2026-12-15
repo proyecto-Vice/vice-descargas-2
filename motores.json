@@ -310,10 +310,10 @@
    "nombre": "Online (menú y cooperativo, F2)",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/joeplenty/menyoo-dx12/releases/download/v4.3.0/Menyoo-DX12-v4.3.0-Windows-x64.zip",
-   "sha": "fe1ea250ff785b691837e513057045b210b65e29a9427b3563756651e3cb0782",
-   "tam": 87702223,
-   "fecha": "2026-12-14T14:06:59+00:00",
+   "url": "https://github.com/joeplenty/menyoo-dx12/releases/download/v4.3.1/Menyoo-DX12-v4.3.1-Windows-x64.zip",
+   "sha": "b10c54a61245d25622aab6ddca90e62f3e88004e08f414527b92a77dfb0a797e",
+   "tam": 92133489,
+   "fecha": "2026-12-15T17:09:15+00:00",
    "descripcion": "Solo versiones larp. F2: menú (coches, armas, jugador, mundo). F6: ir al punto marcado en el mapa. F3: VPN, tu IP, «Crear partida» y «Unirme» para jugar con amigos (los dos con este mod activado). Se actualiza solo.",
    "ini": [
     {
@@ -335,7 +335,7 @@
    "fuenteId": "1475033909",
    "fuenteZip": "^Menyoo-DX12-v.*-Windows-x64\\.zip$",
    "aplanar": true,
-   "fuenteVersion": "v4.3.0",
+   "fuenteVersion": "v4.3.1",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-dc2d5b7ba4ddc870c821f7575faba0bf/photo-c3c409d85ccaf423b11f30fad7c19652.webp",
    "tecla": {
@@ -556,13 +556,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.35.2/ModmeeCharacterEditor-0.35.2.zip",
-   "sha": "1495a70f4f0c79ec7cc185ce11670132324f331baf310bda5ab1a3f8466a1d4a",
-   "tam": 5957594,
-   "fecha": "2026-12-15T06:42:06+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.36.0/ModmeeCharacterEditor-0.36.0.zip",
+   "sha": "3c159a7a11ae05884bf691f338a9a4a8af200b50157d983c2d9a2b853edce17c",
+   "tam": 6623475,
+   "fecha": "2026-12-15T17:09:16+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.35.2",
+   "fuenteVersion": "v0.36.0",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -950,13 +950,13 @@
    "descripcion": "Solo versiones larp. Modo zombis por oleadas con armas, caja misteriosa y puntos. Cómo se usa: carga tu partida, pulsa F4, elige «Start zombie mode» y una zona. Flechas para moverte por el menú. Abrir el menú pausa a los zombis. Necesita Kerosene (se activa solo, trae ViceHook). F4 lo usa también VISE: no los tengas a la vez.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.3.0/LeonidaUndead-v1.3.0.zip",
-   "sha": "0a16bcb95893c87fa66596ce6c3f8daf5ba305b67e84b5a2acf98efae6a77b31",
-   "tam": 47249678,
-   "fecha": "2026-12-13T18:00:00Z",
+   "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.3.1/LeonidaUndead-v1.3.1.zip",
+   "sha": "839cc8d9099ad7ed1dddf9f3ba6e36fed747dcb81763a1e287977b4fd645eaba",
+   "tam": 47261406,
+   "fecha": "2026-12-15T17:09:20+00:00",
    "fuenteId": "1492708380",
    "fuenteZip": "^LeonidaUndead-.*\\.zip$",
-   "fuenteVersion": "v1.3.0",
+   "fuenteVersion": "v1.3.1",
    "categoria": "Scripts",
    "aplanar": true,
    "mapa": [
@@ -1074,13 +1074,13 @@
    "descripcion": "Solo versiones larp. Las personas de la calle hablan y reaccionan con IA. Necesita una clave de IA tuya (por ejemplo de openrouter.ai, de pago): la primera vez sale un asistente en el navegador para ponerla. En el juego: F3 y escribes a la persona que tienes delante, o mantén N y habla. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/trevaun23/ViceNET/releases/download/2.1.26/ViceNet-2.1.26-vise.zip",
-   "sha": "f69955421f59bddc312ac61618860220a99e0e0ac3135c11320429ac6bae5971",
-   "tam": 12986183,
-   "fecha": "2026-12-14T19:45:37+00:00",
+   "url": "https://github.com/trevaun23/ViceNET/releases/download/2.1.30/ViceNet-2.1.30-vise.zip",
+   "sha": "d257b2f7a951788666321f1a92375be8c8dccad8055293cb925f0410271dbfd9",
+   "tam": 13097189,
+   "fecha": "2026-12-15T17:09:21+00:00",
    "fuenteId": "1490656392",
    "fuenteZip": "^ViceNet-.*-vise\\.zip$",
-   "fuenteVersion": "2.1.26",
+   "fuenteVersion": "2.1.30",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-f72524ebb36ef7b50bd670f56990e5a1/photo-af05edf4e23a1b7c13adc71d9f078dc8.webp",
    "aplanar": true,
@@ -1495,20 +1495,20 @@
   {
    "id": "gps-heads-up-display-web",
    "nombre": "GPS Heads-Up Display",
-   "descripcion": "Solo versiones larp. Pinta tu ruta del GPS sobre la carretera: flechas brillantes que te marcan por dónde ir en cada giro, cruce y salida de autopista. Cómo se usa: pon un destino en el mapa y salen solas. F7 las enciende o las apaga. Necesita VISE (se activa solo).",
+   "descripcion": "Solo versiones larp. Deja de entrecerrar los ojos ante el minimapa. GPS HUD pinta tu ruta directamente sobre las calles de Vice City: un rastro de chevrones brillantes en la carretera que tienes delante que te muestra adónde ir, en cada curv… Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gps-heads-up-display-web-20261214160428.zip",
-   "sha": "c213ecfde753d780edb6da676206a3f008c5f27f061bad50ac4576809c0ff8b8",
-   "tam": 177958,
-   "archivo": "mod-gps-heads-up-display-web-20261214160428.zip",
-   "fecha": "2026-12-14T16:04:30Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gps-heads-up-display-web-20261215170753.zip",
+   "sha": "308ccb63d5e76a6034a7c0562281823c381d0630b918761a4769b8d945256dae",
+   "tam": 175619,
+   "archivo": "mod-gps-heads-up-display-web-20261215170753.zip",
+   "fecha": "2026-12-15T17:07:54Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-916/gallery-9882529146e305ca57d840f1220a0c78/photo-91809c9a8452bd6927a8f4691c7ed295.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/gps-heads-up-display/",
     "repo": "garuspl/gta6-gps-hud",
-    "tag": "v1.3.0"
+    "tag": "v1.4.0"
    },
    "requiere": [
     "vise"
@@ -1793,22 +1793,22 @@
    "descripcion": "Solo versiones larp. Leonida Voices es un mod de GTA VI que te permite hablar con cualquier PNJ con tu propio micrófono. Mantén pulsada una tecla, di lo que quieras y la persona que tienes delante responde en voz alta con su propia voz y ace… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-leonida-voices-web-20261214200957.zip",
-   "sha": "c915f11ba8ec3060072a7017fe7d4160362676e889f9e5a0d3bd0f60ba75518d",
-   "tam": 920432,
-   "archivo": "mod-leonida-voices-web-20261214200957.zip",
-   "fecha": "2026-12-14T20:09:59Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-leonida-voices-web-20261215170727.zip",
+   "sha": "250118e9d968c8ef66905975701086198338f5fb08d34f5c037b4e10f90d95e9",
+   "tam": 1334786,
+   "archivo": "mod-leonida-voices-web-20261215170727.zip",
+   "fecha": "2026-12-15T17:07:29Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-ed558194309bc739d937c0888175e76c/photo-36732728ece8b04652841a780421009d.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/leonida-voices/",
     "repo": "ssyst3mfr/leonida-voices",
-    "tag": "v1.1.3"
+    "tag": "v1.3.0"
    },
    "instalador": true,
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
-    "abrir": "instaladores/LeonidaVoices-v1-1-3/mods/LeonidaVoices/service/install.bat"
+    "abrir": "instaladores/LeonidaVoices-v1-3-0/mods/LeonidaVoices/service/install.bat"
    }
   },
   {
@@ -1886,25 +1886,25 @@
   {
    "id": "gta-vi-lithuanian-translation-web",
    "nombre": "GTA VI Lithuanian Translation",
-   "descripcion": "Solo versiones larp. Unofficial GTA VI Lithuanian language translation mod (beta 0.4.15), intended for the Xbox Series X|S copy running in a Windows environment via LARP (CNF) or Vodka. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "descripcion": "Solo versiones larp. Mod de traducción no oficial al lituano de GTA VI (beta 0.4.15), destinado a la copia de Xbox Series X|S ejecutada en un entorno Windows mediante LARP (CNF) o Vodka. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gta-vi-lithuanian-translation-web-20261214201302.zip",
-   "sha": "063ca647934d35cfef79d706c94fd842d50080e1a1dc8042cb0e087e50a55a01",
-   "tam": 15497560,
-   "archivo": "mod-gta-vi-lithuanian-translation-web-20261214201302.zip",
-   "fecha": "2026-12-14T20:13:07Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gta-vi-lithuanian-translation-web-20261215170825.zip",
+   "sha": "f74b9932c8f38c5b3a1be13c4edfe66dae11e3985e54d72d0acbccba4a06222c",
+   "tam": 15362358,
+   "archivo": "mod-gta-vi-lithuanian-translation-web-20261215170825.zip",
+   "fecha": "2026-12-15T17:08:28Z",
    "categoria": "Varios",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-2c240daab5d638688e067f7c232e3c95/photo-782ad92c189d70f5fa9a2c1b8bb43727.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/gta-vi-lithuanian-translation/",
     "repo": "pauliusmed/gta-kaunas-2",
-    "tag": "v0.4.15"
+    "tag": "v0.4.17"
    },
    "instalador": true,
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
-    "abrir": "instaladores/gta-kaunas-2-v0-4-15/GTA KAUNAS 2.cmd"
+    "abrir": "instaladores/gta-kaunas-2-v0-4-17/GTA KAUNAS 2.cmd"
    }
   },
   {
@@ -1927,6 +1927,52 @@
    },
    "requiere": [
     "vise"
+   ]
+  },
+  {
+   "id": "show-me-the-logos-web",
+   "nombre": "Show Me The Logos",
+   "descripcion": "Solo versiones larp. Show Me The Logos es un plugin/script para Grand Theft Auto VI que cambia el comportamiento de los logotipos de distrito para que aparezcan cada vez que se entra en un distrito en lugar de solo la primera vez. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-show-me-the-logos-web-20261215170706.zip",
+   "sha": "e20f8db35e8849269dedff04f320b1f645fa6f1176c7fcd350882454846507fc",
+   "tam": 228727,
+   "archivo": "mod-show-me-the-logos-web-20261215170706.zip",
+   "fecha": "2026-12-15T17:07:10Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-8110bbfea0a85e13bf2b33214464218c/photo-4f9604203aac3f79936b7d2c9f887396.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/show-me-the-logos/",
+    "repo": "rubidadium/show-me-the-logos",
+    "tag": "1.0.0"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/SMTL-1-0-0-win-64/Uninstall.cmd"
+   }
+  },
+  {
+   "id": "fight-club-vi-web",
+   "nombre": "FIGHT CLUB VI",
+   "descripcion": "Solo versiones larp. Después de las 10 PM tres lugares cobran vida: llega la gente, se encienden las luces y arranca la radio. Habla con Abel y entra. Sin menús. Sin entrenador. Solo tú y la tarjeta. Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-fight-club-vi-web-20261215170717.zip",
+   "sha": "86faf4c6cdb922f705b1a044a7eb91746e7f3b397be31d0ef492646617d6f41d",
+   "tam": 2853371,
+   "archivo": "mod-fight-club-vi-web-20261215170717.zip",
+   "fecha": "2026-12-15T17:07:18Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-548/gallery-a17924ef1f8f168f1c46fd3032f10637/photo-629628ef81463f0d15e50c7e2421f206.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/fight-club-vi/",
+    "repo": "eyedeuh/Fight-Club-VI",
+    "tag": "v0.3.1-beta"
+   },
+   "requiere": [
+    "kerosene"
    ]
   }
  ],
@@ -1971,20 +2017,20 @@
    {
     "id": "model-replacement",
     "nombre": "Model Replacement",
-    "version": "0.3.24",
+    "version": "0.4.0",
     "autor": "VIper Community",
-    "descripcion": "Cambia cualquier personaje, NPC o coche (menú F8): pon otro modelo (Jason, Lucía, Mandy, Vickie o cualquier persona o vehículo) con ropa fija, ponle a cualquiera un look guardado con Appearance Menu (también a alguien cercano que elijas). El personaje cambiado sigue haciendo lo mismo que el original (una bailarina sigue bailando y sus frases mueven la cara nueva)…",
+    "descripcion": "Replace any character, NPC or vehicle (F8 menu) or play as any story character with their real native body and skeleton: Protagonist Swap (Own Skeleton) across the full 350+ story cast & all peds with full weapons/health/HUD/driving/combat, Keep Protagonist Voice vs Target Character Voice toggle, and automatic cutscene/mission/respawn safety; plus model -> model swaps, forced outfits, Appearance M",
     "archivo": "viper_model_replacement.dll",
-    "url": "https://viper-mods.com/mods/viper_model_replacement.dll?v=0.3.24",
-    "sha": "cd897e5620246422a055bf1c08424cad8a216831a5cb0d12a6d0166f25b143e6",
-    "tam": 2227200,
+    "url": "https://viper-mods.com/mods/viper_model_replacement.dll?v=0.4.0",
+    "sha": "3c22c00757489378620551f1315f5a629bf29f3157f6710f0dd1cde29696adc2",
+    "tam": 2314240,
     "categoria": "Apariencia y modelos",
     "licencia": "LGPL-2.1-or-later",
     "fuente": "https://github.com/viper-mods/mod-model-replacement",
     "tambien": [
      "Vehículos"
     ],
-    "foto": "https://viper-mods.com/thumbnails/model-replacement.jpg?v=0.3.24"
+    "foto": "https://viper-mods.com/thumbnails/model-replacement.jpg?v=0.4.0"
    },
    {
     "id": "appearance-menu",
@@ -2005,24 +2051,6 @@
      "Mandos y controles"
     ],
     "foto": "https://viper-mods.com/thumbnails/appearance-menu.png?v=0.1.21"
-   },
-   {
-    "id": "outfit-lock",
-    "nombre": "Outfit Tools",
-    "version": "0.5.18",
-    "autor": "VIper Community",
-    "descripcion": "Herramientas de ropa: bloquear conjunto, capas de ropa mejores y quitar prendas a NPC, todo en un menú con F7 (Num 5 abre directamente el de los NPC). Cada parte se puede encender o apagar y se conservan tus ajustes y conjuntos. Menús en 21 idiomas (usa el idioma elegido en VIper)…",
-    "archivo": "viper_outfit_lock.dll",
-    "url": "https://viper-mods.com/mods/viper_outfit_lock.dll?v=0.5.18",
-    "sha": "67013719db4764f1d277b601d7db57ff52773be116c2bf0e14a3df7ecc8830be",
-    "tam": 2452992,
-    "categoria": "Apariencia y modelos",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-outfit-lock",
-    "tambien": [
-     "Jugabilidad y combate"
-    ],
-    "foto": "https://viper-mods.com/thumbnails/outfit-lock.jpg?v=0.5.18"
    },
    {
     "id": "epoch-menu",
@@ -2163,6 +2191,46 @@
     "foto": "https://viper-mods.com/thumbnails/local-music-player.jpg?v=0.1.0"
    },
    {
+    "id": "safehouses",
+    "nombre": "Safehouses",
+    "version": "0.3.0",
+    "autor": "VIper Team",
+    "descripcion": "Claim any house, motel, or interior as a persistent safehouse with map blips, Sprint Indoors (bypass forced slow-walk inside safehouses, hotels, and interiors), Instant Hotel Lobby <-> Room Elevator-Skip Fast Travel (for Ch.4 Hotel Suite 701 plus any custom linked lobby entrance), Sleep & Autosave, Wardrobe (3 outfit slots + clothing editor), Heal & Ammo Refill, Interior NPC Clearing, Driveway Veh Cómo se usa: Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ve a una casa o interior y márcala como escondite desde el menú.",
+    "archivo": "viper_safehouses.dll",
+    "url": "https://viper-mods.com/mods/viper_safehouses.dll?v=0.3.0",
+    "sha": "f8e1ba2cf65021ec8863eb65b331ee3c4487b22ba3a2ae92d0ed54333d2f4f4a",
+    "tam": 782848,
+    "categoria": "Apariencia y modelos",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-safehouses",
+    "tambien": [
+     "Vehículos",
+     "Jugabilidad y combate",
+     "Rol, policía y crimen",
+     "Herramientas y mapas"
+    ],
+    "foto": "https://viper-mods.com/thumbnails/safehouses.jpg?v=0.3.0"
+   },
+   {
+    "id": "leonida-first-response",
+    "nombre": "Leonida First Response (LFR)",
+    "version": "0.4.0",
+    "autor": "VIper Team",
+    "descripcion": "A full police career for GTA VI with 911 calls built in. Go on duty with 4 Leonida patrol stations, a 3-stage emergency lighting & siren controller (silent lights, Wail/Yelp/Priority tones, horn-over-siren, Code-3 traffic clearing), 10-code radio dispatch, scored traffic stops with persisted officer rank & reputation, prisoner transport units, precinct booking drop-offs, and a live Court Docket. O Cómo se usa: Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ahí empiezas el servicio, el uniforme y los coches. La tecla 9 llama al 911.",
+    "archivo": "viper_lfr.dll",
+    "url": "https://viper-mods.com/mods/viper_lfr.dll?v=0.4.0",
+    "sha": "c82cd3743db5aba941af1b7dd66352a7e65521a18e6a0ecb82a1a98a1bdec0c3",
+    "tam": 916480,
+    "categoria": "Rol, policía y crimen",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-leonida-first-response",
+    "tambien": [
+     "Música y radio",
+     "Mandos y controles"
+    ],
+    "foto": "https://viper-mods.com/thumbnails/leonida-first-response.jpg?v=0.4.0"
+   },
+   {
     "id": "viper-fps",
     "nombre": "Viper FPS",
     "version": "1.0.0",
@@ -2178,44 +2246,22 @@
     "foto": "https://viper-mods.com/mods/viper-fps-thumb.png?v=1.0.0"
    },
    {
-    "id": "safehouses",
-    "nombre": "Safehouses",
+    "id": "vehicle-tracker-remover",
+    "nombre": "Vehicle Tracker Remover",
     "version": "0.2.7",
-    "autor": "VIper Team",
-    "descripcion": "Convierte cualquier casa o interior en tu escondite: marca en el mapa, dormir y guardar partida, armario (3 conjuntos y editor de ropa), curarte y recargar munición, vaciar el interior de NPC y que los coches de la entrada se queden. Incluye la suite 701 del hotel del capítulo 4 con ascensor. Cómo se usa: Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ve a una casa o interior y márcala como escondite desde el menú.",
-    "archivo": "viper_safehouses.dll",
-    "url": "https://viper-mods.com/mods/viper_safehouses.dll?v=0.2.7",
-    "sha": "f57c45d87e792ff641fd4fda713d66b8981d7cb175ecc14ca0b4a144f7bccfe3",
-    "tam": 748032,
-    "categoria": "Apariencia y modelos",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-safehouses",
-    "tambien": [
-     "Vehículos",
-     "Jugabilidad y combate",
-     "Rol, policía y crimen",
-     "Herramientas y mapas"
-    ],
-    "foto": "https://viper-mods.com/thumbnails/safehouses.jpg?v=0.2.7"
-   },
-   {
-    "id": "leonida-first-response",
-    "nombre": "Leonida First Response (LFR)",
-    "version": "0.3.7",
-    "autor": "VIper Team",
-    "descripcion": "Carrera de policía con llamadas al 911. Ponte el uniforme, saca coches de policía, SWAT, bomberos y ambulancia, haz controles de tráfico, detén y ficha sospechosos, atiende avisos y pide refuerzos. Fuera de servicio, marca el 911 (9) y una patrulla viene de verdad; pulsa 9 dos veces para mandarla a tu punto marcado. Llamar nunca te da estrellas. Cómo se usa: Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ahí empiezas el servicio, el uniforme y los coches. La tecla 9 llama al 911.",
-    "archivo": "viper_lfr.dll",
-    "url": "https://viper-mods.com/mods/viper_lfr.dll?v=0.3.7",
-    "sha": "33d759e37d1d6b9ed40b984efad1afc5b3714d689c75316188f53193866a3905",
-    "tam": 857600,
+    "autor": "□ΞnCrypTΞD□ (@.encryptedstudios)",
+    "descripcion": "Quita localizadores, inmovilizadores y alarmas de cualquier coche robado o restringido con un clic (o solo al subirte). También registrarlo como coche personal (tuyo, se guarda en el garaje, no te lo roban y sale en el mapa).",
+    "archivo": "viper_vehicle_tracker_remover.dll",
+    "url": "https://viper-mods.com/mods/viper_vehicle_tracker_remover.dll?v=0.2.7",
+    "sha": "c2a35cf35299019a9e4ce5b5080f6ba5ea04f5a522f33d1558aa9e0539daa238",
+    "tam": 670208,
     "categoria": "Vehículos",
     "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-leonida-first-response",
+    "fuente": "https://github.com/viper-mods/mod-vehicle-tracker-remover",
     "tambien": [
-     "Rol, policía y crimen",
      "Herramientas y mapas"
     ],
-    "foto": "https://viper-mods.com/thumbnails/leonida-first-response.jpg?v=0.3.7"
+    "foto": "https://viper-mods.com/thumbnails/vehicle-tracker-remover.jpg?v=0.2.7"
    },
    {
     "id": "remove-flight-ceiling",
@@ -2237,6 +2283,21 @@
     "foto": "https://viper-mods.com/thumbnails/remove-flight-ceiling.jpg?v=0.6.3"
    },
    {
+    "id": "controls",
+    "nombre": "Controls",
+    "version": "0.1.3",
+    "autor": "Edit by Anna for (Viper Mods)",
+    "descripcion": "Controles de teclado y ratón de verdad, con ajustes de la cámara con el ratón. Asigna teclas y botones a las acciones del propio juego con tres distribuciones, avisos de teclas en pantalla, y sensibilidad, aceleración, ayuda al apuntar, ganancia vertical, suavizado, zona muerta e invertir eje Y en el panel de ajustes. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. Las teclas, la sensibilidad del ratón y el resto se cambian en su panel de ajustes de VIper.",
+    "archivo": "viper_kbm.dll",
+    "url": "https://viper-mods.com/mods/viper_kbm.dll?v=0.1.3",
+    "sha": "f52a4e16402d90e02e1d602c915257799899e6926174375086372217b2889771",
+    "tam": 1040384,
+    "categoria": "Mandos y controles",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-controls",
+    "foto": "https://viper-mods.com/thumbnails/controls.png?v=0.1.3"
+   },
+   {
     "id": "squirtles-viper-trainer",
     "nombre": "Squirtles VIper Trainer",
     "version": "1.0.0",
@@ -2250,24 +2311,6 @@
     "licencia": "",
     "fuente": "",
     "foto": "https://viper-mods.com/thumbnails/squirtles-viper-trainer.png?v=1.0.0"
-   },
-   {
-    "id": "vehicle-tracker-remover",
-    "nombre": "Vehicle Tracker Remover",
-    "version": "0.2.7",
-    "autor": "□ΞnCrypTΞD□ (@.encryptedstudios)",
-    "descripcion": "Quita localizadores, inmovilizadores y alarmas de cualquier coche robado o restringido con un clic (o solo al subirte). También registrarlo como coche personal (tuyo, se guarda en el garaje, no te lo roban y sale en el mapa).",
-    "archivo": "viper_vehicle_tracker_remover.dll",
-    "url": "https://viper-mods.com/mods/viper_vehicle_tracker_remover.dll?v=0.2.7",
-    "sha": "c2a35cf35299019a9e4ce5b5080f6ba5ea04f5a522f33d1558aa9e0539daa238",
-    "tam": 670208,
-    "categoria": "Vehículos",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-vehicle-tracker-remover",
-    "tambien": [
-     "Herramientas y mapas"
-    ],
-    "foto": "https://viper-mods.com/thumbnails/vehicle-tracker-remover.jpg?v=0.2.7"
    },
    {
     "id": "max-fitness-stats",
@@ -2303,21 +2346,6 @@
     "foto": "https://viper-mods.com/thumbnails/kyoda-s-better-bodyguard.jpg?v=1.1.1"
    },
    {
-    "id": "controls",
-    "nombre": "Controls",
-    "version": "0.1.3",
-    "autor": "Edit by Anna for (Viper Mods)",
-    "descripcion": "Controles de teclado y ratón de verdad, con ajustes de la cámara con el ratón. Asigna teclas y botones a las acciones del propio juego con tres distribuciones, avisos de teclas en pantalla, y sensibilidad, aceleración, ayuda al apuntar, ganancia vertical, suavizado, zona muerta e invertir eje Y en el panel de ajustes. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. Las teclas, la sensibilidad del ratón y el resto se cambian en su panel de ajustes de VIper.",
-    "archivo": "viper_kbm.dll",
-    "url": "https://viper-mods.com/mods/viper_kbm.dll?v=0.1.3",
-    "sha": "f52a4e16402d90e02e1d602c915257799899e6926174375086372217b2889771",
-    "tam": 1040384,
-    "categoria": "Mandos y controles",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-controls",
-    "foto": "https://viper-mods.com/thumbnails/controls.png?v=0.1.3"
-   },
-   {
     "id": "bank-balance-editor",
     "nombre": "Bank Balance Editor",
     "version": "0.1.10",
@@ -2337,6 +2365,21 @@
     "foto": "https://viper-mods.com/thumbnails/bank-balance-editor.jpg?v=0.1.10"
    },
    {
+    "id": "weather-fix",
+    "nombre": "Weather Fix (Story Seasons)",
+    "version": "0.2.1",
+    "autor": "VIper Community",
+    "descripcion": "Deja funcionar el clima del propio juego en la versión 1.0.2.1. El juego elige el tiempo de cada día según la estación del capítulo al que has llegado (invierno, primavera, verano, otoño), pero en la 1.0.2.1 nunca sale del invierno casi despejado del primer capítulo y parece que siempre hace sol. Este mod hace esa elección de estación que el juego se salta… Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. El tiempo cambia según la estación del capítulo en el que vas.",
+    "archivo": "viper_weather_fix.dll",
+    "url": "https://viper-mods.com/mods/viper_weather_fix.dll?v=0.2.1",
+    "sha": "0141eb058ad4c2f89c4d71a808f0f8232d0fe760400c1f752159a84b6f6a607f",
+    "tam": 615424,
+    "categoria": "Jugabilidad y combate",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-weather-fix",
+    "foto": "https://viper-mods.com/thumbnails/weather-fix.jpg?v=0.2.1"
+   },
+   {
     "id": "fpv-drone",
     "nombre": "FPV Drone",
     "version": "0.1.0",
@@ -2352,38 +2395,22 @@
     "foto": "https://viper-mods.com/thumbnails/fpv-drone.png?v=0.1.0"
    },
    {
-    "id": "crime-syndicate",
-    "nombre": "Crime Syndicate",
-    "version": "0.7.1",
+    "id": "manual-transmission",
+    "nombre": "Manual Transmission",
+    "version": "0.4.21",
     "autor": "VIper Community",
-    "descripcion": "Dirige tu propia banda con un móvil SYNDICATE OS en 3D en la mano (cruceta arriba o flecha arriba para abrirlo, LB/RB o Q/E para las pestañas, A/X/Intro para elegir, B/Círculo/Retroceso para cerrar; también tiene el menú de siempre). Recluta hasta 96 soldados, pide refuerzos y haz golpes de alto riesgo (el del yate y el del avión militar)…",
-    "archivo": "viper_crime_syndicate.dll",
-    "url": "https://viper-mods.com/mods/viper_crime_syndicate.dll?v=0.7.1",
-    "sha": "f624d415989a3adc9b8dc6d2ba40186f2468971f9b3035d5df980427bf05c6ac",
-    "tam": 2093056,
-    "categoria": "Trainers y menús",
+    "descripcion": "Cambio manual completo: marchas R/N/1-8 de verdad, golpe de gas al reducir, punto muerto con sonido del motor, petardeos y humo negro del escape según la carga, embrague automático o manual con calado (L1/LB o R1/RB en el mando), configuraciones de mando…",
+    "archivo": "viper_manual_transmission.dll",
+    "url": "https://viper-mods.com/mods/viper_manual_transmission.dll?v=0.4.21",
+    "sha": "998d8a1a2ae7b0ee2ba6f8c29f6c64268bd914c7002918562df483ff9aa2c11c",
+    "tam": 671744,
+    "categoria": "Vehículos",
     "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-crime-syndicate",
+    "fuente": "https://github.com/viper-mods/mod-manual-transmission",
     "tambien": [
-     "Jugabilidad y combate",
-     "Rol, policía y crimen"
+     "Mandos y controles"
     ],
-    "foto": "https://viper-mods.com/thumbnails/crime-syndicate.jpg?v=0.7.1"
-   },
-   {
-    "id": "weather-fix",
-    "nombre": "Weather Fix (Story Seasons)",
-    "version": "0.2.1",
-    "autor": "VIper Community",
-    "descripcion": "Deja funcionar el clima del propio juego en la versión 1.0.2.1. El juego elige el tiempo de cada día según la estación del capítulo al que has llegado (invierno, primavera, verano, otoño), pero en la 1.0.2.1 nunca sale del invierno casi despejado del primer capítulo y parece que siempre hace sol. Este mod hace esa elección de estación que el juego se salta… Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. El tiempo cambia según la estación del capítulo en el que vas.",
-    "archivo": "viper_weather_fix.dll",
-    "url": "https://viper-mods.com/mods/viper_weather_fix.dll?v=0.2.1",
-    "sha": "0141eb058ad4c2f89c4d71a808f0f8232d0fe760400c1f752159a84b6f6a607f",
-    "tam": 615424,
-    "categoria": "Jugabilidad y combate",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-weather-fix",
-    "foto": "https://viper-mods.com/thumbnails/weather-fix.jpg?v=0.2.1"
+    "foto": "https://viper-mods.com/thumbnails/manual-transmission.jpg?v=0.4.21"
    },
    {
     "id": "collectibles-highlighter",
@@ -2419,24 +2446,6 @@
     "foto": "https://viper-mods.com/thumbnails/mission-selector.jpg?v=0.1.9"
    },
    {
-    "id": "manual-transmission",
-    "nombre": "Manual Transmission",
-    "version": "0.4.21",
-    "autor": "VIper Community",
-    "descripcion": "Cambio manual completo: marchas R/N/1-8 de verdad, golpe de gas al reducir, punto muerto con sonido del motor, petardeos y humo negro del escape según la carga, embrague automático o manual con calado (L1/LB o R1/RB en el mando), configuraciones de mando…",
-    "archivo": "viper_manual_transmission.dll",
-    "url": "https://viper-mods.com/mods/viper_manual_transmission.dll?v=0.4.21",
-    "sha": "998d8a1a2ae7b0ee2ba6f8c29f6c64268bd914c7002918562df483ff9aa2c11c",
-    "tam": 671744,
-    "categoria": "Vehículos",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-manual-transmission",
-    "tambien": [
-     "Mandos y controles"
-    ],
-    "foto": "https://viper-mods.com/thumbnails/manual-transmission.jpg?v=0.4.21"
-   },
-   {
     "id": "weapon-cycle",
     "nombre": "Weapon Loadout Switcher",
     "version": "0.1.9",
@@ -2456,6 +2465,21 @@
     "foto": "https://viper-mods.com/thumbnails/weapon-cycle.jpg?v=0.1.9"
    },
    {
+    "id": "dual-wield",
+    "nombre": "Dual Wield (Shoot 2 Guns)",
+    "version": "0.2.10",
+    "autor": "VIper Community",
+    "descripcion": "Dispara dos armas a la vez, con la segunda visible en la mano izquierda. Se queda en tu mano al estar quieto, andar, apuntar y disparar (sujeta como la de la derecha, en espejo), se alinea al apuntar y copia las texturas de la otra. Elige cualquier arma para la izquierda o repite la que llevas; perfiles de agarre automático, pistola, subfusil y rifle con ajuste fino… Cómo se usa: Apunta y dispara como siempre: la segunda arma va en la mano izquierda. Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ahí eliges el arma de la izquierda.",
+    "archivo": "viper_dual_wield.dll",
+    "url": "https://viper-mods.com/mods/viper_dual_wield.dll?v=0.2.10",
+    "sha": "2b073ea45a588fff1581c1fd24334129ac218c3d342fbd41314459451d7597e8",
+    "tam": 710656,
+    "categoria": "Armas",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-dual-wield",
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
     "id": "driveby-any-weapon",
     "nombre": "Drive-By Any Weapon",
     "version": "0.3.1",
@@ -2472,21 +2496,6 @@
      "Armas"
     ],
     "foto": "https://viper-mods.com/thumbnails/driveby-any-weapon.jpg?v=0.3.1"
-   },
-   {
-    "id": "dual-wield",
-    "nombre": "Dual Wield (Shoot 2 Guns)",
-    "version": "0.2.10",
-    "autor": "VIper Community",
-    "descripcion": "Dispara dos armas a la vez, con la segunda visible en la mano izquierda. Se queda en tu mano al estar quieto, andar, apuntar y disparar (sujeta como la de la derecha, en espejo), se alinea al apuntar y copia las texturas de la otra. Elige cualquier arma para la izquierda o repite la que llevas; perfiles de agarre automático, pistola, subfusil y rifle con ajuste fino… Cómo se usa: Apunta y dispara como siempre: la segunda arma va en la mano izquierda. Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ahí eliges el arma de la izquierda.",
-    "archivo": "viper_dual_wield.dll",
-    "url": "https://viper-mods.com/mods/viper_dual_wield.dll?v=0.2.10",
-    "sha": "2b073ea45a588fff1581c1fd24334129ac218c3d342fbd41314459451d7597e8",
-    "tam": 710656,
-    "categoria": "Armas",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-dual-wield",
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
     "id": "viper-vr",
@@ -2545,6 +2554,26 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
+    "id": "dive-and-shoot",
+    "nombre": "Dive & Shoot (Max Payne Shootdodge)",
+    "version": "0.1.19",
+    "autor": "VIper Community",
+    "descripcion": "Salto en cámara lenta al estilo Max Payne y voltereta táctica de 360° disparando. Se hace con Apuntar + Saltar (clic derecho + Espacio, LT+A o L2+X), Correr + Apuntar + Saltar, o la tecla 1 (se puede cambiar), hacia delante, a los lados o hacia atrás, disparando balas de verdad con tu arma hacia la mira (con el sonido, el fogonazo y las trazadoras del juego)…",
+    "archivo": "viper_dive_and_shoot.dll",
+    "url": "https://viper-mods.com/mods/viper_dive_and_shoot.dll?v=0.1.19",
+    "sha": "5f2e59dcfa5dbe497337e6f787cb91d3fd91f91b251f5aeb1199348e5fadf015",
+    "tam": 751104,
+    "categoria": "Jugabilidad y combate",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-dive-and-shoot",
+    "tambien": [
+     "Armas",
+     "Música y radio",
+     "Mandos y controles"
+    ],
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
     "id": "no-hunger",
     "nombre": "No Hunger",
     "version": "0.2.8",
@@ -2557,82 +2586,6 @@
     "categoria": "Jugabilidad y combate",
     "licencia": "GPL-3.0-or-later",
     "fuente": "https://github.com/viper-mods/mod-no-hunger",
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
-    "id": "dive-and-shoot",
-    "nombre": "Dive & Shoot (Max Payne Shootdodge)",
-    "version": "0.1.18",
-    "autor": "VIper Community",
-    "descripcion": "Salto en cámara lenta al estilo Max Payne y voltereta táctica de 360° disparando. Se hace con Apuntar + Saltar (clic derecho + Espacio, LT+A o L2+X), Correr + Apuntar + Saltar, o la tecla 1 (se puede cambiar), hacia delante, a los lados o hacia atrás, disparando balas de verdad con tu arma hacia la mira (con el sonido, el fogonazo y las trazadoras del juego)…",
-    "archivo": "viper_dive_and_shoot.dll",
-    "url": "https://viper-mods.com/mods/viper_dive_and_shoot.dll?v=0.1.18",
-    "sha": "0475a92d6c06ad24a5b55aac4b0fde95cee49132bd87fc7caee7f71b1801b011",
-    "tam": 750592,
-    "categoria": "Jugabilidad y combate",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-dive-and-shoot",
-    "tambien": [
-     "Armas",
-     "Música y radio",
-     "Mandos y controles"
-    ],
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
-    "id": "paired-anim-player",
-    "nombre": "Paired Anim Player",
-    "version": "0.1.6",
-    "autor": "VIper Team",
-    "descripcion": "Reproduce animaciones sincronizadas de dos personas (y sirve para probarlas). Fija a una pareja, pon los nombres de las animaciones o sus códigos 0x… en el launcher, alinea y congela a los dos sin que choquen y reproduce animaciones y gestos sincronizados (menú F11).",
-    "archivo": "viper_paired_anim.dll",
-    "url": "https://viper-mods.com/mods/viper_paired_anim.dll?v=0.1.6",
-    "sha": "bad1c0e961d4449a595c472e2b96dc8dc940bb67c82f39fda829473e8bb11b31",
-    "tam": 662528,
-    "categoria": "Apariencia y modelos",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-paired-anim-player",
-    "tambien": [
-     "Jugabilidad y combate",
-     "Cooperativo",
-     "Herramientas y mapas"
-    ],
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
-    "id": "enemy-marker",
-    "nombre": "Enemy, Cop & Gang Radar Marker",
-    "version": "0.2.10",
-    "autor": "VIper Community",
-    "descripcion": "Busca y marca a todos los enemigos, policías y SWAT, pandilleros, enemigos de misión y perros guardianes o policía (K9) a 25-150 m, con puntos de colores en el minimapa y marcas encima de sus cabezas en 3D que se ven a través de paredes y en modo concentración (funciona en Darner, LARP y VIctory)… Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. Las marcas salen en el minimapa y encima de las cabezas; la distancia se cambia en su menú (F5 a F12).",
-    "archivo": "viper_enemy_marker.dll",
-    "url": "https://viper-mods.com/mods/viper_enemy_marker.dll?v=0.2.10",
-    "sha": "d28fe92da053953c73c006f9ecc11d09e7711947d0de2f5a8f288f96e867d9a8",
-    "tam": 780800,
-    "categoria": "Vehículos",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-enemy-marker",
-    "tambien": [
-     "Jugabilidad y combate"
-    ],
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
-    "id": "partner-loot",
-    "nombre": "Partner Interactions",
-    "version": "0.2.7",
-    "autor": "VIper Community",
-    "descripcion": "Todo lo que haces con tu pareja (Lucía, Jason o un acompañante) en un menú. Saquear (7): mándala a coger dinero, objetos, vitrinas de joyas rotas y botín de interiores cerca, con saqueo automático al robar, radio de búsqueda y reagrupar o parar al instante. Bofetada y relación (8): una bofetada de broma con animaciones del juego y reacciones según cómo os llevéis…",
-    "archivo": "viper_partner_loot.dll",
-    "url": "https://viper-mods.com/mods/viper_partner_loot.dll?v=0.2.7",
-    "sha": "7b7024e4b8143c0f9c1ecfd19e8d7168d1de2b0161575d801aa92c726143d05d",
-    "tam": 728576,
-    "categoria": "Jugabilidad y combate",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-partner-loot",
-    "tambien": [
-     "Cooperativo"
-    ],
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
@@ -2658,18 +2611,59 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
-    "id": "fps-balance",
-    "nombre": "fps balance",
-    "version": "0.1.0",
-    "autor": "robinioheimer",
-    "descripcion": "Equilibra los FPS. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada.",
-    "archivo": "viper_fps_balance.dll",
-    "url": "https://viper-mods.com/mods/viper_fps_balance.dll?v=0.1.0",
-    "sha": "6680eb83848dbbda50e18f4e104664b19a14d27386b6c3dfe3bbad1d6f30d4c9",
-    "tam": 246784,
-    "categoria": "FPS y rendimiento",
-    "licencia": "",
-    "fuente": "",
+    "id": "paired-anim-player",
+    "nombre": "Paired Anim Player",
+    "version": "0.1.6",
+    "autor": "VIper Team",
+    "descripcion": "Reproduce animaciones sincronizadas de dos personas (y sirve para probarlas). Fija a una pareja, pon los nombres de las animaciones o sus códigos 0x… en el launcher, alinea y congela a los dos sin que choquen y reproduce animaciones y gestos sincronizados (menú F11).",
+    "archivo": "viper_paired_anim.dll",
+    "url": "https://viper-mods.com/mods/viper_paired_anim.dll?v=0.1.6",
+    "sha": "bad1c0e961d4449a595c472e2b96dc8dc940bb67c82f39fda829473e8bb11b31",
+    "tam": 662528,
+    "categoria": "Apariencia y modelos",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-paired-anim-player",
+    "tambien": [
+     "Jugabilidad y combate",
+     "Cooperativo",
+     "Herramientas y mapas"
+    ],
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
+    "id": "partner-loot",
+    "nombre": "Partner Interactions",
+    "version": "0.2.7",
+    "autor": "VIper Community",
+    "descripcion": "Todo lo que haces con tu pareja (Lucía, Jason o un acompañante) en un menú. Saquear (7): mándala a coger dinero, objetos, vitrinas de joyas rotas y botín de interiores cerca, con saqueo automático al robar, radio de búsqueda y reagrupar o parar al instante. Bofetada y relación (8): una bofetada de broma con animaciones del juego y reacciones según cómo os llevéis…",
+    "archivo": "viper_partner_loot.dll",
+    "url": "https://viper-mods.com/mods/viper_partner_loot.dll?v=0.2.7",
+    "sha": "7b7024e4b8143c0f9c1ecfd19e8d7168d1de2b0161575d801aa92c726143d05d",
+    "tam": 728576,
+    "categoria": "Jugabilidad y combate",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-partner-loot",
+    "tambien": [
+     "Cooperativo"
+    ],
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
+    "id": "enemy-marker",
+    "nombre": "Enemy, Cop & Gang Radar Marker",
+    "version": "0.2.10",
+    "autor": "VIper Community",
+    "descripcion": "Busca y marca a todos los enemigos, policías y SWAT, pandilleros, enemigos de misión y perros guardianes o policía (K9) a 25-150 m, con puntos de colores en el minimapa y marcas encima de sus cabezas en 3D que se ven a través de paredes y en modo concentración (funciona en Darner, LARP y VIctory)… Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. Las marcas salen en el minimapa y encima de las cabezas; la distancia se cambia en su menú (F5 a F12).",
+    "archivo": "viper_enemy_marker.dll",
+    "url": "https://viper-mods.com/mods/viper_enemy_marker.dll?v=0.2.10",
+    "sha": "d28fe92da053953c73c006f9ecc11d09e7711947d0de2f5a8f288f96e867d9a8",
+    "tam": 780800,
+    "categoria": "Vehículos",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-enemy-marker",
+    "tambien": [
+     "Jugabilidad y combate"
+    ],
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
@@ -2690,6 +2684,21 @@
      "Rol, policía y crimen",
      "Herramientas y mapas"
     ],
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
+    "id": "fps-balance",
+    "nombre": "fps balance",
+    "version": "0.1.0",
+    "autor": "robinioheimer",
+    "descripcion": "Equilibra los FPS. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada.",
+    "archivo": "viper_fps_balance.dll",
+    "url": "https://viper-mods.com/mods/viper_fps_balance.dll?v=0.1.0",
+    "sha": "6680eb83848dbbda50e18f4e104664b19a14d27386b6c3dfe3bbad1d6f30d4c9",
+    "tam": 246784,
+    "categoria": "FPS y rendimiento",
+    "licencia": "",
+    "fuente": "",
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
@@ -2765,21 +2774,6 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
-    "id": "local-music-player-auto",
-    "nombre": "Local Music Player (Auto-Bridge)",
-    "version": "0.1.5",
-    "autor": "Anna's Edit for (Dr Tai's version)",
-    "descripcion": "Pon tus propios MP3, solo cuando la ruleta de la radio está en la emisora que elijas. Arranca solo su puente de audio, esconde la consola, se cierra con el juego, reproduce al azar y tiene panel de ajustes. Cómo se usa: Pon tus MP3 en su carpeta de música y elige en su panel de VIper la emisora; al poner esa emisora en la ruleta de la radio, suenan tus canciones.",
-    "archivo": "local_music_auto.dll",
-    "url": "https://viper-mods.com/mods/local_music_auto.dll?v=0.1.5",
-    "sha": "010caa6d33a348ee23c8ac7394dcf44bfd4037b6554c82d2dadbd3fa8ada62be",
-    "tam": 344064,
-    "categoria": "Música y radio",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-local-music-player-auto",
-    "foto": "https://viper-mods.com/thumbnails/local-music-player-auto.jpg?v=0.1.5"
-   },
-   {
     "id": "passenger-seat-stash",
     "nombre": "Passenger Seat & Bike Stash",
     "version": "0.2.11",
@@ -2797,6 +2791,57 @@
      "Jugabilidad y combate",
      "Armas",
      "Mandos y controles"
+    ],
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
+    "id": "local-music-player-auto",
+    "nombre": "Local Music Player (Auto-Bridge)",
+    "version": "0.1.5",
+    "autor": "Anna's Edit for (Dr Tai's version)",
+    "descripcion": "Pon tus propios MP3, solo cuando la ruleta de la radio está en la emisora que elijas. Arranca solo su puente de audio, esconde la consola, se cierra con el juego, reproduce al azar y tiene panel de ajustes. Cómo se usa: Pon tus MP3 en su carpeta de música y elige en su panel de VIper la emisora; al poner esa emisora en la ruleta de la radio, suenan tus canciones.",
+    "archivo": "local_music_auto.dll",
+    "url": "https://viper-mods.com/mods/local_music_auto.dll?v=0.1.5",
+    "sha": "010caa6d33a348ee23c8ac7394dcf44bfd4037b6554c82d2dadbd3fa8ada62be",
+    "tam": 344064,
+    "categoria": "Música y radio",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-local-music-player-auto",
+    "foto": "https://viper-mods.com/thumbnails/local-music-player-auto.jpg?v=0.1.5"
+   },
+   {
+    "id": "discord-rich-presence",
+    "nombre": "Discord Rich Presence",
+    "version": "0.1.1",
+    "autor": "Anna (@draythianna.com)",
+    "descripcion": "Muestra en tu estado de Discord lo que haces en el juego. Se actualiza solo: si vas a pie, en qué coche, en una escena o en los menús, y tus estrellas. También imágenes, número de jugadores y botones de unirse y mirar, que se ajustan en su página de ajustes de VIper. Cómo se usa: Con Discord abierto en el PC, tu estado sale solo. Ajustes en su página de VIper.",
+    "archivo": "viper_discord_presence.dll",
+    "url": "https://viper-mods.com/mods/viper_discord_presence.dll?v=0.1.1",
+    "sha": "854b0c21d303eb7ea6d727f9b4fe97ca5594bb9faac84ce675453b952e790068",
+    "tam": 940544,
+    "categoria": "Vehículos",
+    "licencia": "CC BY-NC-SA 4.0",
+    "fuente": "https://github.com/Draythianna/mod-discord-presence",
+    "tambien": [
+     "Herramientas y mapas"
+    ],
+    "foto": "https://viper-mods.com/thumbnails/discord-rich-presence.png?v=0.1.1"
+   },
+   {
+    "id": "better-snapmatic",
+    "nombre": "Photo & Screenshot",
+    "version": "0.3.0",
+    "autor": "VIper Community",
+    "descripcion": "Full-resolution PNG/BMP screenshots to a folder you choose (Pause), Snapmatic photos (X) and Reels (Num *) posted to Jason's or Lucia's profile with contact reactions and a browser gallery, Clean Frame without depth of field or vignette (Num .), plus a full Drone-Physics FreeCam (momentum/inertia flight, Dutch roll tilt, smooth FOV zoom, handheld camera shake), Entity Follow / Orbit Lock onto the ",
+    "archivo": "viper_better_snapmatic.dll",
+    "url": "https://viper-mods.com/mods/viper_better_snapmatic.dll?v=0.3.0",
+    "sha": "da6980e787f9095a3ce129db622a65aa0d06778a6c5d9f3a3885593e2917b22b",
+    "tam": 745984,
+    "categoria": "Vehículos",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-better-snapmatic",
+    "tambien": [
+     "VR y cámara"
     ],
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
@@ -2820,42 +2865,6 @@
      "FPS y rendimiento"
     ],
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
-    "id": "better-snapmatic",
-    "nombre": "Photo & Screenshot",
-    "version": "0.3.0",
-    "autor": "VIper Community",
-    "descripcion": "Full-resolution PNG/BMP screenshots to a folder you choose (Pause), Snapmatic photos (X) and Reels (Num *) posted to Jason's or Lucia's profile with contact reactions and a browser gallery, Clean Frame without depth of field or vignette (Num .), plus a full Drone-Physics FreeCam (momentum/inertia flight, Dutch roll tilt, smooth FOV zoom, handheld camera shake), Entity Follow / Orbit Lock onto the ",
-    "archivo": "viper_better_snapmatic.dll",
-    "url": "https://viper-mods.com/mods/viper_better_snapmatic.dll?v=0.3.0",
-    "sha": "da6980e787f9095a3ce129db622a65aa0d06778a6c5d9f3a3885593e2917b22b",
-    "tam": 745984,
-    "categoria": "Vehículos",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-better-snapmatic",
-    "tambien": [
-     "VR y cámara"
-    ],
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
-    "id": "discord-rich-presence",
-    "nombre": "Discord Rich Presence",
-    "version": "0.1.1",
-    "autor": "Anna (@draythianna.com)",
-    "descripcion": "Muestra en tu estado de Discord lo que haces en el juego. Se actualiza solo: si vas a pie, en qué coche, en una escena o en los menús, y tus estrellas. También imágenes, número de jugadores y botones de unirse y mirar, que se ajustan en su página de ajustes de VIper. Cómo se usa: Con Discord abierto en el PC, tu estado sale solo. Ajustes en su página de VIper.",
-    "archivo": "viper_discord_presence.dll",
-    "url": "https://viper-mods.com/mods/viper_discord_presence.dll?v=0.1.1",
-    "sha": "854b0c21d303eb7ea6d727f9b4fe97ca5594bb9faac84ce675453b952e790068",
-    "tam": 940544,
-    "categoria": "Vehículos",
-    "licencia": "CC BY-NC-SA 4.0",
-    "fuente": "https://github.com/Draythianna/mod-discord-presence",
-    "tambien": [
-     "Herramientas y mapas"
-    ],
-    "foto": "https://viper-mods.com/thumbnails/discord-rich-presence.png?v=0.1.1"
    },
    {
     "id": "weaponized-aircraft",
@@ -2892,19 +2901,19 @@
    },
    {
     "id": "vicefy",
-    "nombre": "Vicefy (Phone Music & Chase Soundtrack)",
-    "version": "0.2.8",
+    "nombre": "Vicefy (Custom Radio, Phone Music & Chase Soundtrack)",
+    "version": "0.3.0",
     "autor": "VIper Community",
-    "descripcion": "Reproductor de música en el móvil y banda sonora de persecuciones en un solo mod. Móvil: mira todas las emisoras de radio que tengas, ponlas en la ruleta (a pie te pone los cascos del juego), guarda favoritas y escucha tus propios MP3/WAV de la carpeta mods/viper-vicefy/music a pie o en coche… Cómo se usa: Abre el móvil del juego: tiene la app de música. Tus MP3 o WAV van en mods\\viper-vicefy\\music (botón «Abrir carpeta» debajo). En las persecuciones suena sola su banda sonora.",
+    "descripcion": "Multi-station custom radio, 3D spatial car stereo, phone music player, and chase soundtrack in one mod. CUSTOM RADIO STATIONS: drop folders in mods/viper-vicefy/stations/<Station Name>/ (or subfolders in music/) for up to 64 custom stations with recursive MP3, WAV, FLAC, OGG, and M4A scanning, .m3u/.m3u8/.pls playlists, and stream.txt live HTTP/HTTPS streams; live continuous station clocks pick up Cómo se usa: Abre el móvil del juego: tiene la app de música. Tus MP3 o WAV van en mods\\viper-vicefy\\music (botón «Abrir carpeta» debajo). En las persecuciones suena sola su banda sonora.",
     "archivo": "viper_vicefy.dll",
-    "url": "https://viper-mods.com/mods/viper_vicefy.dll?v=0.2.8",
-    "sha": "8781202b7176d3ab6688f41e49a79c6a13313c76a9659e06ff56f2954c394a77",
-    "tam": 767488,
+    "url": "https://viper-mods.com/mods/viper_vicefy.dll?v=0.3.0",
+    "sha": "380b7f6c55fb1edcfbe661170c4ce832c5dbfe6ea935cdc542e0b41fc510e12e",
+    "tam": 840704,
     "categoria": "Vehículos",
     "licencia": "GPL-3.0-or-later",
     "fuente": "https://github.com/viper-mods/mod-vicefy",
     "tambien": [
-     "Rol, policía y crimen",
+     "VR y cámara",
      "Música y radio"
     ],
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
@@ -2947,6 +2956,24 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
+    "id": "fight-club",
+    "nombre": "Underground Fight Club",
+    "version": "0.1.1",
+    "autor": "VIper Community",
+    "descripcion": "El club de lucha clandestino de la historia, abierto en el mundo libre: marca en el mapa en el almacén de La Perle junto a Felisa Field y un menú (su tecla se pone en Key Bindings) para ir, elegir rival (Novato, Peleón, Bruto, Campeón: más vida, más premio y mejores apuestas) y apostar de 0 a 5.000 $. Peleas de verdad a puñetazos contra la IA del juego…",
+    "archivo": "viper_fight_club.dll",
+    "url": "https://viper-mods.com/mods/viper_fight_club.dll?v=0.1.1",
+    "sha": "c7515455e7167d910a2a7738e7db3ebe2abad066da15c67391af191afc7caea4",
+    "tam": 324608,
+    "categoria": "Rol, policía y crimen",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-fight-club",
+    "tambien": [
+     "Armas"
+    ],
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
     "id": "screenshot-mod",
     "nombre": "Screenshot Mod",
     "version": "0.1.0",
@@ -2980,24 +3007,6 @@
     "fuente": "https://github.com/viper-mods/mod-viper-vr-motion",
     "tambien": [
      "Mandos y controles"
-    ],
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
-    "id": "fight-club",
-    "nombre": "Underground Fight Club",
-    "version": "0.1.1",
-    "autor": "VIper Community",
-    "descripcion": "El club de lucha clandestino de la historia, abierto en el mundo libre: marca en el mapa en el almacén de La Perle junto a Felisa Field y un menú (su tecla se pone en Key Bindings) para ir, elegir rival (Novato, Peleón, Bruto, Campeón: más vida, más premio y mejores apuestas) y apostar de 0 a 5.000 $. Peleas de verdad a puñetazos contra la IA del juego…",
-    "archivo": "viper_fight_club.dll",
-    "url": "https://viper-mods.com/mods/viper_fight_club.dll?v=0.1.1",
-    "sha": "c7515455e7167d910a2a7738e7db3ebe2abad066da15c67391af191afc7caea4",
-    "tam": 324608,
-    "categoria": "Rol, policía y crimen",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-fight-club",
-    "tambien": [
-     "Armas"
     ],
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
@@ -3039,21 +3048,6 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
-    "id": "gta6-nude",
-    "nombre": "GTA6 NUDE",
-    "version": "0.1.0",
-    "autor": "KingTwitchy",
-    "descripcion": "Quita toda la ropa que puede al jugador y a los NPC. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada.",
-    "archivo": "viper_bare.dll",
-    "url": "https://viper-mods.com/mods/viper_bare.dll?v=0.1.0",
-    "sha": "3575bec25f6cbad1b20a8e28ffe65aeaf042c83bccb0a49afd9161f0b18ea323",
-    "tam": 310272,
-    "categoria": "Jugabilidad y combate",
-    "licencia": "",
-    "fuente": "https://github.com/KinGTwiTchY/mod-bare",
-    "foto": "https://viper-mods.com/thumbnails/gta6-nude.jpg?v=0.1.0"
-   },
-   {
     "id": "dualsense-edge-mapper",
     "nombre": "DualSense Edge & Touchpad Mapper",
     "version": "0.1.4",
@@ -3069,19 +3063,19 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
-    "id": "euphoria-highfall",
-    "nombre": "Euphoria Highfall & Restored Behaviors",
+    "id": "gta6-nude",
+    "nombre": "GTA6 NUDE",
     "version": "0.1.0",
-    "autor": "VIper Community",
-    "descripcion": "Recupera las caídas Euphoria clásicas: al saltar o caer de tejados, puentes y edificios el personaje agita brazos y piernas en el aire en vez de la caída enlatada. Incluye un submenú con comportamientos de física raros y ocultos del juego (arrastrado, disparado, golpes, empujones, caídas, equilibrio, muñeco de trapo interactivo…). Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. Se ve al saltar o caer desde alto. Los comportamientos raros están en su menú (F5 a F12).",
-    "archivo": "viper_euphoria_highfall.dll",
-    "url": "https://viper-mods.com/mods/viper_euphoria_highfall.dll?v=0.1.0",
-    "sha": "3af540d3b812086fc80c75c371107589c4b5107730efa7cfb6fc8b136998a33b",
-    "tam": 691712,
-    "categoria": "FPS y rendimiento",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-euphoria-highfall",
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+    "autor": "KingTwitchy",
+    "descripcion": "Quita toda la ropa que puede al jugador y a los NPC. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada.",
+    "archivo": "viper_bare.dll",
+    "url": "https://viper-mods.com/mods/viper_bare.dll?v=0.1.0",
+    "sha": "3575bec25f6cbad1b20a8e28ffe65aeaf042c83bccb0a49afd9161f0b18ea323",
+    "tam": 310272,
+    "categoria": "Jugabilidad y combate",
+    "licencia": "",
+    "fuente": "https://github.com/KinGTwiTchY/mod-bare",
+    "foto": "https://viper-mods.com/thumbnails/gta6-nude.jpg?v=0.1.0"
    },
    {
     "id": "universal-wheel",
@@ -3096,6 +3090,21 @@
     "categoria": "Vehículos",
     "licencia": "GPL-3.0-or-later",
     "fuente": "https://github.com/viper-mods/mod-universal-wheel",
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
+    "id": "euphoria-highfall",
+    "nombre": "Euphoria Highfall & Restored Behaviors",
+    "version": "0.1.0",
+    "autor": "VIper Community",
+    "descripcion": "Recupera las caídas Euphoria clásicas: al saltar o caer de tejados, puentes y edificios el personaje agita brazos y piernas en el aire en vez de la caída enlatada. Incluye un submenú con comportamientos de física raros y ocultos del juego (arrastrado, disparado, golpes, empujones, caídas, equilibrio, muñeco de trapo interactivo…). Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada. Se ve al saltar o caer desde alto. Los comportamientos raros están en su menú (F5 a F12).",
+    "archivo": "viper_euphoria_highfall.dll",
+    "url": "https://viper-mods.com/mods/viper_euphoria_highfall.dll?v=0.1.0",
+    "sha": "3af540d3b812086fc80c75c371107589c4b5107730efa7cfb6fc8b136998a33b",
+    "tam": 691712,
+    "categoria": "FPS y rendimiento",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-euphoria-highfall",
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
@@ -3172,34 +3181,15 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
-    "id": "raging-chimera",
-    "nombre": "Raging Chimera",
-    "version": "0.1.1",
-    "autor": "VIper Community & bobinson",
-    "descripcion": "Face an intelligent, multi-phase mythical Chimera forged from real GTA VI wildlife (Bengal Tiger body, twin flapping Golden Eagle wings, colossal Black Vulture outer pinions, coiling Burmese Python tail, and Two-Headed Alligator dorsal crest). It predicts your velocity, adapts to cars/aircraft, dodges gunfire mid-air, and executes telegraphed fiery dive-bombs. Dodge its dive to stagger it, break i",
-    "archivo": "viper_raging_chimera.dll",
-    "url": "https://viper-mods.com/mods/viper_raging_chimera.dll?v=0.1.1",
-    "sha": "20405601877733b5536eff21210aff40a3bd35d0416198a7e17f08b129cce5e4",
-    "tam": 755712,
-    "categoria": "Vehículos",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-raging-chimera",
-    "tambien": [
-     "Jugabilidad y combate",
-     "Mandos y controles"
-    ],
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
     "id": "in-game-tv",
     "nombre": "In-Game TV",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "autor": "VIper Community",
     "descripcion": "Watch and play anything on Jason's TV and in-world TVs across Leonida: live desktop & emulator capture (PCSX2, RetroArch, PPSSPP, Dolphin, RPCS3, Chrome/YouTube/Twitch/Plex/Jellyfin, VLC) with interactive controller pass-through Focus Mode, local PNG/JPEG media slideshow from mods/tv_media/, VSRF shared-memory video streaming (tv_surface.shm), built-in animated Leonida broadcast channels, selectiv",
     "archivo": "viper_in_game_tv.dll",
-    "url": "https://viper-mods.com/mods/viper_in_game_tv.dll?v=0.1.2",
-    "sha": "d0eb8724ca35847b092cbab45fdce7e5a8c0a5e407382205b906a0002afff3fa",
-    "tam": 916480,
+    "url": "https://viper-mods.com/mods/viper_in_game_tv.dll?v=0.1.3",
+    "sha": "3cbdde8283fb75cfa99fa655589134ce8573694408d5f78a861a91a8dfd7d5f8",
+    "tam": 920064,
     "categoria": "Rol, policía y crimen",
     "licencia": "GPL-3.0-or-later",
     "fuente": "https://github.com/viper-mods/mod-in-game-tv",
@@ -3255,6 +3245,62 @@
     "licencia": "GPL-3.0-or-later",
     "fuente": "https://github.com/viper-mods/mod-interior-map-zoom",
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
+    "id": "crime-syndicate",
+    "nombre": "Crime Syndicate",
+    "version": "0.8.2",
+    "autor": "VIper Community",
+    "descripcion": "Dirige tu propia banda con un móvil SYNDICATE OS en 3D en la mano (cruceta arriba o flecha arriba para abrirlo, LB/RB o Q/E para las pestañas, A/X/Intro para elegir, B/Círculo/Retroceso para cerrar; también tiene el menú de siempre). Recluta hasta 96 soldados, pide refuerzos y haz golpes de alto riesgo (el del yate y el del avión militar)…",
+    "archivo": "viper_crime_syndicate_v0.8.2.dll",
+    "url": "https://viper-mods.com/mods/viper_crime_syndicate_v0.8.2.dll?v=0.8.2",
+    "sha": "439c8295ece4dcc53a96ccef6e9c24ef520c5dc5d2e22de774d7ff1d3b8f2c61",
+    "tam": 2264064,
+    "categoria": "Trainers y menús",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-crime-syndicate",
+    "tambien": [
+     "Jugabilidad y combate",
+     "Rol, policía y crimen"
+    ],
+    "foto": "https://viper-mods.com/thumbnails/crime-syndicate.jpg?v=0.8.2"
+   },
+   {
+    "id": "raging-chimera",
+    "nombre": "Raging Chimera",
+    "version": "0.1.2",
+    "autor": "VIper Community & bobinson",
+    "descripcion": "Face an intelligent, multi-phase mythical Chimera forged from real GTA VI wildlife (Bengal Tiger body, twin flapping Golden Eagle wings, colossal Black Vulture outer pinions, coiling Burmese Python tail, and Two-Headed Alligator dorsal crest). It predicts your velocity, adapts to cars/aircraft, dodges gunfire mid-air, and executes telegraphed fiery dive-bombs. Dodge its dive to stagger it, break i",
+    "archivo": "viper_raging_chimera_v0.1.2.dll",
+    "url": "https://viper-mods.com/mods/viper_raging_chimera_v0.1.2.dll?v=0.1.2",
+    "sha": "96a7bdc2600d7a528f975bcfb790571d126efb6b1f924283ef31ac16bfa4f31f",
+    "tam": 775680,
+    "categoria": "Vehículos",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-raging-chimera",
+    "tambien": [
+     "Jugabilidad y combate",
+     "Mandos y controles"
+    ],
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
+    "id": "outfit-lock",
+    "nombre": "Outfit Tools",
+    "version": "0.5.20",
+    "autor": "VIper Community",
+    "descripcion": "Herramientas de ropa: bloquear conjunto, capas de ropa mejores y quitar prendas a NPC, todo en un menú con F7 (Num 5 abre directamente el de los NPC). Cada parte se puede encender o apagar y se conservan tus ajustes y conjuntos. Menús en 21 idiomas (usa el idioma elegido en VIper)…",
+    "archivo": "viper_outfit_lock_v0.5.20.dll",
+    "url": "https://viper-mods.com/mods/viper_outfit_lock_v0.5.20.dll?v=0.5.20",
+    "sha": "cb705280acbc2545163e159fb9e759ee2f14fddf93468118c7b73978ae35035d",
+    "tam": 2477056,
+    "categoria": "Apariencia y modelos",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-outfit-lock",
+    "tambien": [
+     "Jugabilidad y combate"
+    ],
+    "foto": "https://viper-mods.com/thumbnails/outfit-lock.jpg?v=0.5.20"
    }
   ],
   "retirados": [
@@ -3290,7 +3336,7 @@
     ]
    }
   ],
-  "fecha": "2026-12-15T06:41:44+00:00"
+  "fecha": "2026-12-15T17:09:02+00:00"
  },
  "movido": "proyecto-Vice/vice-descargas-2",
  "buildwatch": {
@@ -3464,6 +3510,15 @@
    "muestra": true
   },
   {
+   "id": "bodykit-body-shape-and-live-weight-pag",
+   "nombre": "BodyKit: Body Shape and Live Weight Gain",
+   "descripcion": "BodyKit 0.2.2: Forma corporal y aumento de peso en vivo para Jason y Lucia",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/bodykit-body-shape-and-live-weight-gain/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1153/gallery-1feefa9d10f926e903da17c202c7d973/photo-d5e99e92b0cb89afb271b9c86b7dca08.webp",
+   "motivo": "sin GitHub"
+  },
+  {
    "id": "guilty-pleasure-striper-model-swap-pag",
    "nombre": "Guilty Pleasure – Striper Model Swaper – Lucia Swaper",
    "descripcion": "Usa solo 1. El trainer tiene una función extra. El código fuente está dentro para ambos.El mod te permite cambiar a Lucia por Mandy o Vicky, permite intercambiar principalmente a las bailarinas del Strip Club por Vicky, Mandy y Lucia. El trainer añade un Jason…",
@@ -3499,6 +3554,15 @@
    "pagina": "https://gta6-mods.fr/es/vicky-love/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-0eb96072e91802b659a1eea86f9e002d/photo-6df26a70c19849a7f0bcb54c4a673fb0.webp",
    "motivo": "sin release descargable"
+  },
+  {
+   "id": "cptntrainer-worldeditor-mod-menu-pag",
+   "nombre": "CptnTrainer – WorldEditor / Mod Menu",
+   "descripcion": "Me alegra compartir que el Modo Editor de CptnTrainer para GTA VI está listo para pruebas públicas: un editor de objetos completo dentro del juego que funciona en el juego real, sin necesidad de herramientas externas.",
+   "categoria": "Mapas",
+   "pagina": "https://gta6-mods.fr/es/cptntrainer/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-412/gallery-069b755498cb17721a9d7eb965c07f81/photo-8c70d77a44be7af4d5351e295db6be7d.webp",
+   "motivo": "sin GitHub"
   },
   {
    "id": "oceanview-residence-pag",
@@ -3586,6 +3650,15 @@
    "motivo": "sin GitHub"
   },
   {
+   "id": "evail-speedometer-pag",
+   "nombre": "Evail Speedometer",
+   "descripcion": "Evail Speedometer gives vehicles in GTA VI on PC a speedometer for each kind of vehicle, a key panel for their functions and a small settings menu of its own (F4).",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/evail-speedometer/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-676ec5652f3d11a5c790ca3951057a16/photo-d1eb0b6cb194830d600a5c87d9111a65.webp",
+   "motivo": "sin GitHub"
+  },
+  {
    "id": "fight-club-mod-pag",
    "nombre": "Fight Club Mod",
    "descripcion": "Club de Pelea del Patio Trasero",
@@ -3611,6 +3684,15 @@
    "pagina": "https://gta6-mods.fr/es/leonida-patrol/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-3c4091c86d3e01e476fe853f410e53da/photo-13421a5512fd101cd7366a5de67a73a6.webp",
    "motivo": "sin release descargable"
+  },
+  {
+   "id": "love-lock-jason-lucia-relationship-pag",
+   "nombre": "Love Lock — Jason & Lucia Relationship Manager",
+   "descripcion": "Love Lock permite cambiar la relación entre Jason y Lucía directamente en el juego. En el menú hay cuatro niveles, del 1/4 al 4/4. Un punto blanco muestra el nivel actual y un resaltado rosa marca tu selección. Puedes recorrer las opciones con calma. El cambio…",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/love-lock-jason-lucia-relationship-manager/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1104/gallery-86127f8ba96cb2eb64915900c8ab9c51/photo-7829664fe7bdf5dcab0465fc703b4176.webp",
+   "motivo": "sin GitHub"
   },
   {
    "id": "manual-6-semi-realistic-manual-gea-pag",
@@ -3713,12 +3795,30 @@
    "motivo": "sin GitHub"
   },
   {
+   "id": "vi-radio-yandex-music-edition-pag",
+   "nombre": "VI Radio – Yandex Music Edition",
+   "descripcion": "VI Radio — Yandex Music Edition",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/vi-radio-yandex-music-edition/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1104/gallery-06bb6a58becd49c46b0529172986a2d1/photo-a1a33e5a5ec008f5aceabeda8f598550.webp",
+   "motivo": "sin GitHub"
+  },
+  {
    "id": "vice-menu-pag",
    "nombre": "VICE Menu",
    "descripcion": "Un menú de mods para el modo historia de GTA VI (compilación de Xbox Series 1.0.2.1) ejecutándose en un port para PC como Vodka o larp. Solo sin conexión.",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/vice-menu/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-2c4bb72933fa98adbb0e285315c965bf/photo-7f7f984399909b69b04e6b2141c41aef.webp",
+   "motivo": "sin GitHub"
+  },
+  {
+   "id": "vice-unbound-removes-the-altitude-pag",
+   "nombre": "Vice Unbound – Removes the altitude ceiling",
+   "descripcion": "Elimina el límite de altitud para las aeronaves y el límite del mapa en GTA VI.",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/vice-unbound-removes-the-altitude-ceiling/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-5a502c58e452568ccb9fec196a6a6bb7/photo-b4c9dd13a91c018886ef9bde4676a9a3.webp",
    "motivo": "sin GitHub"
   },
   {
@@ -3738,6 +3838,15 @@
    "pagina": "https://gta6-mods.fr/es/vicehustling/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1145/gallery-8e338fe3d7b8bc9c6e3ebaca1170b8bf/photo-b3870f59e75b1d632c767ad11ef98472.webp",
    "motivo": "sin GitHub"
+  },
+  {
+   "id": "vicejobs-pag",
+   "nombre": "ViceJobs",
+   "descripcion": "ViceJobs añade cuatro trabajos secundarios a GTA VI: conductor de ambulancia, taxista, grúa de embargos y camionero de carga. Sube al vehículo adecuado y toca el claxon: la central te envía una llamada con una ruta GPS y, cuando terminas el trabajo, te pagan e…",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/vicejobs/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1256/gallery-33517159b3b433a9ca97d47958ba59fb/photo-e7b32360f96e38769631ccd89e9de0a3.webp",
+   "motivo": "no trae ningún .asi, .dll ni script"
   },
   {
    "id": "vise-street-scene-pag",
