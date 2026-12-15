@@ -12,6 +12,7 @@
 #   4. Sube el .zip a la release "motores" y lo añade a motores.json con nombre, descripción, apartado y foto.
 # Los añadidos por aquí se rehacen cuando el autor saca versión nueva. Lo revisado queda en mods-web.json.
 # --prueba: lo mira todo pero no sube ni guarda nada.
+import urllib.parse
 import hashlib, html, io, json, os, re, subprocess, sys, time, urllib.error, urllib.request, zipfile
 from datetime import datetime, timezone
 
@@ -99,6 +100,28 @@ def pagina(url):
             s = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', p))).strip()
             if len(s) > 25: desc = s; break
     return reps, desc
+
+
+def buscar_repo(tit):
+    """Repos de GitHub que se llaman como el mod (p. ej. «Taxi Leonida» -> v3ry/taxi-leonida) y dicen ser para el juego.
+    Solo se acepta si el nombre del repo coincide con el del mod y su descripción o temas hablan de GTA VI / VISE / Leonida."""
+    n = norm(tit)
+    if len(n) < 5: return []
+    try:
+        r = get('https://api.github.com/search/repositories?q=' + urllib.parse.quote(tit + ' in:name') + '&per_page=10', api=True)
+        items = json.loads(r or '{}').get('items', [])
+    except Exception:
+        return []
+    out = []
+    for it in items:
+        rn = norm(it.get('name', ''))
+        if not rn or not (rn == n or (len(rn) >= 6 and (rn in n or n in rn))): continue
+        txt = ((it.get('description') or '') + ' ' + ' '.join(it.get('topics') or [])).lower()
+        if not re.search(r'gta ?(vi|6)|vise|leonida|vice ?city|larp|vodka|viper', txt): continue
+        if it.get('fork') or it.get('archived'): continue
+        out.append((it['full_name'], 1000))
+        say('  ' + tit + ': GitHub encontrado por el nombre: ' + it['full_name'])
+    return out
 
 
 def release(repo):
@@ -302,6 +325,7 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
     # El repo del mod: el que más sale, pero antes el que se llama como el mod (la página puede enlazar VISE, Kerosene...).
     reps = sorted(reps.items(), key=lambda x: -(x[1] + (1000 if norm(x[0].split('/')[1]) in norm(tit) or norm(tit) in norm(x[0].split('/')[1]) else 0)))
     if MUESTRA[0]: return marca('no se puede', motivo='de muestra: aún sin archivo', muestra=True)
+    if not reps: reps = buscar_repo(tit)  # (15-dic) sin enlace en su página: se busca en GitHub por su nombre
     if not reps: return marca('no se puede', motivo='sin GitHub')
     repo = None
     for r, n in reps[:4]:
