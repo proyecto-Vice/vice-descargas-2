@@ -2133,6 +2133,50 @@
     "kerosene",
     "vicemenu"
    ]
+  },
+  {
+   "id": "pandamart",
+   "nombre": "PandaMart (comprar casas, garajes y negocios)",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/Leering/PandaMart/releases/download/v5/PandaMart-v5.zip",
+   "sha": "37d81e5472e4c89f59178629d4158c42f0092a2e80b57cd032a1af8488dc0cbc",
+   "tam": 118564340,
+   "fecha": "2026-12-15T16:21:30Z",
+   "descripcion": "Solo VODKA. Una tienda en el móvil del juego (modo historia): compra casas (de una caravana en los Cayos a un ático de 2,5 millones), garajes, un aeródromo con hangar, negocios que te pagan cada día, coches, aviones y barcos. Cada casa tiene cama para dormir y guardar, alijo de dinero y mejoras (gimnasio, nevera...). Abre el móvil y entra en PandaMart. Haz copia de tus partidas antes. Se actualiza solo.",
+   "categoria": "Scripts",
+   "fuenteId": "1494434206",
+   "fuenteZip": "^PandaMart-v.*\\.zip$",
+   "fuenteVersion": "v5",
+   "mapa": [
+    [
+     "source.zip",
+     "-"
+    ],
+    [
+     "SHA256SUMS.txt",
+     "-"
+    ],
+    [
+     "licenses/",
+     "mods/pandamart-licencias/"
+    ],
+    [
+     "LICENSE-",
+     "mods/pandamart-licencias/LICENSE-"
+    ],
+    [
+     "NOTICE.txt",
+     "mods/pandamart-licencias/NOTICE.txt"
+    ],
+    [
+     "README.txt",
+     "mods/pandamart-licencias/README.txt"
+    ]
+   ],
+   "conservar": [
+    "mods/pandamart.ini"
+   ]
   }
  ],
  "viper": {
