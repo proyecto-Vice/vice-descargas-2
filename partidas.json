@@ -194,6 +194,21 @@
    "publicada": "2026-12-15T06:37:50Z",
    "id": "b6531558",
    "comentario": 6531558
+  },
+  {
+   "mision": "De dudosa procedencia",
+   "pct": 47,
+   "fecha": "2026-12-14T22:50:59Z",
+   "auto": true,
+   "autor": "santhysanthy",
+   "slot": "SARC0015",
+   "zip": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/partidas/partida-b6532450.zip",
+   "sha": "15b5d0121c1e7ce373cf98ee864783523ff1b59a4a534037d79676a4adf83909",
+   "tam": 482917,
+   "foto": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/partidas/foto-b6532450.jpg",
+   "publicada": "2026-12-15T06:37:54Z",
+   "id": "b6532450",
+   "comentario": 6532450
   }
  ],
  "buzon_hechos": [
@@ -209,6 +224,7 @@
   "6529849",
   "6530210",
   "6530272",
-  "6531558"
+  "6531558",
+  "6532450"
  ]
 }
