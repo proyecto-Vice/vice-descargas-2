@@ -556,13 +556,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.36.1/ModmeeCharacterEditor-0.36.1.zip",
-   "sha": "3f0ad4ff02eb4d6f5d27690c7ea38b80eab7c0b68b05f036b95fb20a32a41545",
-   "tam": 6727952,
-   "fecha": "2026-12-15T17:15:13+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.36.2/ModmeeCharacterEditor-0.36.2.zip",
+   "sha": "556b6f06507ea98ff5d520abc18b1c5b06ee5fd97ae0a9b7d52673c5c385ac30",
+   "tam": 6733055,
+   "fecha": "2026-12-15T18:02:43+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.36.1",
+   "fuenteVersion": "v0.36.2",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -2110,6 +2110,29 @@
     "repo": "HUKZSH/Dispatch-Life",
     "tag": "v4.3.0"
    }
+  },
+  {
+   "id": "vicejobs-web",
+   "nombre": "ViceJobs",
+   "descripcion": "Solo versiones larp. ViceJobs añade cuatro trabajos secundarios a GTA VI: conductor de ambulancia, taxista, grúa de embargos y camionero de carga. Sube al vehículo adecuado y toca el claxon: la central te envía una llamada con una ruta GPS y… Necesita Kerosene (se activa solo, trae ViceHook). Necesita ViceMenu (se activa solo).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-vicejobs-web-20261215175957.zip",
+   "sha": "27c14999a496651308379b43bc564cae3670211d4be45fea6b6dceeb1f42a9cb",
+   "tam": 320156,
+   "archivo": "mod-vicejobs-web-20261215175957.zip",
+   "fecha": "2026-12-15T18:00:00Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1256/gallery-33517159b3b433a9ca97d47958ba59fb/photo-e7b32360f96e38769631ccd89e9de0a3.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/vicejobs/",
+    "repo": "Picerus/ViceJobs",
+    "tag": "v0.7.0"
+   },
+   "requiere": [
+    "kerosene",
+    "vicemenu"
+   ]
   }
  ],
  "viper": {
@@ -2601,21 +2624,6 @@
     "foto": "https://viper-mods.com/thumbnails/weapon-cycle.jpg?v=0.1.9"
    },
    {
-    "id": "dual-wield",
-    "nombre": "Dual Wield (Shoot 2 Guns)",
-    "version": "0.2.10",
-    "autor": "VIper Community",
-    "descripcion": "Dispara dos armas a la vez, con la segunda visible en la mano izquierda. Se queda en tu mano al estar quieto, andar, apuntar y disparar (sujeta como la de la derecha, en espejo), se alinea al apuntar y copia las texturas de la otra. Elige cualquier arma para la izquierda o repite la que llevas; perfiles de agarre automático, pistola, subfusil y rifle con ajuste fino… Cómo se usa: Apunta y dispara como siempre: la segunda arma va en la mano izquierda. Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ahí eliges el arma de la izquierda.",
-    "archivo": "viper_dual_wield.dll",
-    "url": "https://viper-mods.com/mods/viper_dual_wield.dll?v=0.2.10",
-    "sha": "2b073ea45a588fff1581c1fd24334129ac218c3d342fbd41314459451d7597e8",
-    "tam": 710656,
-    "categoria": "Armas",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-dual-wield",
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
     "id": "driveby-any-weapon",
     "nombre": "Drive-By Any Weapon",
     "version": "0.3.1",
@@ -2632,6 +2640,21 @@
      "Armas"
     ],
     "foto": "https://viper-mods.com/thumbnails/driveby-any-weapon.jpg?v=0.3.1"
+   },
+   {
+    "id": "dual-wield",
+    "nombre": "Dual Wield (Shoot 2 Guns)",
+    "version": "0.2.10",
+    "autor": "VIper Community",
+    "descripcion": "Dispara dos armas a la vez, con la segunda visible en la mano izquierda. Se queda en tu mano al estar quieto, andar, apuntar y disparar (sujeta como la de la derecha, en espejo), se alinea al apuntar y copia las texturas de la otra. Elige cualquier arma para la izquierda o repite la que llevas; perfiles de agarre automático, pistola, subfusil y rifle con ajuste fino… Cómo se usa: Apunta y dispara como siempre: la segunda arma va en la mano izquierda. Su menú se abre con una de las teclas F5 a F12 (VIper le da una libre a cada mod con menú) y desde el menú de VIper (F4 o M). Ahí eliges el arma de la izquierda.",
+    "archivo": "viper_dual_wield.dll",
+    "url": "https://viper-mods.com/mods/viper_dual_wield.dll?v=0.2.10",
+    "sha": "2b073ea45a588fff1581c1fd24334129ac218c3d342fbd41314459451d7597e8",
+    "tam": 710656,
+    "categoria": "Armas",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-dual-wield",
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
     "id": "viper-vr",
@@ -2803,6 +2826,21 @@
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
+    "id": "fps-balance",
+    "nombre": "fps balance",
+    "version": "0.1.0",
+    "autor": "robinioheimer",
+    "descripcion": "Equilibra los FPS. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada.",
+    "archivo": "viper_fps_balance.dll",
+    "url": "https://viper-mods.com/mods/viper_fps_balance.dll?v=0.1.0",
+    "sha": "6680eb83848dbbda50e18f4e104664b19a14d27386b6c3dfe3bbad1d6f30d4c9",
+    "tam": 246784,
+    "categoria": "FPS y rendimiento",
+    "licencia": "",
+    "fuente": "",
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
     "id": "kidnap-ransom",
     "nombre": "Kidnap & Ransom",
     "version": "0.2.4",
@@ -2820,21 +2858,6 @@
      "Rol, policía y crimen",
      "Herramientas y mapas"
     ],
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
-    "id": "fps-balance",
-    "nombre": "fps balance",
-    "version": "0.1.0",
-    "autor": "robinioheimer",
-    "descripcion": "Equilibra los FPS. Cómo se usa: Funciona solo al activarlo: no hay que pulsar nada.",
-    "archivo": "viper_fps_balance.dll",
-    "url": "https://viper-mods.com/mods/viper_fps_balance.dll?v=0.1.0",
-    "sha": "6680eb83848dbbda50e18f4e104664b19a14d27386b6c3dfe3bbad1d6f30d4c9",
-    "tam": 246784,
-    "categoria": "FPS y rendimiento",
-    "licencia": "",
-    "fuente": "",
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
@@ -3214,21 +3237,6 @@
     "foto": "https://viper-mods.com/thumbnails/gta6-nude.jpg?v=0.1.0"
    },
    {
-    "id": "universal-wheel",
-    "nombre": "Universal Wheel & Pedals",
-    "version": "0.1.2",
-    "autor": "VIper Community",
-    "descripcion": "Universal USB steering wheel, mixed-brand separate pedal, shifter, handbrake and DirectInput8 Force Feedback (FFB) support (Moza wheelbase + Fanatec USB pedals, Logitech, Thrustmaster, Simagic, Heusinkveld and any HID/winmm/DirectInput rig). Simultaneously reads multiple USB HID and winmm controllers on a background thread (16-bit precision), drives real-time DirectInput8 FFB (speed-sensitive cent Cómo se usa: Conecta el volante y los pedales antes de abrir el juego y conduce como siempre. Ajustes en su panel de VIper.",
-    "archivo": "viper_universal_wheel.dll",
-    "url": "https://viper-mods.com/mods/viper_universal_wheel.dll?v=0.1.2",
-    "sha": "7d84ecf8a8899fa45e203190ab5c409631081edfbaa072d3febf64dfb859e4c8",
-    "tam": 621056,
-    "categoria": "Vehículos",
-    "licencia": "GPL-3.0-or-later",
-    "fuente": "https://github.com/viper-mods/mod-universal-wheel",
-    "foto": "https://viper-mods.com/assets/home-hero.jpg"
-   },
-   {
     "id": "euphoria-highfall",
     "nombre": "Euphoria Highfall & Restored Behaviors",
     "version": "0.1.0",
@@ -3241,6 +3249,21 @@
     "categoria": "FPS y rendimiento",
     "licencia": "GPL-3.0-or-later",
     "fuente": "https://github.com/viper-mods/mod-euphoria-highfall",
+    "foto": "https://viper-mods.com/assets/home-hero.jpg"
+   },
+   {
+    "id": "universal-wheel",
+    "nombre": "Universal Wheel & Pedals",
+    "version": "0.1.2",
+    "autor": "VIper Community",
+    "descripcion": "Universal USB steering wheel, mixed-brand separate pedal, shifter, handbrake and DirectInput8 Force Feedback (FFB) support (Moza wheelbase + Fanatec USB pedals, Logitech, Thrustmaster, Simagic, Heusinkveld and any HID/winmm/DirectInput rig). Simultaneously reads multiple USB HID and winmm controllers on a background thread (16-bit precision), drives real-time DirectInput8 FFB (speed-sensitive cent Cómo se usa: Conecta el volante y los pedales antes de abrir el juego y conduce como siempre. Ajustes en su panel de VIper.",
+    "archivo": "viper_universal_wheel.dll",
+    "url": "https://viper-mods.com/mods/viper_universal_wheel.dll?v=0.1.2",
+    "sha": "7d84ecf8a8899fa45e203190ab5c409631081edfbaa072d3febf64dfb859e4c8",
+    "tam": 621056,
+    "categoria": "Vehículos",
+    "licencia": "GPL-3.0-or-later",
+    "fuente": "https://github.com/viper-mods/mod-universal-wheel",
     "foto": "https://viper-mods.com/assets/home-hero.jpg"
    },
    {
@@ -3472,7 +3495,7 @@
     ]
    }
   ],
-  "fecha": "2026-12-15T17:09:02+00:00"
+  "fecha": "2026-12-15T18:02:30+00:00"
  },
  "movido": "proyecto-Vice/vice-descargas-2",
  "buildwatch": {
@@ -3913,13 +3936,13 @@
    "motivo": "sin GitHub"
   },
   {
-   "id": "vicejobs-pag",
-   "nombre": "ViceJobs",
-   "descripcion": "ViceJobs añade cuatro trabajos secundarios a GTA VI: conductor de ambulancia, taxista, grúa de embargos y camionero de carga. Sube al vehículo adecuado y toca el claxon: la central te envía una llamada con una ruta GPS y, cuando terminas el trabajo, te pagan e…",
+   "id": "vinet-pag",
+   "nombre": "ViNet",
+   "descripcion": "VINet: a .NET (C#) script host for GTA VI",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/vicejobs/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1256/gallery-33517159b3b433a9ca97d47958ba59fb/photo-e7b32360f96e38769631ccd89e9de0a3.webp",
-   "motivo": "no trae ningún .asi, .dll ni script"
+   "pagina": "https://gta6-mods.fr/es/vinet/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1347/gallery-7120831dbf44d94f73d89261d3eef77b/photo-680fa952ad0fb114d95de628a95511b2.webp",
+   "motivo": "sin GitHub"
   },
   {
    "id": "enable-japanese-language-setting-pag",
