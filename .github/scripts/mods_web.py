@@ -125,7 +125,46 @@ def buscar_repo(tit):
     return out
 
 
+FORGE = re.compile(r'https://((?!github\.com)[a-z0-9.-]+\.[a-z]{2,})/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)')
+
+
+def release_forge(host, repo):
+    """(16-dic) Motores en un Forgejo/Gitea (larp-more-better en git.gtahub.st): su API /api/v1 y el SHA-256 del zip
+    sacado de su lista SHA256SUMS de la misma release (no dan «digest» como GitHub)."""
+    rs = get('https://%s/api/v1/repos/%s/releases?limit=10' % (host, repo))
+    if not rs: return None, None
+    for r in json.loads(rs):
+        if r.get('draft') or r.get('prerelease'): continue
+        assets = r.get('assets', [])
+        bueno = [a for a in assets if a['name'].lower().endswith('.zip') and not re.search(r'source|src|linux|mac|debug|symbols|pdb|shaders', a['name'], re.I)]
+        if not bueno: continue
+        bueno.sort(key=lambda a: (0 if re.search(r'universal|win|x64', a['name'], re.I) else 1, -a['size']))
+        a = dict(bueno[0]); a.setdefault('browser_download_url', a.get('browser_download_url'))
+        sums = next((x for x in assets if re.search(r'sha256sums', x['name'], re.I) and 'shaders' not in x['name'].lower()), None)
+        if sums:
+            txt = get(sums['browser_download_url']) or ''
+            m = re.search(r'(?im)^([0-9a-f]{64})\s+\*?' + re.escape(a['name']) + r'\s*$', txt)
+            if m: a['digest'] = 'sha256:' + m.group(1)
+        return r, a
+    return None, None
+
+
+def licencia_forge(host, repo):
+    info = json.loads(get('https://%s/api/v1/repos/%s' % (host, repo)) or '{}')
+    rama = info.get('default_branch') or 'main'
+    for f in ('LICENSE', 'LICENSE.txt', 'LICENSE.md', 'COPYING'):
+        t = get('https://%s/%s/raw/branch/%s/%s' % (host, repo, rama, f)) or ''
+        if 'GNU GENERAL PUBLIC LICENSE' in t and 'Version 3' in t: return 'GPL-3.0'
+        if 'GNU GENERAL PUBLIC LICENSE' in t: return 'GPL-2.0'
+        if 'MIT License' in t or 'Permission is hereby granted, free of charge' in t: return 'MIT'
+        if 'Apache License' in t: return 'Apache-2.0'
+    return ''
+
+
 def release(repo):
+    if repo.count('/') >= 2:  # host/dueño/repo: un Forgejo/Gitea
+        h, r = repo.split('/', 1)
+        return release_forge(h, r)
     rs = get('https://api.github.com/repos/%s/releases?per_page=10' % repo, api=True)
     if not rs: return None, None
     for r in json.loads(rs):
@@ -461,8 +500,11 @@ def bw_motor(mj, e, viejo=None):
     """Baja el .zip del autor (comprobado con su SHA-256), lo deja como los motores del Admin (su exe como larp.exe)
     y lo sube a la release «motores». Solo motores de la familia larp (los ajustes y mods del launcher van con ellos)
     y con licencia que deje repartirlos."""
-    info = json.loads(get('https://api.github.com/repos/' + e['repo'], api=True) or '{}')
-    lic = ((info.get('license') or {}).get('spdx_id') or '')
+    if e['repo'].count('/') >= 2:
+        h, rr = e['repo'].split('/', 1); lic = licencia_forge(h, rr)
+    else:
+        info = json.loads(get('https://api.github.com/repos/' + e['repo'], api=True) or '{}')
+        lic = ((info.get('license') or {}).get('spdx_id') or '')
     if not lic or lic == 'NOASSERTION': say('BuildWatch:', e['nombre'], 'sin licencia: no se reparte'); return False
     data = urllib.request.urlopen(urllib.request.Request(e['url'], headers={'User-Agent': UA}), timeout=300).read()
     if hashlib.sha256(data).hexdigest() != e['sha'].lower(): raise Exception('el SHA-256 no coincide')
@@ -476,6 +518,10 @@ def bw_motor(mj, e, viejo=None):
     if 'larp.exe' not in rel and not any(k.startswith('shader-replace/') for k in rel):
         sub = next((k.split('/')[0] + '/' for k in rel if k.count('/') >= 2 and k.split('/')[1] == 'shader-replace'), None)
         if sub: rel = {k[len(sub):]: v for k, v in rel.items() if k.startswith(sub)}
+    # (16-dic) Motores con su larp.exe en bin\ (larp-more-better): bin\ pasa a ser la raiz, como los demas.
+    if 'larp.exe' not in rel and 'bin/larp.exe' in rel:
+        rel = {(k[4:] if k.startswith('bin/') else k): v for k, v in rel.items()}
+        e['_plano'] = True
     if not ('scripts/get-runtimes.ps1' in rel or 'larp.exe' in rel or any(k.startswith('shader-replace/') for k in rel)):
         say('BuildWatch:', e['nombre'], 'no es de la familia larp: no se añade solo'); return False
     exes = [k for k in rel if '/' not in k and k.lower().endswith('.exe')]
@@ -509,13 +555,13 @@ def bw_motor(mj, e, viejo=None):
               'tipo': 'motor', 'marca': b.get('marca') or (e.get('marca') or 'NVIDIA').upper(),
               'url': 'https://github.com/%s/releases/download/motores/%s' % (REPO, archivo), 'sha': hashlib.sha256(blob).hexdigest(), 'tam': len(blob), 'fecha': ahora(),
               'acceso': b.get('acceso') or e['nombre'].upper()[:14],
-              'descripcion': '%s %s: n.º 1 en BuildWatch (%s). De %s (%s). Añadido solo.' % (e['nombre'], ver, e.get('marca') or '', e['repo'].split('/')[0], lic),
+              'descripcion': '%s %s: n.º 1 en BuildWatch (%s). De %s (%s). Añadido solo.' % (e['nombre'], ver, e.get('marca') or '', e['repo'].split('/')[-2], lic),
               'auto': {'repo': e['repo'], 'version': e.get('version'), 'web': e.get('web'), 'fuente': 'buildwatch'}})
     b.pop('parches', None)
     # Para «Su launcher» (Admin): como se llama su exe (su launcher lo busca así) y su launcher, si trae uno.
     if exe != 'larp.exe': b['exeOriginal'] = exe
     lan = next((k for k in rel if '/' not in k and k.lower().endswith('-launcher.exe')), None)
-    if lan: b['launcherExe'] = lan
+    if lan and not e.get('_plano'): b['launcherExe'] = lan  # el de larp-more-better busca bin\, que ya no esta
     # Hecho sobre VODKA (lo dice su README): comparte los pipelines ya compilados y la precarga de VODKA.
     try:
         txt = ' '.join(zi.read(rel[k]).decode('utf-8', 'ignore') for k in ('README.md',) if k in rel)
@@ -621,6 +667,9 @@ def buildwatch(mj):
         e = {'clave': clave, 'nombre': re.split(r'\s*\(', top['name'])[0].strip(), 'titulo': top.get('name'), 'autor': top.get('author'),
              'marca': marca.upper(), 'nota': top.get('score'), 'web': top.get('url'), 'desc': (top.get('desc') or '')[:300]}
         m = re.match(r'https://github\.com/([A-Za-z0-9-]+/[A-Za-z0-9._-]+)', top.get('url') or '')
+        mf = None if m else FORGE.match(top.get('url') or '')
+        if mf:  # (16-dic) en un Forgejo/Gitea: repo = host/dueño/repo
+            m = re.match(r'(.*)', mf.group(1) + '/' + mf.group(2).rstrip('/'))
         if m:
             r, a = release(m.group(1).rstrip('/'))
             if a and a['name'].lower().endswith('.zip'):
