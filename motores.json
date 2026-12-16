@@ -213,7 +213,7 @@
   },
   {
    "id": "larpmorebetter",
-   "nombre": "LARP-MORE-BETT",
+   "nombre": "MORE BETTER",
    "color": "#E0902C",
    "tipo": "motor",
    "marca": "NVIDIA",
@@ -221,13 +221,17 @@
    "sha": "50728fb8f4987a4d07742a56954ca9ed5cd0451d0903c96d21e5450ed4a05722",
    "tam": 176196482,
    "fecha": "2026-12-16T13:55:38+00:00",
-   "acceso": "LARP-MORE-BETT",
-   "descripcion": "larp-more-better 0.6.1: n.º 1 en BuildWatch (NVIDIA). De larp-more-better (GPL-3.0). Añadido solo.",
+   "acceso": "MORE BETTER",
+   "descripcion": "larp-more-better 0.6.1: n.º 1 en BuildWatch (NVIDIA, 96 %). De larp-more-better (GPL-3.0). Otra familia de larp: los mods que solo van con VODKA no cargan en este. Añadido solo.",
    "auto": {
     "repo": "git.gtahub.st/larp-more-better/larp-more-better",
     "version": "v0.6.1",
     "web": "https://git.gtahub.st/larp-more-better/larp-more-better/releases",
     "fuente": "buildwatch"
+   },
+   "env": {
+    "LARP_SHADER_REPLACE": "{motor}\\shader-replace",
+    "LARP_WEATHER_FIX": "1"
    }
   }
  ],
