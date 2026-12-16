@@ -161,17 +161,17 @@
    "color": "#3CE6A0",
    "tipo": "motor",
    "marca": "NVIDIA",
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-vodka072-0.7.5.zip",
-   "sha": "adfe559e732c37235fb788600a230277cdc38712826605569da55a305a910ce6",
-   "tam": 20067695,
-   "fecha": "2026-12-15T06:42:03+00:00",
-   "descripcion": "VODKA 0.7.2 0.7.5: n.º 1 en BuildWatch (NVIDIA). De skuza-oss (GPL-3.0). Añadido solo.",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-vodka072-0.7.6.zip",
+   "sha": "e95653cb803b8ccb6cfa1a81b95553c32d911456bb50d76beb3c100a1293f8e0",
+   "tam": 20212139,
+   "fecha": "2026-12-16T03:56:58+00:00",
+   "descripcion": "VODKA 0.7.2 0.7.6: n.º 1 en BuildWatch (NVIDIA). De skuza-oss (GPL-3.0). Añadido solo.",
    "acceso": "VODKA 0.7.2",
    "exeOriginal": "vodka.exe",
    "launcherExe": "vodka-launcher.exe",
    "auto": {
     "repo": "skuza-oss/vodka",
-    "version": "v0.7.5",
+    "version": "v0.7.6",
     "web": "https://github.com/skuza-oss/vodka",
     "fuente": "buildwatch"
    },
@@ -248,10 +248,10 @@
    "descripcion": "Solo versiones larp. Insert: menú de rendimiento (DLSS/FSR, ajustes). F3: entrenador (F4 es del Kerosene).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v2.0.7/M0-Mod-Menu-v2.0.7-Manual-Windows-x64.zip",
-   "sha": "a26d2ae543ba19a65f8b574e69c3386411e8a52c90809ca56bd5646951826719",
-   "tam": 2343790,
-   "fecha": "2026-12-15T06:42:04+00:00",
+   "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v2.0.8/M0-Mod-Menu-v2.0.8-Manual-Windows-x64.zip",
+   "sha": "18eb22152a041dd2e6ff0042db68c3c3cf98c18f5eb03444f0111a09ca9439d5",
+   "tam": 2430893,
+   "fecha": "2026-12-16T03:56:59+00:00",
    "archivo": "mod-m0-mod-menu-20261213132822.zip",
    "ini": [
     {
@@ -277,7 +277,7 @@
      "bin/M0ModMenu/"
     ]
    ],
-   "fuenteVersion": "v2.0.7",
+   "fuenteVersion": "v2.0.8",
    "categoria": "Menús",
    "tecla": {
     "archivo": "M0ModMenu/M0Config.ini",
@@ -368,14 +368,14 @@
    "nombre": "Custom-Radio (tu música en la radio)",
    "destino": "mods",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-custom-radio-e2839b-20261213132822.zip",
-   "sha": "52f8d8308cc4c2b4a554692f2063738c4c738d166a15767fbc38cc62f25d4f53",
-   "tam": 17700029,
+   "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v1.8.0/GTA6-Custom-Radio.zip",
+   "sha": "0d76dd182e5bbb643cf045d113f4a9f904d017cd1ac7e8be8f9d949ebf897604",
+   "tam": 17738700,
    "archivo": "mod-custom-radio-e2839b-20261213132822.zip",
-   "fecha": "2026-12-12T20:12:41Z",
+   "fecha": "2026-12-16T03:56:59+00:00",
    "fuenteId": "1488912107",
    "fuenteZip": "Custom-Radio\\.zip$",
-   "fuenteVersion": "v1.7.3",
+   "fuenteVersion": "v1.8.0",
    "categoria": "Scripts",
    "descripcion": "Una emisora «Custom» en la ruleta de la radio con tus canciones (MP3, FLAC, WAV…), sin Spotify ni internet. Suena en el coche como la radio del juego. Debajo: «Abrir carpeta» para poner tu música.",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-b72495be708fc9b89d06d30505634fd5/photo-bd11a1e5255a677aae4ef8f03dadd630.webp"
@@ -400,13 +400,13 @@
    "descripcion": "Solo versiones larp. Lo necesitan muchos mods (se activa solo con ellos). F4: su menú. Coordenadas abajo a la izquierda: en el menú pulsa Ctrl+F, escribe «telemetry» y activa «Live Telemetry HUD». Velocímetro: busca «speedometer» y activa «Speedometer HUD» (KM/H o MPH); sale al ir en coche y se queda guardado. No puede ir a la vez que Kerosene: los dos usan el mismo archivo.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/letilav0/VISE/releases/download/v0.6.0/VISE-Runner-Bundle-0.6.0-windows-x64.zip",
-   "sha": "b4ca6e45c62f8eab523cbfc78bdc386831e7e908ee271f745964c14f002515ae",
-   "tam": 5943331,
-   "fecha": "2026-12-15T06:42:05+00:00",
+   "url": "https://github.com/letilav0/VISE/releases/download/v0.6.2/VISE-Runner-Bundle-0.6.2-windows-x64.zip",
+   "sha": "55b56d9967b983a8c5e0f09a433e051b9914887eb33e6e427603b5f421fc5cb2",
+   "tam": 6045432,
+   "fecha": "2026-12-16T03:57:00+00:00",
    "fuenteId": "1482758370",
    "fuenteZip": "^VISE-Runner-Bundle-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.6.0",
+   "fuenteVersion": "v0.6.2",
    "categoria": "Necesarios",
    "aplanar": true,
    "mapa": [
@@ -556,13 +556,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.36.2/ModmeeCharacterEditor-0.36.2.zip",
-   "sha": "556b6f06507ea98ff5d520abc18b1c5b06ee5fd97ae0a9b7d52673c5c385ac30",
-   "tam": 6733055,
-   "fecha": "2026-12-15T18:02:43+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.36.4/ModmeeCharacterEditor-0.36.4.zip",
+   "sha": "1a1093410f2ac54bf2738c4ce2d9423740b65d331437487a430cb84e877d2618",
+   "tam": 6779997,
+   "fecha": "2026-12-16T03:57:00+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.36.2",
+   "fuenteVersion": "v0.36.4",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -745,13 +745,13 @@
    "descripcion": "Solo versiones larp. Deja abierta la puerta de la cámara acorazada del banco. No tiene teclas: funciona solo al acercarte a la puerta (a menos de 10 metros). Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-5/OpenVault-0.1.0-build5.zip",
-   "sha": "f70bd5b2141ecf1b25727d3ae7581dad29b07f3649c6122f40d66df5f2ab7217",
-   "tam": 179527,
-   "fecha": "2026-12-13T18:00:00Z",
+   "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-6/OpenVault-0.2.0-build6.zip",
+   "sha": "67f269a96f7dfe75136b7ca88d453e7aff753c928200aa7f385b84aca748e203",
+   "tam": 187796,
+   "fecha": "2026-12-16T03:57:02+00:00",
    "fuenteId": "1494602158",
    "fuenteZip": "^OpenVault-.*\\.zip$",
-   "fuenteVersion": "build-5",
+   "fuenteVersion": "build-6",
    "categoria": "Mapas",
    "mapa": [
     [
@@ -826,13 +826,13 @@
    "descripcion": "Solo versiones larp. El GPS hace rutas con sentido (sin vueltas raras) y puedes acercar o alejar el minimapa. Inicio: abre su menú (flechas e Intro para elegir); se guarda solo en x3gps.ini.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.1.0/x3GPS-v0.1.0.zip",
-   "sha": "4572c3e3e5193301840d0fb25f1150ccf66a51a7950def45f3ccf8bae29b026e",
-   "tam": 111326,
-   "fecha": "2026-12-13T18:00:00Z",
+   "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.2.0/x3GPS-v0.2.0.zip",
+   "sha": "1834e9fb1d71f5a5bc9c174db24402a30cc508ad559cd2c42bfe00b556cc756a",
+   "tam": 127452,
+   "fecha": "2026-12-16T03:57:02+00:00",
    "fuenteId": "1489263724",
    "fuenteZip": "^x3GPS-.*\\.zip$",
-   "fuenteVersion": "v0.1.0",
+   "fuenteVersion": "v0.2.0",
    "categoria": "Scripts",
    "mapa": [
     [
@@ -1118,13 +1118,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.9.1/ViceHook-0.9.1-windows-x64.zip",
-   "sha": "0b6c9c6c129ca954ed0a4e02f0c4e2cb16fc832214a157d0a21dc8a090c149a6",
-   "tam": 1632794,
-   "fecha": "2026-12-14T14:07:05+00:00",
+   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.10.1/ViceHook-0.10.1-windows-x64.zip",
+   "sha": "06f5d2b45794b29a897557b386f3b77536f2192fe7f48bf83df447814d984616",
+   "tam": 1701590,
+   "fecha": "2026-12-16T03:57:04+00:00",
    "fuenteId": "1478483229",
    "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.9.1",
+   "fuenteVersion": "v0.10.1",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
    "mapa": [
@@ -2157,15 +2157,15 @@
    "nombre": "PandaMart (comprar casas, garajes y negocios)",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Leering/PandaMart/releases/download/v5/PandaMart-v5.zip",
-   "sha": "37d81e5472e4c89f59178629d4158c42f0092a2e80b57cd032a1af8488dc0cbc",
-   "tam": 118564340,
-   "fecha": "2026-12-15T16:21:30Z",
+   "url": "https://github.com/Leering/PandaMart/releases/download/v5.2/PandaMart-v5.2.zip",
+   "sha": "a7c2ba3d68896709c553d4a069c9ef898b35d34d13abd4b41a26d70cc9b3c3cd",
+   "tam": 121518967,
+   "fecha": "2026-12-16T03:57:05+00:00",
    "descripcion": "Solo VODKA. Una tienda en el móvil del juego (modo historia): compra casas (de una caravana en los Cayos a un ático de 2,5 millones), garajes, un aeródromo con hangar, negocios que te pagan cada día, coches, aviones y barcos. Cada casa tiene cama para dormir y guardar, alijo de dinero y mejoras (gimnasio, nevera...). Abre el móvil y entra en PandaMart. Haz copia de tus partidas antes. Se actualiza solo.",
    "categoria": "Scripts",
    "fuenteId": "1494434206",
    "fuenteZip": "^PandaMart-v.*\\.zip$",
-   "fuenteVersion": "v5",
+   "fuenteVersion": "v5.2",
    "mapa": [
     [
      "source.zip",
@@ -2259,7 +2259,11 @@
      "VIMP.vbs",
      "-"
     ]
-   ]
+   ],
+   "tecla": {
+    "def": "F8",
+    "remap": true
+   }
   }
  ],
  "viper": {
@@ -3632,7 +3636,7 @@
    "whiskey"
   ],
   "pendientes": [],
-  "fecha": "2026-12-15T06:42:03+00:00"
+  "fecha": "2026-12-16T03:56:59+00:00"
  },
  "modsWeb": [
   {
