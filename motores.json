@@ -402,14 +402,14 @@
    "nombre": "Custom-Radio (tu música en la radio)",
    "destino": "mods",
    "activo": true,
-   "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v1.8.0/GTA6-Custom-Radio.zip",
-   "sha": "0d76dd182e5bbb643cf045d113f4a9f904d017cd1ac7e8be8f9d949ebf897604",
-   "tam": 17738700,
+   "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v1.9.0/GTA6-Custom-Radio.zip",
+   "sha": "032b85ec52d52dcaf46df34b120de6d509278617f262b8e80ee1e34ab360e6e0",
+   "tam": 17782340,
    "archivo": "mod-custom-radio-e2839b-20261213132822.zip",
-   "fecha": "2026-12-16T03:56:59+00:00",
+   "fecha": "2026-12-16T19:35:18+00:00",
    "fuenteId": "1488912107",
    "fuenteZip": "Custom-Radio\\.zip$",
-   "fuenteVersion": "v1.8.0",
+   "fuenteVersion": "v1.9.0",
    "categoria": "Scripts",
    "descripcion": "Una emisora «Custom» en la ruleta de la radio con tus canciones (MP3, FLAC, WAV…), sin Spotify ni internet. Suena en el coche como la radio del juego. Debajo: «Abrir carpeta» para poner tu música.",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-b72495be708fc9b89d06d30505634fd5/photo-bd11a1e5255a677aae4ef8f03dadd630.webp"
@@ -590,13 +590,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.37.0/ModmeeCharacterEditor-0.37.0-Universal.zip",
-   "sha": "3a08c8ef44819c436575fabf923b4a411543c4885162acd955ab0de693d4bff8",
-   "tam": 11617667,
-   "fecha": "2026-12-16T15:39:30+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.37.1/ModmeeCharacterEditor-0.37.1-Universal.zip",
+   "sha": "cfadaeacc9bd0e4dcca416ad3bc3fb5ccceee7bd0bb5690bd5956bbb54370b3e",
+   "tam": 11806373,
+   "fecha": "2026-12-16T19:35:19+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.37.0",
+   "fuenteVersion": "v0.37.1",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -1152,13 +1152,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.10.1/ViceHook-0.10.1-windows-x64.zip",
-   "sha": "06f5d2b45794b29a897557b386f3b77536f2192fe7f48bf83df447814d984616",
-   "tam": 1701590,
-   "fecha": "2026-12-16T03:57:04+00:00",
+   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.11.0/ViceHook-0.11.0-windows-x64.zip",
+   "sha": "3c7c60e3ebdaa13c096f8056f3a8351565e9c556eba7c1d7c5c2db9cbfe806d6",
+   "tam": 1736704,
+   "fecha": "2026-12-16T19:35:23+00:00",
    "fuenteId": "1478483229",
    "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.10.1",
+   "fuenteVersion": "v0.11.0",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
    "mapa": [
@@ -1845,22 +1845,22 @@
    "descripcion": "Solo versiones larp. Leonida Voices es un mod de GTA VI que te permite hablar con cualquier PNJ con tu propio micrófono. Mantén pulsada una tecla, di lo que quieras y la persona que tienes delante responde en voz alta con su propia voz y ace… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-leonida-voices-web-20261215170727.zip",
-   "sha": "250118e9d968c8ef66905975701086198338f5fb08d34f5c037b4e10f90d95e9",
-   "tam": 1334786,
-   "archivo": "mod-leonida-voices-web-20261215170727.zip",
-   "fecha": "2026-12-15T17:07:29Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-leonida-voices-web-20261216193108.zip",
+   "sha": "b14d20b152506c4d7ebf242b01d5f0737264c62e7662d03f72911f7955a8daab",
+   "tam": 1334424,
+   "archivo": "mod-leonida-voices-web-20261216193108.zip",
+   "fecha": "2026-12-16T19:31:09Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-ed558194309bc739d937c0888175e76c/photo-36732728ece8b04652841a780421009d.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/leonida-voices/",
     "repo": "ssyst3mfr/leonida-voices",
-    "tag": "v1.3.0"
+    "tag": "v1.3.1"
    },
    "instalador": true,
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
-    "abrir": "instaladores/LeonidaVoices-v1-3-0/mods/LeonidaVoices/service/install.bat"
+    "abrir": "instaladores/LeonidaVoices-v1-3-1/mods/LeonidaVoices/service/install.bat"
    }
   },
   {
@@ -1869,22 +1869,22 @@
    "descripcion": "Solo versiones larp. Todos los peinados, tatuajes, piercings, maquillaje, estilos de uñas y grills de GTA VI, en las propias tiendas del juego, para Jason y Lucia. Sin menú de trainer. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-extended-shops-web-20261214201013.zip",
-   "sha": "01725af09b24c1c5c6e569d5a23aa9075c8fd72a83225f054cf22d65c124798c",
-   "tam": 12880728,
-   "archivo": "mod-extended-shops-web-20261214201013.zip",
-   "fecha": "2026-12-14T20:10:16Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-extended-shops-web-20261216193128.zip",
+   "sha": "12a32525e69a4698aaaa5a8dd59442599e0e44b19d033186a4fc034bab44485e",
+   "tam": 12937432,
+   "archivo": "mod-extended-shops-web-20261216193128.zip",
+   "fecha": "2026-12-16T19:31:32Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-391e3e0287f506fe77b89d280ab72963/photo-85ca1f0ad2f54235036ff4114daef391.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/extended-shops/",
     "repo": "iMex6K/ExtendedShops",
-    "tag": "v1.0.31"
+    "tag": "v1.1.2"
    },
    "instalador": true,
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
-    "abrir": "instaladores/ExtendedShops-1-0-31/ExtendedShops-Setup-1.0.31.exe"
+    "abrir": "instaladores/ExtendedShops-1-1-2/ExtendedShops-Setup-1.1.2.exe"
    }
   },
   {
@@ -1917,22 +1917,22 @@
    "descripcion": "Solo versiones larp. Controles nativos de teclado y ratón para una compilación de consola de un juego que los hosts de PC pueden ejecutar. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-truekeys-web-20261214201128.zip",
-   "sha": "c7e274208bde0b996b7ab5dafe75e63169c4e3a38f2304da5cf7816a337210a2",
-   "tam": 2291043,
-   "archivo": "mod-truekeys-web-20261214201128.zip",
-   "fecha": "2026-12-14T20:11:30Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-truekeys-web-20261216193254.zip",
+   "sha": "5155f0cbd6a14c01dd90464846dd8214255c40993dc5d71089f5ddb12cbea26e",
+   "tam": 2522805,
+   "archivo": "mod-truekeys-web-20261216193254.zip",
+   "fecha": "2026-12-16T19:32:55Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4a1265a746a8f2712d5683d639be4653/photo-04b998a44a3e50db05f9c5ddd91d9ce2.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/truekeys/",
     "repo": "FiveNine/truekeys",
-    "tag": "v0.4.4"
+    "tag": "v0.5.2"
    },
    "instalador": true,
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
-    "abrir": "instaladores/truekeys-0-4-4-windows/truekeys-installer.exe"
+    "abrir": "instaladores/truekeys-0-5-2-windows/truekeys-installer.exe"
    }
   },
   {
@@ -1941,22 +1941,22 @@
    "descripcion": "Solo versiones larp. Mod de traducción no oficial al lituano de GTA VI (beta 0.4.15), destinado a la copia de Xbox Series X|S ejecutada en un entorno Windows mediante LARP (CNF) o Vodka. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gta-vi-lithuanian-translation-web-20261215170825.zip",
-   "sha": "f74b9932c8f38c5b3a1be13c4edfe66dae11e3985e54d72d0acbccba4a06222c",
-   "tam": 15362358,
-   "archivo": "mod-gta-vi-lithuanian-translation-web-20261215170825.zip",
-   "fecha": "2026-12-15T17:08:28Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gta-vi-lithuanian-translation-web-20261216193421.zip",
+   "sha": "c4d6ef15ef1570c08187e8dc1f0166a73d49c55c42399a65d88562634a409838",
+   "tam": 15376633,
+   "archivo": "mod-gta-vi-lithuanian-translation-web-20261216193421.zip",
+   "fecha": "2026-12-16T19:34:23Z",
    "categoria": "Varios",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-2c240daab5d638688e067f7c232e3c95/photo-782ad92c189d70f5fa9a2c1b8bb43727.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/gta-vi-lithuanian-translation/",
     "repo": "pauliusmed/gta-kaunas-2",
-    "tag": "v0.4.17"
+    "tag": "v0.4.21"
    },
    "instalador": true,
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
-    "abrir": "instaladores/gta-kaunas-2-v0-4-17/GTA KAUNAS 2.cmd"
+    "abrir": "instaladores/gta-kaunas-2-v0-4-21/GTA KAUNAS 2.cmd"
    }
   },
   {
@@ -2008,20 +2008,20 @@
   {
    "id": "fight-club-vi-web",
    "nombre": "FIGHT CLUB VI",
-   "descripcion": "Solo versiones larp. Después de las 10 PM tres lugares cobran vida: llega la gente, se encienden las luces y arranca la radio. Habla con Abel y entra. Sin menús. Sin entrenador. Solo tú y la tarjeta. Necesita Kerosene (se activa solo, trae ViceHook).",
+   "descripcion": "Solo versiones larp. Después de las 10 PM tres lugares cobran vida: llega la multitud, se encienden las luces y arranca la radio. Habla con Abel y entra. Sin menús. Sin entrenador. Solo tú y la tarjeta. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-fight-club-vi-web-20261215170717.zip",
-   "sha": "86faf4c6cdb922f705b1a044a7eb91746e7f3b397be31d0ef492646617d6f41d",
-   "tam": 2853371,
-   "archivo": "mod-fight-club-vi-web-20261215170717.zip",
-   "fecha": "2026-12-15T17:07:18Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-fight-club-vi-web-20261216193027.zip",
+   "sha": "0b81fa681464268ea297099fbca184cfe89c0da0a6068c7526b93bbe0a0c528b",
+   "tam": 2893119,
+   "archivo": "mod-fight-club-vi-web-20261216193027.zip",
+   "fecha": "2026-12-16T19:30:29Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-548/gallery-a17924ef1f8f168f1c46fd3032f10637/photo-629628ef81463f0d15e50c7e2421f206.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/fight-club-vi/",
     "repo": "eyedeuh/Fight-Club-VI",
-    "tag": "v0.3.1-beta"
+    "tag": "v0.3.2-beta"
    },
    "requiere": [
     "kerosene"
@@ -2030,20 +2030,20 @@
   {
    "id": "lootgoblin-tracker-web",
    "nombre": "LootGoblin Tracker",
-   "descripcion": "Solo versiones larp. Rastreador automático de finalización al 100 % local y mapa interactivo de Leonida en HiDPI para VODKA y LARPCity: no requiere CLI. ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "descripcion": "Solo versiones larp. Exploring Leonida and wondering which collectibles you missed? LootGoblin Tracker puts your live position, collection and story progress on one map. Pick a missing item, choose a spawn point and send it straight to the i… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-lootgoblin-tracker-web-20261215171045.zip",
-   "sha": "851c29559db0b24f9c6d09e27653181fda325f17caf9ca4e319ce51c3f454691",
-   "tam": 114775333,
-   "archivo": "mod-lootgoblin-tracker-web-20261215171045.zip",
-   "fecha": "2026-12-15T17:10:56Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-lootgoblin-tracker-web-20261216192827.zip",
+   "sha": "f43e2cb9f92ee28b4415d46bf3405487f3a37fdbb6dc1ab1aa40c5abeb4ecdac",
+   "tam": 116028328,
+   "archivo": "mod-lootgoblin-tracker-web-20261216192827.zip",
+   "fecha": "2026-12-16T19:28:35Z",
    "categoria": "Herramientas",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-912e56652c7dd9f839882c5fbed9b181/photo-851d7d4a8208986e02548a90d4eaf0ce.webp",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-912e56652c7dd9f839882c5fbed9b181/photo-543797dbd2e43b388b5102e42175088a.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/lootgoblin-tracker/",
     "repo": "Matotoru/LootGoblinTracker",
-    "tag": "v1.4.0"
+    "tag": "v1.5.1"
    },
    "instalador": true,
    "alActivar": {
@@ -2057,22 +2057,22 @@
    "descripcion": "Solo versiones larp. VICEHUSTLING — el mod de tráfico de drogas para GTA VIConstruye un imperio de tráfico en modo libre. Compra al por mayor al Plug y desglósalo. Cocina tu propio producto y cultiva tu propia marihuana en casas trampa que s… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-vicehustling-web-20261215171150.zip",
-   "sha": "d9ed98c09ff378a4cc1ab3c25a0c3d4d86ecece35da0a5c499dcd55a6a026b48",
-   "tam": 980872,
-   "archivo": "mod-vicehustling-web-20261215171150.zip",
-   "fecha": "2026-12-15T17:11:51Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-vicehustling-web-20261216193039.zip",
+   "sha": "36da842c0489926754996d727d4a1b8e16f3a27a343683e6dcbebabe9404e01b",
+   "tam": 1062359,
+   "archivo": "mod-vicehustling-web-20261216193039.zip",
+   "fecha": "2026-12-16T19:30:41Z",
    "categoria": "Scripts",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1145/gallery-8e338fe3d7b8bc9c6e3ebaca1170b8bf/photo-b3870f59e75b1d632c767ad11ef98472.webp",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1145/gallery-8e338fe3d7b8bc9c6e3ebaca1170b8bf/photo-a4961112b89858b4de1c71146d65ecb5.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/vicehustling/",
     "repo": "Sylvester404/VICEHUSTLING",
-    "tag": "1.3.1"
+    "tag": "1.4.1"
    },
    "instalador": true,
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
-    "abrir": "instaladores/VICEHUSTLING-1-3-1/Install.bat"
+    "abrir": "instaladores/VICEHUSTLING-1-4-1/Install.bat"
    }
   },
   {
@@ -2322,6 +2322,119 @@
    ],
    "tecla": {
     "def": "F6",
+    "remap": true
+   }
+  },
+  {
+   "id": "leonida-interactive-map-100-languages-ed-web",
+   "nombre": "Leonida Interactive Map – 100 Languages Edition [ViceHook] 1",
+   "descripcion": "Solo versiones larp. Mapa interactivo de Leonida – Edición multilingüe Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-leonida-interactive-map-100-languages-ed-web-20261216192924.zip",
+   "sha": "9850e33c1dd4a4812b3d8e2c9e9e7a7a9b0412e680f9cdff5ef861147aa9a966",
+   "tam": 1527691,
+   "archivo": "mod-leonida-interactive-map-100-languages-ed-web-20261216192924.zip",
+   "fecha": "2026-12-16T19:29:25Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1553/gallery-d2ea5cb6f5e31d0ef76c4b9cf53b3ac8/photo-9c35858c08692c4987c5f6841282ef19.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/leonida-interactive-map-fr-carte-interactive-francaise-vicehook-v1-0-0/",
+    "repo": "SuperReshui/LeonidaInteractiveMap",
+    "tag": "v1.0.0"
+   },
+   "requiere": [
+    "kerosene"
+   ]
+  },
+  {
+   "id": "radio-wheel-web",
+   "nombre": "Radio Wheel",
+   "descripcion": "Solo versiones larp. Un selector de emisoras de radio redondo al estilo de GTA V para GTA VI en PC. Mantén pulsada una tecla, apunta a una emisora y suelta. Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-radio-wheel-web-20261216192930.zip",
+   "sha": "76b2fa4cc181b0d5ce0529facdb75394efa7a5e56d3b8d9353ef3d7ccf9d9ebc",
+   "tam": 279784,
+   "archivo": "mod-radio-wheel-web-20261216192930.zip",
+   "fecha": "2026-12-16T19:29:31Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-c2399d6b1d7b172c6486eecd4b5ca0f0/photo-33868e1079ca7da839e03f7a2f45d8fc.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/radio-wheel/",
+    "repo": "qub3d2/gta6-radio-wheel",
+    "tag": "v0.9.0"
+   },
+   "requiere": [
+    "kerosene"
+   ]
+  },
+  {
+   "id": "the-contractor-hitman-contracts-disguise-web",
+   "nombre": "The Contractor – Hitman Contracts & Disguise System | GTA 6 ",
+   "descripcion": "Solo versiones larp. Conviértete en sicario en Vice City. The Contractor mete una carrera de asesino a sueldo en tu teléfono: acepta un contrato, encuentra al objetivo, supera a sus guardaespaldas y sal limpio. O no, y vive con tu calificaci… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-the-contractor-hitman-contracts-disguise-web-20261216192936.zip",
+   "sha": "720d7a45eeb49bc2b134c2033e3802fb7628cd54e231557c520b837c64674eed",
+   "tam": 2756290,
+   "archivo": "mod-the-contractor-hitman-contracts-disguise-web-20261216192936.zip",
+   "fecha": "2026-12-16T19:29:38Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1471/gallery-7740fbc00ad594a662aba35279480f51/photo-c77c2a2ef66906c7156d1a0f6e8041f7.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/the-contractor-hitman-contracts-disguise-system-gta-6-mod/",
+    "repo": "ZazaTsar/the-contractor",
+    "tag": "v2.0-beta.5"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/The-Contractor-by-ZazaTsar-v2-0-beta-5/Install.cmd"
+   }
+  },
+  {
+   "id": "district-logos-always-web",
+   "nombre": "district logos always",
+   "descripcion": "Solo versiones larp. Es un poco triste que Rockstar diseñara todos los logotipos de los distritos y que literalmente solo veas cada uno una vez durante unos 4 segundos en todo el juego. Así que hice un pequeño mod para recuperarlos: https://…",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-district-logos-always-web-20261216193326.zip",
+   "sha": "6c9c26b9208117ea5349e92874b34fc218cbb0ff81d288d00bcd64a479dc6785",
+   "tam": 127310,
+   "archivo": "mod-district-logos-always-web-20261216193326.zip",
+   "fecha": "2026-12-16T19:33:27Z",
+   "categoria": "Gráficos",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1440/gallery-51aff633cbe6e8b4a8b51517aa5aaba9/photo-0ebd00f8a586cd77a9e83a4b401fa53b.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/district-logos-always/",
+    "repo": "clemthohere/district-logos-always",
+    "tag": "v1.0"
+   }
+  },
+  {
+   "id": "gta-6-driving-overhaul-web",
+   "nombre": "GTA 6 Driving Overhaul",
+   "descripcion": "Solo versiones larp. A GTA VI .asi plugin for ViceHook that stops the automatic gearbox upshifting too early at part throttle, adds configurable traction and stability assists, and provides an F11 driving HUD Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gta-6-driving-overhaul-web-20261216193401.zip",
+   "sha": "6fb51b21b46dd712397834ea44ac6aca3266a2f7f1d081667091f21b1b731c5d",
+   "tam": 161660,
+   "archivo": "mod-gta-6-driving-overhaul-web-20261216193401.zip",
+   "fecha": "2026-12-16T19:34:03Z",
+   "categoria": "Vehículos",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1612/gallery-7819737256d64cd428ffbbf58e8ef810/photo-31ffe86226f589dab041700fc7c76960.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/gta-6-driving-overhaul/",
+    "repo": "atef1995/gta6-driving-overhaul",
+    "tag": "v0.1.0"
+   },
+   "requiere": [
+    "kerosene"
+   ],
+   "tecla": {
+    "def": "F11",
     "remap": true
    }
   }
@@ -3999,6 +4112,15 @@
    "pagina": "https://gta6-mods.fr/es/florinida-fr/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-a59553a4eaf780f20c6572a731de3086/photo-1c155a4fd28989e1888684930edbfa06.webp",
    "motivo": "sin release descargable"
+  },
+  {
+   "id": "leonida-exchange-dynamic-stock-mar-pag",
+   "nombre": "Leonida Exchange – Dynamic Stock Market & Crypto",
+   "descripcion": "Opera con 106 acciones, criptomonedas e índices sectoriales en tu teléfono de GTA VI. Compra Globe Oil, observa cómo una estación Xero cercana arde en llamas y consulta las noticias. Si Xero cae, su rival podría repuntar.",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/leonida-exchange-dynamic-stock-market-crypto/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1389/gallery-92082dc16734816c41b146ae7e515f71/photo-b26c98062d7fdf67b2b6e89696702843.webp",
+   "motivo": "sin GitHub"
   },
   {
    "id": "leonida-patrol-pag",
