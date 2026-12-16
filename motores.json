@@ -478,13 +478,13 @@
    "descripcion": "Solo versiones larp. Luces de emergencia: hace que las luces rojas y azules de los coches de policía y emergencias iluminen la calle, los edificios y los coches de alrededor. Solo se nota en coches con sirena. Cómo se usa: súbete a un coche de policía y pulsa el botón de la sirena del juego (una vez: solo luces, otra: persecución con sirena, otra: apagado). Fin: siguiente patrón de luces, AvPág: el anterior. Abajo a la derecha sale su panel (necesita Pantalla en ventana o sin bordes). Se ajusta en mods\\VIbrant.ini.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/properrrr/VIbrant/releases/download/v0.13.7/VIbrant-v0.13.7.zip",
-   "sha": "854634aa92a9164fd15a572d3fb960406b61cb4820f52ae50892e8ea367ec0fb",
-   "tam": 2474118,
-   "fecha": "2026-12-14T20:08:48+00:00",
+   "url": "https://github.com/properrrr/VIbrant/releases/download/v0.14.1/VIbrant-v0.14.1.zip",
+   "sha": "144785f75c9d0be5b3d0733eee019757b5c307a05b68276fa9f6d256a505d6da",
+   "tam": 241890,
+   "fecha": "2026-12-16T04:23:48+00:00",
    "fuenteId": "1494509915",
    "fuenteZip": "^VIbrant-.*\\.zip$",
-   "fuenteVersion": "v0.13.7",
+   "fuenteVersion": "v0.14.1",
    "categoria": "Gráficos",
    "mapa": [
     [
@@ -1931,17 +1931,17 @@
    "descripcion": "Solo versiones larp. Me gustó mucho la idea de jugar la historia como Mandy, pero había algo que me seguía molestando: llevaba el mismo atuendo predeterminado en todas las escenas. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-mandys-relove-web-20261215064030.zip",
-   "sha": "032797fd5ed507d348c32716357d0784962398775be01118ae2c39ea57222f83",
-   "tam": 625728,
-   "archivo": "mod-mandys-relove-web-20261215064030.zip",
-   "fecha": "2026-12-15T06:40:32Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-mandys-relove-web-20261216042038.zip",
+   "sha": "39f057ed7b7c336f760d6e1550449a531c4ecec75ab7673414f8d7f9ded5656d",
+   "tam": 650743,
+   "archivo": "mod-mandys-relove-web-20261216042038.zip",
+   "fecha": "2026-12-16T04:20:40Z",
    "categoria": "Jugador",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1060/gallery-b58ce257e8160ddc7a1051677a69bca4/photo-c687060238718870141316f5b98fa918.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/mandys-relove/",
     "repo": "Chaneklaus/Mandys-ReLove",
-    "tag": "v1.0.0"
+    "tag": "v1.1.0"
    },
    "requiere": [
     "vise"
@@ -2157,15 +2157,15 @@
    "nombre": "PandaMart (comprar casas, garajes y negocios)",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Leering/PandaMart/releases/download/v5.2/PandaMart-v5.2.zip",
-   "sha": "a7c2ba3d68896709c553d4a069c9ef898b35d34d13abd4b41a26d70cc9b3c3cd",
-   "tam": 121518967,
-   "fecha": "2026-12-16T03:57:05+00:00",
+   "url": "https://github.com/Leering/PandaMart/releases/download/v5.2.1/PandaMart-v5.2.1.zip",
+   "sha": "0fb8d1b0cb405224fe80dbea3d46e10b7b3efa75eef28f7cb029c34cd7baa467",
+   "tam": 121524762,
+   "fecha": "2026-12-16T04:23:53+00:00",
    "descripcion": "Solo VODKA. Una tienda en el móvil del juego (modo historia): compra casas (de una caravana en los Cayos a un ático de 2,5 millones), garajes, un aeródromo con hangar, negocios que te pagan cada día, coches, aviones y barcos. Cada casa tiene cama para dormir y guardar, alijo de dinero y mejoras (gimnasio, nevera...). Abre el móvil y entra en PandaMart. Haz copia de tus partidas antes. Se actualiza solo.",
    "categoria": "Scripts",
    "fuenteId": "1494434206",
    "fuenteZip": "^PandaMart-v.*\\.zip$",
-   "fuenteVersion": "v5.2",
+   "fuenteVersion": "v5.2.1",
    "mapa": [
     [
      "source.zip",
@@ -2262,6 +2262,32 @@
    ],
    "tecla": {
     "def": "F8",
+    "remap": true
+   }
+  },
+  {
+   "id": "ragdoll-web",
+   "nombre": "Ragdoll",
+   "descripcion": "Solo versiones larp. Ragdoll es un complemento para el modo historia de GTA VI que te permite sufrir una caída impulsada por la física cuando quieras. Pulsa F6 o haz doble clic en el stick derecho (R3) para caer, dirigirte por el suelo mient… Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-ragdoll-web-20261216042104.zip",
+   "sha": "e06fe11a4fd38ab4306771db6e839431d187d4e076106bf74da8d5c37d735717",
+   "tam": 108876,
+   "archivo": "mod-ragdoll-web-20261216042104.zip",
+   "fecha": "2026-12-16T04:21:05Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1259/gallery-5f61e45d93217b890e0cf2aad77163fc/photo-826b81e402b4077c386f49f327e013e4.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/ragdoll/",
+    "repo": "GhuttaGlo/Ragdoll",
+    "tag": "v0.23.0"
+   },
+   "requiere": [
+    "kerosene"
+   ],
+   "tecla": {
+    "def": "F6",
     "remap": true
    }
   }
@@ -3915,7 +3941,7 @@
   {
    "id": "evail-speedometer-pag",
    "nombre": "Evail Speedometer",
-   "descripcion": "Evail Speedometer gives vehicles in GTA VI on PC a speedometer for each kind of vehicle, a key panel for their functions and a small settings menu of its own (F4).",
+   "descripcion": "Evail Speedometer da a los vehículos de GTA VI en PC un velocímetro para cada tipo de vehículo, un panel de teclas para sus funciones y un pequeño menú de ajustes propio (F4).",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/evail-speedometer/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-676ec5652f3d11a5c790ca3951057a16/photo-d1eb0b6cb194830d600a5c87d9111a65.webp",
@@ -4069,7 +4095,7 @@
   {
    "id": "vinet-pag",
    "nombre": "ViNet",
-   "descripcion": "VINet: a .NET (C#) script host for GTA VI",
+   "descripcion": "VINet: un host de scripts .NET (C#) para GTA VI",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/vinet/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1347/gallery-7120831dbf44d94f73d89261d3eef77b/photo-680fa952ad0fb114d95de628a95511b2.webp",
