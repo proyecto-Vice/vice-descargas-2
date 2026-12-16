@@ -210,6 +210,25 @@
     "nueva": false,
     "nombre": "SHADDER (v10.0)"
    }
+  },
+  {
+   "id": "larpmorebetter",
+   "nombre": "LARP-MORE-BETT",
+   "color": "#E0902C",
+   "tipo": "motor",
+   "marca": "NVIDIA",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-larpmorebetter-0.6.1.zip",
+   "sha": "50728fb8f4987a4d07742a56954ca9ed5cd0451d0903c96d21e5450ed4a05722",
+   "tam": 176196482,
+   "fecha": "2026-12-16T13:55:38+00:00",
+   "acceso": "LARP-MORE-BETT",
+   "descripcion": "larp-more-better 0.6.1: n.º 1 en BuildWatch (NVIDIA). De larp-more-better (GPL-3.0). Añadido solo.",
+   "auto": {
+    "repo": "git.gtahub.st/larp-more-better/larp-more-better",
+    "version": "v0.6.1",
+    "web": "https://git.gtahub.st/larp-more-better/larp-more-better/releases",
+    "fuente": "buildwatch"
+   }
   }
  ],
  "mods": [
@@ -3662,23 +3681,13 @@
  "movido": "proyecto-Vice/vice-descargas-2",
  "buildwatch": {
   "hechos": [
+   "larpmorebetter",
    "shadder",
    "vodka072",
    "whiskey"
   ],
-  "pendientes": [
-   {
-    "clave": "larpmorebetter",
-    "nombre": "larp-more-better",
-    "titulo": "larp-more-better",
-    "autor": "larp-more-better",
-    "marca": "NVIDIA",
-    "nota": 96,
-    "web": "https://git.gtahub.st/larp-more-better/larp-more-better/releases",
-    "desc": ""
-   }
-  ],
-  "fecha": "2026-12-16T13:53:16+00:00"
+  "pendientes": [],
+  "fecha": "2026-12-16T13:55:40+00:00"
  },
  "modsWeb": [
   {
