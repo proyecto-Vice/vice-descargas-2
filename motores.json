@@ -102,7 +102,12 @@
      "nota": "VODKA 0.7.0"
     }
    ],
-   "acceso": "VODKA"
+   "acceso": "VODKA",
+   "buildwatch": {
+    "nota": 95,
+    "nueva": true,
+    "nombre": "vodka"
+   }
   },
   {
    "id": "whiskey",
@@ -176,9 +181,9 @@
     "fuente": "buildwatch"
    },
    "buildwatch": {
-    "nota": 94,
+    "nota": 95,
     "nueva": true,
-    "nombre": "vodka 0.7.2"
+    "nombre": "vodka"
    }
   },
   {
@@ -201,7 +206,7 @@
     "fuente": "buildwatch"
    },
    "buildwatch": {
-    "nota": 94,
+    "nota": 93,
     "nueva": false,
     "nombre": "SHADDER (v10.0)"
    }
@@ -214,10 +219,10 @@
    "descripcion": "Solo versiones larp. F5: menú (coches, ropa, teletransporte...). F11: noclip. Fin: observador fantasma. Lleva ViceHook (lo usan otros mods). No puede ir a la vez que VISE.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.12.1-alpha/Kerosene-0.12.1-alpha-larp.zip",
-   "sha": "c37936f81447fedcf4291df5c6453ef8808c725db894169f2a0861d62d47b806",
-   "tam": 7825247,
-   "fecha": "2026-12-15T06:42:04+00:00",
+   "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.13.0-alpha/Kerosene-0.13.0-alpha-larp.zip",
+   "sha": "33a200f8edf30075c761b999ea4f0fbc10a15a06d10a95efa26d8c95dc9ac4a5",
+   "tam": 8866618,
+   "fecha": "2026-12-16T13:53:16+00:00",
    "ini": [
     {
      "archivo": "../mods/Kerosene/settings.ini",
@@ -228,7 +233,7 @@
    ],
    "fuenteId": "1482713329",
    "fuenteZip": "^Kerosene-.*-larp\\.zip$",
-   "fuenteVersion": "v0.12.1-alpha",
+   "fuenteVersion": "v0.13.0-alpha",
    "categoria": "Menús",
    "choca": [
     "vise"
@@ -478,13 +483,13 @@
    "descripcion": "Solo versiones larp. Luces de emergencia: hace que las luces rojas y azules de los coches de policía y emergencias iluminen la calle, los edificios y los coches de alrededor. Solo se nota en coches con sirena. Cómo se usa: súbete a un coche de policía y pulsa el botón de la sirena del juego (una vez: solo luces, otra: persecución con sirena, otra: apagado). Fin: siguiente patrón de luces, AvPág: el anterior. Abajo a la derecha sale su panel (necesita Pantalla en ventana o sin bordes). Se ajusta en mods\\VIbrant.ini.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/properrrr/VIbrant/releases/download/v0.14.1/VIbrant-v0.14.1.zip",
-   "sha": "144785f75c9d0be5b3d0733eee019757b5c307a05b68276fa9f6d256a505d6da",
-   "tam": 241890,
-   "fecha": "2026-12-16T04:23:48+00:00",
+   "url": "https://github.com/properrrr/VIbrant/releases/download/v0.14.2/VIbrant-v0.14.2.zip",
+   "sha": "f01e01182592916453d56f5bc1dbe9ad24aaaa9603a6a0f4475e75ffe1eec9b1",
+   "tam": 256057,
+   "fecha": "2026-12-16T13:53:19+00:00",
    "fuenteId": "1494509915",
    "fuenteZip": "^VIbrant-.*\\.zip$",
-   "fuenteVersion": "v0.14.1",
+   "fuenteVersion": "v0.14.2",
    "categoria": "Gráficos",
    "mapa": [
     [
@@ -3661,8 +3666,19 @@
    "vodka072",
    "whiskey"
   ],
-  "pendientes": [],
-  "fecha": "2026-12-16T03:56:59+00:00"
+  "pendientes": [
+   {
+    "clave": "larpmorebetter",
+    "nombre": "larp-more-better",
+    "titulo": "larp-more-better",
+    "autor": "larp-more-better",
+    "marca": "NVIDIA",
+    "nota": 96,
+    "web": "https://git.gtahub.st/larp-more-better/larp-more-better/releases",
+    "desc": ""
+   }
+  ],
+  "fecha": "2026-12-16T13:53:16+00:00"
  },
  "modsWeb": [
   {
