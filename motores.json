@@ -192,16 +192,16 @@
    "color": "#FF6A3C",
    "tipo": "motor",
    "marca": "AMD",
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-shadder-10.0.zip",
-   "sha": "ae30a3ff21e30dbd364dc51b2cda86101c0ab34649563cb262f40293e7f43794",
-   "tam": 348497544,
-   "fecha": "2026-12-14T19:45:24+00:00",
-   "descripcion": "SHADDER 10.0: n.º 1 en BuildWatch (AMD). De shadder6 (GPL-3.0). Añadido solo.",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-shadder-11.0.zip",
+   "sha": "64f54f8ca4cdcab3dbb2b645c21e34217cba55297a0a195de2f4e86083edfa00",
+   "tam": 393908721,
+   "fecha": "2026-12-17T19:20:43+00:00",
+   "descripcion": "SHADDER 11.0: n.º 1 en BuildWatch (AMD). De shadder6 (GPL-3.0). Añadido solo.",
    "acceso": "SHADDER",
-   "exeOriginal": "shadder-v10-engine.exe",
+   "exeOriginal": "shadder-v11-engine.exe",
    "auto": {
     "repo": "shadder6/SHADDER",
-    "version": "v10.0",
+    "version": "v11.0",
     "web": "https://github.com/shadder6/SHADDER",
     "fuente": "buildwatch"
    },
@@ -512,13 +512,13 @@
    "descripcion": "Solo versiones larp. Luces de emergencia: hace que las luces rojas y azules de los coches de policía y emergencias iluminen la calle, los edificios y los coches de alrededor. Solo se nota en coches con sirena. Cómo se usa: súbete a un coche de policía y pulsa el botón de la sirena del juego (una vez: solo luces, otra: persecución con sirena, otra: apagado). Fin: siguiente patrón de luces, AvPág: el anterior. Abajo a la derecha sale su panel (necesita Pantalla en ventana o sin bordes). Se ajusta en mods\\VIbrant.ini.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/properrrr/VIbrant/releases/download/0.14.3/VIbrant-v0.14.3.zip",
-   "sha": "8a99b3cadc784e47fc9292ca63a54a621481adea2369c598a6c1a8706dcaebc6",
-   "tam": 268325,
-   "fecha": "2026-12-16T23:15:06+00:00",
+   "url": "https://github.com/properrrr/VIbrant/releases/download/0.15.5/VIbrant-v0.15.5.zip",
+   "sha": "696922bbd0c75f500f6a2cdbcdec3c87f3ac54ee1b6ebd9ab523fd7bd7fbee9c",
+   "tam": 824415,
+   "fecha": "2026-12-17T19:20:48+00:00",
    "fuenteId": "1494509915",
    "fuenteZip": "^VIbrant-.*\\.zip$",
-   "fuenteVersion": "0.14.3",
+   "fuenteVersion": "0.15.5",
    "categoria": "Gráficos",
    "mapa": [
     [
@@ -590,13 +590,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.38.3/ModmeeCharacterEditor-0.38.3-Universal.zip",
-   "sha": "378fc34525547840cec9e68e65aff64b1203e1658a1b8cbe5115ef3c66b52882",
-   "tam": 12625494,
-   "fecha": "2026-12-17T16:01:02+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.38.4/ModmeeCharacterEditor-0.38.4-Universal.zip",
+   "sha": "5ae3a653edeac9066016b69177d099bee88cf0501d9de4b9eb024609fb6019f0",
+   "tam": 12627800,
+   "fecha": "2026-12-17T19:20:48+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.38.3",
+   "fuenteVersion": "v0.38.4",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -4155,7 +4155,7 @@
    "whiskey"
   ],
   "pendientes": [],
-  "fecha": "2026-12-17T06:36:48+00:00"
+  "fecha": "2026-12-17T19:20:45+00:00"
  },
  "modsWeb": [
   {
