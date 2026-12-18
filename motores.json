@@ -282,10 +282,10 @@
    "descripcion": "Solo versiones larp. Insert: menú de rendimiento (DLSS/FSR, ajustes). F3: entrenador (F4 es del Kerosene).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v2.0.11/M0-Mod-Menu-v2.0.11-Manual-Windows-x64.zip",
-   "sha": "8661e485bfa2dac6193b178f1ccd22e1db6754676736879cf4f0e9a2718f9224",
-   "tam": 2776607,
-   "fecha": "2026-12-17T13:46:29+00:00",
+   "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v2.0.12/M0-Mod-Menu-v2.0.12-Manual-Windows-x64.zip",
+   "sha": "7ca0b8cefa6699d7933a1e4a50c93025f5f30d65684b860b346663297bfb3b1a",
+   "tam": 2783135,
+   "fecha": "2026-12-18T19:15:26+00:00",
    "archivo": "mod-m0-mod-menu-20261213132822.zip",
    "ini": [
     {
@@ -311,7 +311,7 @@
      "bin/M0ModMenu/"
     ]
    ],
-   "fuenteVersion": "v2.0.11",
+   "fuenteVersion": "v2.0.12",
    "categoria": "Menús",
    "tecla": {
     "archivo": "M0ModMenu/M0Config.ini",
@@ -1152,13 +1152,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.15.0/ViceHook-0.15.0-windows-x64.zip",
-   "sha": "5f35da6a9e4788bd4fc4a3ece8a729143221390f12138390295e70a8fda650ca",
-   "tam": 8767407,
-   "fecha": "2026-12-18T13:22:08+00:00",
+   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.16.0/ViceHook-0.16.0-windows-x64.zip",
+   "sha": "4fa126e6b98758d00d206f69216d058ff5ecac5e9813737cae55c7c8803a2311",
+   "tam": 9920768,
+   "fecha": "2026-12-18T19:15:33+00:00",
    "fuenteId": "1478483229",
    "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.15.0",
+   "fuenteVersion": "v0.16.0",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
    "mapa": [
