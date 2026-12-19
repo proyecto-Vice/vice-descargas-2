@@ -248,10 +248,10 @@
    "descripcion": "Solo versiones larp. F5: menú (coches, ropa, teletransporte...). F11: noclip. Fin: observador fantasma. Lleva ViceHook (lo usan otros mods). No puede ir a la vez que VISE.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.13.5-alpha/Kerosene-0.13.5-alpha-larp.zip",
-   "sha": "4b45ec4afcd5e666e7fafe6f1897ec344801c5c8ebd1540f3af5f7274aa3d30e",
-   "tam": 9632150,
-   "fecha": "2026-12-18T13:21:57+00:00",
+   "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.14.0-alpha/Kerosene-0.14.0-alpha-larp.zip",
+   "sha": "96670568da388bc843266c3d0da31a5c756065734b75f6f12d9f8e829375ec5a",
+   "tam": 10235929,
+   "fecha": "2026-12-19T12:45:28+00:00",
    "ini": [
     {
      "archivo": "../mods/Kerosene/settings.ini",
@@ -262,7 +262,7 @@
    ],
    "fuenteId": "1482713329",
    "fuenteZip": "^Kerosene-.*-larp\\.zip$",
-   "fuenteVersion": "v0.13.5-alpha",
+   "fuenteVersion": "v0.14.0-alpha",
    "categoria": "Menús",
    "choca": [
     "vise"
@@ -860,13 +860,13 @@
    "descripcion": "Solo versiones larp. El GPS hace rutas con sentido (sin vueltas raras) y puedes acercar o alejar el minimapa. Inicio: abre su menú (flechas e Intro para elegir); se guarda solo en x3gps.ini.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.2.0/x3GPS-v0.2.0.zip",
-   "sha": "1834e9fb1d71f5a5bc9c174db24402a30cc508ad559cd2c42bfe00b556cc756a",
-   "tam": 127452,
-   "fecha": "2026-12-16T03:57:02+00:00",
+   "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.3.1/x3GPS-v0.3.1.zip",
+   "sha": "81a004c90ef140ba0114c356b982e47fbc9b932c37178c330da8ddc55f280363",
+   "tam": 146605,
+   "fecha": "2026-12-19T12:45:33+00:00",
    "fuenteId": "1489263724",
    "fuenteZip": "^x3GPS-.*\\.zip$",
-   "fuenteVersion": "v0.2.0",
+   "fuenteVersion": "v0.3.1",
    "categoria": "Scripts",
    "mapa": [
     [
@@ -2191,15 +2191,15 @@
    "nombre": "PandaMart (comprar casas, garajes y negocios)",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Leering/PandaMart/releases/download/v6.7/PandaMart-v6.7-build-assets.zip",
-   "sha": "042f51d42b2e92256f5fbfba41a7a218fa5961ab458ffb97964e63f4d6796e1f",
+   "url": "https://github.com/Leering/PandaMart/releases/download/v6.8/PandaMart-v6.8-build-assets.zip",
+   "sha": "282221e3f9b3498c8985619a3e194b127fe63366013a72138c8b779982da6f21",
    "tam": 151150914,
-   "fecha": "2026-12-19T05:43:41+00:00",
+   "fecha": "2026-12-19T12:45:35+00:00",
    "descripcion": "Solo VODKA. Una tienda en el móvil del juego (modo historia): compra casas (de una caravana en los Cayos a un ático de 2,5 millones), garajes, un aeródromo con hangar, negocios que te pagan cada día, coches, aviones y barcos. Cada casa tiene cama para dormir y guardar, alijo de dinero y mejoras (gimnasio, nevera...). Abre el móvil y entra en PandaMart. Haz copia de tus partidas antes. Se actualiza solo.",
    "categoria": "Scripts",
    "fuenteId": "1494434206",
    "fuenteZip": "^PandaMart-v.*\\.zip$",
-   "fuenteVersion": "v6.7",
+   "fuenteVersion": "v6.8",
    "mapa": [
     [
      "source.zip",
