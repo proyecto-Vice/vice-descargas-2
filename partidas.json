@@ -224,6 +224,21 @@
    "publicada": "2026-12-16T16:54:09Z",
    "id": "b6536444",
    "comentario": 6536444
+  },
+  {
+   "mision": "Servicio de vehículos",
+   "pct": 49,
+   "fecha": "2026-12-19T13:47:51Z",
+   "auto": true,
+   "autor": "santhysanthy",
+   "slot": "SARC0015",
+   "zip": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/partidas/partida-b6542610.zip",
+   "sha": "a92d1673f84ccf796f7e6d49efebb4209096e996227cdb668c9a673b66ac69c9",
+   "tam": 508224,
+   "foto": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/partidas/foto-b6542610.jpg",
+   "publicada": "2026-12-19T17:49:51Z",
+   "id": "b6542610",
+   "comentario": 6542610
   }
  ],
  "buzon_hechos": [
@@ -241,6 +256,7 @@
   "6530272",
   "6531558",
   "6532450",
-  "6536444"
+  "6536444",
+  "6542610"
  ]
 }
