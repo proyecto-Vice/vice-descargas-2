@@ -559,6 +559,40 @@ PW_URL = 'https://portwatch-vi.xyz'
 QUITADAS = {'larp', 'vodka2', 'larpcity', 'cnf', 'victorynvidia', 'darner', 'mandy', 'luciamandy'}
 
 
+# Misma regla que PortWatch (assets/js/lab-engine.js): una marca o sistema con 5+ informes "va" si saca al menos la
+# mitad de FPS que el mejor; con menos informes, lo que diga el autor (gpus/platforms) o sus listas; sin nada, Windows.
+PW_MIN_INF, PW_PARTE = 5, 0.5
+PW_SOLO = {'victory-xmem': 'Linux', 'vktory': 'Linux', 'slaktarnvi': 'Linux', 'victorynvidialinux': 'Linux', 'pengvin': 'Linux'}
+PW_DICEN = {'victory-intel': ['Intel'], 'clancy-larp': ['Intel'], 'larp-amd': ['Intel'], 'larp-amd-rdna1': ['Intel'], 'port-live': ['Intel'],
+            'projectmattia': ['Intel'], 'leila': ['Intel'], 'longroad': ['Intel'], 'victory-lite': ['Intel'], 'jlvi': ['Intel'],
+            'miamivice': ['Intel'], 'palmline': ['Intel']}
+
+
+def pw_van(b, clave, nombres):
+    src = b if b.get('rt') == 'on' else ((b.get('modes') or {}).get('on') or {})
+    filas = {n: x for n, x in (src.get(clave) or {}).items() if n in nombres and isinstance(x, dict)
+             and (x.get('reports') or 0) >= PW_MIN_INF and isinstance(x.get('fps'), (int, float))}
+    mejor = max((x['fps'] for x in filas.values()), default=0)
+    return {n: x['fps'] >= mejor * PW_PARTE for n, x in filas.items()}
+
+
+def pw_etiquetas(bid, b):
+    """-> (gráficas con las que va, sistemas con los que va), como las etiquetas de PortWatch (sin las tachadas)."""
+    marcas = ['NVIDIA', 'AMD', 'Intel']
+    g = pw_van(b, 'byVendor', marcas)
+    suyas = [n for n in marcas if n in (b.get('gpus') or [])] or PW_DICEN.get(bid, [])
+    for n in suyas: g.setdefault(n, True)
+    sistemas = ['Windows', 'Linux']
+    suyos = [n for n in sistemas if n in (b.get('platforms') or [])]
+    solo = (suyos[0] if len(suyos) == 1 else None) if suyos else PW_SOLO.get(bid)
+    if solo: s = {solo: True}
+    else:
+        s = pw_van(b, 'byOs', sistemas)
+        for n in suyos: s.setdefault(n, True)
+        if not suyos: s.setdefault('Windows', True)
+    return [n for n in marcas if g.get(n)], [n for n in sistemas if s.get(n)]
+
+
 def portwatch_proyectos(base):
     base = base.rstrip('/').split('#')[0]
     if base.endswith('.json'): base = base.rsplit('/data/', 1)[0]
@@ -580,15 +614,9 @@ def portwatch_proyectos(base):
         elif re.fullmatch(r'[a-z0-9.-]+\.[a-z]{2,}/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo): url = 'https://' + repo
         else: url = ''  # radicle u otros sin descarga: salen en «pendientes» del Admin
         texto = (bid + ' ' + (b.get('name') or '')).lower()
-        # (20-dic) Para el launcher: con qué gráficas y sistemas va (lo que dicen sus informes en PortWatch;
-        # si aún no hay informes, lo que pone su ficha o su nombre).
-        graf = [v for v in ('NVIDIA', 'AMD', 'Intel') if v in (b.get('byVendor') or {})] or \
-               [v for v in ('NVIDIA', 'AMD', 'Intel') if v in (e.get('gpu') or [])]
-        if not graf:
-            t2 = texto + ' ' + (e.get('summary') or '').lower()
-            if re.search(r'amd|rdna|radeon|\brx ?\d', t2): graf.append('AMD')
-            if re.search(r'nvidia|rtx|geforce', t2): graf.append('NVIDIA')
-        sist = [o for o in ('Windows', 'Linux') if o in (b.get('byOs') or {})] or ['Windows']
+        # (20-dic) Para el launcher: con qué gráficas y sistemas va, con la misma regla que la web de PortWatch
+        # (lab-engine.js: labGpus / labSystems).
+        graf, sist = pw_etiquetas(bid, b)
         out.append({'graficas': graf, 'sistemas': sist, 'name': b.get('name') or bid, 'score': round(max(notas), 1), 'url': url, 'status': 'Playable', 'verified': True,
                     'os': 'windows', 'vendor': ['amd'] if re.search(r'amd|rdna|radeon', texto) else ['nvidia'],
                     'updated': ((e.get('stats') or {}).get('pushedAt') or ''), 'author': repo.split('/')[-2] if repo.count('/') else '',
