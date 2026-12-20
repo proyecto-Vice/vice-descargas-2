@@ -322,6 +322,7 @@ def mods_web(mj, estado, tope=40):
             if st.get('repo'): e['pagina'] = 'https://github.com/' + st['repo']
         e['_pos'] = VISTOS.get(url, 10 ** 6)
         e['_fecha'] = st.get('listado') or st.get('mirado') or ''
+        if st.get('listado') or st.get('visto'): e['alta'] = st.get('listado') or st.get('visto')
         l.append(e)
     # por apartado: lo más nuevo primero y como mucho «tope»; luego se intercalan los apartados (si un launcher viejo
     # corta en 100, quedan de todos)
@@ -357,6 +358,12 @@ def main():
         if o.get('web') and o['web'] not in estado['mods']: estado['mods'][o['web']] = {'titulo': m.get('nombre'), 'estado': 'ya estaba'}
         titulos.add(norm(m.get('nombre')))
     cambios = 0
+    # (21-dic) «alta»: cuándo se añadió cada mod (su «fecha» cambia en cada actualización). Los de antes: cuando salió
+    # en PortWatch o, si no se sabe, su fecha de ahora (una sola vez).
+    pw_alta = {st.get('id'): st.get('listado') for st in estado['mods'].values() if st.get('id') and st.get('listado')}
+    for m in mods:
+        if not m.get('alta') and (pw_alta.get(m.get('id')) or m.get('fecha')):
+            m['alta'] = pw_alta.get(m.get('id')) or m['fecha']; cambios += 1
     solo_bw = '--buildwatch' in sys.argv or '--forks' in sys.argv  # (cada 2 horas) solo las forks (PortWatch)
     solo_mods = '--mods' in sys.argv  # (robot del PC) solo los mods
     # Interruptores del Admin («Actualizaciones»): sin marcar, no se añade ni se actualiza nada solo.
@@ -416,6 +423,8 @@ def main():
 def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=None, desc_dada=''):
     def marca(e, **kw):
         d = {'titulo': tit, 'estado': e, 'mirado': ahora(), 'categoria': cat, 'foto': foto}
+        # (21-dic) cuándo lo vimos por primera vez: el launcher pone arriba lo añadido más recientemente
+        d['visto'] = (estado['mods'].get(url) or {}).get('visto') or ahora()
         if e == 'no se puede' and desc_v[0]: d['desc'] = desc_v[0]
         d.update(kw); estado['mods'][url] = d
         # (14-dic) Los de la web van igual al launcher: «Bajar en la web» y luego «Instalar lo bajado».
@@ -462,7 +471,7 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
     nota = {'vise': ' Necesita VISE (se activa solo).', 'kerosene': ' Necesita Kerosene (se activa solo, trae ViceHook).', 'vicemenu': ' Necesita ViceMenu (se activa solo).'}
     d = 'Solo versiones larp. ' + ((desc[:220].rstrip() + ('…' if len(desc) > 220 else '')) if desc else 'Mod de la web de mods.') + ''.join(nota[r] for r in req)
     e = next((m for m in mods if m['id'] == mid), None)
-    if e is None: e = {'id': mid}; mods.append(e)
+    if e is None: e = {'id': mid, 'alta': ahora()}; mods.append(e)
     e.update({'nombre': tit[:60], 'descripcion': d, 'destino': 'motor', 'activo': True, 'url': link,
               'sha': hashlib.sha256(zb).hexdigest(), 'tam': len(zb), 'archivo': nombre,
               'fecha': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'categoria': cat, 'foto': foto,
