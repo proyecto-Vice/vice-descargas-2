@@ -580,7 +580,16 @@ def portwatch_proyectos(base):
         elif re.fullmatch(r'[a-z0-9.-]+\.[a-z]{2,}/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo): url = 'https://' + repo
         else: url = ''  # radicle u otros sin descarga: salen en «pendientes» del Admin
         texto = (bid + ' ' + (b.get('name') or '')).lower()
-        out.append({'name': b.get('name') or bid, 'score': round(max(notas), 1), 'url': url, 'status': 'Playable', 'verified': True,
+        # (20-dic) Para el launcher: con qué gráficas y sistemas va (lo que dicen sus informes en PortWatch;
+        # si aún no hay informes, lo que pone su ficha o su nombre).
+        graf = [v for v in ('NVIDIA', 'AMD', 'Intel') if v in (b.get('byVendor') or {})] or \
+               [v for v in ('NVIDIA', 'AMD', 'Intel') if v in (e.get('gpu') or [])]
+        if not graf:
+            t2 = texto + ' ' + (e.get('summary') or '').lower()
+            if re.search(r'amd|rdna|radeon|\brx ?\d', t2): graf.append('AMD')
+            if re.search(r'nvidia|rtx|geforce', t2): graf.append('NVIDIA')
+        sist = [o for o in ('Windows', 'Linux') if o in (b.get('byOs') or {})] or ['Windows']
+        out.append({'graficas': graf, 'sistemas': sist, 'name': b.get('name') or bid, 'score': round(max(notas), 1), 'url': url, 'status': 'Playable', 'verified': True,
                     'os': 'windows', 'vendor': ['amd'] if re.search(r'amd|rdna|radeon', texto) else ['nvidia'],
                     'updated': ((e.get('stats') or {}).get('pushedAt') or ''), 'author': repo.split('/')[-2] if repo.count('/') else '',
                     'desc': (e.get('summary') or '')[:300], 'testers': b.get('testers') or 0})
@@ -757,6 +766,11 @@ def bw_notas(mj, projects):
     cambio = False
     for b, p in hay:
         n = {'nota': int(p['score']), 'nueva': bool(top) and (p.get('updated') or '') == top, 'nombre': p.get('name')} if p else None
+        if n:  # (20-dic) con qué gráficas y sistemas va (PortWatch; de BuildWatch, su vendor/os)
+            gr = p.get('graficas') or [{'nvidia': 'NVIDIA', 'amd': 'AMD', 'intel': 'Intel'}.get(str(v).lower(), str(v)) for v in ([p['vendor']] if isinstance(p.get('vendor'), str) else p.get('vendor') or [])]
+            si = p.get('sistemas') or [{'windows': 'Windows', 'linux': 'Linux'}.get(str(p.get('os') or 'windows').lower(), 'Windows')]
+            if gr: n['graficas'] = gr
+            if si: n['sistemas'] = si
         if b.get('buildwatch') != n:
             if n: b['buildwatch'] = n
             else: b.pop('buildwatch', None)
