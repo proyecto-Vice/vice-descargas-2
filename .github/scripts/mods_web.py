@@ -287,16 +287,27 @@ def idde(s):
     return (s[:40].strip('-') or 'mod') + '-web'
 
 
-def mods_web(mj, estado, tope=100):
+VISTOS, CATS_VISTAS = {}, set()
+PW_CATS = {'fixes': 'Arreglos', 'fun': 'Diversión', 'graphics': 'Gráficos', 'hooks': 'Hooks', 'menus': 'Menús',
+           'multiplayer': 'Multijugador', 'other': 'Otros', 'launchers': 'Lanzadores'}
+
+
+def mods_web(mj, estado, tope=40):
     # (14-dic) Los que no se pueden poner solos (solo se bajan desde la web, traen instaladores o ReShade...) salen
     # igual en el launcher, en su apartado, con un botón «Ver en la web»: cada uno se lo baja desde su página.
     # Nada se baja ni se sube aquí. Van en motores.json["modsWeb"] (los launchers viejos y el Admin no lo leen).
     if '--max' in sys.argv:
         try: tope = int(sys.argv[sys.argv.index('--max') + 1])
         except Exception: pass
+    # (20-dic) Antes: 100 en total por orden de llegada (Scripts se llevaba 50 y lo nuevo de Armas o Pinturas no entraba)
+    # y las páginas que la web ya quitó se quedaban. Ahora: hasta «tope» por apartado, los más nuevos primero, sin lo
+    # que ya no está en su apartado de la web, y también los de PortWatch Mods que no se pueden poner solos.
     l, ids = [], set()
     for url, st in estado['mods'].items():
-        if st.get('estado') != 'no se puede' or not st.get('categoria') or not url.startswith(WEB): continue
+        pw = url.startswith(PW_MODS + '/mods/')
+        if st.get('estado') != 'no se puede' or not st.get('categoria') or not (url.startswith(WEB) or pw): continue
+        if not pw and st['categoria'] in CATS_VISTAS and url not in VISTOS: continue  # la web ya no lo tiene
+        if pw and st.get('motivo') == 'sin release descargable' and not st.get('repo'): continue
         mid = re.sub(r'-web$', '', idde(st.get('titulo') or 'mod'))[:34].rstrip('-') + '-pag'
         while mid in ids: mid += '2'
         ids.add(mid)
@@ -306,9 +317,23 @@ def mods_web(mj, estado, tope=100):
         if st.get('foto', '').startswith('https://'): e['foto'] = st['foto']
         if st.get('motivo'): e['motivo'] = st['motivo']
         if st.get('muestra'): e['muestra'] = True
+        if pw:
+            e['web'] = 'portwatch'; e['categoria'] = st.get('pwCat') or 'Otros'
+            if st.get('repo'): e['pagina'] = 'https://github.com/' + st['repo']
+        e['_pos'] = VISTOS.get(url, 10 ** 6)
+        e['_fecha'] = st.get('listado') or st.get('mirado') or ''
         l.append(e)
-        if len(l) >= tope: break
-    l.sort(key=lambda x: (x['categoria'], x['nombre'].lower()))
+    # por apartado: lo más nuevo primero y como mucho «tope»; luego se intercalan los apartados (si un launcher viejo
+    # corta en 100, quedan de todos)
+    por = {}
+    for e in sorted(l, key=lambda x: (x['_pos'], [-ord(c) for c in x['_fecha']])):
+        por.setdefault((e.get('web', ''), e['categoria']), []).append(e)
+    for k in por: por[k] = por[k][:tope]
+    l = []
+    while any(por.values()):
+        for k in sorted(por):
+            if por[k]: l.append(por[k].pop(0))
+    for e in l: e.pop('_pos', None); e.pop('_fecha', None)
     if l == mj.get('modsWeb'): return False
     mj['modsWeb'] = l
     say('modsWeb:', len(l), 'mods para bajar desde la web')
@@ -346,8 +371,11 @@ def main():
         try: cards = tarjetas(slug)
         except Exception as e: say('!', slug, e); continue
         say('==', cat, len(cards), 'mods en la web')
-        for url, tit, foto in cards:
+        if cards: CATS_VISTAS.add(cat)
+        for pos, (url, tit, foto) in enumerate(cards):
+            VISTOS[url] = pos  # (20-dic) la web pone primero los más nuevos
             st = estado['mods'].get(url)
+            if st and cat and st.get('categoria') != cat and st.get('estado') == 'no se puede': st['categoria'] = cat
             # los que no se podían se vuelven a mirar cada semana (puede que el autor saque release)
             if st and st.get('estado') == 'ya estaba': continue
             if st and st.get('estado') == 'no se puede' and st.get('motivo') != 'sin GitHub' and '--todo' not in sys.argv and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).days < 7: continue
@@ -372,7 +400,9 @@ def main():
         if teclas_auto(mj): cambios += 1
     except Exception as e: say('! Autores', e)
     say('cambios:', cambios)
-    if PRUEBA: return
+    if PRUEBA:
+        if os.environ.get('PRUEBA_SALIDA'): json.dump({'modsWeb': mj.get('modsWeb'), 'mods': mj.get('mods')}, open(os.environ['PRUEBA_SALIDA'], 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        return
     if not solo_bw:
         estado['mirado'] = ahora()
         json.dump(estado, open(ESTADO, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=2)
@@ -592,11 +622,17 @@ def portwatch_mods(mods, conocidos, titulos, estado, tope=40):
     for m in lista:
         g = m.get('gh') or {}
         cat = PW_AP.get(m.get('category'))
+        pwcat = PW_CATS.get(m.get('category'), 'Otros')
         repo = m.get('repo') or g.get('fullName') or ''
         if not cat or not g.get('release') or g.get('archived') or not re.fullmatch(r'[A-Za-z0-9-]+/[A-Za-z0-9._-]+', repo): continue
         if not g.get('licence'): continue
         clave = PW_MODS + '/mods/#' + m.get('id', repo)
         st = estado['mods'].get(clave)
+        if st:  # (20-dic) su apartado de PortWatch y cuándo salió (para ponerlo arriba)
+            st['pwCat'] = pwcat; st['listado'] = m.get('listedAt') or m.get('createdAt') or ''
+            if st.get('id'):
+                e0 = next((x for x in mods if x.get('id') == st['id']), None)
+                if e0 is not None and e0.get('pwCat') != pwcat: e0['pwCat'] = pwcat; cambios += 1
         if st and st.get('estado') == 'ya estaba': continue
         if st and st.get('estado') == 'no se puede' and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).days < 3: continue
         if hechos >= tope: break
@@ -606,6 +642,11 @@ def portwatch_mods(mods, conocidos, titulos, estado, tope=40):
         try:
             if mirar(clave, m.get('name') or repo.split('/')[1], foto, cat, st, mods, conocidos, titulos, estado, repo_dado=repo, desc_dada=desc): cambios += 1
         except Exception as ex: say('!', m.get('name'), ex)
+        st = estado['mods'].get(clave)
+        if st:
+            st['pwCat'] = pwcat; st['listado'] = m.get('listedAt') or m.get('createdAt') or ''
+            e0 = next((x for x in mods if st.get('id') and x.get('id') == st['id']), None)
+            if e0 is not None and e0.get('pwCat') != pwcat: e0['pwCat'] = pwcat; cambios += 1
     return cambios
 
 
