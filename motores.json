@@ -320,7 +320,8 @@
    "tecla": {
     "def": "F5",
     "remap": true
-   }
+   },
+   "alta": "2026-12-20T12:51:57+00:00"
   },
   {
    "id": "m0-mod-menu",
@@ -365,7 +366,8 @@
     "clave": "trainer_vk",
     "formato": "vkhex",
     "def": "F3"
-   }
+   },
+   "alta": "2026-12-19T18:48:10+00:00"
   },
   {
    "id": "chiev-vi",
@@ -383,7 +385,8 @@
    "tecla": {
     "def": "Inicio",
     "remap": true
-   }
+   },
+   "alta": "2026-12-09T16:37:07Z"
   },
   {
    "id": "menyoo-dx12-v3-6-85d2e8",
@@ -424,7 +427,8 @@
     "clave": "open_key",
     "formato": "vk",
     "def": "F2"
-   }
+   },
+   "alta": "2026-12-18T23:53:40+00:00"
   },
   {
    "id": "lucia-mandy",
@@ -441,7 +445,8 @@
    "choca": [
     "protagonist-swap"
    ],
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-9280d753604fbe4864d455e54f8e6f4a/photo-748e40bc29af8dbdfdd0c4d4b15fdd58.webp"
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-9280d753604fbe4864d455e54f8e6f4a/photo-748e40bc29af8dbdfdd0c4d4b15fdd58.webp",
+   "alta": "2026-12-10T19:47:21Z"
   },
   {
    "id": "custom-radio-e2839b",
@@ -458,7 +463,8 @@
    "fuenteVersion": "v1.9.3",
    "categoria": "Scripts",
    "descripcion": "Una emisora «Custom» en la ruleta de la radio con tus canciones (MP3, FLAC, WAV…), sin Spotify ni internet. Suena en el coche como la radio del juego. Debajo: «Abrir carpeta» para poner tu música.",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-b72495be708fc9b89d06d30505634fd5/photo-bd11a1e5255a677aae4ef8f03dadd630.webp"
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-b72495be708fc9b89d06d30505634fd5/photo-bd11a1e5255a677aae4ef8f03dadd630.webp",
+   "alta": "2026-12-20T20:31:53+00:00"
   },
   {
    "id": "vi-radio-223b5e",
@@ -472,7 +478,8 @@
    "fecha": "2026-12-13T14:44:58Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-b72495be708fc9b89d06d30505634fd5/photo-bd11a1e5255a677aae4ef8f03dadd630.webp",
-   "descripcion": "Solo versiones larp. Pone tu Spotify como emisora de la radio del juego. Cómo se usa: abre la app de Spotify del PC y pon música; en el juego súbete a un coche y elige la emisora Spotify en la ruleta de la radio (mantén cruceta izquierda en el mando). La radio del juego baja el volumen de Spotify mientras suena."
+   "descripcion": "Solo versiones larp. Pone tu Spotify como emisora de la radio del juego. Cómo se usa: abre la app de Spotify del PC y pon música; en el juego súbete a un coche y elige la emisora Spotify en la ruleta de la radio (mantén cruceta izquierda en el mando). La radio del juego baja el volumen de Spotify mientras suena.",
+   "alta": "2026-12-13T14:44:58Z"
   },
   {
    "id": "vise",
@@ -550,7 +557,8 @@
     "def": "F4",
     "remap": true,
     "tambien": "Insert"
-   }
+   },
+   "alta": "2026-12-19T23:30:27+00:00"
   },
   {
    "id": "vibrant",
@@ -589,7 +597,8 @@
     ]
    ],
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-320256c7e3abc5ac9566d09427f33ab9/photo-8266070e13cbfc53e0c417786b9e77e8.webp",
-   "teclaAuto": false
+   "teclaAuto": false,
+   "alta": "2026-12-19T23:30:27+00:00"
   },
   {
    "id": "hdr-larp",
@@ -628,7 +637,8 @@
     ]
    ],
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-d66032f862bd09b827af81064d354207/photo-d361d81280201e0f49901e9f54717652.webp",
-   "teclaAuto": false
+   "teclaAuto": false,
+   "alta": "2026-12-17T06:36:50+00:00"
   },
   {
    "id": "modmee",
@@ -669,7 +679,8 @@
     "plugins/modmee_npc_*",
     "plugins/modmee_language.tsv",
     "plugins/modmee_thumbs"
-   ]
+   ],
+   "alta": "2026-12-20T05:38:45+00:00"
   },
   {
    "id": "protagonist-swap",
@@ -699,7 +710,8 @@
    "tecla": {
     "def": "F5",
     "remap": true
-   }
+   },
+   "alta": "2026-12-19T05:43:37+00:00"
   },
   {
    "id": "vicemon",
@@ -725,7 +737,8 @@
     "vise"
    ],
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-1d6231752a9bf976e61286447c7038ff/photo-db804f7d5119e649a131234acc037e20.webp",
-   "teclaAuto": false
+   "teclaAuto": false,
+   "alta": "2026-12-13T18:00:00Z"
   },
   {
    "id": "vicecam",
@@ -754,7 +767,8 @@
    "tecla": {
     "def": "F11",
     "remap": true
-   }
+   },
+   "alta": "2026-12-14T14:07:01+00:00"
   },
   {
    "id": "imz-map-editor",
@@ -787,7 +801,8 @@
    "tecla": {
     "def": "F1",
     "remap": true
-   }
+   },
+   "alta": "2026-12-13T18:00:00Z"
   },
   {
    "id": "home-sweet-home",
@@ -795,13 +810,13 @@
    "descripcion": "Solo versiones larp. Recupera la casa de Key Lento por dentro y por fuera para volver a usarla. Cómo se usa: ve cerca de la casa y pulsa Ctrl+Mayús+F8. Ctrl+Mayús+F11: lo apaga hasta que cierres el juego. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/sjackp/Home-Sweet-Home/releases/download/v0.3.0/HomeSweetHome-v0.3.0.zip",
-   "sha": "b74a8ff0dc0746e379549aabfd5c63c5e8319de78d655f0664642a5364231112",
-   "tam": 222250,
-   "fecha": "2026-12-19T05:43:38+00:00",
+   "url": "https://github.com/sjackp/Home-Sweet-Home/releases/download/v0.4.0/HomeSweetHome-v0.4.0.zip",
+   "sha": "ac43b5105a62f6faa84c1034ffa6beadbcc5d2c1170ed450268917e209240ce6",
+   "tam": 222298,
+   "fecha": "2026-12-20T23:50:32+00:00",
    "fuenteId": "1491754220",
    "fuenteZip": "^HomeSweetHome-.*\\.zip$",
-   "fuenteVersion": "v0.3.0",
+   "fuenteVersion": "v0.4.0",
    "categoria": "Mapas",
    "mapa": [
     [
@@ -817,7 +832,8 @@
     "kerosene"
    ],
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-01c296f8b914e8d1e11cbf066e185dff/photo-a059af43d74f2df90b6dd7b8749e535a.webp",
-   "teclaAuto": false
+   "teclaAuto": false,
+   "alta": "2026-12-19T05:43:38+00:00"
   },
   {
    "id": "openvault",
@@ -847,7 +863,8 @@
     "vise"
    ],
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-a0e7f977f1ab40c905844b1e7adccf12/photo-e27def0675542d51625f3ff667054b4a.webp",
-   "teclaAuto": false
+   "teclaAuto": false,
+   "alta": "2026-12-16T03:57:02+00:00"
   },
   {
    "id": "karma-control",
@@ -868,7 +885,8 @@
     "vise"
    ],
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-112719ba0d18390c1cf2cdac21c4ccf4/photo-2845de0d50bc98e9551b55b63c943499.webp",
-   "teclaAuto": false
+   "teclaAuto": false,
+   "alta": "2026-12-15T06:42:08+00:00"
   },
   {
    "id": "quicksilver",
@@ -898,7 +916,8 @@
     "vise"
    ],
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-fd373d65fc547eed377c3f48090d7a41/photo-61760fe960ef1b1b1cbd41e803e2cf21.webp",
-   "teclaAuto": false
+   "teclaAuto": false,
+   "alta": "2026-12-13T18:00:00Z"
   },
   {
    "id": "x3gps",
@@ -931,7 +950,8 @@
     "clave": "open_key",
     "formato": "vk",
     "def": "Inicio"
-   }
+   },
+   "alta": "2026-12-19T12:45:33+00:00"
   },
   {
    "id": "vimenu",
@@ -960,7 +980,8 @@
    "tecla": {
     "def": "F7",
     "remap": true
-   }
+   },
+   "alta": "2026-12-14T14:07:02+00:00"
   },
   {
    "id": "yt-playlist-radio",
@@ -991,7 +1012,8 @@
     "clave": "key_toggle",
     "formato": "nombre",
     "def": "F8"
-   }
+   },
+   "alta": "2026-12-13T18:00:00Z"
   },
   {
    "id": "palmline",
@@ -1022,7 +1044,8 @@
    "tecla": {
     "def": "F8",
     "remap": true
-   }
+   },
+   "alta": "2026-12-13T18:00:00Z"
   },
   {
    "id": "leonida-undead",
@@ -1052,7 +1075,8 @@
    "tecla": {
     "def": "F4",
     "remap": true
-   }
+   },
+   "alta": "2026-12-18T13:22:06+00:00"
   },
   {
    "id": "flying-cars",
@@ -1077,7 +1101,8 @@
    "requiere": [
     "vise"
    ],
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-09ad8ee683118076386cc49f823ea65b/photo-5f7301f24ceadeebeae84c798bc69d75.webp"
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-09ad8ee683118076386cc49f823ea65b/photo-5f7301f24ceadeebeae84c798bc69d75.webp",
+   "alta": "2026-12-13T19:00:00Z"
   },
   {
    "id": "open-all-interiors",
@@ -1103,7 +1128,8 @@
    ],
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-13T19:30:00Z"
   },
   {
    "id": "rising-ocean",
@@ -1123,7 +1149,8 @@
    "tecla": {
     "def": "F6",
     "remap": true
-   }
+   },
+   "alta": "2026-12-13T19:30:00Z"
   },
   {
    "id": "persistent-bodyguard",
@@ -1146,7 +1173,8 @@
    "tecla": {
     "def": "F3",
     "remap": true
-   }
+   },
+   "alta": "2026-12-17T16:01:07+00:00"
   },
   {
    "id": "vicenet",
@@ -1170,7 +1198,8 @@
    "tecla": {
     "def": "F3",
     "remap": true
-   }
+   },
+   "alta": "2026-12-17T13:46:35+00:00"
   },
   {
    "id": "scripthook-vi",
@@ -1190,7 +1219,8 @@
    "tecla": {
     "def": "F4",
     "remap": true
-   }
+   },
+   "alta": "2026-12-15T06:42:12+00:00"
   },
   {
    "id": "vicemenu",
@@ -1223,7 +1253,8 @@
    "tecla": {
     "def": "F4",
     "remap": true
-   }
+   },
+   "alta": "2026-12-20T20:32:01+00:00"
   },
   {
    "id": "no-top-gradient",
@@ -1249,7 +1280,8 @@
    "tecla": {
     "def": "F11",
     "remap": true
-   }
+   },
+   "alta": "2026-12-13T18:30:00Z"
   },
   {
    "id": "no-top-gradient-siempre",
@@ -1269,7 +1301,8 @@
    ],
    "grupo": "No top gradient",
    "variante": "Siempre quitado",
-   "teclaAuto": false
+   "teclaAuto": false,
+   "alta": "2026-12-13T18:30:00Z"
   },
   {
    "id": "lightbar",
@@ -1289,7 +1322,8 @@
    "origen": {
     "repo": "keiranross/lightbar"
    },
-   "teclaAuto": false
+   "teclaAuto": false,
+   "alta": "2026-12-13T19:40:00Z"
   },
   {
    "id": "controller-icons-xbox",
@@ -1313,7 +1347,8 @@
    "origen": {
     "repo": "thyaguster/gta-vi-controller-icons-mod",
     "web": "https://gta6-mods.fr/es/controller-icons-mod/"
-   }
+   },
+   "alta": "2026-12-13T19:45:00Z"
   },
   {
    "id": "controller-icons-ps",
@@ -1336,7 +1371,8 @@
    "foto": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/all-icons.png",
    "origen": {
     "repo": "thyaguster/gta-vi-controller-icons-mod"
-   }
+   },
+   "alta": "2026-12-13T19:45:00Z"
   },
   {
    "id": "controller-icons-teclado",
@@ -1359,7 +1395,8 @@
    "foto": "https://raw.githubusercontent.com/thyaguster/gta-vi-controller-icons-mod/main/docs/all-icons.png",
    "origen": {
     "repo": "thyaguster/gta-vi-controller-icons-mod"
-   }
+   },
+   "alta": "2026-12-13T19:45:00Z"
   },
   {
    "id": "larp-movil",
@@ -1391,7 +1428,8 @@
    "tecla": {
     "def": "F8",
     "remap": true
-   }
+   },
+   "alta": "2026-12-13T20:00:00Z"
   },
   {
    "id": "bing-movil",
@@ -1423,7 +1461,8 @@
    "tecla": {
     "def": "F8",
     "remap": true
-   }
+   },
+   "alta": "2026-12-13T20:30:00Z"
   },
   {
    "id": "tekila-movil",
@@ -1452,7 +1491,8 @@
     "clave": "hotkey",
     "formato": "nombre",
     "def": "F8"
-   }
+   },
+   "alta": "2026-12-13T20:30:00Z"
   },
   {
    "id": "larp-tv",
@@ -1473,7 +1513,8 @@
    "tecla": {
     "def": "F12",
     "remap": true
-   }
+   },
+   "alta": "2026-12-13T20:00:00Z"
   },
   {
    "id": "deezer-radio-web",
@@ -1495,7 +1536,8 @@
    },
    "requiere": [
     "kerosene"
-   ]
+   ],
+   "alta": "2026-12-13T21:54:09Z"
   },
   {
    "id": "cptntrainer-modmenu-gta-6-web",
@@ -1518,7 +1560,8 @@
    "tecla": {
     "def": "F4",
     "remap": true
-   }
+   },
+   "alta": "2026-12-14T12:39:22Z"
   },
   {
    "id": "no-honor-web",
@@ -1544,7 +1587,8 @@
    "tecla": {
     "def": "F4",
     "remap": true
-   }
+   },
+   "alta": "2026-12-18T15:57:47Z"
   },
   {
    "id": "honor-editor-web",
@@ -1570,7 +1614,8 @@
    "tecla": {
     "def": "F4",
     "remap": true
-   }
+   },
+   "alta": "2026-12-18T15:57:53Z"
   },
   {
    "id": "gps-heads-up-display-web",
@@ -1596,7 +1641,8 @@
    "tecla": {
     "def": "F7",
     "remap": true
-   }
+   },
+   "alta": "2026-12-17T15:57:03Z"
   },
   {
    "id": "4playerscoop-v1-1-7f23b1",
@@ -1614,7 +1660,8 @@
    "tecla": {
     "def": "F8",
     "remap": true
-   }
+   },
+   "alta": "2026-12-14T16:38:04Z"
   },
   {
    "id": "vise-skate-0-14-8a6e65",
@@ -1657,7 +1704,8 @@
      "",
      "bin/plugins/"
     ]
-   ]
+   ],
+   "alta": "2026-12-20T12:52:05+00:00"
   },
   {
    "id": "garage-lens-0-4-1-window-14f09e",
@@ -1671,7 +1719,8 @@
    "tam": 52249851,
    "archivo": "mod-garage-lens-0-4-1-window-14f09e-20261214163809.zip",
    "fecha": "2026-12-14T16:38:19Z",
-   "descripcion": "Fotos de vista previa de los coches en la tienda Scooter Bros. Cómo se usa: Ctrl + Mayús + L enciende o apaga las vistas previas (juego en ventana sin bordes). Ojo: se instala con su programa (Garage-Lens-Setup.exe, en la carpeta del juego), no se pone solo desde el launcher."
+   "descripcion": "Fotos de vista previa de los coches en la tienda Scooter Bros. Cómo se usa: Ctrl + Mayús + L enciende o apaga las vistas previas (juego en ventana sin bordes). Ojo: se instala con su programa (Garage-Lens-Setup.exe, en la carpeta del juego), no se pone solo desde el launcher.",
+   "alta": "2026-12-14T16:38:19Z"
   },
   {
    "id": "gta6-custom-radio-f66494",
@@ -1702,7 +1751,8 @@
    "choca": [
     "custom-radio-e2839b"
    ],
-   "teclaAuto": false
+   "teclaAuto": false,
+   "alta": "2026-12-14T16:38:24Z"
   },
   {
    "id": "heavyweight-0-27-8fa91c",
@@ -1723,7 +1773,8 @@
    "tecla": {
     "def": "F5",
     "remap": true
-   }
+   },
+   "alta": "2026-12-14T16:38:27Z"
   },
   {
    "id": "jasonpiss-v1-0-0-89c34d",
@@ -1740,7 +1791,8 @@
    "tam": 154020,
    "archivo": "mod-jasonpiss-v1-0-0-89c34d-20261214163827.zip",
    "fecha": "2026-12-14T16:38:29Z",
-   "descripcion": "Solo versiones larp. Jason puede orinar. Cómo se usa: a pie, jugando con Jason, pulsa N (otra vez N para parar; W o S para cerrarse la cremallera e irte andando). La tecla se cambia en mods\\JasonPiss.ini (hotkey) e Insert recarga ese archivo en el juego. Necesita Kerosene (se activa solo)."
+   "descripcion": "Solo versiones larp. Jason puede orinar. Cómo se usa: a pie, jugando con Jason, pulsa N (otra vez N para parar; W o S para cerrarse la cremallera e irte andando). La tecla se cambia en mods\\JasonPiss.ini (hotkey) e Insert recarga ese archivo en el juego. Necesita Kerosene (se activa solo).",
+   "alta": "2026-12-14T16:38:29Z"
   },
   {
    "id": "palmshift-0-1-d26edb",
@@ -1806,7 +1858,8 @@
    "fuenteVersion": "v0.1.1",
    "origen": {
     "repo": "Piixell/Palmshift"
-   }
+   },
+   "alta": "2026-12-14T16:38:34Z"
   },
   {
    "id": "brutal-fistfights-vi-v0-656600",
@@ -1827,7 +1880,8 @@
    "tecla": {
     "def": "F4",
     "remap": true
-   }
+   },
+   "alta": "2026-12-14T16:38:36Z"
   },
   {
    "id": "revived-0-1-af7986",
@@ -1841,7 +1895,8 @@
    "tam": 11302178,
    "archivo": "mod-revived-0-1-af7986-20261214163836.zip",
    "fecha": "2026-12-14T16:38:42Z",
-   "descripcion": "Multijugador en el mismo mundo con otros jugadores (ReVIved), con servidor propio, voz y plugins. Cómo se usa: abre ReVIved-Launcher.exe de su carpeta para unirte a una partida o crear un servidor (tools\\Host-Server.cmd). Ojo: va con su propio programa, no con el botón JUGAR del launcher."
+   "descripcion": "Multijugador en el mismo mundo con otros jugadores (ReVIved), con servidor propio, voz y plugins. Cómo se usa: abre ReVIved-Launcher.exe de su carpeta para unirte a una partida o crear un servidor (tools\\Host-Server.cmd). Ojo: va con su propio programa, no con el botón JUGAR del launcher.",
+   "alta": "2026-12-14T16:38:42Z"
   },
   {
    "id": "guilty-pleasure-unknown-79df64",
@@ -1859,7 +1914,8 @@
    "requiere": [
     "vise"
    ],
-   "teclaAuto": false
+   "teclaAuto": false,
+   "alta": "2026-12-14T16:38:46Z"
   },
   {
    "id": "player-swap-943141",
@@ -1883,7 +1939,8 @@
    "choca": [
     "protagonist-swap"
    ],
-   "teclaAuto": false
+   "teclaAuto": false,
+   "alta": "2026-12-14T16:38:49Z"
   },
   {
    "id": "leonida-voices-web",
@@ -1907,7 +1964,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/LeonidaVoices-v1-4-0/mods/LeonidaVoices/service/install.bat"
-   }
+   },
+   "alta": "2026-12-19T15:08:59Z"
   },
   {
    "id": "extended-shops-web",
@@ -1931,7 +1989,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/ExtendedShops-1-2-1/ExtendedShops-Setup-1.2.1.exe"
-   }
+   },
+   "alta": "2026-12-17T15:56:24Z"
   },
   {
    "id": "mission-moments-replay-web",
@@ -1955,7 +2014,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/MissionReplay-1-7-1/MissionReplay/Get lists.cmd"
-   }
+   },
+   "alta": "2026-12-20T15:26:50Z"
   },
   {
    "id": "truekeys-web",
@@ -1979,7 +2039,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/truekeys-0-6-2-windows/truekeys.exe"
-   }
+   },
+   "alta": "2026-12-18T15:58:58Z"
   },
   {
    "id": "gta-vi-lithuanian-translation-web",
@@ -2003,7 +2064,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/gta-kaunas-2-v0-4-22/gk-update.cmd"
-   }
+   },
+   "alta": "2026-12-18T16:01:04Z"
   },
   {
    "id": "mandys-relove-web",
@@ -2030,7 +2092,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/Mandys-ReLove-1-3-5/source/tools/gen-exports.ps1"
-   }
+   },
+   "alta": "2026-12-20T15:17:45Z"
   },
   {
    "id": "show-me-the-logos-web",
@@ -2054,7 +2117,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/SMTL-1-0-0-win-64/Uninstall.cmd"
-   }
+   },
+   "alta": "2026-12-15T17:07:10Z"
   },
   {
    "id": "fight-club-vi-web",
@@ -2076,7 +2140,8 @@
    },
    "requiere": [
     "kerosene"
-   ]
+   ],
+   "alta": "2026-12-19T15:08:24Z"
   },
   {
    "id": "lootgoblin-tracker-web",
@@ -2100,7 +2165,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/LootGoblinTracker-Portable/Uninstall-Tracker.bat"
-   }
+   },
+   "alta": "2026-12-20T15:16:19Z"
   },
   {
    "id": "vicehustling-web",
@@ -2124,7 +2190,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/VICEHUSTLING-1-5-0/Install.bat"
-   }
+   },
+   "alta": "2026-12-17T15:55:34Z"
   },
   {
    "id": "taxi-leonida-web",
@@ -2146,7 +2213,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-19T15:08:49Z"
   },
   {
    "id": "vise-street-scene-web",
@@ -2168,7 +2236,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-15T17:12:22Z"
   },
   {
    "id": "vice-menu-web",
@@ -2193,7 +2262,8 @@
    ],
    "tambien": [
     "Menús"
-   ]
+   ],
+   "alta": "2026-12-18T15:58:51Z"
   },
   {
    "id": "dispatch-life-web",
@@ -2212,7 +2282,8 @@
     "web": "https://gta6-mods.fr/es/dispatch-life/",
     "repo": "HUKZSH/Dispatch-Life",
     "tag": "v4.3.0"
-   }
+   },
+   "alta": "2026-12-15T17:13:27Z"
   },
   {
    "id": "vicejobs-web",
@@ -2235,7 +2306,8 @@
    "requiere": [
     "kerosene",
     "vicemenu"
-   ]
+   ],
+   "alta": "2026-12-18T15:56:15Z"
   },
   {
    "id": "pandamart",
@@ -2279,7 +2351,8 @@
    ],
    "conservar": [
     "mods/pandamart.ini"
-   ]
+   ],
+   "alta": "2026-12-19T15:13:47+00:00"
   },
   {
    "id": "vimp",
@@ -2348,7 +2421,8 @@
    "tecla": {
     "def": "F8",
     "remap": true
-   }
+   },
+   "alta": "2026-12-13T23:43:46Z"
   },
   {
    "id": "ragdoll-web",
@@ -2374,7 +2448,8 @@
    "tecla": {
     "def": "F6",
     "remap": true
-   }
+   },
+   "alta": "2026-12-16T04:21:05Z"
   },
   {
    "id": "leonida-interactive-map-100-languages-ed-web",
@@ -2396,7 +2471,8 @@
    },
    "requiere": [
     "kerosene"
-   ]
+   ],
+   "alta": "2026-12-16T19:29:25Z"
   },
   {
    "id": "radio-wheel-web",
@@ -2418,7 +2494,8 @@
    },
    "requiere": [
     "kerosene"
-   ]
+   ],
+   "alta": "2026-12-19T15:07:32Z"
   },
   {
    "id": "the-contractor-hitman-contracts-disguise-web",
@@ -2442,7 +2519,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/The-Contractor-by-ZazaTsar-v2-0-beta-8/Install.cmd"
-   }
+   },
+   "alta": "2026-12-17T15:54:18Z"
   },
   {
    "id": "district-logos-always-web",
@@ -2461,7 +2539,8 @@
     "web": "https://gta6-mods.fr/es/district-logos-always/",
     "repo": "clemthohere/district-logos-always",
     "tag": "v1.0"
-   }
+   },
+   "alta": "2026-12-16T19:33:27Z"
   },
   {
    "id": "gta-6-driving-overhaul-web",
@@ -2487,7 +2566,8 @@
    "tecla": {
     "def": "F11",
     "remap": true
-   }
+   },
+   "alta": "2026-12-19T15:11:56Z"
   },
   {
    "id": "nmvi-native-menus-vi-web",
@@ -2510,7 +2590,8 @@
    "requiere": [
     "kerosene",
     "vise"
-   ]
+   ],
+   "alta": "2026-12-18T15:48:14Z"
   },
   {
    "id": "viceline-studio-web",
@@ -2534,7 +2615,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/ViceLineStudio-v1-14-0-win-x64/ViceLineStudio.cmd"
-   }
+   },
+   "alta": "2026-12-17T15:49:48Z"
   },
   {
    "id": "vicepeds-web",
@@ -2558,7 +2640,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/VicePeds-Mod-1-0-5/mods/Custom Characters/loader/CustomCharacters.exe"
-   }
+   },
+   "alta": "2026-12-20T15:17:33Z"
   },
   {
    "id": "gremio-in-gta-vi-web",
@@ -2577,7 +2660,8 @@
     "web": "https://gta6-mods.fr/es/gremio-in-gta-vi/",
     "repo": "0x000NULL/vicerpf-modloader",
     "tag": "v0.2.2"
-   }
+   },
+   "alta": "2026-12-19T15:01:29Z"
   },
   {
    "id": "dexter-mod-web",
@@ -2596,7 +2680,8 @@
     "web": "https://gta6-mods.fr/es/dexter-mod/",
     "repo": "VertexDev190/dexter",
     "tag": "v0.12.0-beta"
-   }
+   },
+   "alta": "2026-12-19T15:06:35Z"
   },
   {
    "id": "ober-driver-web",
@@ -2618,7 +2703,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-20T15:24:23Z"
   },
   {
    "id": "bank-heist-mod-web",
@@ -2642,7 +2728,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/BankHeistMod-1-0-1/Install.bat"
-   }
+   },
+   "alta": "2026-12-20T15:24:40Z"
   },
   {
    "id": "native-first-person-web",
@@ -2664,7 +2751,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-20T15:24:47Z"
   },
   {
    "id": "gameshark-for-ifruit-web",
@@ -2688,7 +2776,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/GameShark-PC-v0-2-0-win64/Install.ps1"
-   }
+   },
+   "alta": "2026-12-17T15:52:41Z"
   },
   {
    "id": "netsix-for-ifruit-web",
@@ -2712,7 +2801,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/Netsix-PC-v0-1-4-win64/Install.ps1"
-   }
+   },
+   "alta": "2026-12-17T15:52:58Z"
   },
   {
    "id": "sixify-for-ifruit-web",
@@ -2736,7 +2826,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/Sixify-PC-v0-1-3-win64/Install.ps1"
-   }
+   },
+   "alta": "2026-12-17T15:53:16Z"
   },
   {
    "id": "digamma-for-ifruit-web",
@@ -2760,7 +2851,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/Digamma-PC-v0-5-5-win64-builtin/Install.ps1"
-   }
+   },
+   "alta": "2026-12-17T15:53:27Z"
   },
   {
    "id": "fishing-reimagined-web",
@@ -2784,7 +2876,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/Fishing_Reimagined_v1-0-0_update/tools/FishingReimagined_KeepHelper.exe"
-   }
+   },
+   "alta": "2026-12-17T15:53:46Z"
   },
   {
    "id": "chaos-vi-web",
@@ -2808,7 +2901,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/ChaosVI-0-14-9/TikTok Bridge/Start TikTok Bridge.bat"
-   }
+   },
+   "alta": "2026-12-20T15:25:01Z"
   },
   {
    "id": "leonida-exchange-dynamic-stock-market-cr-web",
@@ -2832,7 +2926,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/Leonida-Exchange-1-2-4-win64/Install.cmd"
-   }
+   },
+   "alta": "2026-12-20T15:25:16Z"
   },
   {
    "id": "xmp-online-launcher-web",
@@ -2856,7 +2951,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/XMP-Windows-Launcher/xmp-launcher.exe"
-   }
+   },
+   "alta": "2026-12-18T15:46:49Z"
   },
   {
    "id": "plonk-explorer-browse-preview-and-edit-g-web",
@@ -2880,7 +2976,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/Plonk-Explorer-1-1-7-Windows/Plonk Explorer 1.1.7 (Windows).exe"
-   }
+   },
+   "alta": "2026-12-20T15:15:37Z"
   },
   {
    "id": "wardrobe-studio-save-wear-own-npc-clothi-web",
@@ -2904,7 +3001,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/wardrobe-studio-1-0-8/Install.bat"
-   }
+   },
+   "alta": "2026-12-20T15:17:10Z"
   },
   {
    "id": "groove-anywhere-web",
@@ -2926,7 +3024,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-19T15:04:32Z"
   },
   {
    "id": "real-garages-vi-web",
@@ -2948,7 +3047,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-20T15:22:43Z"
   },
   {
    "id": "nativequit-web",
@@ -2970,7 +3070,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-20T15:22:49Z"
   },
   {
    "id": "vi-emotes-web",
@@ -2992,7 +3093,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-18T15:52:01Z"
   },
   {
    "id": "all-vehicle-unlock-register-avur-web",
@@ -3015,7 +3117,8 @@
    "requiere": [
     "kerosene",
     "vicemenu"
-   ]
+   ],
+   "alta": "2026-12-18T15:52:07Z"
   },
   {
    "id": "hud-meters-web",
@@ -3037,7 +3140,8 @@
    },
    "requiere": [
     "kerosene"
-   ]
+   ],
+   "alta": "2026-12-20T15:23:14Z"
   },
   {
    "id": "menu-fps-unlocker-web",
@@ -3064,7 +3168,8 @@
    },
    "tambien": [
     "Menús"
-   ]
+   ],
+   "alta": "2026-12-20T15:23:23Z"
   },
   {
    "id": "make-way-traffic-yields-to-your-siren-web",
@@ -3086,7 +3191,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-18T15:52:44Z"
   },
   {
    "id": "vicecam-driving-camera-3d-turn-arrows-web",
@@ -3110,7 +3216,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/ViceCam-1-3-0/Install ViceCam.cmd"
-   }
+   },
+   "alta": "2026-12-20T15:23:34Z"
   },
   {
    "id": "persistent-cars-web",
@@ -3132,7 +3239,8 @@
    },
    "requiere": [
     "kerosene"
-   ]
+   ],
+   "alta": "2026-12-18T15:53:27Z"
   },
   {
    "id": "completionist-vi-web",
@@ -3154,7 +3262,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-20T15:24:01Z"
   },
   {
    "id": "real-android-phone-web",
@@ -3178,7 +3287,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/RealPhone-1-1-0/vice-phone-link/vice-phone-link.exe"
-   }
+   },
+   "alta": "2026-12-20T15:30:14Z"
   },
   {
    "id": "vi-dualsense-audio-web",
@@ -3200,7 +3310,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-18T16:00:31Z"
   },
   {
    "id": "agii-s-euphoria-web",
@@ -3224,7 +3335,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/Agiis-Euphoria-v7-5-2/Share-Settings(OPTIONAL).bat"
-   }
+   },
+   "alta": "2026-12-18T16:00:55Z"
   },
   {
    "id": "nyxara-web",
@@ -3248,7 +3360,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/Nyxara/Nyxara.exe"
-   }
+   },
+   "alta": "2026-12-19T14:59:49Z"
   },
   {
    "id": "tifa-lockhart-classic-battle-outfit-for-web",
@@ -3272,7 +3385,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/GTA6-Tifa-VODKA/TifaSetup.exe"
-   }
+   },
+   "alta": "2026-12-20T15:17:23Z"
   },
   {
    "id": "leonida-zombie-web",
@@ -3296,7 +3410,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/Leonida-Zombie-1-1-0-by-RavnVarg/Leonida Zombie by RavnVarg.exe"
-   }
+   },
+   "alta": "2026-12-20T15:21:12Z"
   },
   {
    "id": "change-radio-volume-web",
@@ -3318,7 +3433,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-20T15:21:21Z"
   },
   {
    "id": "fish-basket-keep-grill-eat-sell-your-cat-web",
@@ -3340,7 +3456,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-20T15:21:28Z"
   },
   {
    "id": "super-menu-web",
@@ -3367,7 +3484,8 @@
    },
    "tambien": [
     "Menús"
-   ]
+   ],
+   "alta": "2026-12-20T15:21:47Z"
   },
   {
    "id": "slimspeedo-web",
@@ -3389,7 +3507,8 @@
    },
    "requiere": [
     "vicemenu"
-   ]
+   ],
+   "alta": "2026-12-20T15:22:00Z"
   },
   {
    "id": "map-reveal-clear-the-fog-see-every-place-web",
@@ -3411,7 +3530,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-19T15:03:53Z"
   },
   {
    "id": "viral-social-media-manhunt-vise-beta-web",
@@ -3433,7 +3553,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-19T15:03:57Z"
   },
   {
    "id": "underground-arms-dealer-web",
@@ -3455,7 +3576,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-19T15:04:01Z"
   },
   {
    "id": "tamed-web",
@@ -3477,7 +3599,8 @@
    },
    "requiere": [
     "kerosene"
-   ]
+   ],
+   "alta": "2026-12-20T15:22:18Z"
   },
   {
    "id": "vice-city-fpv-web",
@@ -3505,7 +3628,8 @@
    "tecla": {
     "def": "F3",
     "remap": true
-   }
+   },
+   "alta": "2026-12-19T15:04:20Z"
   },
   {
    "id": "vise-manager-web",
@@ -3529,7 +3653,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/VIse-Manager-v0-3-10/VIse-Manager.exe"
-   }
+   },
+   "alta": "2026-12-20T15:29:55Z"
   },
   {
    "id": "psg-jordan-2026-27-endzone-collection-web",
@@ -3553,7 +3678,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/vicerpf-v0-8-3-windows-arm64/vicerpf.exe"
-   }
+   },
+   "alta": "2026-12-20T15:16:28Z"
   },
   {
    "id": "slopcast-your-own-radio-stations-web",
@@ -3577,7 +3703,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/slopcast-setup-v1-0-0/slopcast-setup.exe"
-   }
+   },
+   "alta": "2026-12-20T15:19:09Z"
   },
   {
    "id": "vodka-gyro-aim-web",
@@ -3601,7 +3728,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/vodka-win64/vodka.exe"
-   }
+   },
+   "alta": "2026-12-20T15:19:21Z"
   },
   {
    "id": "increased-stash-bag-size-web",
@@ -3623,7 +3751,8 @@
    },
    "requiere": [
     "kerosene"
-   ]
+   ],
+   "alta": "2026-12-20T15:19:28Z"
   },
   {
    "id": "lively-npcs-web",
@@ -3645,7 +3774,8 @@
    },
    "requiere": [
     "vicemenu"
-   ]
+   ],
+   "alta": "2026-12-20T15:19:45Z"
   },
   {
    "id": "random-weather-web",
@@ -3667,7 +3797,8 @@
    },
    "requiere": [
     "vicemenu"
-   ]
+   ],
+   "alta": "2026-12-20T15:19:49Z"
   },
   {
    "id": "ofhorse-web",
@@ -3689,7 +3820,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-20T15:20:01Z"
   },
   {
    "id": "nosee-mod-menu-web",
@@ -3714,7 +3846,8 @@
    ],
    "tambien": [
     "Menús"
-   ]
+   ],
+   "alta": "2026-12-20T15:20:19Z"
   },
   {
    "id": "nosee-flash-to-pass-web",
@@ -3736,7 +3869,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-20T15:20:31Z"
   },
   {
    "id": "sirenmod-web",
@@ -3758,7 +3892,8 @@
    },
    "requiere": [
     "kerosene"
-   ]
+   ],
+   "alta": "2026-12-20T15:20:50Z"
   },
   {
    "id": "nofilter-web",
@@ -3780,7 +3915,8 @@
    },
    "requiere": [
     "vise"
-   ]
+   ],
+   "alta": "2026-12-20T15:28:27Z"
   },
   {
    "id": "apple-music-vi-web",
@@ -3804,7 +3940,8 @@
    "alActivar": {
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/AppleMusicVI-1-0/mods/AppleMusicVI/LibraryReader.exe"
-   }
+   },
+   "alta": "2026-12-20T15:29:41Z"
   },
   {
    "id": "native-transmission-web",
@@ -3827,7 +3964,8 @@
    "requiere": [
     "vise"
    ],
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-20T11:49:12.726Z"
   },
   {
    "id": "s21-s-carloader-web",
@@ -3852,7 +3990,8 @@
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/s21carloader-1-2/mods/s21carloader/s21build.exe"
    },
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-20T11:27:59.565Z"
   },
   {
    "id": "youtube-music-radio-web",
@@ -3875,7 +4014,8 @@
    "requiere": [
     "kerosene"
    ],
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-19T23:33:04.261Z"
   },
   {
    "id": "speedometer-for-menyoo-dx12-web",
@@ -3895,7 +4035,8 @@
     "repo": "Fantastic-Dave/speedo-menyoo",
     "tag": "v2.9.0"
    },
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-19T23:30:58.830Z"
   },
   {
    "id": "leonida-menu-pc-port-web",
@@ -3921,7 +4062,8 @@
    "tambien": [
     "Menús"
    ],
-   "pwCat": "Menús"
+   "pwCat": "Menús",
+   "alta": "2026-12-19T21:05:58.503Z"
   },
   {
    "id": "outfit-body-manager-web",
@@ -3946,7 +4088,8 @@
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/OutfitBodyManager-1-1-3-portable/install.bat"
    },
-   "pwCat": "Menús"
+   "pwCat": "Menús",
+   "alta": "2026-12-19T20:19:01.791Z"
   },
   {
    "id": "topper-trainer-web",
@@ -3969,7 +4112,8 @@
    "tambien": [
     "Menús"
    ],
-   "pwCat": "Menús"
+   "pwCat": "Menús",
+   "alta": "2026-12-19T16:34:52.071Z"
   },
   {
    "id": "openrage-browse-and-search-rpf-archives-web",
@@ -3994,7 +4138,8 @@
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/openrage-v0-9-0-windows-x86_64/openrage-gui.exe"
    },
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-19T13:20:47.946Z"
   },
   {
    "id": "volumetiers-web",
@@ -4017,7 +4162,8 @@
    "requiere": [
     "vise"
    ],
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-19T08:56:05.513Z"
   },
   {
    "id": "leonida-shiftworks-web",
@@ -4040,7 +4186,8 @@
    "requiere": [
     "kerosene"
    ],
-   "pwCat": "Diversión"
+   "pwCat": "Diversión",
+   "alta": "2026-12-19T07:49:43.953Z"
   },
   {
    "id": "bikestripper-web",
@@ -4060,7 +4207,8 @@
     "repo": "admmurph/BikeStripper",
     "tag": "v1.1.0"
    },
-   "pwCat": "Diversión"
+   "pwCat": "Diversión",
+   "alta": "2026-12-19T05:26:10.342Z"
   },
   {
    "id": "vanity-custom-license-plates-web",
@@ -4083,7 +4231,8 @@
    "requiere": [
     "vise"
    ],
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-19T04:08:52.079Z"
   },
   {
    "id": "leonida-account-web",
@@ -4106,7 +4255,8 @@
    "requiere": [
     "vise"
    ],
-   "pwCat": "Hooks"
+   "pwCat": "Hooks",
+   "alta": "2026-12-19T04:07:56.908Z"
   },
   {
    "id": "help-me-web",
@@ -4129,7 +4279,8 @@
    "requiere": [
     "vise"
    ],
-   "pwCat": "Arreglos"
+   "pwCat": "Arreglos",
+   "alta": "2026-12-19T00:45:44.363Z"
   },
   {
    "id": "companion-pets-k9-web",
@@ -4149,7 +4300,8 @@
     "repo": "alborlin/gta6-companion-pets",
     "tag": "v1.3.0"
    },
-   "pwCat": "Diversión"
+   "pwCat": "Diversión",
+   "alta": "2026-12-18T20:49:54.415Z"
   },
   {
    "id": "scamduel-web",
@@ -4174,7 +4326,8 @@
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/ScamDuel-v1-0-0-win64/ScamDuel-Setup.exe"
    },
-   "pwCat": "Diversión"
+   "pwCat": "Diversión",
+   "alta": "2026-12-18T19:25:26.434Z"
   },
   {
    "id": "vicex-web",
@@ -4199,7 +4352,8 @@
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/ViceX-2-0-0/install.bat"
    },
-   "pwCat": "Menús"
+   "pwCat": "Menús",
+   "alta": "2026-12-18T18:44:36.137Z"
   },
   {
    "id": "gta-vi-rpc-web",
@@ -4222,7 +4376,8 @@
    "requiere": [
     "kerosene"
    ],
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-18T18:36:35.874Z"
   },
   {
    "id": "eq-transmission-control-web",
@@ -4245,7 +4400,8 @@
    "requiere": [
     "vise"
    ],
-   "pwCat": "Diversión"
+   "pwCat": "Diversión",
+   "alta": "2026-12-18T12:24:17.637Z"
   },
   {
    "id": "islamic-gta-web",
@@ -4268,7 +4424,8 @@
    "requiere": [
     "kerosene"
    ],
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-18T07:18:47.122Z"
   },
   {
    "id": "vi-copblips-web",
@@ -4291,7 +4448,8 @@
    "requiere": [
     "vise"
    ],
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-17T20:26:47.189Z"
   },
   {
    "id": "keepheadphones-web",
@@ -4314,7 +4472,8 @@
    "requiere": [
     "vise"
    ],
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-17T19:45:20.665Z"
   },
   {
    "id": "galleryexporter-web",
@@ -4334,7 +4493,8 @@
     "repo": "kzolka/GalleryExporter",
     "tag": "v1"
    },
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-17T17:58:42.217Z"
   },
   {
    "id": "vice-sportsbook-web",
@@ -4357,7 +4517,8 @@
    "requiere": [
     "vise"
    ],
-   "pwCat": "Hooks"
+   "pwCat": "Hooks",
+   "alta": "2026-12-20T16:02:47.823Z"
   },
   {
    "id": "roll-club-wheelchair-mod-web",
@@ -4380,7 +4541,8 @@
    "requiere": [
     "kerosene"
    ],
-   "pwCat": "Diversión"
+   "pwCat": "Diversión",
+   "alta": "2026-12-20T15:09:08.542Z"
   },
   {
    "id": "heliinvertyaxis-web",
@@ -4403,7 +4565,8 @@
    "requiere": [
     "kerosene"
    ],
-   "pwCat": "Diversión"
+   "pwCat": "Diversión",
+   "alta": "2026-12-20T15:00:15.793Z"
   },
   {
    "id": "allgarages99-web",
@@ -4428,7 +4591,8 @@
     "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
     "abrir": "instaladores/AllGarages99-v1-0-0/Install.bat"
    },
-   "pwCat": "Arreglos"
+   "pwCat": "Arreglos",
+   "alta": "2026-12-17T17:01:58.347Z"
   },
   {
    "id": "zero-point-energy-field-manipulator-web",
@@ -4451,7 +4615,8 @@
    "requiere": [
     "kerosene"
    ],
-   "pwCat": "Diversión"
+   "pwCat": "Diversión",
+   "alta": "2026-12-17T16:06:17.587Z"
   },
   {
    "id": "jacked-music-player-app-web",
@@ -4474,7 +4639,8 @@
    "requiere": [
     "vise"
    ],
-   "pwCat": "Diversión"
+   "pwCat": "Diversión",
+   "alta": "2026-12-17T15:18:53.805Z"
   },
   {
    "id": "gtavimap-native-web",
@@ -4497,7 +4663,8 @@
    "requiere": [
     "vise"
    ],
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "alta": "2026-12-17T15:15:25.977Z"
   },
   {
    "id": "leonidafpv-fpv-drone-flight-web",
@@ -4517,7 +4684,8 @@
     "repo": "0x-denzel/LeonidaFPV",
     "tag": "v1.1.1"
    },
-   "pwCat": "Diversión"
+   "pwCat": "Diversión",
+   "alta": "2026-12-17T13:27:28.426Z"
   },
   {
    "id": "larp-bot-hacking-cctv-web",
@@ -4540,7 +4708,8 @@
    "requiere": [
     "vise"
    ],
-   "pwCat": "Diversión"
+   "pwCat": "Diversión",
+   "alta": "2026-12-17T10:10:36.117Z"
   },
   {
    "id": "vice-patch-web",
@@ -4560,7 +4729,8 @@
     "repo": "HexAbyss/vice-patch",
     "tag": "v1.0.0"
    },
-   "pwCat": "Arreglos"
+   "pwCat": "Arreglos",
+   "alta": "2026-12-17T08:45:58.681Z"
   },
   {
    "id": "vice-living-web",
@@ -4580,7 +4750,8 @@
     "repo": "pictoe/vice-living",
     "tag": "v1.13"
    },
-   "pwCat": "Diversión"
+   "pwCat": "Diversión",
+   "alta": "2026-12-17T05:33:36.806Z"
   }
  ],
  "viper": {
