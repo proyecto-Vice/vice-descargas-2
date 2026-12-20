@@ -74,7 +74,6 @@
      "AMD"
     ],
     "sistemas": [
-     "Windows",
      "Linux"
     ]
    }
@@ -245,12 +244,10 @@
     "nueva": false,
     "nombre": "larp-more-better",
     "graficas": [
-     "NVIDIA",
-     "AMD"
+     "NVIDIA"
     ],
     "sistemas": [
-     "Windows",
-     "Linux"
+     "Windows"
     ]
    }
   },
@@ -5958,7 +5955,7 @@
    "whiskey"
   ],
   "pendientes": [],
-  "fecha": "2026-12-20T21:19:06+00:00"
+  "fecha": "2026-12-20T21:20:08+00:00"
  },
  "modsWeb": [
   {
