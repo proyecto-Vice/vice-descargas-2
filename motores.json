@@ -52,12 +52,7 @@
    "tipo": "integrado",
    "boton": "NVIDIA",
    "acceso": "NVIDIA",
-   "oculto": true,
-   "buildwatch": {
-    "nota": 93,
-    "nueva": false,
-    "nombre": "GIMZZY (4.5 update)"
-   }
+   "oculto": true
   },
   {
    "id": "amd",
@@ -68,7 +63,7 @@
    "acceso": "AMD",
    "oculto": true,
    "buildwatch": {
-    "nota": 84,
+    "nota": 0,
     "nueva": false,
     "nombre": "VIctory-xmem"
    }
@@ -104,7 +99,7 @@
    ],
    "acceso": "VODKA",
    "buildwatch": {
-    "nota": 95,
+    "nota": 93,
     "nueva": false,
     "nombre": "vodka"
    }
@@ -126,7 +121,9 @@
     "repo": "nerofrizzy/Whiskey",
     "version": "v0.1.1",
     "web": "https://github.com/nerofrizzy/Whiskey",
-    "fuente": "buildwatch"
+    "fuente": "buildwatch",
+    "cerrado": "borrado",
+    "cerradoFecha": "2026-12-20T13:55:25+00:00"
    },
    "cacheDe": "vodka"
   },
@@ -166,22 +163,22 @@
    "color": "#3CE6A0",
    "tipo": "motor",
    "marca": "NVIDIA",
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-vodka072-0.7.7.zip",
-   "sha": "cfed869657062ae3dfafc28d7da551ff81cbc9921e4c0b7fb76574c156f01ac0",
-   "tam": 24042223,
-   "fecha": "2026-12-17T06:36:47+00:00",
-   "descripcion": "VODKA 0.7.2 0.7.7: n.º 1 en BuildWatch (NVIDIA). De skuza-oss (GPL-3.0). Añadido solo.",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-vodka072-0.8.1.zip",
+   "sha": "fc245daf3b89d6c223841ee323a61f406b74e03f44c47504d827291194458279",
+   "tam": 24643850,
+   "fecha": "2026-12-20T13:55:34+00:00",
+   "descripcion": "VODKA 0.7.2 0.8.1: n.º 1 en PortWatch (NVIDIA). De skuza-oss (GPL-3.0). Añadido solo.",
    "acceso": "VODKA 0.7.2",
    "exeOriginal": "vodka.exe",
    "launcherExe": "vodka-launcher.exe",
    "auto": {
     "repo": "skuza-oss/vodka",
-    "version": "v0.7.7",
+    "version": "v0.8.1",
     "web": "https://github.com/skuza-oss/vodka",
-    "fuente": "buildwatch"
+    "fuente": "portwatch"
    },
    "buildwatch": {
-    "nota": 95,
+    "nota": 93,
     "nueva": false,
     "nombre": "vodka"
    }
@@ -192,23 +189,18 @@
    "color": "#FF6A3C",
    "tipo": "motor",
    "marca": "AMD",
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-shadder-11.0.zip",
-   "sha": "64f54f8ca4cdcab3dbb2b645c21e34217cba55297a0a195de2f4e86083edfa00",
-   "tam": 393908721,
-   "fecha": "2026-12-17T19:20:43+00:00",
-   "descripcion": "SHADDER 11.0: n.º 1 en BuildWatch (AMD). De shadder6 (GPL-3.0). Añadido solo.",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-shadder-11.5.zip",
+   "sha": "45cab3e6c6a5d2e57c964c76acc7372d7d1fce0e6cf56ca749c6a5f1a7e80ab5",
+   "tam": 403228458,
+   "fecha": "2026-12-20T13:56:43+00:00",
+   "descripcion": "SHADDER 11.5: n.º 1 en PortWatch (AMD). De shadder6 (GPL-3.0). Añadido solo.",
    "acceso": "SHADDER",
    "exeOriginal": "shadder-v11-engine.exe",
    "auto": {
     "repo": "shadder6/SHADDER",
-    "version": "v11.0",
+    "version": "v11.5",
     "web": "https://github.com/shadder6/SHADDER",
-    "fuente": "buildwatch"
-   },
-   "buildwatch": {
-    "nota": 93,
-    "nueva": false,
-    "nombre": "SHADDER (v10.0)"
+    "fuente": "portwatch"
    }
   },
   {
@@ -235,10 +227,32 @@
     "fuente": "buildwatch"
    },
    "buildwatch": {
-    "nota": 96,
-    "nueva": true,
+    "nota": 92,
+    "nueva": false,
     "nombre": "larp-more-better"
    }
+  },
+  {
+   "id": "vodkardna",
+   "nombre": "VODKA-RDNA",
+   "color": "#2CC8E0",
+   "tipo": "motor",
+   "marca": "AMD",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-vodkardna-1.5.0-pre.2.zip",
+   "sha": "a9a9f7b00a24cac64735ddd80dcc8290cafe593b723177d57c2b506ff5d59abc",
+   "tam": 16533242,
+   "fecha": "2026-12-20T13:55:25+00:00",
+   "acceso": "VODKA-RDNA",
+   "descripcion": "vodka-rdna 1.5.0-pre.2: n.º 1 en PortWatch (AMD). De VGLALALA (GPL-3.0). Añadido solo.",
+   "auto": {
+    "repo": "VGLALALA/vodka-rdna",
+    "version": "v1.5.0-pre.2",
+    "web": "https://github.com/VGLALALA/vodka-rdna",
+    "fuente": "portwatch"
+   },
+   "exeOriginal": "vodka-znver5.exe",
+   "launcherExe": "vodka-launcher.exe",
+   "cacheDe": "vodka"
   }
  ],
  "mods": [
@@ -4854,10 +4868,11 @@
    "larpmorebetter",
    "shadder",
    "vodka072",
+   "vodkardna",
    "whiskey"
   ],
   "pendientes": [],
-  "fecha": "2026-12-17T19:20:45+00:00"
+  "fecha": "2026-12-20T13:56:44+00:00"
  },
  "modsWeb": [
   {
