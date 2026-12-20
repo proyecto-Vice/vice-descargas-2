@@ -77,6 +77,12 @@ def tarjetas(slug):
             if url in vistos: continue
             vistos.add(url); nuevos += 1
             out.append((url, tit, re.sub(r'-\d+x\d+(\.\w+)$', r'\1', img)))
+        # (20-dic) Un apartado que sale vacío a la primera (Armas dio 0 una pasada: la web falló) se reintenta.
+        if nuevos == 0 and p == 1 and not out and not getattr(tarjetas, '_otra', False):
+            tarjetas._otra = True
+            try:
+                time.sleep(15); return tarjetas(slug)
+            finally: tarjetas._otra = False
         if nuevos == 0 or (('change-page/p/%d/' % (p + 1)) not in t and ('/page/%d/' % (p + 1)) not in t): break
         p += 1
     return out
@@ -311,11 +317,17 @@ def main():
         if o.get('web') and o['web'] not in estado['mods']: estado['mods'][o['web']] = {'titulo': m.get('nombre'), 'estado': 'ya estaba'}
         titulos.add(norm(m.get('nombre')))
     cambios = 0
-    solo_bw = '--buildwatch' in sys.argv  # (cada 2 horas) solo BuildWatch
+    solo_bw = '--buildwatch' in sys.argv or '--forks' in sys.argv  # (cada 2 horas) solo las forks (PortWatch)
+    solo_mods = '--mods' in sys.argv  # (robot del PC) solo los mods
     # Interruptores del Admin («Actualizaciones»): sin marcar, no se añade ni se actualiza nada solo.
     auto_mods = (mj.get('config') or {}).get('autoMods', True) is not False
     if not auto_mods: say('Mods automáticos: apagados en el Admin')
-    for slug, cat in ({} if solo_bw or not auto_mods else APARTADOS).items():
+    # (20-dic) Todo se configura en el Admin (pestaña Robots): la web de mods, sus apartados, PortWatch Mods y cuántos por pasada.
+    cf = mj.get('config') or {}
+    global WEB
+    if str(cf.get('webMods') or '').startswith('https://'): WEB = cf['webMods'].rstrip('/') + '/'
+    aps = {k: v for k, v in APARTADOS.items() if not isinstance(cf.get('modsApartados'), list) or k in cf['modsApartados']}
+    for slug, cat in ({} if solo_bw or not auto_mods else aps).items():
         try: cards = tarjetas(slug)
         except Exception as e: say('!', slug, e); continue
         say('==', cat, len(cards), 'mods en la web')
@@ -328,13 +340,17 @@ def main():
                 if mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado): cambios += 1
             except Exception as e: say('!', tit, e)
     try:
+        if not solo_bw and auto_mods and cf.get('portwatchMods', True) is not False:
+            cambios += portwatch_mods(mods, conocidos, titulos, estado, int(cf.get('modsPorPasada') or 40))
+    except Exception as e: say('! PortWatch Mods', e)
+    try:
         if not solo_bw and auto_mods and mods_web(mj, estado): cambios += 1
     except Exception as e: say('! modsWeb', e)
     try:
         if not solo_bw and auto_mods and viper(mj): cambios += 1
     except Exception as e: say('! VIper', e)
     try:
-        if buildwatch(mj): cambios += 1
+        if not solo_mods and buildwatch(mj): cambios += 1
     except Exception as e: say('! BuildWatch', e)
     try:
         if auto_mods and fuentes(mj): cambios += 1
@@ -352,7 +368,7 @@ def main():
         open(MOTORES, 'w', encoding='utf-8', newline='\n').write(json.dumps(mj, ensure_ascii=False, indent=ind))
 
 
-def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
+def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=None, desc_dada=''):
     def marca(e, **kw):
         d = {'titulo': tit, 'estado': e, 'mirado': ahora(), 'categoria': cat, 'foto': foto}
         if e == 'no se puede' and desc_v[0]: d['desc'] = desc_v[0]
@@ -365,7 +381,8 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado):
     nuevo = not (st and st.get('estado') == 'añadido')
     if not nuevo and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).total_seconds() < 20 * 3600: return False
     if nuevo and norm(tit) in titulos: return marca('ya estaba')
-    reps, desc = pagina(url)
+    if repo_dado: MUESTRA[0] = False; reps, desc = {repo_dado.lower(): 1}, desc_dada  # (20-dic) PortWatch Mods: su repo ya se sabe
+    else: reps, desc = pagina(url)
     desc_v[0] = desc
     # Los que traen ReShade (sus binarios no se pueden repartir) no se añaden nunca
     if re.search(r'reshade', tit + ' ' + desc, re.I): return marca('no se puede', motivo='trae ReShade: hay que bajarlo desde la web')
@@ -488,6 +505,95 @@ BW_URL = 'https://buildwatch.online/builds.js'
 BW_YA = {'gimzzy', 'victoryxmem', 'vodka', 'whiplash'}  # los que ya lleva el launcher con otro nombre de botón
 
 
+# (20-dic) BuildWatch cerró: las forks salen de PortWatch (portwatch-vi.xyz, su clasificación del laboratorio:
+# la mejor nota de cada build, como su #top). Si PortWatch no responde, se mira la reserva (BuildWatch u otra web
+# que se ponga en el Admin: config.fuenteForks / config.fuenteForksReserva). Las de PortWatch se pasan al formato
+# de BuildWatch para que el resto (bw_motor, notas, pendientes) no cambie.
+PW_URL = 'https://portwatch-vi.xyz'
+# Forks que se quitaron del launcher: no se vuelven a meter nunca (más las de config.forksQuitadas del Admin).
+QUITADAS = {'larp', 'vodka2', 'larpcity', 'cnf', 'victorynvidia', 'darner', 'mandy', 'luciamandy'}
+
+
+def portwatch_proyectos(base):
+    base = base.rstrip('/').split('#')[0]
+    if base.endswith('.json'): base = base.rsplit('/data/', 1)[0]
+    c = get(base + '/data/community.json')
+    if not c: return None
+    c = json.loads(c)
+    try: tr = json.loads(get(base + '/data/tracker.json') or '{}')
+    except Exception: tr = {}
+    ef = {e.get('id'): e for e in tr.get('efforts', []) if isinstance(e, dict)}
+    out = []
+    for bid, b in (c.get('builds') or {}).items():
+        if not isinstance(b, dict) or b.get('status') == 'retired': continue
+        notas = [((m or {}).get('score')) for m in (b.get('modes') or {}).values()] + [((b.get('lab') or {}).get('score'))]
+        notas = [n for n in notas if isinstance(n, (int, float))]
+        if not notas: continue
+        e = ef.get(b.get('effortId')) or ef.get(bid) or {}
+        repo = b.get('repo') or e.get('repo') or ''
+        if re.fullmatch(r'[A-Za-z0-9-]+/[A-Za-z0-9._-]+', repo): url = 'https://github.com/' + repo
+        elif re.fullmatch(r'[a-z0-9.-]+\.[a-z]{2,}/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo): url = 'https://' + repo
+        else: url = ''  # radicle u otros sin descarga: salen en «pendientes» del Admin
+        texto = (bid + ' ' + (b.get('name') or '')).lower()
+        out.append({'name': b.get('name') or bid, 'score': round(max(notas), 1), 'url': url, 'status': 'Playable', 'verified': True,
+                    'os': 'windows', 'vendor': ['amd'] if re.search(r'amd|rdna|radeon', texto) else ['nvidia'],
+                    'updated': ((e.get('stats') or {}).get('pushedAt') or ''), 'author': repo.split('/')[-2] if repo.count('/') else '',
+                    'desc': (e.get('summary') or '')[:300], 'testers': b.get('testers') or 0})
+    out.sort(key=lambda p: (-p['score'], -p['testers']))
+    return out
+
+
+def fuente_forks(mj):
+    """-> (nombre de la web, lista de proyectos) de la fuente que responda: la del Admin, PortWatch y BuildWatch."""
+    cf = mj.get('config') or {}
+    for u in [cf.get('fuenteForks'), PW_URL, cf.get('fuenteForksReserva'), BW_URL]:
+        if not u or not str(u).startswith('https://'): continue
+        try:
+            if 'buildwatch' in u:
+                s = get(u if u.endswith('.js') else u.rstrip('/') + '/builds.js')
+                if s: return 'BuildWatch', json.loads(s[s.index('{'):s.rindex('}') + 1]).get('projects', [])
+            else:
+                l = portwatch_proyectos(u)
+                if l: return 'PortWatch', l
+        except Exception as ex: say('! Fuente de forks', u, 'no responde:', ex)
+    return None, None
+
+
+# ---- Mods de PortWatch (portwatch-vi.xyz/mods): los que tienen release en GitHub se añaden como los de la web ----
+PW_AP = {'fixes': 'Herramientas', 'hooks': 'Herramientas', 'fun': 'Scripts', 'graphics': 'Gráficos', 'menus': 'Menús',
+         'multiplayer': 'Varios', 'other': 'Varios'}  # «launchers» no: son programas aparte
+
+
+PW_MODS = PW_URL
+
+
+def portwatch_mods(mods, conocidos, titulos, estado, tope=40):
+    s = get(PW_MODS + '/data/mods.json')
+    if not s: say('! PortWatch Mods no responde'); return 0
+    lista = json.loads(s).get('mods', [])
+    lista.sort(key=lambda m: m.get('listedAt') or m.get('createdAt') or '', reverse=True)  # los más nuevos primero
+    say('== PortWatch Mods', len(lista), 'mods')
+    cambios = hechos = 0
+    for m in lista:
+        g = m.get('gh') or {}
+        cat = PW_AP.get(m.get('category'))
+        repo = m.get('repo') or g.get('fullName') or ''
+        if not cat or not g.get('release') or g.get('archived') or not re.fullmatch(r'[A-Za-z0-9-]+/[A-Za-z0-9._-]+', repo): continue
+        if not g.get('licence'): continue
+        clave = PW_MODS + '/mods/#' + m.get('id', repo)
+        st = estado['mods'].get(clave)
+        if st and st.get('estado') == 'ya estaba': continue
+        if st and st.get('estado') == 'no se puede' and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).days < 3: continue
+        if hechos >= tope: break
+        hechos += 1
+        foto = g.get('image') if (g.get('image') or '').startswith('https://') else (g.get('avatar') or '')
+        desc = (g.get('lead') or g.get('description') or '').strip()
+        try:
+            if mirar(clave, m.get('name') or repo.split('/')[1], foto, cat, st, mods, conocidos, titulos, estado, repo_dado=repo, desc_dada=desc): cambios += 1
+        except Exception as ex: say('!', m.get('name'), ex)
+    return cambios
+
+
 def bw_clave(nombre):
     return re.sub(r'[^a-z0-9]', '', re.split(r'\s*\(', (nombre or '').lower())[0])
 
@@ -548,15 +654,15 @@ def bw_motor(mj, e, viejo=None):
     archivo = 'motor-%s-%s.zip' % (mid, ver)
     tmp = os.path.join(os.environ.get('RUNNER_TEMP', '.'), archivo)
     open(tmp, 'wb').write(blob)
-    subprocess.run(['gh', 'release', 'upload', 'motores', tmp, '--clobber', '-R', REPO], check=True)
+    if not PRUEBA: subprocess.run(['gh', 'release', 'upload', 'motores', tmp, '--clobber', '-R', REPO], check=True)  # (20-dic) --prueba no sube nada
     os.remove(tmp)
     b = viejo if viejo is not None else {}
     b.update({'id': mid, 'nombre': b.get('nombre') or e['nombre'].upper()[:14], 'color': b.get('color') or COLORES_BW[len(ids) % len(COLORES_BW)],
               'tipo': 'motor', 'marca': b.get('marca') or (e.get('marca') or 'NVIDIA').upper(),
               'url': 'https://github.com/%s/releases/download/motores/%s' % (REPO, archivo), 'sha': hashlib.sha256(blob).hexdigest(), 'tam': len(blob), 'fecha': ahora(),
               'acceso': b.get('acceso') or e['nombre'].upper()[:14],
-              'descripcion': '%s %s: n.º 1 en BuildWatch (%s). De %s (%s). Añadido solo.' % (e['nombre'], ver, e.get('marca') or '', e['repo'].split('/')[-2], lic),
-              'auto': {'repo': e['repo'], 'version': e.get('version'), 'web': e.get('web'), 'fuente': 'buildwatch'}})
+              'descripcion': '%s %s: n.º 1 en %s (%s). De %s (%s). Añadido solo.' % (e['nombre'], ver, FUENTE[0], e.get('marca') or '', e['repo'].split('/')[-2], lic),
+              'auto': {'repo': e['repo'], 'version': e.get('version'), 'web': e.get('web'), 'fuente': FUENTE[0].lower()}})
     b.pop('parches', None)
     # Para «Su launcher» (Admin): como se llama su exe (su launcher lo busca así) y su launcher, si trae uno.
     if exe != 'larp.exe': b['exeOriginal'] = exe
@@ -572,7 +678,7 @@ def bw_motor(mj, e, viejo=None):
         bs = mj.setdefault('botones', [])
         i = max([k for k, x in enumerate(bs) if x.get('tipo') == 'motor'] + [len(bs) - 1])
         bs.insert(i + 1, b)
-    say('BuildWatch:', 'actualizado' if viejo is not None else 'AÑADIDO', b['nombre'], ver, archivo)
+    say(FUENTE[0] + ':', 'actualizado' if viejo is not None else 'AÑADIDO', b['nombre'], ver, archivo)
     return True
 
 
@@ -643,12 +749,18 @@ def fuentes(mj):
     return cambio
 
 
+FUENTE = ['PortWatch']
+
+
 def buildwatch(mj):
-    s = get(BW_URL)
-    if not s: return False
-    d = json.loads(s[s.index('{'):s.rindex('}') + 1])
+    fu, proy = fuente_forks(mj)
+    if not proy: say('! Ninguna web de forks responde'); return False
+    FUENTE[0] = fu
+    say('Forks: clasificación de', fu, '(', len(proy), 'builds )')
+    d = {'projects': proy}
     bw = mj.get('buildwatch') or {}
-    ya = set(BW_YA) | set(bw.get('hechos', []))
+    fuera = {bw_clave(x) for x in ((mj.get('config') or {}).get('forksQuitadas') or [])} | QUITADAS
+    ya = set(BW_YA) | set(bw.get('hechos', [])) | fuera
     for b in mj.get('botones', []):
         ya.add(bw_clave(b.get('nombre'))); ya.add(bw_clave(b.get('id')))
     cand = [p for p in d.get('projects', []) if not p.get('comingSoon') and p.get('status') == 'Playable'
@@ -659,10 +771,11 @@ def buildwatch(mj):
     auto_mot = (mj.get('config') or {}).get('autoMotores', True) is not False
     if not auto_mot: say('Forks automáticas: apagadas en el Admin')
     for marca in ('nvidia', 'amd'):
-        top = next((p for p in cand if marca in ([p['vendor']] if isinstance(p.get('vendor'), str) else p.get('vendor') or [])), None)
+        # el n.º 1 que se puede bajar (con GitHub o Forgejo) y que no se quitó del launcher
+        top = next((p for p in cand if marca in ([p['vendor']] if isinstance(p.get('vendor'), str) else p.get('vendor') or []) and p.get('url') and bw_clave(p.get('name')) not in fuera), None)
         if not top: continue
         clave = bw_clave(top.get('name'))
-        say('BuildWatch #1', marca.upper() + ':', top.get('name'), top.get('score'), '(ya está)' if clave in ya else '(NUEVO)')
+        say(fu + ' #1', marca.upper() + ':', top.get('name'), top.get('score'), '(ya está)' if clave in ya else '(NUEVO)')
         if clave in ya or any(x['clave'] == clave for x in pend): continue
         e = {'clave': clave, 'nombre': re.split(r'\s*\(', top['name'])[0].strip(), 'titulo': top.get('name'), 'autor': top.get('author'),
              'marca': marca.upper(), 'nota': top.get('score'), 'web': top.get('url'), 'desc': (top.get('desc') or '')[:300]}
