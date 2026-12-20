@@ -767,9 +767,9 @@ def bw_notas(mj, projects):
     for b, p in hay:
         n = {'nota': int(p['score']), 'nueva': bool(top) and (p.get('updated') or '') == top, 'nombre': p.get('name')} if p else None
         if n:  # (20-dic) con qué gráficas y sistemas va (PortWatch; de BuildWatch, su vendor/os)
-            gr = p.get('graficas') or [{'nvidia': 'NVIDIA', 'amd': 'AMD', 'intel': 'Intel'}.get(str(v).lower(), str(v)) for v in ([p['vendor']] if isinstance(p.get('vendor'), str) else p.get('vendor') or [])]
+            gr = p['graficas'] if 'graficas' in p else [{'nvidia': 'NVIDIA', 'amd': 'AMD', 'intel': 'Intel'}.get(str(v).lower(), str(v)) for v in ([p['vendor']] if isinstance(p.get('vendor'), str) else p.get('vendor') or [])]
             si = p.get('sistemas') or [{'windows': 'Windows', 'linux': 'Linux'}.get(str(p.get('os') or 'windows').lower(), 'Windows')]
-            if gr: n['graficas'] = gr
+            n['graficas'] = gr  # vacía si PortWatch aún no lo sabe: el launcher lo saca de la descripción
             if si: n['sistemas'] = si
         if b.get('buildwatch') != n:
             if n: b['buildwatch'] = n
