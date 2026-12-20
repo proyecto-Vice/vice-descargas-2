@@ -635,7 +635,7 @@ def portwatch_mods(mods, conocidos, titulos, estado, tope=40):
                 if e0 is not None and e0.get('pwCat') != pwcat: e0['pwCat'] = pwcat; cambios += 1
         if st and st.get('estado') == 'ya estaba': continue
         if st and st.get('estado') == 'no se puede' and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).days < 3: continue
-        if hechos >= tope: break
+        if hechos >= tope: continue  # (20-dic) sigue para ponerles su apartado de PortWatch a todos
         hechos += 1
         foto = g.get('image') if (g.get('image') or '').startswith('https://') else (g.get('avatar') or '')
         desc = (g.get('lead') or g.get('description') or '').strip()
