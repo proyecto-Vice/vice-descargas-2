@@ -167,6 +167,21 @@ def licencia_forge(host, repo):
     return ''
 
 
+def repo_estado(repo):
+    """(20-dic) None si el repositorio sigue abierto; «borrado» si ya no existe; «archivado» si su autor lo cerró."""
+    try:
+        if repo.count('/') >= 2:  # Forgejo/Gitea
+            h, r = repo.split('/', 1)
+            txt = get('https://%s/api/v1/repos/%s' % (h, r))
+        else:
+            txt = get('https://api.github.com/repos/' + repo, api=True)
+    except Exception:
+        return None  # la web no responde: no se sabe, no se marca nada
+    if txt is None: return 'borrado'
+    try: return 'archivado' if json.loads(txt).get('archived') else None
+    except Exception: return None
+
+
 def release(repo):
     if repo.count('/') >= 2:  # host/dueño/repo: un Forgejo/Gitea
         h, r = repo.split('/', 1)
@@ -797,10 +812,23 @@ def buildwatch(mj):
                     continue
             except Exception as ex: say('! BuildWatch: no se pudo añadir', e['nombre'], ex)
         pend.append(e)
-    # Los motores que se añadieron solos se actualizan cuando su autor saca otra versión.
+    # Los motores con repositorio (los añadidos solos y los del Admin) se actualizan cuando su autor saca otra versión.
+    # (20-dic) Las forks OCULTAS solo se actualizan cuando en el Admin se le da a «Actualizar ahora» (auto.actualizarYa);
+    # las visibles, solas. Y si su repositorio se cierra (borrado o archivado) se apunta en auto.cerrado para el Admin.
     for b in (mj.get('botones', []) if auto_mot else []):
         a = b.get('auto') or {}
         if not a.get('repo') or b.get('fijo'): continue  # «fijo»: versión elegida a mano (AURA para GTX), no se toca
+        ya_pedida = bool(a.pop('actualizarYa', None))
+        if ya_pedida: cambio = True
+        est = repo_estado(a['repo'])
+        if est and a.get('cerrado') != est:
+            a['cerrado'] = est; a['cerradoFecha'] = ahora(); cambio = True
+            say('! Repositorio', est + ':', b.get('nombre'), a['repo'])
+        elif not est and a.get('cerrado'):
+            a.pop('cerrado', None); a.pop('cerradoFecha', None); cambio = True
+        if est == 'borrado': continue
+        if b.get('oculto') and not ya_pedida:
+            say('Fork oculta (solo con «Actualizar ahora»):', b.get('nombre')); continue
         try:
             r, asset = release(a['repo'])
             if not r or not asset or r.get('tag_name') == a.get('version'): continue
