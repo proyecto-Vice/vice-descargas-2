@@ -229,6 +229,19 @@ def preparar(nombre, b, extras=()):
     for en, eb in extras: files.append((pre0 + en, ('extra', eb)))
     leer = lambda i: i[1] if isinstance(i, tuple) and i and i[0] == 'extra' else leer0(i)
     nombres = [n for n, _ in files]
+    # (21-dic) Si trae el plugin listo (.asi, .luau o .dll de VISE), se pone normal y los programas que trae al lado
+    # (herramientas de ajustes, instaladores opcionales) se dejan fuera: antes el mod entero quedaba «con instalador».
+    progs = re.compile(r'\.(exe|msi|bat|cmd|ps1)$', re.I)
+    if any(progs.search(n) for n in nombres) and not any(re.search(r'\.(scr|vbs)$', n, re.I) for n in nombres):
+        def es_plug(n, i):
+            if re.search(r'\.(asi|luau)$', n, re.I): return True
+            if n.lower().endswith('.dll'):
+                try: return necesita(leer(i)) == 'vise'
+                except Exception: return False
+            return False
+        if any(es_plug(n, i) for n, i in files) and not any(re.search(r'(^|/)vodka\.exe$|(^|/)larp\.exe$', n, re.I) for n in nombres):
+            files = [(n, i) for n, i in files if not progs.search(n)]
+            nombres = [n for n, _ in files]
     if any(re.search(r'\.(exe|msi|bat|cmd|ps1|vbs|scr)$', n, re.I) for n in nombres):
         # (14-dic) Con instalador: se pone entero en instaladores/<carpeta> del motor; el launcher NO lo ejecuta: al
         # activarlo avisa y abre su carpeta con el instalador marcado para que cada uno lo pase si se fía.
@@ -462,7 +475,9 @@ def main():
 # (21-dic) Repos que las páginas enlazan como REQUISITO (no son el mod): si solo sale uno de estos y no se llama como el
 # mod, se busca el repo del mod por su nombre (p. ej. Native First Person enlazaba VISE y se publicó el kit de VISE).
 DEPENDENCIAS = {'letilav0/vise', 'skuza-oss/vodka', 'viper-community/viper', 'iamwhiskey/whiskey', 'recompdev/tequila',
-                'gamingwithhomie/larp', 'larp-more-better/larp-more-better', 'kerosene-vi/kerosene'}
+                'gamingwithhomie/larp', 'larp-more-better/larp-more-better', 'kerosene-vi/kerosene', '0x000null/vicehook',
+                '0x000null/vicerpf'}
+PREP = 2  # (21-dic) se sube cuando cambia cómo se prepara un paquete: los mods mal puestos se vuelven a preparar una vez
 
 
 def es_dependencia(r, tit):
@@ -489,7 +504,9 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
     desc_v = [(st or {}).get('desc', '')]
     FECHA[0] = ''
     nuevo = not (st and st.get('estado') == 'añadido')
-    if not nuevo and not es_dependencia(st.get('repo'), tit) and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).total_seconds() < 20 * 3600: return False
+    em = next((m for m in mods if st and m['id'] == st.get('id')), None)
+    rehacer = bool(not nuevo and em and st.get('prep') != PREP and (em.get('instalador') or es_dependencia((em.get('origen') or {}).get('repo'), tit)))
+    if not nuevo and not rehacer and not es_dependencia(st.get('repo'), tit) and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).total_seconds() < 20 * 3600: return False
     if nuevo and norm(tit) in titulos: return marca('ya estaba')
     if repo_dado: MUESTRA[0] = False; reps, desc = {repo_dado.lower(): 1}, desc_dada  # (20-dic) PortWatch Mods: su repo ya se sabe
     else: reps, desc = pagina(url)
@@ -502,6 +519,10 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
     if reps and es_dependencia(reps[0][0], tit):
         propio = buscar_repo(tit)
         if propio: reps = propio + [x for x in reps if x[0].lower() not in {p[0].lower() for p in propio}]
+        else:
+            # su página solo enlaza lo que necesita (VISE, VODKA...): no se publica eso como si fuera el mod
+            if em: mods[:] = [m for m in mods if m is not em]
+            return marca('no se puede', motivo='su página solo enlaza ' + reps[0][0] + ' (lo que necesita, no el mod)')
     if not reps: reps = buscar_repo(tit)  # (15-dic) sin enlace en su página: se busca en GitHub por su nombre
     if not reps: return marca('no se puede', motivo='sin GitHub')
     repo = None
@@ -512,7 +533,7 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
     if nuevo and repo.lower() in conocidos: return marca('ya estaba', repo=repo)
     rel, asset = release(repo)
     if not rel: return marca('no se puede', repo=repo, motivo='sin release descargable')
-    if not nuevo and st.get('tag') == rel['tag_name']:
+    if not nuevo and not rehacer and st.get('tag') == rel['tag_name']:
         st['mirado'] = ahora(); return False
     extras = []
     if asset['name'].lower().endswith('.zip'):
@@ -545,7 +566,7 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
         e.pop('instalador', None); e.pop('alActivar', None)
     if re.search(r'\b(menu|menú|trainer)\b', tit, re.I): e['tambien'] = ['Menús']
     conocidos.add(repo.lower()); titulos.add(norm(tit))
-    return marca('añadido', id=mid, repo=repo, tag=rel['tag_name'])
+    return marca('añadido', id=mid, repo=repo, tag=rel['tag_name'], prep=PREP)
 
 
 # ---- VIper (viper-mods.com) ----
