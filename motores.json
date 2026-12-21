@@ -240,7 +240,7 @@
     "fuente": "buildwatch"
    },
    "buildwatch": {
-    "nota": 92,
+    "nota": 93,
     "nueva": false,
     "nombre": "larp-more-better",
     "graficas": [
@@ -273,7 +273,7 @@
    },
    "cacheDe": "vodka",
    "buildwatch": {
-    "nota": 92,
+    "nota": 93,
     "nueva": false,
     "nombre": "vodka-rdna",
     "graficas": [
@@ -6126,7 +6126,7 @@
    "whiskey"
   ],
   "pendientes": [],
-  "fecha": "2026-12-20T21:20:08+00:00"
+  "fecha": "2026-12-21T00:45:48+00:00"
  },
  "modsWeb": [
   {
