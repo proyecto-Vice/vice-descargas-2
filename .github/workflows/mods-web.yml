@@ -24,11 +24,22 @@ jobs:
         run: python -I .github/scripts/mods_web.py
       - name: Guardar
         run: |
-          if [ -n "$(git status --porcelain motores.json mods-web.json)" ]; then
-            git config user.name santhysanthy
-            git config user.email 152785723+santhysanthy@users.noreply.github.com
+          if [ -z "$(git status --porcelain motores.json mods-web.json)" ]; then exit 0; fi
+          git config user.name santhysanthy
+          git config user.email 152785723+santhysanthy@users.noreply.github.com
+          cp motores.json /tmp/robot.json; cp mods-web.json /tmp/robot-web.json
+          git show HEAD:motores.json > /tmp/base.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            # si mientras tanto se guardó algo (Admin u otra pasada), se junta en vez de chocar
+            cp /tmp/robot-web.json mods-web.json
+            cp motores.json /tmp/actual.json
+            python -I .github/scripts/fusionar.py /tmp/base.json /tmp/robot.json motores.json
             git add motores.json mods-web.json
-            git commit -m "Mods de la web: revisión diaria"
-            git pull --rebase --autostash origin main
-            git push
-          fi
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Mods de la web: revisión diaria"
+            git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
