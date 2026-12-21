@@ -63,16 +63,18 @@ def web(url):
     return get(url)
 
 
-def tarjetas(slug):
+def tarjetas(slug, base=None, carpeta='categoria'):
     # Mods de un apartado: [(url, titulo, foto)], todas sus páginas.
+    base = base or WEB
+    pat = r'<a href="(' + re.escape(base) + r'[a-z0-9\-]+/)">\s*<img alt="([^"]*)"[^>]*?data-src="([^"]+)"'
     out, vistos, p = [], set(), 1
-    while p <= 30:
+    while p <= 40:
         # (14-dic) la web pasó de list/change-page/p/N/ a page/N/ (rel="next"); se aceptan las dos
-        t = web(WEB + 'categoria/' + slug + '/' + ('' if p == 1 else 'page/%d/' % p))
-        if not t and p > 1: t = web(WEB + 'categoria/' + slug + '/list/change-page/p/%d/' % p)
+        t = web(base + carpeta + '/' + slug + '/' + ('' if p == 1 else 'page/%d/' % p))
+        if not t and p > 1: t = web(base + carpeta + '/' + slug + '/list/change-page/p/%d/' % p)
         if not t: break
         nuevos = 0
-        for m in re.finditer(r'<a href="(https://gta6-mods\.fr/es/[a-z0-9\-]+/)">\s*<img alt="([^"]*)"[^>]*?data-src="([^"]+)"', t):
+        for m in re.finditer(pat, t):
             url, tit, img = m.group(1), html.unescape(m.group(2)).strip(), m.group(3)
             if url in vistos: continue
             vistos.add(url); nuevos += 1
@@ -81,7 +83,7 @@ def tarjetas(slug):
         if nuevos == 0 and p == 1 and not out and not getattr(tarjetas, '_otra', False):
             tarjetas._otra = True
             try:
-                time.sleep(15); return tarjetas(slug)
+                time.sleep(15); return tarjetas(slug, base, carpeta)
             finally: tarjetas._otra = False
         if nuevos == 0 or (('change-page/p/%d/' % (p + 1)) not in t and ('/page/%d/' % (p + 1)) not in t): break
         p += 1
@@ -89,8 +91,13 @@ def tarjetas(slug):
 
 
 MUESTRA = [False]
+FECHA = ['']
+def fecha_de(t):
+    m = re.search(r'gta6-simple-date"[^>]*data-date="(\d{4}-\d\d-\d\d)"', t or '')
+    return (m.group(1) + 'T12:00:00Z') if m else ''
 def pagina(url):
     t = web(url) or ''
+    FECHA[0] = fecha_de(t)
     # (14-dic) Paginas de muestra de la web (contenido ficticio, «no se ofrece ningún archivo»): salen igual, marcadas.
     MUESTRA[0] = bool(re.search(r'no se ofrece ning[uú]n archivo|contenido ficticio|aucun fichier|contenu fictif', t, re.I))
     reps = {}
@@ -288,11 +295,14 @@ def idde(s):
 
 
 VISTOS, CATS_VISTAS = {}, set()
+FR = None  # (21-dic) la web principal (en francés) tiene más mods que la española
+FR_SLUG = {'herramientas': 'outils', 'jugador': 'joueur', 'guiones': 'scripts', 'graficos': 'graphiques', 'mapas': 'maps',
+           'vehiculos': 'vehicules', 'armas': 'armes', 'pinturas': 'peintures', 'diversos': 'divers'}
 PW_CATS = {'fixes': 'Arreglos', 'fun': 'Diversión', 'graphics': 'Gráficos', 'hooks': 'Hooks', 'menus': 'Menús',
            'multiplayer': 'Multijugador', 'other': 'Otros', 'launchers': 'Lanzadores'}
 
 
-def mods_web(mj, estado, tope=40):
+def mods_web(mj, estado, tope=400):
     # (14-dic) Los que no se pueden poner solos (solo se bajan desde la web, traen instaladores o ReShade...) salen
     # igual en el launcher, en su apartado, con un botón «Ver en la web»: cada uno se lo baja desde su página.
     # Nada se baja ni se sube aquí. Van en motores.json["modsWeb"] (los launchers viejos y el Admin no lo leen).
@@ -305,7 +315,7 @@ def mods_web(mj, estado, tope=40):
     l, ids = [], set()
     for url, st in estado['mods'].items():
         pw = url.startswith(PW_MODS + '/mods/')
-        if st.get('estado') != 'no se puede' or not st.get('categoria') or not (url.startswith(WEB) or pw): continue
+        if st.get('estado') != 'no se puede' or not st.get('categoria') or not (url.startswith(WEB) or (FR and url.startswith(FR)) or pw): continue
         if not pw and st['categoria'] in CATS_VISTAS and url not in VISTOS: continue  # la web ya no lo tiene
         if pw and st.get('motivo') == 'sin release descargable' and not st.get('repo'): continue
         mid = re.sub(r'-web$', '', idde(st.get('titulo') or 'mod'))[:34].rstrip('-') + '-pag'
@@ -321,8 +331,8 @@ def mods_web(mj, estado, tope=40):
             e['web'] = 'portwatch'; e['categoria'] = st.get('pwCat') or 'Otros'
             if st.get('repo'): e['pagina'] = 'https://github.com/' + st['repo']
         e['_pos'] = VISTOS.get(url, 10 ** 6)
-        e['_fecha'] = st.get('listado') or st.get('mirado') or ''
-        if st.get('listado') or st.get('visto'): e['alta'] = st.get('listado') or st.get('visto')
+        e['_fecha'] = st.get('publicado') or st.get('listado') or st.get('mirado') or ''
+        if st.get('publicado') or st.get('listado') or st.get('visto'): e['alta'] = st.get('publicado') or st.get('listado') or st.get('visto')
         l.append(e)
     # por apartado: lo más nuevo primero y como mucho «tope»; luego se intercalan los apartados (si un launcher viejo
     # corta en 100, quedan de todos)
@@ -371,24 +381,53 @@ def main():
     if not auto_mods: say('Mods automáticos: apagados en el Admin')
     # (20-dic) Todo se configura en el Admin (pestaña Robots): la web de mods, sus apartados, PortWatch Mods y cuántos por pasada.
     cf = mj.get('config') or {}
-    global WEB
+    global WEB, FR
     if str(cf.get('webMods') or '').startswith('https://'): WEB = cf['webMods'].rstrip('/') + '/'
+    if WEB.endswith('/es/'): FR = WEB[:-3]
+    webs_ya = {(m.get('origen') or {}).get('web') for m in mods if (m.get('origen') or {}).get('web')}
+    def sigue_ahi(st, url):
+        # (21-dic) «ya estaba» solo si de verdad sigue en el launcher (si se quitó de la lista, se vuelve a mirar)
+        return url in webs_ya or norm(st.get('titulo')) in titulos or (st.get('repo') or '').lower() in conocidos
     aps = {k: v for k, v in APARTADOS.items() if not isinstance(cf.get('modsApartados'), list) or k in cf['modsApartados']}
     for slug, cat in ({} if solo_bw or not auto_mods else aps).items():
         try: cards = tarjetas(slug)
         except Exception as e: say('!', slug, e); continue
-        say('==', cat, len(cards), 'mods en la web')
+        n_es = len(cards)
+        if FR and FR_SLUG.get(slug):
+            # los de la principal que no salen en la española, en su sitio (la principal va por lo más nuevo primero)
+            try:
+                fr = tarjetas(FR_SLUG[slug], FR, 'categorie')
+                por_slug = {u.rstrip('/').rsplit('/', 1)[-1]: (u, t, f) for u, t, f in cards}
+                junto, usados = [], set()
+                for u, t, f in fr:
+                    k = u.rstrip('/').rsplit('/', 1)[-1]
+                    if k in por_slug: junto.append(por_slug[k]); usados.add(k)
+                    elif WEB + k + '/' in estado['mods']: junto.append((WEB + k + '/', t, f))
+                    else: junto.append((u, t, f))
+                junto += [c for c in cards if c[0].rstrip('/').rsplit('/', 1)[-1] not in usados and c not in junto]
+                cards = junto
+            except Exception as e: say('! web principal', slug, e)
+        say('==', cat, len(cards), 'mods en la web (' + str(n_es) + ' en la española)')
         if cards: CATS_VISTAS.add(cat)
         for pos, (url, tit, foto) in enumerate(cards):
             VISTOS[url] = pos  # (20-dic) la web pone primero los más nuevos
             st = estado['mods'].get(url)
             if st and cat and st.get('categoria') != cat and st.get('estado') == 'no se puede': st['categoria'] = cat
             # los que no se podían se vuelven a mirar cada semana (puede que el autor saque release)
-            if st and st.get('estado') == 'ya estaba': continue
+            if st and st.get('estado') == 'ya estaba' and sigue_ahi(st, url): continue
+            if st and st.get('estado') == 'ya estaba': say('  ' + tit + ': ya no está en el launcher, se vuelve a mirar')
+            if st and st.get('estado') == 'no se puede' and not st.get('publicado'): st['_sinfecha'] = True
             if st and st.get('estado') == 'no se puede' and st.get('motivo') != 'sin GitHub' and '--todo' not in sys.argv and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).days < 7: continue
             try:
                 if mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado): cambios += 1
             except Exception as e: say('!', tit, e)
+    try:
+        hechas = 0
+        for url, st in estado['mods'].items():
+            if st.pop('_sinfecha', None) and hechas < 150 and url.startswith('https://gta6-mods.fr/'):
+                st['publicado'] = fecha_de(web(url)) or st.get('visto') or ''; hechas += 1
+        if hechas: say('Fecha de publicación puesta a', hechas, 'mods de la web')
+    except Exception as e: say('! fechas', e)
     try:
         if not solo_bw and auto_mods and cf.get('portwatchMods', True) is not False:
             cambios += portwatch_mods(mods, conocidos, titulos, estado, int(cf.get('modsPorPasada') or 40))
@@ -425,6 +464,9 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
         d = {'titulo': tit, 'estado': e, 'mirado': ahora(), 'categoria': cat, 'foto': foto}
         # (21-dic) cuándo lo vimos por primera vez: el launcher pone arriba lo añadido más recientemente
         d['visto'] = (estado['mods'].get(url) or {}).get('visto') or ahora()
+        # (21-dic) y cuándo lo publicó su autor en la web (para ordenar por lo más nuevo de verdad)
+        d['publicado'] = FECHA[0] or (estado['mods'].get(url) or {}).get('publicado') or ''
+        if not d['publicado']: d.pop('publicado')
         if e == 'no se puede' and desc_v[0]: d['desc'] = desc_v[0]
         d.update(kw); estado['mods'][url] = d
         # (14-dic) Los de la web van igual al launcher: «Bajar en la web» y luego «Instalar lo bajado».
@@ -432,6 +474,7 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
         else: say('  ' + tit + ': ' + e + (' (' + kw['motivo'] + ')' if kw.get('motivo') else ''))
         return e == 'añadido'
     desc_v = [(st or {}).get('desc', '')]
+    FECHA[0] = ''
     nuevo = not (st and st.get('estado') == 'añadido')
     if not nuevo and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).total_seconds() < 20 * 3600: return False
     if nuevo and norm(tit) in titulos: return marca('ya estaba')
@@ -471,7 +514,7 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
     nota = {'vise': ' Necesita VISE (se activa solo).', 'kerosene': ' Necesita Kerosene (se activa solo, trae ViceHook).', 'vicemenu': ' Necesita ViceMenu (se activa solo).'}
     d = 'Solo versiones larp. ' + ((desc[:220].rstrip() + ('…' if len(desc) > 220 else '')) if desc else 'Mod de la web de mods.') + ''.join(nota[r] for r in req)
     e = next((m for m in mods if m['id'] == mid), None)
-    if e is None: e = {'id': mid, 'alta': ahora()}; mods.append(e)
+    if e is None: e = {'id': mid, 'alta': FECHA[0] or ahora()}; mods.append(e)
     e.update({'nombre': tit[:60], 'descripcion': d, 'destino': 'motor', 'activo': True, 'url': link,
               'sha': hashlib.sha256(zb).hexdigest(), 'tam': len(zb), 'archivo': nombre,
               'fecha': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'categoria': cat, 'foto': foto,
@@ -679,7 +722,7 @@ def portwatch_mods(mods, conocidos, titulos, estado, tope=40):
             if st.get('id'):
                 e0 = next((x for x in mods if x.get('id') == st['id']), None)
                 if e0 is not None and e0.get('pwCat') != pwcat: e0['pwCat'] = pwcat; cambios += 1
-        if st and st.get('estado') == 'ya estaba': continue
+        if st and st.get('estado') == 'ya estaba' and (norm(st.get('titulo')) in titulos or (st.get('repo') or repo).lower() in conocidos): continue
         if st and st.get('estado') == 'no se puede' and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).days < 3: continue
         if hechos >= tope: continue  # (20-dic) sigue para ponerles su apartado de PortWatch a todos
         hechos += 1
