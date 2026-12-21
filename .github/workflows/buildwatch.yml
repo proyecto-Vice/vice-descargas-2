@@ -30,11 +30,21 @@ jobs:
           gh api "repos/skuza-oss/vodka/releases?per_page=60" --jq '[.[] | select(.draft|not) | {tag: (.tag_name|ltrimstr("v")), fecha: .published_at} + ([.assets[] | select(.name=="vodka-win64.zip" and .digest!=null) | {url: .browser_download_url, sha: (.digest|ltrimstr("sha256:")), tam: .size}][0] // {}) | select(.sha!=null)]' > vv.json && [ -s vv.json ] && [ "$(head -c1 vv.json)" = "[" ] && mv vv.json vodka-versiones.json || rm -f vv.json
       - name: Guardar
         run: |
-          if [ -n "$(git status --porcelain motores.json vodka-versiones.json)" ]; then
-            git config user.name santhysanthy
-            git config user.email 152785723+santhysanthy@users.noreply.github.com
+          if [ -z "$(git status --porcelain motores.json vodka-versiones.json)" ]; then exit 0; fi
+          git config user.name santhysanthy
+          git config user.email 152785723+santhysanthy@users.noreply.github.com
+          cp motores.json /tmp/robot.json; cp vodka-versiones.json /tmp/robot-vv.json 2>/dev/null || true
+          git show HEAD:motores.json > /tmp/base.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            # si mientras tanto se guardó algo (Admin u otra pasada), se junta en vez de chocar
+            [ -s /tmp/robot-vv.json ] && cp /tmp/robot-vv.json vodka-versiones.json
+            python -I .github/scripts/fusionar.py /tmp/base.json /tmp/robot.json motores.json
             git add motores.json vodka-versiones.json
-            git commit -m "Forks (PortWatch): revisión"
-            git pull --rebase --autostash origin main
-            git push
-          fi
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Forks (PortWatch): revisión"
+            git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
