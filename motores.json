@@ -247,7 +247,7 @@
     "fuente": "portwatch"
    },
    "buildwatch": {
-    "nota": 92,
+    "nota": 93,
     "nueva": false,
     "nombre": "larp-more-better",
     "graficas": [
@@ -1166,13 +1166,13 @@
    "descripcion": "Solo versiones larp. Guardaespaldas que te siguen siempre. F3: su menú (contratar, elegir modelo, poner un guardia en un sitio, despedirlos). Flechas para moverte. Las teclas se cambian en su .ini. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/affifuddin-hazam/persistent-bodyguard/releases/download/v1.1.2/PersistentBodyguard-v1.1.2.zip",
-   "sha": "5c3564c31fcce1ede8fe2a41fcfe89c38ae354fb2860a30ea25628d1f23aec02",
-   "tam": 1950212,
-   "fecha": "2026-12-17T16:01:07+00:00",
+   "url": "https://github.com/affifuddin-hazam/persistent-bodyguard/releases/download/v1.2.0/PersistentBodyguard-v1.2.0.zip",
+   "sha": "5bc82d281dffc8772fba1da3d1b36dd1a5ad90b206fb1610dec508113c25e200",
+   "tam": 1997616,
+   "fecha": "2026-12-21T16:13:05+00:00",
    "fuenteId": "1490172979",
    "fuenteZip": "^PersistentBodyguard-.*\\.zip$",
-   "fuenteVersion": "v1.1.2",
+   "fuenteVersion": "v1.2.0",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-0c49a7b1a0f94ca693b269e6cd02ffaa/photo-16b399918e9df1a01ce84259e96bc22c.webp",
    "requiere": [
@@ -6880,7 +6880,7 @@
    "whiskey"
   ],
   "pendientes": [],
-  "fecha": "2026-12-21T15:24:28+00:00"
+  "fecha": "2026-12-21T16:12:59+00:00"
  },
  "modsWeb": [
   {
