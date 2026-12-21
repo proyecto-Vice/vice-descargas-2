@@ -459,6 +459,19 @@ def main():
         open(MOTORES, 'w', encoding='utf-8', newline='\n').write(json.dumps(mj, ensure_ascii=False, indent=ind))
 
 
+# (21-dic) Repos que las páginas enlazan como REQUISITO (no son el mod): si solo sale uno de estos y no se llama como el
+# mod, se busca el repo del mod por su nombre (p. ej. Native First Person enlazaba VISE y se publicó el kit de VISE).
+DEPENDENCIAS = {'letilav0/vise', 'skuza-oss/vodka', 'viper-community/viper', 'iamwhiskey/whiskey', 'recompdev/tequila',
+                'gamingwithhomie/larp', 'larp-more-better/larp-more-better', 'kerosene-vi/kerosene'}
+
+
+def es_dependencia(r, tit):
+    r = (r or '').lower()
+    if r not in DEPENDENCIAS: return False
+    n = norm(r.split('/')[1])
+    return not (n in norm(tit) or norm(tit) in n)
+
+
 def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=None, desc_dada=''):
     def marca(e, **kw):
         d = {'titulo': tit, 'estado': e, 'mirado': ahora(), 'categoria': cat, 'foto': foto}
@@ -476,7 +489,7 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
     desc_v = [(st or {}).get('desc', '')]
     FECHA[0] = ''
     nuevo = not (st and st.get('estado') == 'añadido')
-    if not nuevo and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).total_seconds() < 20 * 3600: return False
+    if not nuevo and not es_dependencia(st.get('repo'), tit) and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).total_seconds() < 20 * 3600: return False
     if nuevo and norm(tit) in titulos: return marca('ya estaba')
     if repo_dado: MUESTRA[0] = False; reps, desc = {repo_dado.lower(): 1}, desc_dada  # (20-dic) PortWatch Mods: su repo ya se sabe
     else: reps, desc = pagina(url)
@@ -486,6 +499,9 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
     # El repo del mod: el que más sale, pero antes el que se llama como el mod (la página puede enlazar VISE, Kerosene...).
     reps = sorted(reps.items(), key=lambda x: -(x[1] + (1000 if norm(x[0].split('/')[1]) in norm(tit) or norm(tit) in norm(x[0].split('/')[1]) else 0)))
     if MUESTRA[0]: return marca('no se puede', motivo='de muestra: aún sin archivo', muestra=True)
+    if reps and es_dependencia(reps[0][0], tit):
+        propio = buscar_repo(tit)
+        if propio: reps = propio + [x for x in reps if x[0].lower() not in {p[0].lower() for p in propio}]
     if not reps: reps = buscar_repo(tit)  # (15-dic) sin enlace en su página: se busca en GitHub por su nombre
     if not reps: return marca('no se puede', motivo='sin GitHub')
     repo = None
