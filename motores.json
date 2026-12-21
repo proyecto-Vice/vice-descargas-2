@@ -247,7 +247,7 @@
     "fuente": "portwatch"
    },
    "buildwatch": {
-    "nota": 94,
+    "nota": 95,
     "nueva": false,
     "nombre": "larp-more-better",
     "graficas": [
@@ -461,14 +461,14 @@
    "nombre": "Custom-Radio (tu música en la radio)",
    "destino": "mods",
    "activo": true,
-   "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v1.9.3/GTA6-Custom-Radio.zip",
-   "sha": "096c1287c386a83a696c6a9255f43cd58d2e17b8bf51e6d599090dd1403ae03d",
-   "tam": 17919172,
+   "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v2.0.0/GTA6-Custom-Radio.zip",
+   "sha": "fce478bd0048e75b73127e15769c74ed175f202fd4f9d3ea7a0e3d28052bba8f",
+   "tam": 1886301,
    "archivo": "mod-custom-radio-e2839b-20261213132822.zip",
-   "fecha": "2026-12-20T20:31:53+00:00",
+   "fecha": "2026-12-21T22:39:09+00:00",
    "fuenteId": "1488912107",
    "fuenteZip": "Custom-Radio\\.zip$",
-   "fuenteVersion": "v1.9.3",
+   "fuenteVersion": "v2.0.0",
    "categoria": "Scripts",
    "descripcion": "Una emisora «Custom» en la ruleta de la radio con tus canciones (MP3, FLAC, WAV…), sin Spotify ni internet. Suena en el coche como la radio del juego. Debajo: «Abrir carpeta» para poner tu música.",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-b72495be708fc9b89d06d30505634fd5/photo-bd11a1e5255a677aae4ef8f03dadd630.webp",
@@ -614,13 +614,13 @@
    "descripcion": "Solo versiones larp. HDR de verdad para pantallas HDR. Necesita ReShade, que tienes que instalar tú: baja en reshade.me la versión «with full add-on support», ábrela, elige el larp.exe de la carpeta de la fork (Proyecto-Vice\\motores\\<fork>\\larp.exe) y DirectX 10/11/12. Luego activa el HDR de Windows (Win+Alt+B), en el juego activa HDR en Pantalla, y pulsa Inicio: menú de ReShade, pestaña RenoDX (elige «Reference (RenoDRT)»). ReShade usa dxgi.dll: no va junto a M0, Online ni Iconos de mando.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/sov87/hdr-larp/releases/download/v1.4.0/hdr-larp-v1.4.0.zip",
-   "sha": "281b0f3a168fcaace3ca2c4eec92dfeade0f870bd02bc2c9a0fae01de795b45d",
-   "tam": 2278209,
-   "fecha": "2026-12-17T06:36:50+00:00",
+   "url": "https://github.com/sov87/hdr-larp/releases/download/v1.5.0/hdr-larp-v1.5.0.zip",
+   "sha": "ff3ee7ef960057ab019fe58234830975d154f29f205416ce33120ab00844b326",
+   "tam": 2971576,
+   "fecha": "2026-12-21T22:39:10+00:00",
    "fuenteId": "1486445541",
    "fuenteZip": "^hdr-larp-.*\\.zip$",
-   "fuenteVersion": "v1.4.0",
+   "fuenteVersion": "v1.5.0",
    "categoria": "Gráficos",
    "mapa": [
     [
@@ -654,13 +654,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.41.1/ModmeeCharacterEditor-0.41.1-Universal.zip",
-   "sha": "7c5591e4db1944a0abc8bb258c2c9a3338875b0871a13f49e29e1cf0a5a76e2a",
-   "tam": 17368570,
-   "fecha": "2026-12-20T05:38:45+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.41.2/ModmeeCharacterEditor-0.41.2-Universal.zip",
+   "sha": "3aabf7f8c01b7bb2aab6348a27ee8f7b6315450376d4b5bfb2a9d57689a7cda3",
+   "tam": 17427673,
+   "fecha": "2026-12-21T22:39:10+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.41.1",
+   "fuenteVersion": "v0.41.2",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -902,13 +902,13 @@
    "descripcion": "Solo versiones larp. Ralentiza el tiempo mientras tú te mueves normal (como un superhéroe veloz). E: activa o quita la cámara lenta (mando: mantén A y pulsa cruceta izquierda). Con ella puedes correr sobre el agua. Teclas y poderes en quicksilver.ini. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/ApolloVulpez/QuicksilverVI/releases/download/v0.2.0/QuicksilverVI-0.2.0.zip",
-   "sha": "f9fe0da4c17f065648dd1ba1567060a0621fdc77b4091148830bceeb39e32c76",
-   "tam": 224116,
-   "fecha": "2026-12-13T18:00:00Z",
+   "url": "https://github.com/ApolloVulpez/QuicksilverVI/releases/download/v0.3.0/QuicksilverVI-0.3.0.zip",
+   "sha": "3d005b17dbd99ff473538201321df1b93c3a43dc355ecbde21d86889383e4ce6",
+   "tam": 241944,
+   "fecha": "2026-12-21T22:39:12+00:00",
    "fuenteId": "1489182462",
    "fuenteZip": "^QuicksilverVI-.*\\.zip$",
-   "fuenteVersion": "v0.2.0",
+   "fuenteVersion": "v0.3.0",
    "categoria": "Scripts",
    "mapa": [
     [
@@ -6978,7 +6978,7 @@
    "whiskey"
   ],
   "pendientes": [],
-  "fecha": "2026-12-21T19:13:50+00:00"
+  "fecha": "2026-12-21T22:39:08+00:00"
  },
  "modsWeb": [
   {
