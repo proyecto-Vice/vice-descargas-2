@@ -147,7 +147,7 @@ def release_forge(host, repo):
     rs = get('https://%s/api/v1/repos/%s/releases?limit=10' % (host, repo))
     if not rs: return None, None
     for r in json.loads(rs):
-        if r.get('draft') or r.get('prerelease'): continue
+        if r.get('draft'): continue  # (21-dic) tambien las pre-releases, como en GitHub
         assets = r.get('assets', [])
         bueno = [a for a in assets if a['name'].lower().endswith('.zip') and not re.search(r'source|src|linux|mac|debug|symbols|pdb|shaders', a['name'], re.I)]
         if not bueno: continue
