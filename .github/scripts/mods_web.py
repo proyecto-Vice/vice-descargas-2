@@ -149,7 +149,7 @@ def release_forge(host, repo):
     for r in json.loads(rs):
         if r.get('draft'): continue  # (21-dic) tambien las pre-releases, como en GitHub
         assets = r.get('assets', [])
-        bueno = [a for a in assets if a['name'].lower().endswith('.zip') and not re.search(r'source|src|linux|mac|debug|symbols|pdb|shaders', a['name'], re.I)]
+        bueno = [a for a in assets if a['name'].lower().endswith('.zip') and not re.search(r'source|src|linux|mac|debug|symbols|pdb|shaders|dropin|delta', a['name'], re.I)]
         if not bueno: continue
         bueno.sort(key=lambda a: (0 if re.search(r'universal|win|x64', a['name'], re.I) else 1, -a['size']))
         a = dict(bueno[0]); a.setdefault('browser_download_url', a.get('browser_download_url'))
@@ -192,13 +192,19 @@ def repo_estado(repo):
 def release(repo):
     if repo.count('/') >= 2:  # host/dueño/repo: un Forgejo/Gitea
         h, r = repo.split('/', 1)
+        # (22-dic) larp-more-better: en su Forgejo el .zip entero va partido (.zip.001...) y solo queda suelto el «dropin»
+        # (lo que cambia desde la anterior). Su copia en GitHub trae el .zip entero con su SHA-256: primero esa.
+        try:
+            rg, ag = release(r)
+            if ag and ag['name'].lower().endswith('.zip') and ag.get('digest'): return rg, ag
+        except Exception: pass
         return release_forge(h, r)
     rs = get('https://api.github.com/repos/%s/releases?per_page=10' % repo, api=True)
     if not rs: return None, None
     for r in json.loads(rs):
         if r.get('draft'): continue
         bueno = [a for a in r.get('assets', []) if a['name'].lower().endswith(('.zip', '.asi', '.dll', '.luau'))
-                 and not re.search(r'source|src|linux|mac|debug|symbols|pdb', a['name'], re.I)]
+                 and not re.search(r'source|src|linux|mac|debug|symbols|pdb|dropin|delta', a['name'], re.I)]
         if bueno:
             bueno.sort(key=lambda a: (0 if re.search(r'win|x64', a['name'], re.I) else 1, a['size']))
             return r, bueno[0]
@@ -844,7 +850,7 @@ def bw_motor(mj, e, viejo=None):
               'url': 'https://github.com/%s/releases/download/motores/%s' % (REPO, archivo), 'sha': hashlib.sha256(blob).hexdigest(), 'tam': len(blob), 'fecha': ahora(),
               'acceso': b.get('acceso') or e['nombre'].upper()[:14],
               'descripcion': '%s %s: n.º 1 en %s (%s). De %s (%s). Añadido solo.' % (e['nombre'], ver, FUENTE[0], e.get('marca') or '', e['repo'].split('/')[-2], lic),
-              'auto': {'repo': e['repo'], 'version': e.get('version'), 'web': e.get('web'), 'fuente': FUENTE[0].lower()}})
+              'auto': {'repo': e['repo'], 'version': e.get('version'), 'web': e.get('web'), 'fuente': FUENTE[0].lower(), 'zipAutor': e.get('archivo')}})
     b.pop('parches', None)
     # Para «Su launcher» (Admin): como se llama su exe (su launcher lo busca así) y su launcher, si trae uno.
     if exe != 'larp.exe': b['exeOriginal'] = exe
@@ -1003,7 +1009,9 @@ def buildwatch(mj):
             say('Fork oculta (solo con «Actualizar ahora»):', b.get('nombre')); continue
         try:
             r, asset = release(a['repo'])
-            if not r or not asset or r.get('tag_name') == a.get('version'): continue
+            # (22-dic) En un Forgejo, la misma versión se rehace si se puso otro .zip (larp-more-better 0.8.1 se publicó con el «dropin»)
+            rehacer = a['repo'].count('/') >= 2 and asset and a.get('zipAutor') != asset['name']
+            if not r or not asset or (r.get('tag_name') == a.get('version') and not rehacer): continue
             dg = asset.get('digest') or ''
             e = {'clave': bw_clave(b.get('nombre')), 'nombre': b.get('acceso') or b.get('nombre'), 'marca': b.get('marca'), 'repo': a['repo'], 'version': r.get('tag_name'),
                  'url': asset['browser_download_url'], 'archivo': asset['name'], 'sha': dg[7:] if dg.startswith('sha256:') else None, 'web': a.get('web'), 'desc': ''}
