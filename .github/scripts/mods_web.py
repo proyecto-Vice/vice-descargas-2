@@ -189,7 +189,21 @@ def repo_estado(repo):
     except Exception: return None
 
 
-def release(repo):
+PALABRAS_NO = {'mod', 'mods', 'the', 'for', 'and', 'gta', 'gta6', 'vi', 'vise', 'larp', 'with', 'your', 'menu', 'v1', 'v2'}
+
+
+def por_nombre(bueno, tit):
+    # (22-dic) Un repo con varios mods en la misma release (LoronsoDev: ImmersiveLights, RadioVolume, AutoIndicators...):
+    # el archivo cuyo nombre lleva más palabras del título del mod. Sin ninguna, None (se elige como siempre).
+    if not tit or len(bueno) < 2: return None
+    pals = [w for w in re.findall(r'[a-z0-9]+', tit.lower()) if len(w) >= 3 and w not in PALABRAS_NO]
+    if not pals: return None
+    nota = lambda a: sum(1 for w in pals if w in re.sub(r'[^a-z0-9]', '', a['name'].lower()))
+    mejor = max(bueno, key=lambda a: (nota(a), -a['size']))
+    return mejor if nota(mejor) > 0 else None
+
+
+def release(repo, tit=None):
     if repo.count('/') >= 2:  # host/dueño/repo: un Forgejo/Gitea
         h, r = repo.split('/', 1)
         # (22-dic) larp-more-better: en su Forgejo el .zip entero va partido (.zip.001...) y solo queda suelto el «dropin»
@@ -207,7 +221,7 @@ def release(repo):
                  and not re.search(r'source|src|linux|mac|debug|symbols|pdb|dropin|delta', a['name'], re.I)]
         if bueno:
             bueno.sort(key=lambda a: (0 if re.search(r'win|x64', a['name'], re.I) else 1, a['size']))
-            return r, bueno[0]
+            return r, (por_nombre(bueno, tit) or bueno[0])
     return None, None
 
 
@@ -483,7 +497,7 @@ def main():
 DEPENDENCIAS = {'letilav0/vise', 'skuza-oss/vodka', 'viper-community/viper', 'iamwhiskey/whiskey', 'recompdev/tequila',
                 'gamingwithhomie/larp', 'larp-more-better/larp-more-better', 'kerosene-vi/kerosene', '0x000null/vicehook',
                 '0x000null/vicerpf'}
-PREP = 2  # (21-dic) se sube cuando cambia cómo se prepara un paquete: los mods mal puestos se vuelven a preparar una vez
+PREP = 3  # (21-dic) se sube cuando cambia cómo se prepara un paquete: los mods mal puestos se vuelven a preparar una vez
 
 
 def es_dependencia(r, tit):
@@ -512,6 +526,14 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
     nuevo = not (st and st.get('estado') == 'añadido')
     em = next((m for m in mods if st and m['id'] == st.get('id')), None)
     rehacer = bool(not nuevo and em and st.get('prep') != PREP and (em.get('instalador') or es_dependencia((em.get('origen') or {}).get('repo'), tit)))
+    # (22-dic) Los ya puestos de un repo con varios mods en la misma release: si con el título sale otro archivo, se rehace.
+    if not nuevo and not rehacer and em and st.get('prep') != PREP and (em.get('origen') or {}).get('repo'):
+        try:
+            _, a_viejo = release(em['origen']['repo']); _, a_nuevo = release(em['origen']['repo'], tit)
+            rehacer = bool(a_viejo and a_nuevo and a_viejo['name'] != a_nuevo['name'])
+            if rehacer: say('  ' + tit + ': tenía el archivo de otro mod (' + a_viejo['name'] + '), ahora ' + a_nuevo['name'])
+            else: st['prep'] = PREP
+        except Exception: pass
     if not nuevo and not rehacer and not es_dependencia(st.get('repo'), tit) and (datetime.now(timezone.utc) - datetime.fromisoformat(st.get('mirado', '2000-01-01T00:00:00+00:00'))).total_seconds() < 20 * 3600: return False
     if nuevo and norm(tit) in titulos: return marca('ya estaba')
     if repo_dado: MUESTRA[0] = False; reps, desc = {repo_dado.lower(): 1}, desc_dada  # (20-dic) PortWatch Mods: su repo ya se sabe
@@ -537,7 +559,7 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
         if info: repo = json.loads(info)['full_name']; break
     if not repo: return marca('no se puede', motivo='su GitHub no existe')
     if nuevo and repo.lower() in conocidos: return marca('ya estaba', repo=repo)
-    rel, asset = release(repo)
+    rel, asset = release(repo, tit)
     if not rel: return marca('no se puede', repo=repo, motivo='sin release descargable')
     if not nuevo and not rehacer and st.get('tag') == rel['tag_name']:
         st['mirado'] = ahora(); return False
