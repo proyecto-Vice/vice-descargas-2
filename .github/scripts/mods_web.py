@@ -12,6 +12,7 @@
 #   4. Sube el .zip a la release "motores" y lo añade a motores.json con nombre, descripción, apartado y foto.
 # Los añadidos por aquí se rehacen cuando el autor saca versión nueva. Lo revisado queda en mods-web.json.
 # --prueba: lo mira todo pero no sube ni guarda nada.
+import struct
 import urllib.parse
 import hashlib, html, io, json, os, re, subprocess, sys, time, urllib.error, urllib.request, zipfile
 from datetime import datetime, timezone
@@ -100,6 +101,9 @@ def pagina(url):
     FECHA[0] = fecha_de(t)
     # (14-dic) Paginas de muestra de la web (contenido ficticio, «no se ofrece ningún archivo»): salen igual, marcadas.
     MUESTRA[0] = bool(re.search(r'no se ofrece ning[uú]n archivo|contenido ficticio|aucun fichier|contenu fictif', t, re.I))
+    # (22-dic) «Repositorio de Github por X»: la pagina no enlaza el repo, pero dice de quien es
+    m = re.search(r'ositorio de Git[Hh]ub por\s*(?:<[^>]+>\s*)*([A-Za-z0-9-]{1,39})\s*<', t) or re.search(r'[Dd][ée]p[ôo]t Git[Hh]ub (?:par|de)\s*(?:<[^>]+>\s*)*([A-Za-z0-9-]{1,39})\s*<', t)
+    AUTOR[0] = m.group(1) if m else ''
     reps = {}
     for m in re.finditer(r'github\.com/([A-Za-z0-9\-_.]+)/([A-Za-z0-9\-_.]+?)(?:\.git)?(?=[/#"&?\s<)]|$)', t):
         o, r = m.group(1), m.group(2)
@@ -136,6 +140,79 @@ def buscar_repo(tit):
         out.append((it['full_name'], 1000))
         say('  ' + tit + ': GitHub encontrado por el nombre: ' + it['full_name'])
     return out
+
+
+AUTOR = ['']
+
+
+def repo_de_autor(autor, tit):
+    """El repo del mod entre los de su autor (el que dice la pagina): el que se llama como el mod. «Vice Unbound – Removes
+    the altitude ceiling» de paulohenriquekavasouza -> paulohenriquekavasouza/viceunbound."""
+    if not autor: return []
+    try: items = json.loads(get('https://api.github.com/users/%s/repos?per_page=100&sort=updated' % autor, api=True) or '[]')
+    except Exception: return []
+    n = norm(tit); corto = norm(re.split(r'\s[–—|:-]\s|[(\[]', tit)[0]); out = []
+    for it in items:
+        rn = norm(it.get('name', ''))
+        if it.get('fork') or len(rn) < 4: continue
+        nota = 3 if rn in (n, corto) else 2 if len(rn) >= 6 and n.startswith(rn) else 1 if len(rn) >= 6 and len(corto) >= 6 and (corto in rn or rn in n) else 0
+        if nota: out.append((nota, it['full_name']))
+    if not out: return []
+    out.sort(key=lambda x: -x[0])
+    if len(out) > 1 and out[0][0] == out[1][0] and out[0][0] < 3: return []  # varios igual de parecidos: no se adivina
+    say('  ' + tit + ': GitHub encontrado por su autor: ' + out[0][1])
+    return [(out[0][1], 1000)]
+
+
+# ---- (22-dic) ¿El mod de ViceHook va tambien con VISE? VISE trae su propio ViceHook.dll y carga esos .asi desde plugins/
+# (docs/compat-layer.md de VISE). Va si todo lo que importa de ViceHook.dll esta en el de VISE. En la ficha: "conVise".
+def pe_nombres(b, dll=None):
+    # dll=None: lo que exporta; dll='vicehook.dll': lo que importa de ella (None si no la importa)
+    p = struct.unpack_from('<I', b, 60)[0]; n, o = struct.unpack_from('<H', b, p + 6)[0], struct.unpack_from('<H', b, p + 20)[0]
+    dd = p + 24 + 112; S = [struct.unpack_from('<IIII', b, p + 24 + o + 40 * i + 8) for i in range(n)]
+    def off(r):
+        for vs, va, rs, ro in S:
+            if va <= r < va + max(vs, rs): return r - va + ro
+        raise ValueError('rva')
+    def s(r): i = off(r); return b[i:b.index(0, i)].decode('latin-1')
+    if dll is None:
+        r = struct.unpack_from('<I', b, dd)[0]
+        if not r: return set()
+        e = off(r); c, a = struct.unpack_from('<I', b, e + 24)[0], off(struct.unpack_from('<I', b, e + 32)[0])
+        return {s(struct.unpack_from('<I', b, a + 4 * i)[0]) for i in range(c)}
+    r = struct.unpack_from('<I', b, dd + 8)[0]
+    if not r: return None
+    i = off(r)
+    while True:
+        oft, _, _, nm, ft = struct.unpack_from('<5I', b, i); i += 20
+        if not nm: return None
+        if s(nm).lower() != dll: continue
+        l, k = set(), off(oft or ft)
+        while True:
+            v = struct.unpack_from('<Q', b, k)[0]; k += 8
+            if not v: return l
+            l.add('#' if v >> 63 else s((v & 0x7fffffff) + 2))
+
+
+VISE_EXP = [None]
+
+
+def con_vise(zb, req, mods):
+    if 'kerosene' not in req or 'vise' in req or 'vicemenu' in req: return False
+    try:
+        if VISE_EXP[0] is None:
+            v = next(m for m in mods if m['id'] == 'vise'); z = zipfile.ZipFile(io.BytesIO(get(v['url'], raw=True)))
+            VISE_EXP[0] = pe_nombres(z.read(next(n for n in z.namelist() if n.lower().endswith('vicehook.dll'))))
+        z = zipfile.ZipFile(io.BytesIO(zb)); alguno = False
+        for n in z.namelist():
+            if not re.search(r'\.(asi|dll)$', n, re.I): continue
+            b = z.read(n)
+            if b'vicehook.dll' not in b.lower(): continue
+            i = pe_nombres(b, 'vicehook.dll')
+            if not re.fullmatch(r'mods/[^/]+\.asi', n, re.I) or not i or not i <= VISE_EXP[0]: return False
+            alguno = True
+        return alguno
+    except Exception as e: say('! con VISE', e); return False
 
 
 FORGE = re.compile(r'https://((?!github\.com)[a-z0-9.-]+\.[a-z]{2,})/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)')
@@ -500,6 +577,29 @@ def main():
 DEPENDENCIAS = {'letilav0/vise', 'skuza-oss/vodka', 'viper-community/viper', 'iamwhiskey/whiskey', 'recompdev/tequila',
                 'gamingwithhomie/larp', 'larp-more-better/larp-more-better', 'kerosene-vi/kerosene', '0x000null/vicehook',
                 '0x000null/vicerpf'}
+# (22-dic) Mods cuyo paquete se hace con los archivos de su repo: su release no trae todo (ViceJobs: falta su plugin de
+# pagos, que esta compilado en el repo del que lo continua, con licencia MIT). ruta del repo -> ruta en el zip.
+PAQUETES = {'https://gta6-mods.fr/es/vicejobs/': {'repo': 'PunkstaRR/ViceJobs', 'requiere': ['kerosene', 'vicemenu'], 'mapa': [
+    ('mod/', 'mods/scripts/vicelyfe/'), ('bank/prebuilt/ViceLyfeBank.asi', 'mods/ViceLyfeBank.asi'), ('LICENSE', 'mods/scripts/vicelyfe/LICENSE')]}}
+
+
+def paquete_repo(paq):
+    # -> (sha corta del ultimo commit, zip ya en el orden del launcher)
+    c = json.loads(get('https://api.github.com/repos/%s/commits/HEAD' % paq['repo'], api=True))['sha']
+    z = zipfile.ZipFile(io.BytesIO(get('https://codeload.github.com/%s/zip/%s' % (paq['repo'], c), raw=True)))
+    sal, puestos = io.BytesIO(), set()
+    with zipfile.ZipFile(sal, 'w', zipfile.ZIP_DEFLATED) as o:
+        for n in sorted(z.namelist()):
+            r = n.split('/', 1)[1] if '/' in n else n
+            if not r or r.endswith('/') or '..' in r: continue
+            for a, b in paq['mapa']:
+                if r == a or (a.endswith('/') and r.startswith(a)):
+                    o.writestr(b + r[len(a):] if a.endswith('/') else b, z.read(n)); puestos.add(a); break
+    falta = [a for a, _ in paq['mapa'] if a not in puestos]
+    if falta: raise Exception('faltan en ' + paq['repo'] + ': ' + ', '.join(falta))
+    return c[:12], sal.getvalue()
+
+
 PREP = 3  # (21-dic) se sube cuando cambia cómo se prepara un paquete: los mods mal puestos se vuelven a preparar una vez
 
 
@@ -545,6 +645,8 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
     # Los que traen ReShade (sus binarios no se pueden repartir) no se añaden nunca
     if re.search(r'reshade', tit + ' ' + desc, re.I): return marca('no se puede', motivo='trae ReShade: hay que bajarlo desde la web')
     # El repo del mod: el que más sale, pero antes el que se llama como el mod (la página puede enlazar VISE, Kerosene...).
+    paq = PAQUETES.get(url)
+    if paq: reps = {paq['repo'].lower(): 1}
     reps = sorted(reps.items(), key=lambda x: -(x[1] + (1000 if norm(x[0].split('/')[1]) in norm(tit) or norm(tit) in norm(x[0].split('/')[1]) else 0)))
     if MUESTRA[0]: return marca('no se puede', motivo='de muestra: aún sin archivo', muestra=True)
     if reps and es_dependencia(reps[0][0], tit):
@@ -554,15 +656,23 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
             # su página solo enlaza lo que necesita (VISE, VODKA...): no se publica eso como si fuera el mod
             if em: mods[:] = [m for m in mods if m is not em]
             return marca('no se puede', motivo='su página solo enlaza ' + reps[0][0] + ' (lo que necesita, no el mod)')
+    if not reps and not paq and AUTOR[0]: reps = repo_de_autor(AUTOR[0], tit)
     if not reps: reps = buscar_repo(tit)  # (15-dic) sin enlace en su página: se busca en GitHub por su nombre
     if not reps: return marca('no se puede', motivo='sin GitHub')
     repo = None
     for r, n in reps[:4]:
+        # (22-dic) si el repo del mod ya no existe, no se coge en su lugar el de lo que necesita (salia ViceHook por ViceJobs)
+        if es_dependencia(r, tit): continue
         info = get('https://api.github.com/repos/' + r, api=True)
         if info: repo = json.loads(info)['full_name']; break
-    if not repo: return marca('no se puede', motivo='su GitHub no existe')
+    if not repo:
+        # lo que se publico en su lugar (el paquete de lo que necesita, no el mod) se quita
+        if em and es_dependencia((em.get('origen') or {}).get('repo'), tit): mods[:] = [m for m in mods if m is not em]
+        return marca('no se puede', motivo='su GitHub no existe')
     if nuevo and repo.lower() in conocidos: return marca('ya estaba', repo=repo)
-    rel, asset = release(repo, tit)
+    if paq:
+        tg, zp = paquete_repo(paq); rel, asset = {'tag_name': tg, 'assets': []}, {'name': 'paquete.zip'}
+    else: rel, asset = release(repo, tit)
     if not rel: return marca('no se puede', repo=repo, motivo='sin release descargable')
     if not nuevo and not rehacer and st.get('tag') == rel['tag_name']:
         st['mirado'] = ahora(); return False
@@ -571,7 +681,8 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
         for a2 in rel.get('assets', []):
             if a2 is not asset and re.search(r'\.(asi|dll)$', a2['name'], re.I) and a2['size'] < 30 * 1024 * 1024:
                 extras.append((a2['name'], get(a2['browser_download_url'], raw=True)))
-    zb, req, motivo = preparar(asset['name'], get(asset['browser_download_url'], raw=True), extras)
+    if paq: zb, req, motivo = zp, list(paq['requiere']), None
+    else: zb, req, motivo = preparar(asset['name'], get(asset['browser_download_url'], raw=True), extras)
     inst = motivo.get('instalador') if isinstance(motivo, dict) else None
     if motivo and not inst: return marca('no se puede', repo=repo, tag=rel['tag_name'], motivo=motivo)
     mid = st['id'] if not nuevo else idde(tit)
@@ -588,6 +699,8 @@ def mirar(url, tit, foto, cat, st, mods, conocidos, titulos, estado, repo_dado=N
               'fecha': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'categoria': cat, 'foto': foto,
               'origen': {'web': url, 'repo': repo, 'tag': rel['tag_name']}})
     if req: e['requiere'] = req
+    if paq or con_vise(zb, req, mods): e['conVise'] = True
+    else: e.pop('conVise', None)
     if inst:
         e['instalador'] = True
         e['descripcion'] = d + ' ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.'

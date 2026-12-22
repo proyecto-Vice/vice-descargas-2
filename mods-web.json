@@ -1035,14 +1035,16 @@
     },
     "https://gta6-mods.fr/es/vice-unbound-removes-the-altitude-ceiling/": {
       "titulo": "Vice Unbound – Removes the altitude ceiling",
-      "estado": "no se puede",
-      "mirado": "2026-12-22T00:18:11+00:00",
+      "estado": "añadido",
+      "mirado": "2026-12-22T14:17:14+00:00",
       "categoria": "Scripts",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-5a502c58e452568ccb9fec196a6a6bb7/photo-b4c9dd13a91c018886ef9bde4676a9a3.webp",
       "visto": "2026-12-21T15:13:37+00:00",
       "publicado": "2026-12-15T12:00:00Z",
-      "desc": "Elimina el límite de altitud para las aeronaves y el límite del mapa en GTA VI.",
-      "motivo": "sin GitHub"
+      "id": "vice-unbound-removes-the-altitude-ceilin-web",
+      "repo": "paulohenriquekavasouza/viceunbound",
+      "tag": "v1.0.1",
+      "prep": 3
     },
     "https://gta6-mods.fr/es/love-lock-jason-lucia-relationship-manager/": {
       "titulo": "Love Lock — Jason & Lucia Relationship Manager",
@@ -1115,14 +1117,14 @@
     "https://gta6-mods.fr/es/vicejobs/": {
       "titulo": "ViceJobs – TAXI – Ambulance – TOW – FIRE RESCUE",
       "estado": "añadido",
-      "mirado": "2026-12-22T00:18:23+00:00",
+      "mirado": "2026-12-22T14:17:05+00:00",
       "categoria": "Scripts",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1256/gallery-33517159b3b433a9ca97d47958ba59fb/photo-7bd6f587c1f577b80c8b602e747fbd36.webp",
       "visto": "2026-12-21T15:13:48+00:00",
       "publicado": "2026-12-15T12:00:00Z",
       "id": "vicejobs-web",
-      "repo": "0x000NULL/vicehook",
-      "tag": "v0.28.1",
+      "repo": "PunkstaRR/ViceJobs",
+      "tag": "09b837a4bcd7",
       "prep": 3
     },
     "https://gta6-mods.fr/es/ragdoll/": {
@@ -1710,16 +1712,14 @@
     },
     "https://gta6-mods.fr/es/all-vehicle-unlock-register-avur/": {
       "titulo": "All Vehicle Unlock Register (AVUR)",
-      "estado": "añadido",
-      "mirado": "2026-12-22T00:16:24+00:00",
+      "estado": "no se puede",
+      "mirado": "2026-12-22T14:17:07+00:00",
       "categoria": "Scripts",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1256/gallery-67ce308ff73360df28a5bc387825bc55/photo-62bcf493ed310f4ec0708946544b1cb8.webp",
       "visto": "2026-12-21T15:11:00+00:00",
       "publicado": "2026-12-18T12:00:00Z",
-      "id": "all-vehicle-unlock-register-avur-web",
-      "repo": "0x000NULL/vicehook",
-      "tag": "v0.28.1",
-      "prep": 3
+      "desc": "1. Desbloquea vehículos que el juego no te deja robar",
+      "motivo": "su GitHub no existe"
     },
     "https://gta6-mods.fr/es/faths-scenario-sandbox-v1/": {
       "titulo": "Fath’s Scenario Sandbox V1",

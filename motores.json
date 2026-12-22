@@ -2275,25 +2275,27 @@
   {
    "id": "vicejobs-web",
    "nombre": "ViceJobs – TAXI – Ambulance – TOW – FIRE RESCUE",
-   "descripcion": "Solo versiones larp. ViceJobs añade cuatro trabajos secundarios a GTA VI: conductor de ambulancia, taxista, grúa de embargos y bombero. Sube al vehículo adecuado y toca el claxon: la central te envía una llamada con una ruta GPS y, cuando te… Necesita Kerosene (se activa solo, trae ViceHook).",
+   "descripcion": "Solo versiones larp. ViceJobs añade cuatro trabajos secundarios a GTA VI: conductor de ambulancia, taxista, grúa de embargos y bombero. Sube al vehículo adecuado y toca el claxon: la central te envía una llamada con una ruta GPS y, cuando te… Necesita Kerosene (se activa solo, trae ViceHook). Necesita ViceMenu (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-vicejobs-web-20261222001821.zip",
-   "sha": "e7b150b0a69f400417faf9e2ae1ce7f3e46c0e852ce127035a20e4d590ce4f13",
-   "tam": 85705,
-   "archivo": "mod-vicejobs-web-20261222001821.zip",
-   "fecha": "2026-12-22T00:18:23Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-vicejobs-web-20261222141702.zip",
+   "sha": "733d9f5392e20793a67fd126103f90b4842a59e1f5b8bc03e8daa9b8fffc3531",
+   "tam": 355911,
+   "archivo": "mod-vicejobs-web-20261222141702.zip",
+   "fecha": "2026-12-22T14:17:05Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1256/gallery-33517159b3b433a9ca97d47958ba59fb/photo-7bd6f587c1f577b80c8b602e747fbd36.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/vicejobs/",
-    "repo": "0x000NULL/vicehook",
-    "tag": "v0.28.1"
+    "repo": "PunkstaRR/ViceJobs",
+    "tag": "09b837a4bcd7"
    },
    "requiere": [
-    "kerosene"
+    "kerosene",
+    "vicemenu"
    ],
-   "alta": "2026-12-18T15:56:15Z"
+   "alta": "2026-12-18T15:56:15Z",
+   "conVise": true
   },
   {
    "id": "pandamart",
@@ -3073,29 +3075,6 @@
     "vise"
    ],
    "alta": "2026-12-18T15:52:01Z"
-  },
-  {
-   "id": "all-vehicle-unlock-register-avur-web",
-   "nombre": "All Vehicle Unlock Register (AVUR)",
-   "descripcion": "Solo versiones larp. 1. Desbloquea vehículos que el juego no te deja robar Necesita Kerosene (se activa solo, trae ViceHook).",
-   "destino": "motor",
-   "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-all-vehicle-unlock-register-avur-web-20261222001621.zip",
-   "sha": "8c7ead03903bbb51c695913bd57c08f809c2d5a01da8b1141532e7bc8a60f52b",
-   "tam": 85705,
-   "archivo": "mod-all-vehicle-unlock-register-avur-web-20261222001621.zip",
-   "fecha": "2026-12-22T00:16:24Z",
-   "categoria": "Scripts",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1256/gallery-67ce308ff73360df28a5bc387825bc55/photo-62bcf493ed310f4ec0708946544b1cb8.webp",
-   "origen": {
-    "web": "https://gta6-mods.fr/es/all-vehicle-unlock-register-avur/",
-    "repo": "0x000NULL/vicehook",
-    "tag": "v0.28.1"
-   },
-   "requiere": [
-    "kerosene"
-   ],
-   "alta": "2026-12-18T15:52:07Z"
   },
   {
    "id": "hud-meters-web",
@@ -5680,6 +5659,30 @@
     "vise"
    ],
    "pwCat": "Diversión"
+  },
+  {
+   "id": "vice-unbound-removes-the-altitude-ceilin-web",
+   "alta": "2026-12-15T12:00:00Z",
+   "nombre": "Vice Unbound – Removes the altitude ceiling",
+   "descripcion": "Solo versiones larp. Elimina el límite de altitud para las aeronaves y el límite del mapa en GTA VI. Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-vice-unbound-removes-the-altitude-ceilin-web-20261222141711.zip",
+   "sha": "bac7601984bb6db13cd447fc7d1d45e925faeb14d2f13e51e3757286a4c26750",
+   "tam": 74790,
+   "archivo": "mod-vice-unbound-removes-the-altitude-ceilin-web-20261222141711.zip",
+   "fecha": "2026-12-22T14:17:13Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-5a502c58e452568ccb9fec196a6a6bb7/photo-b4c9dd13a91c018886ef9bde4676a9a3.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/vice-unbound-removes-the-altitude-ceiling/",
+    "repo": "paulohenriquekavasouza/viceunbound",
+    "tag": "v1.0.1"
+   },
+   "requiere": [
+    "kerosene"
+   ],
+   "conVise": true
   }
  ],
  "viper": {
@@ -7663,16 +7666,6 @@
    "alta": "2026-12-18T12:00:00Z"
   },
   {
-   "id": "lootgoblin-tracker-pag",
-   "nombre": "LootGoblin Tracker",
-   "descripcion": "¿Estás explorando Leonida y te preguntas qué coleccionables te has perdido? LootGoblin Tracker coloca tu posición en vivo, tu colección y tu progreso de la historia en un solo mapa. Elige un objeto que te falte, selecciona un punto de aparición y envíalo direc…",
-   "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/lootgoblin-tracker/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-912e56652c7dd9f839882c5fbed9b181/photo-543797dbd2e43b388b5102e42175088a.webp",
-   "motivo": "trae un cargador que choca con otros mods",
-   "alta": "2026-12-12T12:00:00Z"
-  },
-  {
    "id": "tesla-optimus-playable-humanoid-ro-pag",
    "nombre": "Tesla Optimus – Playable Humanoid Robot [VicePeds]",
    "descripcion": "¡Tesla Optimus ha llegado a Vice City!",
@@ -8313,16 +8306,6 @@
    "alta": "2026-12-19T12:00:00Z"
   },
   {
-   "id": "super-menu-pag",
-   "nombre": "SUPER MENU",
-   "descripcion": "Super Menu es un menú de mods sencillo (no tan bueno) con toneladas de mods, que incluyen jugador, armas, vehículos y ¡mucho más!",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/super-menu/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3229/gallery-9dc3db91b637e85a2e7211b1d567228d/photo-93218ebea273a29ac86a3b06192d87b9.webp",
-   "motivo": "trae un cargador que choca con otros mods",
-   "alta": "2026-12-19T12:00:00Z"
-  },
-  {
    "id": "vodka-first-person-enhanced-pag",
    "nombre": "VODKA First Person Enhanced",
    "descripcion": "Mejoras y correcciones de errores para la vista en primera persona de VODKA (F7). Sin teclas nuevas, un interruptor opcional en el menú VISE. Instálalo y olvídate.",
@@ -8563,16 +8546,6 @@
    "alta": "2026-12-16T12:00:00Z"
   },
   {
-   "id": "leonida-exchange-dynamic-stock-mar-pag",
-   "nombre": "Leonida Exchange – Dynamic Stock Market & Crypto",
-   "descripcion": "Leonida Exchange 1.2.5 — Market Reactions",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/leonida-exchange-dynamic-stock-market-crypto/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1389/gallery-92082dc16734816c41b146ae7e515f71/photo-e1a8f9b77ffb62e1f7969ab6900d836c.webp",
-   "motivo": "trae un cargador que choca con otros mods",
-   "alta": "2026-12-16T12:00:00Z"
-  },
-  {
    "id": "vinet-pag",
    "nombre": "ViNet",
    "descripcion": "VINet: un host de scripts .NET (C#) para GTA VI",
@@ -8589,16 +8562,6 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/evail-speedometer/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-676ec5652f3d11a5c790ca3951057a16/photo-d1eb0b6cb194830d600a5c87d9111a65.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-15T12:00:00Z"
-  },
-  {
-   "id": "vice-unbound-removes-the-altitude-pag",
-   "nombre": "Vice Unbound – Removes the altitude ceiling",
-   "descripcion": "Elimina el límite de altitud para las aeronaves y el límite del mapa en GTA VI.",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/vice-unbound-removes-the-altitude-ceiling/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-5a502c58e452568ccb9fec196a6a6bb7/photo-b4c9dd13a91c018886ef9bde4676a9a3.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-15T12:00:00Z"
   },
@@ -8623,16 +8586,6 @@
    "alta": "2026-12-14T12:00:00Z"
   },
   {
-   "id": "vicehustling-the-drug-dealing-mod-pag",
-   "nombre": "VICEHUSTLING (the drug dealing mod) BUGFIX UPDATE",
-   "descripcion": "# 🌴 VICEHUSTLING — De una bolsita a toda la ciudad",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/vicehustling/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1145/gallery-8e338fe3d7b8bc9c6e3ebaca1170b8bf/photo-dc750cf5ccf9c97de05cdabf42d21548.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-14T12:00:00Z"
-  },
-  {
    "id": "save-vehicles-and-trailers-anywher-pag",
    "nombre": "Save Vehicles and Trailers anywhere in the World!",
    "descripcion": "Te permite guardar coches y remolques en cualquier lugar; guarda los mods del taller de mods y del trainer, pero tienes que « guardar preajuste » en WorldSmith después de cada coche que modifiques), así como las lanchas en los remolques. Sin embargo, tienes qu…",
@@ -8650,16 +8603,6 @@
    "pagina": "https://gta6-mods.fr/es/fight-club-mod/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-7152ca74e6b251afd21333b620f8d403/photo-d94d27243bbe359e203a3b2aa0e08f42.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-14T12:00:00Z"
-  },
-  {
-   "id": "leonida-voices-pag",
-   "nombre": "Leonida Voices",
-   "descripcion": "Leonida Voices es un mod de GTA VI que te permite hablar con cualquier PNJ con tu propio micrófono. Mantén pulsada una tecla, di lo que quieras y la persona que tienes delante responde en voz alta con su propia voz y acento — y luego hace de verdad lo que ha a…",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/leonida-voices/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-ed558194309bc739d937c0888175e76c/photo-36732728ece8b04652841a780421009d.webp",
-   "motivo": "trae un cargador que choca con otros mods",
    "alta": "2026-12-14T12:00:00Z"
   },
   {
