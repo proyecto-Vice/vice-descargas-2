@@ -166,7 +166,9 @@
     "repo": "skuza-oss/vodka",
     "version": "v0.8.1",
     "web": "https://github.com/skuza-oss/vodka",
-    "fuente": "portwatch"
+    "fuente": "portwatch",
+    "cerrado": "borrado",
+    "cerradoFecha": "2026-12-22T21:40:45+00:00"
    },
    "buildwatch": {
     "nota": 94,
@@ -267,7 +269,9 @@
     "repo": "VGLALALA/vodka-rdna",
     "version": "v1.5.0-pre.2",
     "web": "https://github.com/VGLALALA/vodka-rdna",
-    "fuente": "portwatch"
+    "fuente": "portwatch",
+    "cerrado": "borrado",
+    "cerradoFecha": "2026-12-22T21:40:47+00:00"
    },
    "cacheDe": "vodka",
    "buildwatch": {
@@ -1226,13 +1230,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.29.2/ViceHook-0.29.2-windows-x64.zip",
-   "sha": "b259d1b9e0b840665075d0ab5bfd0a53a9cb8e09b28ffa24d266009676b8dd56",
-   "tam": 15512257,
-   "fecha": "2026-12-22T07:01:55+00:00",
+   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.30.0/ViceHook-0.30.0-windows-x64.zip",
+   "sha": "90ec70e736395ad0056415c52eebeee943bbeac30d0d3ea7bf9e3f1087329e06",
+   "tam": 15910519,
+   "fecha": "2026-12-22T21:40:58+00:00",
    "fuenteId": "1478483229",
    "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.29.2",
+   "fuenteVersion": "v0.30.0",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
    "mapa": [
@@ -7605,7 +7609,7 @@
    "whiskey"
   ],
   "pendientes": [],
-  "fecha": "2026-12-22T12:40:05+00:00"
+  "fecha": "2026-12-22T21:40:47+00:00"
  },
  "modsWeb": [
   {
