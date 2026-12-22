@@ -287,14 +287,17 @@ def preparar(nombre, b, extras=()):
     if not codigo: return None, None, 'no trae ningún .asi, .dll ni script'
     pre = os.path.commonprefix([n for n, _ in utiles])
     pre = pre[:pre.rfind('/') + 1] if '/' in pre else ''
-    req = set()
+    req = set(); suelto = False
     for n, i in codigo:
         if n.lower().endswith('.luau'): req.add('vise')
         elif n.lower().endswith('.lua'): req.add('vicemenu')  # (15-dic) mods Lua de ViceHook (ViceMenu)
         else:
             r = necesita(leer(i))
             if r: req.add(r)
-            elif n.lower().endswith('.asi') and not any(x.lower().endswith('.lua') for x, _ in codigo): req.add('kerosene')  # .asi suelto: lo carga ViceHook (viene con Kerosene)
+            elif n.lower().endswith('.asi') and not any(x.lower().endswith('.lua') for x, _ in codigo): suelto = True
+    # .asi suelto: lo carga ViceHook (viene con Kerosene)... salvo que el mod sea de VISE (trae .luau o un plugin de VISE):
+    # entonces va en plugins/ y VISE lo carga tambien (Kerosene y VISE no pueden ir juntos).
+    if suelto and 'vise' not in req: req.add('kerosene')
     rel = [(n[len(pre):], i) for n, i in utiles]
     layout = any(n.lower().startswith(('bin/', 'mods/')) for n, _ in rel)
     out = io.BytesIO()
