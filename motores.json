@@ -213,6 +213,7 @@
   },
   {
    "id": "larpmorebetter",
+   "recomendado": true,
    "nombre": "MORE BETTER",
    "color": "#E0902C",
    "tipo": "motor",
