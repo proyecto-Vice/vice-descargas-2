@@ -71,19 +71,7 @@
    "tipo": "integrado",
    "boton": "AMD",
    "acceso": "AMD",
-   "oculto": true,
-   "buildwatch": {
-    "nota": 0,
-    "nueva": false,
-    "nombre": "VIctory-xmem",
-    "graficas": [
-     "NVIDIA",
-     "AMD"
-    ],
-    "sistemas": [
-     "Linux"
-    ]
-   }
+   "oculto": true
   },
   {
    "id": "whiplash",
@@ -282,7 +270,7 @@
    },
    "cacheDe": "vodka",
    "buildwatch": {
-    "nota": 93,
+    "nota": 92,
     "nueva": false,
     "nombre": "vodka-rdna",
     "graficas": [
@@ -728,13 +716,13 @@
    "descripcion": "Solo versiones larp. Muestra FPS, tiempo de fotograma, 1 % bajo y VRAM en una esquina. Ctrl+Mayús+M: cambia el estilo (completo, mínimo, oculto). Ctrl+Mayús+C: cambia de esquina. Ctrl+Mayús+R: reinicia los datos. Ctrl+Mayús+B: prueba de rendimiento. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/PEVsufferer/ViceMon/releases/download/v1.2.0/ViceMon-v1.2.0-win64.zip",
-   "sha": "fd612be2dadc7f7fbe5216814d8e3e6ff9cb19a935bef525a4d8b87a4cdfc055",
-   "tam": 602266,
-   "fecha": "2026-12-13T18:00:00Z",
+   "url": "https://github.com/PEVsufferer/ViceMon/releases/download/v1.2.1/ViceMon-v1.2.1-win64.zip",
+   "sha": "597e016c42fbf5bef25f0921499863a1a0424141b89bdd879b88292e741189a5",
+   "tam": 616680,
+   "fecha": "2026-12-22T12:40:09+00:00",
    "fuenteId": "1488820408",
    "fuenteZip": "^ViceMon-.*-win64\\.zip$",
-   "fuenteVersion": "v1.2.0",
+   "fuenteVersion": "v1.2.1",
    "categoria": "Herramientas",
    "mapa": [
     [
@@ -755,13 +743,13 @@
    "descripcion": "Solo versiones larp. Cámara libre y de cine. F11: su menú (mando: LB + RB + Y). F12: cámara libre (mando: L3 + R3); WASD y ratón para moverla. Ctrl+T: llevar al jugador donde está la cámara. Teclas en ViceCam.ini. Necesita VISE (se activa solo). F11 y F12 los usan también Kerosene, TV en directo y No top gradient: no los tengas a la vez.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/PEVsufferer/ViceCam/releases/download/v1.2.1/ViceCam-v1.2.1-win64.zip",
-   "sha": "a7b3726e34bfcb130dff18ed65dcc7162e26264275013d44f0ac9e655484edf6",
-   "tam": 655104,
-   "fecha": "2026-12-14T14:07:01+00:00",
+   "url": "https://github.com/PEVsufferer/ViceCam/releases/download/v1.2.2/ViceCam-v1.2.2-win64.zip",
+   "sha": "bfa25ac0118c9a4909f0b4aa55bf88b07ca5e9b40f53f12ddc0399254012cfb7",
+   "tam": 673242,
+   "fecha": "2026-12-22T12:40:10+00:00",
    "fuenteId": "1489185513",
    "fuenteZip": "^ViceCam-.*-win64\\.zip$",
-   "fuenteVersion": "v1.2.1",
+   "fuenteVersion": "v1.2.2",
    "categoria": "Herramientas",
    "mapa": [
     [
@@ -819,13 +807,13 @@
    "descripcion": "Solo versiones larp. Recupera la casa de Key Lento por dentro y por fuera para volver a usarla. Cómo se usa: ve cerca de la casa y pulsa Ctrl+Mayús+F8. Ctrl+Mayús+F11: lo apaga hasta que cierres el juego. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/sjackp/Home-Sweet-Home/releases/download/v0.4.0/HomeSweetHome-v0.4.0.zip",
-   "sha": "ac43b5105a62f6faa84c1034ffa6beadbcc5d2c1170ed450268917e209240ce6",
-   "tam": 222298,
-   "fecha": "2026-12-20T23:50:32+00:00",
+   "url": "https://github.com/sjackp/Home-Sweet-Home/releases/download/v0.4.1/HomeSweetHome-v0.4.1.zip",
+   "sha": "3c35edb3590d472a9971bee641c8e9ce7bf3a65295b7775db76a31b41cb98177",
+   "tam": 254624,
+   "fecha": "2026-12-22T12:40:10+00:00",
    "fuenteId": "1491754220",
    "fuenteZip": "^HomeSweetHome-.*\\.zip$",
-   "fuenteVersion": "v0.4.0",
+   "fuenteVersion": "v0.4.1",
    "categoria": "Mapas",
    "mapa": [
     [
@@ -968,13 +956,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos: modo dios, supersalto, armas, coches antigravedad, tiempo, clima y teletransporte. F7: lo abre (mando: RB + X). Intro elegir, Esc volver, Q/E cambiar de pestaña, F3 buscar. Ctrl+Mayús+N: noclip (volar). Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/PEVsufferer/VImenu/releases/download/v1.2.1/VImenu-v1.2.1-win64.zip",
-   "sha": "a3925e2156b983c36093bae751876161eb187ad883cb20e62f4cbb7f7f78bb7a",
-   "tam": 746167,
-   "fecha": "2026-12-14T14:07:02+00:00",
+   "url": "https://github.com/PEVsufferer/VImenu/releases/download/v1.2.2/VImenu-v1.2.2-win64.zip",
+   "sha": "c63da97d56bda4651dc261c3b7d446a6fa2e3b65c34022913cb96caa8184a57f",
+   "tam": 766710,
+   "fecha": "2026-12-22T12:40:14+00:00",
    "fuenteId": "1490334201",
    "fuenteZip": "^VImenu-.*-win64\\.zip$",
-   "fuenteVersion": "v1.2.1",
+   "fuenteVersion": "v1.2.2",
    "categoria": "Menús",
    "mapa": [
     [
@@ -7065,7 +7053,7 @@
    "whiskey"
   ],
   "pendientes": [],
-  "fecha": "2026-12-22T07:01:45+00:00"
+  "fecha": "2026-12-22T12:40:05+00:00"
  },
  "modsWeb": [
   {
