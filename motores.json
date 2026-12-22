@@ -2468,22 +2468,23 @@
    "descripcion": "Solo versiones larp. Un selector de emisoras de radio redondo al estilo de GTA V para GTA VI en PC. Mantén pulsada una tecla, apunta a una emisora y suelta. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-radio-wheel-web-20261221151310.zip",
-   "sha": "d286e22850e4e3d91f2bccbbcd50fbf7f44db2fae7ba3478942f022ae9840d8a",
-   "tam": 242505,
-   "archivo": "mod-radio-wheel-web-20261221151310.zip",
-   "fecha": "2026-12-21T15:13:11Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-radio-wheel-web-20261222172931.zip",
+   "sha": "1eca7e4cea1b76c321ddaea51659a7d538beb3ce4b845e97550a01c592f39ffb",
+   "tam": 283424,
+   "archivo": "mod-radio-wheel-web-20261222172931.zip",
+   "fecha": "2026-12-22T17:29:33Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-c2399d6b1d7b172c6486eecd4b5ca0f0/photo-33868e1079ca7da839e03f7a2f45d8fc.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/radio-wheel/",
     "repo": "qub3d2/gta6-radio-wheel",
-    "tag": "v0.11.2"
+    "tag": "v0.12.0"
    },
    "requiere": [
     "kerosene"
    ],
-   "alta": "2026-12-19T15:07:32Z"
+   "alta": "2026-12-19T15:07:32Z",
+   "conVise": true
   },
   {
    "id": "the-contractor-hitman-contracts-disguise-web",
@@ -2635,17 +2636,17 @@
    "descripcion": "Solo versiones larp. Camisetas y similares de Grêmio personalizados para GTA VI",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gremio-in-gta-vi-web-20261221150249.zip",
-   "sha": "01f6dad156884e0910000dba70d43c5158dbdfd0debcb483332eb3fcbf541f36",
-   "tam": 147631,
-   "archivo": "mod-gremio-in-gta-vi-web-20261221150249.zip",
-   "fecha": "2026-12-21T15:02:51Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gremio-in-gta-vi-web-20261222165054.zip",
+   "sha": "92873adcb6ecd18f073a7bfa35309c89991c13bed4252be3d2ac938d3315d1a2",
+   "tam": 157988,
+   "archivo": "mod-gremio-in-gta-vi-web-20261222165054.zip",
+   "fecha": "2026-12-22T16:50:55Z",
    "categoria": "Jugador",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1667/gallery-f5961b7c66724b01be8ebf4f73fbb03e/photo-512d4d7d7f4cae7750e9ff7a5c56dbf3.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/gremio-in-gta-vi/",
     "repo": "0x000NULL/vicerpf-modloader",
-    "tag": "v0.2.4"
+    "tag": "v0.2.5"
    },
    "alta": "2026-12-19T15:01:29Z"
   },
@@ -2672,20 +2673,20 @@
   {
    "id": "ober-driver-web",
    "nombre": "Ober Driver",
-   "descripcion": "Solo versiones larp. Ober Driver añade un trabajo de transporte de pasajeros mediante una aplicación en el teléfono del jugador. Inicia un turno en la aplicación Ober Driver, acepta tarifas y transporta pasajeros en casi cualquier vehículo.… Necesita VISE (se activa solo).",
+   "descripcion": "Solo versiones larp. Ober Driver adds a ride-hailing job through an app on the player’s phone. Start a shift in the Ober Driver app, accept fares and transport passengers in almost any vehicle. The job is also a great way to explore Leonida… Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-ober-driver-web-20261220152421.zip",
-   "sha": "d54e5eaba1d5456f329ba0506b0149541394f1a5336117a6052a40a274b37b43",
-   "tam": 1469293,
-   "archivo": "mod-ober-driver-web-20261220152421.zip",
-   "fecha": "2026-12-20T15:24:23Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-ober-driver-web-20261222172904.zip",
+   "sha": "cbbba0d33019194a0ab9bcf2b36f41b089848e3a0c0f845b3bc7ccee5eb27b7d",
+   "tam": 1469972,
+   "archivo": "mod-ober-driver-web-20261222172904.zip",
+   "fecha": "2026-12-22T17:29:07Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2068/gallery-6da28c756fac5c29fe4f89544245565e/photo-f956d0eeb0a08743b3f5b1095d9bbf66.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/ober-driver/",
     "repo": "armaku-mods/OberDriver",
-    "tag": "v0.5.0"
+    "tag": "v0.6.0"
    },
    "requiere": [
     "vise"
@@ -3013,17 +3014,17 @@
    "descripcion": "Solo versiones larp. Garajes ampliados para GTA VI, ejecutados en el juego por Sunshine Storage & Registry. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-real-garages-vi-web-20261221151029.zip",
-   "sha": "f30a644b13c6019eba6e8dbde461d7109d6e1d0925fd57c3c7e59ce43d43ab22",
-   "tam": 1016906,
-   "archivo": "mod-real-garages-vi-web-20261221151029.zip",
-   "fecha": "2026-12-21T15:10:31Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-real-garages-vi-web-20261222172710.zip",
+   "sha": "ba099c92dbef29a98a0cadea22038a435ec45d64002da337ec9a16b72b222a9e",
+   "tam": 1084621,
+   "archivo": "mod-real-garages-vi-web-20261222172710.zip",
+   "fecha": "2026-12-22T17:27:12Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-fcd778026e189c31746ab9fe744b9d28/photo-ac48d60a530e08a856275f8e8518b151.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/real-garages-vi/",
     "repo": "korpsicle/real-garages-vi",
-    "tag": "v0.12.0"
+    "tag": "v0.14.0"
    },
    "requiere": [
     "vise"
@@ -3870,17 +3871,17 @@
    "descripcion": "Solo versiones larp. Standalone VISE plugin that adds true manual transmission with dedicated accelerator/brake pedals in forward and reverse gears, ratio-based idle creep, auto-detecting controller and keyboard controls, a 3-phase tachomete… Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-native-transmission-web-20261221152210.zip",
-   "sha": "0b8dcd1a5644068191e881aa5abef4257631e351d11ff4a234cc2ac55c31f66a",
-   "tam": 273183,
-   "archivo": "mod-native-transmission-web-20261221152210.zip",
-   "fecha": "2026-12-21T15:22:11Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-native-transmission-web-20261222173833.zip",
+   "sha": "ab2ab824b70615c2898cdc14f750638a21e43a081bbe728211f71fdcc368e277",
+   "tam": 296581,
+   "archivo": "mod-native-transmission-web-20261222173833.zip",
+   "fecha": "2026-12-22T17:38:35Z",
    "categoria": "Varios",
    "foto": "https://raw.githubusercontent.com/0xAuro/NativeTransmission/refs/heads/main/assets/icon.jpg",
    "origen": {
     "web": "https://portwatch-vi.xyz/mods/#nativetransmission",
     "repo": "0xAuro/NativeTransmission",
-    "tag": "v0.2.1"
+    "tag": "v0.3.0"
    },
    "requiere": [
     "vise"
@@ -3944,17 +3945,17 @@
    "descripcion": "Solo versiones larp. A speedometer HUD plugin for Menyoo DX12 (GTA VI, offline single-player). Twelve styles, led by four inspired by Need for Speed: Most Wanted and Forza Horizon, drawn anti-aliased in a transparent, click-through overlay w…",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-speedometer-for-menyoo-dx12-web-20261220153127.zip",
-   "sha": "34889f3f797db2baa2cb2b968c06feaae0fb3f127e69cb1d9421f0ba62ecbddc",
-   "tam": 8166797,
-   "archivo": "mod-speedometer-for-menyoo-dx12-web-20261220153127.zip",
-   "fecha": "2026-12-20T15:31:29Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-speedometer-for-menyoo-dx12-web-20261222173914.zip",
+   "sha": "9d0f98ab0c4a6e90d5081d7378687398f250a87dee392aeb0f55b85e6474b810",
+   "tam": 8166953,
+   "archivo": "mod-speedometer-for-menyoo-dx12-web-20261222173914.zip",
+   "fecha": "2026-12-22T17:39:17Z",
    "categoria": "Varios",
    "foto": "https://raw.githubusercontent.com/Fantastic-Dave/speedo-menyoo/main/docs/preview-default-dial.png",
    "origen": {
     "web": "https://portwatch-vi.xyz/mods/#speedometer-for-menyoo-dx12",
     "repo": "Fantastic-Dave/speedo-menyoo",
-    "tag": "v2.9.0"
+    "tag": "v2.9.1"
    },
    "pwCat": "Otros",
    "alta": "2026-12-19T23:30:58.830Z"
@@ -3965,17 +3966,17 @@
    "descripcion": "Solo versiones larp. A PC port of Leonida Menu v0.7, the PS5 mod menu by AlexZero, for GTA VI 1.0.2.1 running on VODKA with the VISE script host. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-leonida-menu-pc-port-web-20261220153131.zip",
-   "sha": "cdcf7cd85e0b36a174941ba73f262ad0adc51eb758646292a8ff9d3e470ac660",
-   "tam": 1732611,
-   "archivo": "mod-leonida-menu-pc-port-web-20261220153131.zip",
-   "fecha": "2026-12-20T15:31:32Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-leonida-menu-pc-port-web-20261222173918.zip",
+   "sha": "292cabb5b12c7419b25026d5cae67cb4d0ccc1a52e77a5f64e137b01392431e7",
+   "tam": 1735510,
+   "archivo": "mod-leonida-menu-pc-port-web-20261222173918.zip",
+   "fecha": "2026-12-22T17:39:20Z",
    "categoria": "Menús",
    "foto": "https://raw.githubusercontent.com/tunczzz/leonida-menu-pc/main/docs/images/thumbnail.png",
    "origen": {
     "web": "https://portwatch-vi.xyz/mods/#leonida-menu-pc-port",
     "repo": "tunczzz/leonida-menu-pc",
-    "tag": "v0.7-pc.6"
+    "tag": "v0.7-pc.7"
    },
    "requiere": [
     "vise"
@@ -4842,17 +4843,17 @@
    "descripcion": "Solo versiones larp. Un menú de mod compacto para GTA VI Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-veyron-web-20261221150551.zip",
-   "sha": "fc6d19fb2d15e3db8080a8fb8825b946440f6aaf1e67fb6d27967cd990007f68",
-   "tam": 323731,
-   "archivo": "mod-veyron-web-20261221150551.zip",
-   "fecha": "2026-12-21T15:05:53Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-veyron-web-20261222172110.zip",
+   "sha": "8927f52384a35944d40ac7a9990d98e68462144b1661349be5e39d29028d9e66",
+   "tam": 597031,
+   "archivo": "mod-veyron-web-20261222172110.zip",
+   "fecha": "2026-12-22T17:21:12Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4841/gallery-0a1ee03fb2ece46c930626bd41526e2b/photo-c0a377174b4dc9c8e7ed16ce535df919.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/veyron/",
     "repo": "itzdaimy/Veyron",
-    "tag": "v0.4.2"
+    "tag": "v0.4.4"
    },
    "requiere": [
     "vise"
@@ -4928,46 +4929,23 @@
    ]
   },
   {
-   "id": "slide-mod-web",
-   "alta": "2026-12-20T12:00:00Z",
-   "nombre": "Slide mod",
-   "descripcion": "Solo versiones larp. Deslízate por el suelo mientras corres y apunta, dispara o usa Focus durante el deslizamiento. Un script de modo historia para VISE. Solo usa las animaciones y sonidos propios del juego y no modifica ningún archivo del j… Necesita VISE (se activa solo).",
-   "destino": "motor",
-   "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-slide-mod-web-20261221150629.zip",
-   "sha": "da9ff6e6537606b584feb999fa496a8114c37c923c5a2b2ee09486adeff18347",
-   "tam": 58171,
-   "archivo": "mod-slide-mod-web-20261221150629.zip",
-   "fecha": "2026-12-21T15:06:30Z",
-   "categoria": "Scripts",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4010/gallery-5ee3275bbec00e70365f0d4b7104ec0b/photo-9ba5d3282f838fe3e88fd43068bf7b45.webp",
-   "origen": {
-    "web": "https://gta6-mods.fr/es/slide-mod/",
-    "repo": "undefined20m/slide-mod-vi",
-    "tag": "v0.36.26"
-   },
-   "requiere": [
-    "vise"
-   ]
-  },
-  {
    "id": "weapon-throw-web",
    "alta": "2026-12-20T12:00:00Z",
    "nombre": "Weapon Throw",
-   "descripcion": "Solo versiones larp. Lanza el arma, el bate o la herramienta que tengas en las manos contra personas, ventanas y coches. Un script de modo historia para VISE. Solo usa las animaciones y los sonidos propios del juego y no modifica ningún arch… Necesita VISE (se activa solo).",
+   "descripcion": "Solo versiones larp. Throw the gun, bat or tool in your hands at people, windows and cars. A story mode script for VISE. It uses only the game’s own animations and sounds, and changes no game files. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-weapon-throw-web-20261221150633.zip",
-   "sha": "9af3d5c6c885099994c75980bb6a174739987a31632634fe43822f2936649470",
-   "tam": 102694,
-   "archivo": "mod-weapon-throw-web-20261221150633.zip",
-   "fecha": "2026-12-21T15:06:35Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-weapon-throw-web-20261222172253.zip",
+   "sha": "52e384406ca42f22afd9fa996f96d867094c6db110636d298eb4296cfb8fe458",
+   "tam": 103600,
+   "archivo": "mod-weapon-throw-web-20261222172253.zip",
+   "fecha": "2026-12-22T17:22:55Z",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4010/gallery-c4d0aeaedbd45e168f282ec7e592abe4/photo-1f8abc67e90db0bad852b5fdae5c39dd.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/weapon-throw/",
     "repo": "undefined20m/weapon-throw-mod-vi",
-    "tag": "v0.41.3"
+    "tag": "v0.41.4"
    },
    "requiere": [
     "vise"
@@ -5100,17 +5078,17 @@
    "descripcion": "Solo versiones larp. Después de la misión de historia Unwanted Attention, GTA 6 desbloquea la aplicación de teléfono Cop Scanner: una radio policial en directo que emite llamadas de despacho, descripciones de sospechosos, avistamientos de ve… Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-cop-scanner-subtitles-web-20261221151909.zip",
-   "sha": "aa3a7c714234648e2eb951168971beb07f5d5d123877edfea226aaa0122529ba",
-   "tam": 234103,
-   "archivo": "mod-cop-scanner-subtitles-web-20261221151909.zip",
-   "fecha": "2026-12-21T15:19:11Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-cop-scanner-subtitles-web-20261222173626.zip",
+   "sha": "8306403547cd6cee11e314a42d4a4671a87a612976b425e48ea8104bde8c5aab",
+   "tam": 236144,
+   "archivo": "mod-cop-scanner-subtitles-web-20261222173626.zip",
+   "fecha": "2026-12-22T17:36:28Z",
    "categoria": "Varios",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1335/gallery-d9df80b54132e9c146863794e3760b80/photo-90af7f761d2a4b3da5e812d65691a148.webp",
    "origen": {
     "web": "https://gta6-mods.fr/es/cop-scanner-subtitles/",
     "repo": "Mbappinho/gta6-cop-scanner-subtitles",
-    "tag": "v1.0.0"
+    "tag": "v1.0.1"
    },
    "requiere": [
     "kerosene"
@@ -5144,17 +5122,17 @@
    "descripcion": "Solo versiones larp. A memecoin trading terminal in-game phone. Live market quotes. Fake money. Real adrenaline. No Solana wallet. No API keys. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-pump-dump-web-20261221152133.zip",
-   "sha": "f60531341502474647e8b1bb16c7fcec723c896a4dc6dad9625b275736ecdf62",
-   "tam": 3348177,
-   "archivo": "mod-pump-dump-web-20261221152133.zip",
-   "fecha": "2026-12-21T15:21:35Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-pump-dump-web-20261222173818.zip",
+   "sha": "0f3f36038acf3160a43fe5dff0756680fbd4485fc7a0f908301f52a1e6f8c43c",
+   "tam": 3344339,
+   "archivo": "mod-pump-dump-web-20261222173818.zip",
+   "fecha": "2026-12-22T17:38:19Z",
    "categoria": "Scripts",
    "foto": "https://raw.githubusercontent.com/cursssed/PumpDump/main/docs/images/icon.png",
    "origen": {
     "web": "https://portwatch-vi.xyz/mods/#pump-dump",
     "repo": "cursssed/PumpDump",
-    "tag": "v0.6.2"
+    "tag": "v0.7.0"
    },
    "requiere": [
     "vise"
@@ -5168,17 +5146,17 @@
    "descripcion": "Solo versiones larp. x3Console is a console inside the game: press F8 and it drops from the top of the screen, with the game's log and every mod's log live in their own colours, and a line for typing commands. It is one DLL: no script extend…",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-x3console-web-20261221152136.zip",
-   "sha": "73b20570d94321fff1cf4ea504d118494659e4bc30764e23e39146f399bd7324",
-   "tam": 272111,
-   "archivo": "mod-x3console-web-20261221152136.zip",
-   "fecha": "2026-12-21T15:21:38Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-x3console-web-20261222173820.zip",
+   "sha": "390ca3f42222ff49d64d9e732a0e0bca09878cdf2dbc0875bfb380acae557a44",
+   "tam": 273009,
+   "archivo": "mod-x3console-web-20261222173820.zip",
+   "fecha": "2026-12-22T17:38:22Z",
    "categoria": "Herramientas",
    "foto": "https://raw.githubusercontent.com/Alexr03/x3Console/main/docs/x3console-title.png",
    "origen": {
     "web": "https://portwatch-vi.xyz/mods/#x3console",
     "repo": "Alexr03/x3Console",
-    "tag": "v0.1.0"
+    "tag": "v0.1.1"
    },
    "pwCat": "Arreglos",
    "tecla": {
@@ -5219,22 +5197,23 @@
    "descripcion": "Solo versiones larp. Automatic lock-on for armed vehicles in GTA VI: the game's own reticle locks the vehicle you are looking at. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-viceredline-web-20261221152142.zip",
-   "sha": "b0c67b4bbfe8a96c82851a299b926e6de4f62884a177fc4e92f8f59fbd44bfa7",
-   "tam": 98205,
-   "archivo": "mod-viceredline-web-20261221152142.zip",
-   "fecha": "2026-12-21T15:21:43Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-viceredline-web-20261222173823.zip",
+   "sha": "f247260c2f221f74d1ec8c8ef9655f409c515a6f5148c5fc547490c9b4871fe4",
+   "tam": 98263,
+   "archivo": "mod-viceredline-web-20261222173823.zip",
+   "fecha": "2026-12-22T17:38:25Z",
    "categoria": "Varios",
    "foto": "https://raw.githubusercontent.com/paulohenriquekavasouza/viceredline/main/screenshots/lazer-lock-truck.png",
    "origen": {
     "web": "https://portwatch-vi.xyz/mods/#viceredline",
     "repo": "paulohenriquekavasouza/viceredline",
-    "tag": "v1.0.1-alpha"
+    "tag": "v1.0.2-alpha"
    },
    "requiere": [
     "kerosene"
    ],
-   "pwCat": "Otros"
+   "pwCat": "Otros",
+   "conVise": true
   },
   {
    "id": "indonesian-localization-untuk-gta-6-web",
@@ -5427,20 +5406,20 @@
    "id": "duomp-web",
    "alta": "2026-12-21T19:11:55+00:00",
    "nombre": "Duomp",
-   "descripcion": "Solo versiones larp. Play GTA 6 with a friend. Same world, both on your own PCs. You send them a code, they join, that's it. No port forwarding. Necesita Kerosene (se activa solo, trae ViceHook).",
+   "descripcion": "Solo versiones larp. Play GTA 6 with a friend. Same world, both on your own PCs. You send them a code, they join, that's it. No port forwarding. Up to 6 people fit in one game. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-duomp-web-20261221191152.zip",
-   "sha": "a92158d04b56403c62209c293d1bc15ee3770b78c0f71885e62e8542bb078505",
-   "tam": 12660096,
-   "archivo": "mod-duomp-web-20261221191152.zip",
-   "fecha": "2026-12-21T19:11:55Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-duomp-web-20261222173810.zip",
+   "sha": "49bb492c36866adeebf389d52ebe9b7a4d5c5fd33aa6ffd660af91c7efb316d8",
+   "tam": 13472553,
+   "archivo": "mod-duomp-web-20261222173810.zip",
+   "fecha": "2026-12-22T17:38:12Z",
    "categoria": "Varios",
    "foto": "https://raw.githubusercontent.com/Brody987/duomp/main/images/banner.png",
    "origen": {
     "web": "https://portwatch-vi.xyz/mods/#verity-online",
     "repo": "Brody987/duomp",
-    "tag": "v0.2.53"
+    "tag": "v0.3.9"
    },
    "requiere": [
     "kerosene"
@@ -5451,20 +5430,20 @@
    "id": "gta-vi-last-fm-web",
    "alta": "2026-12-21T19:11:57+00:00",
    "nombre": "GTA VI Last.fm",
-   "descripcion": "Solo versiones larp. Scrobble the songs you hear in GTA VI: in the car, on the headphones or on a radio nearby! You connect your account and change the settings in an app on the in-game phone The radio also shows how many scrobbles you have… Necesita VISE (se activa solo).",
+   "descripcion": "Solo versiones larp. Scrobble the songs you hear in GTA VI: in the car, on the headphones or on a radio nearby! You connect your account and change the settings in an app on the in-game phone When a song starts, it shows up for a few seconds… Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gta-vi-last-fm-web-20261221191155.zip",
-   "sha": "34004ebd828a7166c7bec35a9d999b6e303c418838b9de0b9af0503fd5174598",
-   "tam": 505973,
-   "archivo": "mod-gta-vi-last-fm-web-20261221191155.zip",
-   "fecha": "2026-12-21T19:11:57Z",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gta-vi-last-fm-web-20261222173814.zip",
+   "sha": "2ca862482198d5bf07af948c78ce3a24349a6647a4ba58edc153ae0ddab9ed8f",
+   "tam": 864618,
+   "archivo": "mod-gta-vi-last-fm-web-20261222173814.zip",
+   "fecha": "2026-12-22T17:38:15Z",
    "categoria": "Scripts",
    "foto": "https://raw.githubusercontent.com/dumpsabfuck/gta6-lastfm/main/images/icon.png",
    "origen": {
     "web": "https://portwatch-vi.xyz/mods/#gta-vi-last-fm",
     "repo": "dumpsabfuck/gta6-lastfm",
-    "tag": "v1.1.0"
+    "tag": "v1.2.0"
    },
    "requiere": [
     "vise"
@@ -5683,6 +5662,575 @@
     "kerosene"
    ],
    "conVise": true
+  },
+  {
+   "id": "audacity-6-modloader-web",
+   "alta": "2026-12-13T12:00:00Z",
+   "nombre": "Audacity 6 – Modloader",
+   "descripcion": "Solo versiones larp. Un cargador de mods y SDK de Rust para GTA VI. El cargador (a6modloader.dll) descubre paquetes de mods en modsa6<id>, los carga, impulsa su tick por fotograma, aísla fallos (panics y violaciones de acceso) y admite recar… Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-audacity-6-modloader-web-20261222164722.zip",
+   "sha": "daa882f2925d8a0956ca0ebad56b135d5baebe3d177f0d9afc8c50929f9b17d5",
+   "tam": 231095,
+   "archivo": "mod-audacity-6-modloader-web-20261222164722.zip",
+   "fecha": "2026-12-22T16:47:27Z",
+   "categoria": "Herramientas",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-964a6f15e215eee6e3008c1618b83824/photo-b89c47d2ee42a21514eb2860a547b663.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/audacity-6-modloader/",
+    "repo": "Audacity6L/Audacity-6-Modloader",
+    "tag": "v1.0.0"
+   },
+   "requiere": [
+    "kerosene"
+   ]
+  },
+  {
+   "id": "leonida-air-web",
+   "alta": "2026-12-22T12:00:00Z",
+   "nombre": "Leonida Air",
+   "descripcion": "Solo versiones larp. Vice City looks better from the cockpit. Now it pays, too. Necesita VISE (se activa solo).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-leonida-air-web-20261222165309.zip",
+   "sha": "6330c3935e59d38472eb750f73ebb2a89d84e66cf6eb83ff556f6ca29cc3303e",
+   "tam": 113349,
+   "archivo": "mod-leonida-air-web-20261222165309.zip",
+   "fecha": "2026-12-22T16:53:11Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-722/gallery-bb51a606d23ff66d008bbc539ce06b2c/photo-a735bb284e89cc2814cfb41e4028fa12.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/leonida-air/",
+    "repo": "ywsav/leonida-air",
+    "tag": "v0.8.6"
+   },
+   "requiere": [
+    "vise"
+   ]
+  },
+  {
+   "id": "fair-races-auto-web",
+   "alta": "2026-12-22T12:00:00Z",
+   "nombre": "Fair Races Auto",
+   "descripcion": "Solo versiones larp. Fair Races Auto switches Fair Races to Own Top Speed when you drive a registered personal vehicle, and to Player-relative when you drive a loaner or another unregistered vehicle. Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-fair-races-auto-web-20261222165314.zip",
+   "sha": "af8871268a15ad5ce39a2562f0d436a8ba9d62ab46098e15c60928ad9c2306ce",
+   "tam": 56792,
+   "archivo": "mod-fair-races-auto-web-20261222165314.zip",
+   "fecha": "2026-12-22T16:53:16Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1307/gallery-894520fb61138eced0f67f0f301e988e/photo-439f0dc8be58bcb4624a97a52f9a25bf.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/telecharger-fairracesauto-1-0-0-d-jeux-vodka-rdna-custom-fairracesauto-1-0-0-6mods-zip/",
+    "repo": "devilflippy/FairRacesAuto",
+    "tag": "v1.0.2"
+   },
+   "requiere": [
+    "kerosene"
+   ]
+  },
+  {
+   "id": "storm-chaser-web",
+   "alta": "2026-12-22T12:00:00Z",
+   "nombre": "Storm Chaser",
+   "descripcion": "Solo versiones larp. A storm-chasing mod for GTA VI single player, built on VISE. Hurricanes and (experimental) tornadoes form near you and drift across Leonida. Chase them, film them on your phone, stream them live to a chat that reacts to… Necesita VISE (se activa solo).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-storm-chaser-web-20261222165325.zip",
+   "sha": "fadfd4384a61c1c6943a51c5bbd3ab470091da6d121c41d3a2cca13d49f1e55c",
+   "tam": 2644881,
+   "archivo": "mod-storm-chaser-web-20261222165325.zip",
+   "fecha": "2026-12-22T16:53:27Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6112/gallery-7f3d5cd047346c526a1b8138ef8f95b0/photo-a7be4e5f94143a3a0adcd08aab4d1d0d.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/storm-chaser/",
+    "repo": "ANobody-59/Storm-Chaser",
+    "tag": "v1.0.0"
+   },
+   "requiere": [
+    "vise"
+   ]
+  },
+  {
+   "id": "stash-da-bags-vise-vicehook-web",
+   "alta": "2026-12-22T12:00:00Z",
+   "nombre": "Stash Da Bags [VISE & VICEHOOK]",
+   "descripcion": "Solo versiones larp. All my mods are also on GitHub: https://github.com/NaveeleaL/VItamins Necesita ViceMenu (se activa solo). Necesita VISE (se activa solo).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-stash-da-bags-vise-vicehook-web-20261222165330.zip",
+   "sha": "8893d2d15160364a0c8c89315632c65868e033d06d953887f08d09f119cf273c",
+   "tam": 22502,
+   "archivo": "mod-stash-da-bags-vise-vicehook-web-20261222165330.zip",
+   "fecha": "2026-12-22T16:53:32Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5744/gallery-7e24b8a1d6c4f6d635ab8bdefb2fe7f6/photo-505123810f1c30024a8d5fa316453343.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/stash-da-bags-vise-vicehook/",
+    "repo": "NaveeleaL/VItamins",
+    "tag": "merge-da-bags-v1.0.1"
+   },
+   "requiere": [
+    "vicemenu",
+    "vise"
+   ]
+  },
+  {
+   "id": "selector-web",
+   "alta": "2026-12-22T12:00:00Z",
+   "nombre": "SELECTOR",
+   "descripcion": "Solo versiones larp. Fire modes for automatic guns in GTA VI. Switch between full auto, three round burst and semi on any automatic.Hold your reload with an automatic out to switch. A tap still just reloads. Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-selector-web-20261222165353.zip",
+   "sha": "5d96c5205f6bda664567342010eee82f05abab9dad5ae3f33800ebb299c1b076",
+   "tam": 694672,
+   "archivo": "mod-selector-web-20261222165353.zip",
+   "fecha": "2026-12-22T16:53:56Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-548/gallery-99c04aa3f435821583b51e2a8f09b9a0/photo-54501941c1c9bacf38f0cf9d765db9b4.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/selector/",
+    "repo": "eyedeuh/SELECTOR",
+    "tag": "1.0.2"
+   },
+   "requiere": [
+    "kerosene"
+   ]
+  },
+  {
+   "id": "persistent-makeup-web",
+   "alta": "2026-12-22T12:00:00Z",
+   "nombre": "Persistent Makeup",
+   "descripcion": "Solo versiones larp. Nadar, sudar y pelear desgasta el maquillaje de Lucia, y lavarse o dormir lo elimina. Con este mod se mantiene, siempre fresco: Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-persistent-makeup-web-20261222165416.zip",
+   "sha": "a2ee959acd07420df9286c18e610bd58c23337b364547e07a6eadbcf25ca6b3d",
+   "tam": 88043,
+   "archivo": "mod-persistent-makeup-web-20261222165416.zip",
+   "fecha": "2026-12-22T16:54:18Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5444/gallery-3db50038ae03ee52af434391e2c84fda/photo-82b0869a87d3e6a8bf669c337e5c8cf4.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/persistent-makeup/",
+    "repo": "Vausito/persistent-makeup",
+    "tag": "v1.0.0"
+   },
+   "requiere": [
+    "kerosene"
+   ]
+  },
+  {
+   "id": "hideout-cooldown-reset-web",
+   "alta": "2026-12-22T12:00:00Z",
+   "nombre": "Hideout Cooldown Reset",
+   "descripcion": "Solo versiones larp. Inspecciona, personaliza y restablece los tiempos de reaparición de los escondites de bandas « Banda disuelta temporalmente » en GTA VI PC usando VISE. Necesita VISE (se activa solo).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-hideout-cooldown-reset-web-20261222165531.zip",
+   "sha": "f6a7983210ee548712c2ba14053e935252fcb9336d9aeb01ecfbdf4f4060c7ce",
+   "tam": 11631,
+   "archivo": "mod-hideout-cooldown-reset-web-20261222165531.zip",
+   "fecha": "2026-12-22T16:55:33Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5857/gallery-d051b3701a130b349b320b388bba3bbf/photo-6eb394d80180e2a1861289eb6dfad126.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/hideout-cooldown-reset/",
+    "repo": "koawaa/gta6-hideout-cooldown-reset",
+    "tag": "v2.0.0"
+   },
+   "requiere": [
+    "vise"
+   ]
+  },
+  {
+   "id": "more-saved-outfits-and-rename-web",
+   "alta": "2026-12-22T12:00:00Z",
+   "nombre": "More Saved Outfits and Rename",
+   "descripcion": "Solo versiones larp. The wardrobe only holds 10 saved outfits per character, and RENAME only offers a list of ready-made names. This mod fixes both: Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-more-saved-outfits-and-rename-web-20261222170356.zip",
+   "sha": "1a06805f5e918e201ca531fefc7cb23a83b5a12a0ebd5433aba9dd70b90faa41",
+   "tam": 138608,
+   "archivo": "mod-more-saved-outfits-and-rename-web-20261222170356.zip",
+   "fecha": "2026-12-22T17:03:57Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5444/gallery-26b072fa82ec71c43785f30c4855e1a4/photo-7e55cc6324dbe5b7e3d60606e353e253.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/more-saved-outfits-and-rename/",
+    "repo": "Vausito/more-saved-outfits-and-rename",
+    "tag": "v1.0.1"
+   },
+   "requiere": [
+    "kerosene"
+   ]
+  },
+  {
+   "id": "gta-vi-better-vitals-web",
+   "alta": "2026-12-22T12:00:00Z",
+   "nombre": "GTA VI Better Vitals",
+   "descripcion": "Solo versiones larp. Un HUD compacto de signos vitales inspirado en GTA V que reúne salud, resistencia y concentración bajo el minimapa. Diseñado para sentirse como una parte natural del Modo Historia en lugar de una superposición independie… Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-gta-vi-better-vitals-web-20261222170740.zip",
+   "sha": "fb4ba29abe9d205bb4b7959bef280cb31eb9592a8815d0f87daeb44214b290b8",
+   "tam": 555483,
+   "archivo": "mod-gta-vi-better-vitals-web-20261222170740.zip",
+   "fecha": "2026-12-22T17:07:42Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5762/gallery-8671878e9ca75e5ef4617bf3a8c7582f/photo-2bc0d4cae26b65546b5dcef7563d4fc2.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/gta-vi-better-vitals/",
+    "repo": "SalimLabz/GTA-VI-Better-Vitals",
+    "tag": "v2.0.0"
+   },
+   "requiere": [
+    "kerosene"
+   ]
+  },
+  {
+   "id": "pet-menu-web",
+   "alta": "2026-12-17T12:00:00Z",
+   "nombre": "Pet Menu",
+   "descripcion": "Solo versiones larp. Menú de mascotas para ViceHook Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-pet-menu-web-20261222172919.zip",
+   "sha": "0911694fb57ec8c05fc782e1b35a1088c757651f11f857ef9473afa741fbf235",
+   "tam": 132863,
+   "archivo": "mod-pet-menu-web-20261222172919.zip",
+   "fecha": "2026-12-22T17:29:21Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-e3fc034922d42a529451f7661dfe0915/photo-8a647472414291c2b3af0ff46002ecc2.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/pet-menu/",
+    "repo": "donsmods-gta6/petmenu",
+    "tag": "v3.1"
+   },
+   "requiere": [
+    "kerosene"
+   ],
+   "conVise": true,
+   "tambien": [
+    "Menús"
+   ]
+  },
+  {
+   "id": "vi-radio-apple-music-edition-web",
+   "alta": "2026-12-14T12:00:00Z",
+   "nombre": "VI Radio – Apple Music Edition",
+   "descripcion": "Solo versiones larp. Este proyecto adapta el mod de radio de código abierto de GTA VI de c4k3ss para usar Apple Music para Windows mientras conserva el motor de radio original. Los controles de sesión de Apple Music y la captura de audio del… Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-vi-radio-apple-music-edition-web-20261222173053.zip",
+   "sha": "8844ce167d73303d5a4fbec0316cc9d12740f240cf1ce8af9f446436a7d42df1",
+   "tam": 500679,
+   "archivo": "mod-vi-radio-apple-music-edition-web-20261222173053.zip",
+   "fecha": "2026-12-22T17:30:55Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-08afdcbd172bff7770ed7b042ffb6597/photo-d4e6e7b18aca8c55109edaa0584083d7.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/vi-radio-apple-music-edition/",
+    "repo": "Emerydomic/VI-Radio-Apple-Music",
+    "tag": "apple-v0.3.3"
+   },
+   "requiere": [
+    "kerosene"
+   ]
+  },
+  {
+   "id": "meritline-achievement-experience-on-pc-web",
+   "alta": "2026-12-13T12:00:00Z",
+   "nombre": "Meritline – Achievement experience on PC",
+   "descripcion": "Solo versiones larp. Una superposición de logros nativa y ligera para entornos de ejecución no oficiales de GTA VI en PC, diseñada para restaurar en PC la experiencia de logros de consola.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-meritline-achievement-experience-on-pc-web-20261222173210.zip",
+   "sha": "9042dde107867b60c87483df67eece7225eebbb75bf54a327298a34d71e42801",
+   "tam": 15244308,
+   "archivo": "mod-meritline-achievement-experience-on-pc-web-20261222173210.zip",
+   "fecha": "2026-12-22T17:32:12Z",
+   "categoria": "Scripts",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-2832f7c0e9b0f943094f6926ce2891ed/photo-1e16bd0e6ad4cd3d2f3906e26796ec54.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/meritline-achievement-experience-on-pc/",
+    "repo": "iamdopamine/Meritline",
+    "tag": "v1.7.0"
+   }
+  },
+  {
+   "id": "car-slots-phone-app-to-save-vehicles-web",
+   "alta": "2026-12-22T12:00:00Z",
+   "nombre": "Car Slots (phone app to save vehicles)",
+   "descripcion": "Solo versiones larp. Keep up to 100 extra vehicles in GTA VI Story Mode without buying another garage. Open Car Slots on the in-game phone to save your current ride, request a delivery or put a vehicle away. Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-car-slots-phone-app-to-save-vehicles-web-20261222173542.zip",
+   "sha": "2732bc7b5e1ff77de6a5b015a7bfbabe85f2252bb44352252e811fcbef57df06",
+   "tam": 281624,
+   "archivo": "mod-car-slots-phone-app-to-save-vehicles-web-20261222173542.zip",
+   "fecha": "2026-12-22T17:35:43Z",
+   "categoria": "Varios",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6153/gallery-fcf8b1fb579e28e4214dc049451840b5/photo-7fec89a272b71b8e87ace1753dd51cea.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/car-slots-phone-app-to-save-vehicles/",
+    "repo": "Megavigore33/CarSlots",
+    "tag": "v0.6.1"
+   },
+   "requiere": [
+    "kerosene"
+   ],
+   "conVise": true
+  },
+  {
+   "id": "pronerestored-vi-web",
+   "alta": "2026-12-21T12:00:00Z",
+   "nombre": "ProneRestored-VI",
+   "descripcion": "Solo versiones larp. Go prone in GTA VI, crawl, aim, shoot and reload while lying down. Necesita VISE (se activa solo).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-pronerestored-vi-web-20261222173612.zip",
+   "sha": "64adb7bf0f530e51d1659e4dfed5bd413d4f67340a1873b5969ab955b856b185",
+   "tam": 104779,
+   "archivo": "mod-pronerestored-vi-web-20261222173612.zip",
+   "fecha": "2026-12-22T17:36:14Z",
+   "categoria": "Varios",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2378/gallery-ae5eeaad8aa027c9c3bfd93761389d31/photo-2d7ed5e3d74c91329d62a4217f879111.webp",
+   "origen": {
+    "web": "https://gta6-mods.fr/es/pronerestored-vi/",
+    "repo": "ItsReaperGirl/ProneRestored-VI",
+    "tag": "v0.1.0"
+   },
+   "requiere": [
+    "vise"
+   ]
+  },
+  {
+   "id": "zqsd-vi-safebinds-web",
+   "alta": "2026-12-22T17:37:32+00:00",
+   "nombre": "ZQSD VI | SafeBinds",
+   "descripcion": "Solo versiones larp. ZQSD VI | SafeBinds est une petite boîte à outils Windows qui garde une seule disposition AZERTY (ZQSD) pour tous tes forks GTA 6, présents et futurs — avec sauvegarde automatique .bak avant chaque écriture et synchronis… ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-zqsd-vi-safebinds-web-20261222173730.zip",
+   "sha": "60a1f1f22755e9fbf512131191953f310645916e3aeb841dc6db1e89050eb0e3",
+   "tam": 139747,
+   "archivo": "mod-zqsd-vi-safebinds-web-20261222173730.zip",
+   "fecha": "2026-12-22T17:37:32Z",
+   "categoria": "Varios",
+   "foto": "https://raw.githubusercontent.com/avalondrey/touches-azerty-gta6/main/docs/banner.png",
+   "origen": {
+    "web": "https://portwatch-vi.xyz/mods/#zqsd-vi-safebinds",
+    "repo": "avalondrey/touches-azerty-gta6",
+    "tag": "v1.0.0"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/Touches-AZERTY-v1-0-0/Appliquer-Touches.cmd"
+   },
+   "pwCat": "Otros"
+  },
+  {
+   "id": "tempo-slow-down-time-web",
+   "alta": "2026-12-22T17:37:35+00:00",
+   "nombre": "Tempo | Slow down time",
+   "descripcion": "Solo versiones larp. Tempo adds a slow-motion pill to the Quick Select wheel in story mode. One dose slows game time to 35% for 45 seconds. The heartbeat and red pulse hold at 50 BPM for 30 seconds, then build to 150 BPM over the final 15 se… Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-tempo-slow-down-time-web-20261222173733.zip",
+   "sha": "a11a4c78193075547a434595e2be7581df9aaab1ddaf1392286de46d8a51b49c",
+   "tam": 136160,
+   "archivo": "mod-tempo-slow-down-time-web-20261222173733.zip",
+   "fecha": "2026-12-22T17:37:35Z",
+   "categoria": "Scripts",
+   "foto": "https://github.com/user-attachments/assets/07d91cec-444d-4243-9c8f-deeb43b0f02a",
+   "origen": {
+    "web": "https://portwatch-vi.xyz/mods/#tempo-slow-down-time",
+    "repo": "KingofKFCJamal/Tempo-GTA6",
+    "tag": "v1.0.0"
+   },
+   "requiere": [
+    "kerosene"
+   ],
+   "conVise": true,
+   "pwCat": "Diversión"
+  },
+  {
+   "id": "tidefm-web",
+   "alta": "2026-12-22T17:37:40+00:00",
+   "nombre": "TideFM",
+   "descripcion": "Solo versiones larp. Tide FM · 潮汐电台 把自己的歌单带进 GTA VI 故事模式。从电台轮盘选中你的台名，上车就能听。 Necesita VISE (se activa solo).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-tidefm-web-20261222173737.zip",
+   "sha": "967f7126dbfb715a896100549c44461e1ee087617c63e2c7382792ae4aebc9a0",
+   "tam": 4150492,
+   "archivo": "mod-tidefm-web-20261222173737.zip",
+   "fecha": "2026-12-22T17:37:40Z",
+   "categoria": "Varios",
+   "foto": "https://raw.githubusercontent.com/OokouikoO224/TideFM/main/docs/images/studio.png",
+   "origen": {
+    "web": "https://portwatch-vi.xyz/mods/#tidefm",
+    "repo": "OokouikoO224/TideFM",
+    "tag": "v0.3.3"
+   },
+   "requiere": [
+    "vise"
+   ],
+   "pwCat": "Otros"
+  },
+  {
+   "id": "meth-distribution-walter-white-mod-web",
+   "alta": "2026-12-22T17:37:42+00:00",
+   "nombre": "Meth Distribution | Walter White Mod",
+   "descripcion": "Solo versiones larp. v1.0.1 | GTA6 story mode | Windows x64 | ViceHook 0.16.0 Necesita Kerosene (se activa solo, trae ViceHook).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-meth-distribution-walter-white-mod-web-20261222173741.zip",
+   "sha": "8d0925e1297ae4e56f0497e12a4b7b29e8dcabb9bb31af02f0359ccfafc9c5dd",
+   "tam": 311907,
+   "archivo": "mod-meth-distribution-walter-white-mod-web-20261222173741.zip",
+   "fecha": "2026-12-22T17:37:42Z",
+   "categoria": "Scripts",
+   "foto": "https://github.com/user-attachments/assets/d4bb5d27-3023-43b2-9275-91739b9a2ad3",
+   "origen": {
+    "web": "https://portwatch-vi.xyz/mods/#meth-distribution-walter-white-mod",
+    "repo": "KingofKFCJamal/MethDistribution-GTA6",
+    "tag": "v1.0.1"
+   },
+   "requiere": [
+    "kerosene"
+   ],
+   "conVise": true,
+   "pwCat": "Diversión"
+  },
+  {
+   "id": "superman-gtavi-web",
+   "alta": "2026-12-22T17:37:52+00:00",
+   "nombre": "Superman GTAVI",
+   "descripcion": "Solo versiones larp. A Superman mod for Grand Theft Auto VI. Single player only. Necesita Kerosene (se activa solo, trae ViceHook). Necesita ViceMenu (se activa solo). Necesita VISE (se activa solo).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-superman-gtavi-web-20261222173744.zip",
+   "sha": "4e186d232753e4723a2bc7c267df29597617f6a38f62d683228569fbb3aabb5c",
+   "tam": 8377726,
+   "archivo": "mod-superman-gtavi-web-20261222173744.zip",
+   "fecha": "2026-12-22T17:37:52Z",
+   "categoria": "Scripts",
+   "foto": "https://avatars.githubusercontent.com/u/342826710?v=4",
+   "origen": {
+    "web": "https://portwatch-vi.xyz/mods/#superman-gtavi",
+    "repo": "iDannyMZ/Superman-GTA6",
+    "tag": "v1.0.1"
+   },
+   "requiere": [
+    "kerosene",
+    "vicemenu",
+    "vise"
+   ],
+   "pwCat": "Diversión"
+  },
+  {
+   "id": "clerk-shop-web",
+   "alta": "2026-12-22T17:37:54+00:00",
+   "nombre": "Clerk Shop",
+   "descripcion": "Solo versiones larp. Buy everything a clothing store sells from one spot: the clerk. Necesita VISE (se activa solo).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-clerk-shop-web-20261222173753.zip",
+   "sha": "f6d835fa0636d3b50dc7ca8bc8e0c8654d7405416fb2fdc8147f026ba7ae36d9",
+   "tam": 137969,
+   "archivo": "mod-clerk-shop-web-20261222173753.zip",
+   "fecha": "2026-12-22T17:37:54Z",
+   "categoria": "Varios",
+   "foto": "https://avatars.githubusercontent.com/u/362597549?v=4",
+   "origen": {
+    "web": "https://portwatch-vi.xyz/mods/#clerk-shop",
+    "repo": "majiclama97531-creator/clerk-shop",
+    "tag": "v0.7.0"
+   },
+   "requiere": [
+    "vise"
+   ],
+   "pwCat": "Otros"
+  },
+  {
+   "id": "individual-accessories-web",
+   "alta": "2026-12-22T17:37:57+00:00",
+   "nombre": "Individual Accessories",
+   "descripcion": "Solo versiones larp. Requires VISE (VI Script Extender). Install and enable VISE before launching the mod. Necesita VISE (se activa solo).",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-individual-accessories-web-20261222173755.zip",
+   "sha": "d8e88e9149c935a74a313743fe478f67ed39366b25aedad5df2e0c5d48680498",
+   "tam": 104365,
+   "archivo": "mod-individual-accessories-web-20261222173755.zip",
+   "fecha": "2026-12-22T17:37:57Z",
+   "categoria": "Scripts",
+   "foto": "https://avatars.githubusercontent.com/u/254362624?v=4",
+   "origen": {
+    "web": "https://portwatch-vi.xyz/mods/#individual-accessories",
+    "repo": "amatheusrrrf-wq/Individual-Accessories",
+    "tag": "v1.1.0"
+   },
+   "requiere": [
+    "vise"
+   ],
+   "pwCat": "Diversión"
+  },
+  {
+   "id": "sporting-cp-2026-2027-kit-collection-web",
+   "alta": "2026-12-22T17:38:03+00:00",
+   "nombre": "Sporting CP 2026/2027 kit collection",
+   "descripcion": "Solo versiones larp. Wear the colours of Sporting CP in Vice City — for both Jason (JASON 7) and Lucia (LUCIA 7). ⚠ Trae su propio instalador: al activarlo se abre su carpeta; pásalo tú si te fías del autor.",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-sporting-cp-2026-2027-kit-collection-web-20261222173759.zip",
+   "sha": "9252cec8164da69ab284327b4de0e7bdc0074be1327a163f6ede5cf053ee7238",
+   "tam": 9389079,
+   "archivo": "mod-sporting-cp-2026-2027-kit-collection-web-20261222173759.zip",
+   "fecha": "2026-12-22T17:38:03Z",
+   "categoria": "Varios",
+   "foto": "https://raw.githubusercontent.com/fafladino2745/sporting-cp-26-27-jerseys-gtavi/main/previews/jason_3d_sheet.png",
+   "origen": {
+    "web": "https://portwatch-vi.xyz/mods/#sporting-cp-2026-2027-kit-collection",
+    "repo": "fafladino2745/sporting-cp-26-27-jerseys-gtavi",
+    "tag": "v1.0"
+   },
+   "instalador": true,
+   "alActivar": {
+    "texto": "⚠ Este mod trae su propio instalador. El launcher lo baja pero no lo ejecuta.\n\nSi te fías del autor, cierra el juego y dale doble clic al archivo marcado; sigue sus pasos.",
+    "abrir": "instaladores/SportingCP_26-27_Jerseys_v1-0/Setup.cmd"
+   },
+   "pwCat": "Otros"
+  },
+  {
+   "id": "removestore-web",
+   "alta": "2026-12-22T17:38:07+00:00",
+   "nombre": "RemoveStore",
+   "descripcion": "Solo versiones larp. Mod for GTA 6 that removes the store button in the pause menu",
+   "destino": "motor",
+   "activo": true,
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-removestore-web-20261222173805.zip",
+   "sha": "0612b7b4a0b8b87a741be56ce6551eb048ef98f4d810d8abc734e6ccc1e1aab2",
+   "tam": 92153,
+   "archivo": "mod-removestore-web-20261222173805.zip",
+   "fecha": "2026-12-22T17:38:07Z",
+   "categoria": "Varios",
+   "foto": "https://avatars.githubusercontent.com/u/51893650?v=4",
+   "origen": {
+    "web": "https://portwatch-vi.xyz/mods/#removestore",
+    "repo": "Parkeriscoo/RemoveStore",
+    "tag": "release"
+   },
+   "pwCat": "Otros"
   }
  ],
  "viper": {
@@ -7091,24 +7639,24 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "jason-as-kodak-black-pag",
-   "nombre": "Jason as Kodak Black",
-   "descripcion": "Juega como Kodak Black durante todo el juego. Jason lleva su cara, cuerpo, pelo y ropa, pero por debajo sigue siendo Jason, con las mismas animaciones, teléfono y progreso de la historia. Esto no es un intercambio de modelo, y está diseñado para evitar los pro…",
+   "id": "the-punisher-armor-vest-pag",
+   "nombre": "The Punisher Armor Vest",
+   "descripcion": "A black armour vest with a worn white Punisher skull for Jason. Pick it in the item wheel, like any other vest.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/jason-as-kodak-black/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1934/gallery-82cdc044e01d1f27f5900df425b813ac/photo-c90a15fd2358ff0d7669365862aacb7d.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/the-punisher-armor-vest/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1757/gallery-a2bc6b5c6da12d92408b69ee07f9a908/photo-2c0fb93c096743ff08e6561ccbf7838e.webp",
+   "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)",
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "cptntrainer-worldeditor-mod-menu-pag",
-   "nombre": "CptnTrainer – WorldEditor / Mod Menu",
-   "descripcion": "Me alegra compartir que el Modo Editor de CptnTrainer para GTA VI está listo para pruebas públicas: un editor de objetos completo dentro del juego que funciona en el juego real, sin necesidad de herramientas externas.",
+   "id": "checking-out-chapter-2-safehouse-r-pag",
+   "nombre": "Checking Out – Chapter 2 Safehouse Restored (Starlet Motel)",
+   "descripcion": "Brings the Starlet Motel safehouse back to life after it gets boarded up at the end of Chapter 2.",
    "categoria": "Mapas",
-   "pagina": "https://gta6-mods.fr/es/cptntrainer/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-412/gallery-069b755498cb17721a9d7eb965c07f81/photo-8c70d77a44be7af4d5351e295db6be7d.webp",
+   "pagina": "https://gta6-mods.fr/es/checking-out-chapter-2-safehouse-restored-starlet-motel/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-12424795de230e39cfc25dde7936bb96/photo-5d2a240a4ad19986021e95a3cbb2f8c6.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-15T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
    "id": "lamborghini-aventador-police-skin-pag",
@@ -7121,34 +7669,34 @@
    "muestra": true
   },
   {
-   "id": "the-void-sentry-pag",
-   "nombre": "The Void (Sentry)",
-   "descripcion": "« ¿Por qué obedecería un dios órdenes de alguien? »",
+   "id": "automatic-first-person-vehicle-cam-pag",
+   "nombre": "Automatic First-Person Vehicle Camera",
+   "descripcion": "Automatically switches the camera when entering and exiting vehicles. The plugin sends the game’s F7 camera-toggle key on each transition, giving you first-person view in vehicles and third-person view on foot when your camera starts in third person. Make sure…",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/the-void-sentry/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1982/gallery-3725132f145a1379a1f449ffc441e7c1/photo-0174708da8e1586f10cd4d09a360714d.webp",
+   "pagina": "https://gta6-mods.fr/es/automatic-first-person-vehicle-camera/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6103/gallery-60fd6692f001dc3f4974c274ca29065e/photo-94241f33d85ebb727d3013a34e25685d.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "simple-screenshot-pag",
-   "nombre": "Simple screenshot",
-   "descripcion": "ScreenshotP — Capturas de pantalla instantáneas en el juego con una sola tecla",
+   "id": "gta-6-mod-team-11-claude-agents-fo-pag",
+   "nombre": "GTA 6 Mod Team – 11 Claude agents for making mods",
+   "descripcion": "A ready-made team of 11 AI agents for Claude Code (and the Claude app’s Cowork) that helps you build your own GTA 6 script mods, even if you’ve never coded before. Describe your idea and the team plans it, writes the code, reviews it and guides you through tes…",
    "categoria": "Varios",
-   "pagina": "https://gta6-mods.fr/es/simple-screenshot/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-622/gallery-cc3264a940c157bdc4dc95a671e728ad/photo-f6f21f05ee954210da1e45752c132c8f.webp",
+   "pagina": "https://gta6-mods.fr/es/gta-6-mod-team-11-claude-agents-for-making-mods/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6047/gallery-714d905cc455505ac8eac6165e97318f/photo-9a75c5acb90a4eb336923c7c51998d6a.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "addon-peugeot-205-t16-evolution-2-pag",
-   "nombre": "[Addon] Peugeot 205 T16 Evolution 2",
-   "descripcion": "🚗 Peugeot 205 T16 Evo 2 (Add-On) para GTA VI",
+   "id": "celta-2014-pag",
+   "nombre": "CELTA 2014",
+   "descripcion": "vehicle replaces the Akane car in GTA 6",
    "categoria": "Vehículos",
-   "pagina": "https://gta6-mods.fr/es/addons-peugeot-205-t16-evolution-2/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4674/gallery-2053f0c1d231279329a13fc6bef2ac44/photo-53d62383cda08445b5b20b3e06d1a1e7.webp",
+   "pagina": "https://gta6-mods.fr/es/celta-2014/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5915/gallery-e309fca2e411f928cb3168779a0e35ac/photo-c41278fbe438397ac624105af4aec025.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-20T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
    "id": "ultimate-unlocker-pag",
@@ -7184,15 +7732,15 @@
    "alta": "2026-12-19T20:52:57.321Z"
   },
   {
-   "id": "trainingrate-pag",
-   "nombre": "TrainingRate",
-   "descripcion": "GTA VI 1.0.2.1 (Xbox Series) · VODKA native mod · 训练属性倍率 / 不衰退开关 Progress multipliers & optional Strength/Cardio no-decay toggle",
+   "id": "nmodmenu-pag",
+   "nombre": "nModMenu",
+   "descripcion": "nModMenu Customize your character, build a garage and direct your own scenes in Grand Theft Auto VI story mode.",
    "categoria": "Menús",
-   "pagina": "https://github.com/huanyu-QAQ/TrainingRate",
-   "foto": "https://avatars.githubusercontent.com/u/172453970?v=4",
+   "pagina": "https://github.com/33noah3/nModMenu",
+   "foto": "https://raw.githubusercontent.com/33noah3/nModMenu/main/docs/screenshots/banner.jpg",
    "motivo": "trae un cargador que choca con otros mods",
    "web": "portwatch",
-   "alta": "2026-12-20T04:13:59.876Z"
+   "alta": "2026-12-21T23:12:17.883Z"
   },
   {
    "id": "vimp-gtavi-multiplayer-pag",
@@ -7247,54 +7795,54 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "fat-asf-pag",
-   "nombre": "Fat ASF",
-   "descripcion": "FAT ASF — Beta 0.5.0 🍔Jason and Lucia, XXL edition. A GTA VI mod",
+   "id": "tommy-vercetti-pag",
+   "nombre": "Tommy Vercetti",
+   "descripcion": "A very cool mod that brings Tommy back to Vice City.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/fat-asf/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1236/gallery-e9978fe0b980611af468a1c8b9557b84/photo-a7bb9b62b60da5bf27d38e6cdf33fc77.webp",
+   "pagina": "https://gta6-mods.fr/es/tommy-vercetti/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2213/gallery-345c7e43c159d90adb174132830bd0d3/photo-c7e59527724a1e6bf65d595171e3fa29.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "real-places-pag",
-   "nombre": "Real Places",
-   "descripcion": "¡Juega a GTA VI con los nombres reales de Florida en tu mapa! Vice City pasa a ser Miami, Leonida pasa a ser Florida, el condado de Vice-Dale pasa a ser el condado de Miami-Dade, y mucho más.",
+   "id": "cptntrainer-worldeditor-mod-menu-pag",
+   "nombre": "CptnTrainer – WorldEditor / Mod Menu",
+   "descripcion": "Me alegra compartir que el Modo Editor de CptnTrainer para GTA VI está listo para pruebas públicas: un editor de objetos completo dentro del juego que funciona en el juego real, sin necesidad de herramientas externas.",
    "categoria": "Mapas",
-   "pagina": "https://gta6-mods.fr/es/real-places/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-893/gallery-d5749eb40cf454a0fc5e9b3be471c055/photo-6b35ab8f4960d272afd4b5c406c8dafc.webp",
-   "motivo": "no trae ningún .asi, .dll ni script",
-   "alta": "2026-12-14T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/cptntrainer/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-412/gallery-069b755498cb17721a9d7eb965c07f81/photo-8c70d77a44be7af4d5351e295db6be7d.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-15T12:00:00Z"
   },
   {
-   "id": "tournament-fishing-pag",
-   "nombre": "Tournament Fishing",
-   "descripcion": "Leonida Bass & Bay Fishing Tournaments (GTA VI / VISE)Turn Leonida’s lakes and bays into high-stakes competitive fishing derbies. Walk up to any of the four custom tournament pins on the map, step into the glowing blue ring, put your buy-in on the line, and li…",
+   "id": "chance-encounter-vagabond-pag",
+   "nombre": "Chance encounter: vagabond",
+   "descripcion": "A small story encounter for the Keys. An old beggar sits against the wall of the Key Lento Mini-Mart with a paper cup next to him. Get close and he stands up, walks over and tells Jason a secret: he was made by an AI. Then you choose how to answer, and he does…",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/tournament-fishing/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-622/gallery-61de938b078ada9ddd5ba42e7e6a0375/photo-30a7645615c0c9a4f83448aa301dbf50.webp",
+   "pagina": "https://gta6-mods.fr/es/chance-encounter-vagabond/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6047/gallery-055a77384a59342d8247ce2a19e65fbb/photo-dfd777c2d82f5c59b2ace9f2c95aa9b9.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "simple-indoor-sprint-pag",
-   "nombre": "Simple Indoor Sprint",
-   "descripcion": "Te permite correr en interiores",
+   "id": "fully-clean-save-files-selective-n-pag",
+   "nombre": "FULLY CLEAN Save Files / Selective – NONE side missions and ",
+   "descripcion": "Fully Clean Save Files for GTA 6",
    "categoria": "Varios",
-   "pagina": "https://gta6-mods.fr/es/simple-indoor-sprint/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4923/gallery-103bf6cc001b764807c59d9a273fd7cb/photo-bc7262126a12ba8c4dd4259a696eaeb3.webp",
+   "pagina": "https://gta6-mods.fr/es/fully-clean-save-files-selective-none-side-missions-and-encounters/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6024/gallery-93fb6704800d06e3da1b89dac770562e/photo-10a91a44ec4765e97fe6bd506574b30b.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-20T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "addon-volkswagen-golf-mk1-gti-1983-pag",
-   "nombre": "[Addon] Volkswagen Golf MK1 GTI 1983",
-   "descripcion": "🚗 Volkswagen Golf GTI Mk1 1983 (Complemento) para GTA VI",
+   "id": "gta-vi-real-vehicles-pack-157-vehi-pag",
+   "nombre": "GTA VI Real Vehicles Pack (157 Vehicles)",
+   "descripcion": "An experimental, work-in-progress 157 real-world vehicle replacement pack for GTA VI running on Vodka via OpenSix Lite + Kerosene (with custom private rims, converted lighting/glass/interiors, and the BMW M5 E60 V10 audio swap).",
    "categoria": "Vehículos",
-   "pagina": "https://gta6-mods.fr/es/addon-volkswagen-golf-mk1-gti-1983/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4674/gallery-807beed51dbe883dcf162c976aad80d2/photo-3e2813523bd876c070c03d345fd609ed.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-20T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/gta-vi-real-vehicles-pack-157-vehicles/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-09bdda3a4737ac2a6fae1596d82d0307/photo-ed806363b93c4e364cb46504cf1dc235.webp",
+   "motivo": "trae un cargador que choca con otros mods",
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
    "id": "dirty-money-pag",
@@ -7319,15 +7867,15 @@
    "alta": "2026-12-18T06:44:31.144Z"
   },
   {
-   "id": "app-dock-pag",
-   "nombre": "App Dock",
-   "descripcion": "App Dock puts compatible mod apps behind one Apps tile on the in-game phone. Open the tile and use the D-pad and A to launch an app. B returns to the phone home screen.",
+   "id": "trainingrate-pag",
+   "nombre": "TrainingRate",
+   "descripcion": "GTA VI 1.0.2.1 (Xbox Series) · VODKA native mod · 训练属性倍率 / 不衰退开关 Progress multipliers & optional Strength/Cardio no-decay toggle",
    "categoria": "Menús",
-   "pagina": "https://github.com/alladeen321123/app-dock",
-   "foto": "https://avatars.githubusercontent.com/u/360527942?v=4",
+   "pagina": "https://github.com/huanyu-QAQ/TrainingRate",
+   "foto": "https://avatars.githubusercontent.com/u/172453970?v=4",
    "motivo": "trae un cargador que choca con otros mods",
    "web": "portwatch",
-   "alta": "2026-12-19T23:27:07.828Z"
+   "alta": "2026-12-20T04:13:59.876Z"
   },
   {
    "id": "6mp-smp-launcher-pag",
@@ -7372,44 +7920,54 @@
    "alta": "2026-12-19T12:00:00Z"
   },
   {
-   "id": "football-shirts-pack-inter-miami-r-pag",
-   "nombre": "Football Shirts Pack – Inter Miami, Real Madrid, Barcelona &",
-   "descripcion": "Four football shirts for Jason and Lucia, with their name and number 10 on the back: Real Madrid, FC Barcelona, Malaga CF and Inter Miami.",
+   "id": "harley-quinn-gta-vi-pag",
+   "nombre": "HARLEY QUINN GTA VI",
+   "descripcion": "The mod that turns the character into Harley Quinn offers full playability and uses GTA VI’s own physics. Please share your thoughts on this mod – thank you! Made by ALIRAHIMI.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/football-shirts-pack-inter-miami-real-madrid-barcelona-malaga-jason-lucia/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4633/gallery-3fdfad18fd93c244c3372ebd2bae6241/photo-a0523e83d434ada96fd13f60da72e7ca.webp",
+   "pagina": "https://gta6-mods.fr/es/harley-quinn-gta-vi/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2213/gallery-f383af487b33cda6c42548f88375a86e/photo-899b60c178ea3763f3626dc16fa1bc8b.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "bounty-hunters-persistent-rdr2-sty-pag",
-   "nombre": "Bounty Hunters — Persistent RDR2-style bounties",
-   "descripcion": "Descargar Bounty Hunters 1.0.0 e instalar con Reworld · ZIP de la versión original",
+   "id": "real-places-pag",
+   "nombre": "Real Places",
+   "descripcion": "¡Juega a GTA VI con los nombres reales de Florida en tu mapa! Vice City pasa a ser Miami, Leonida pasa a ser Florida, el condado de Vice-Dale pasa a ser el condado de Miami-Dade, y mucho más.",
+   "categoria": "Mapas",
+   "pagina": "https://gta6-mods.fr/es/real-places/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-893/gallery-d5749eb40cf454a0fc5e9b3be471c055/photo-6b35ab8f4960d272afd4b5c406c8dafc.webp",
+   "motivo": "no trae ningún .asi, .dll ni script",
+   "alta": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "protocol-burnout-ffb-wheel-control-pag",
+   "nombre": "Protocol: Burnout – FFB Wheel Control",
+   "descripcion": "Protocol: Burnout brings a more immersive driving experience to GTA VI with advanced Force Feedback, full steering wheel support, realistic transmissions, and customizable vehicle controls.",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/bounty-hunters-persistent-rdr2-style-bounties/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5681/gallery-c17180bdd8be235fd17b198c463317cd/photo-6bd37f5d7b1e757ed40e0e3ab317a328.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/protocol-burnout-ffb-wheel-control/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2828/gallery-faa3a38abf9583d9f0f8eeef5f1c08f7/photo-8c3c7d4e6d646dc803fb28334bbfdd3a.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "vichievements-xbox-achievements-in-pag",
-   "nombre": "Vichievements – Xbox Achievements In-Game",
-   "descripcion": "Vichievements trae los 55 logros de Xbox (1.000 Gamerscore) al juego para la compilación 1.0.2.1 de Xbox Series jugada en PC a través de VODKA. Bajo una capa de compatibilidad no hay cuenta de Xbox, así que nada registra tus logros. Vichievements los guarda po…",
+   "id": "viscord-discord-rich-presence-engl-pag",
+   "nombre": "Viscord – Discord Rich Presence (English + Official GTA VI L",
+   "descripcion": "English preconfigured edition of Viscord (v0.2.0) that displays « Playing Grand Theft Auto VI » with the official Xbox cover art on your Discord profile — plug and play, no extra Discord setup required.",
    "categoria": "Varios",
-   "pagina": "https://gta6-mods.fr/es/vichievements-xbox-achievements-in-game/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3114/gallery-4dd89e008b222215f581d3136dae2a85/photo-24ac2158269df97c3517afc6f132820a.webp",
+   "pagina": "https://gta6-mods.fr/es/viscord-discord-rich-presence-english-official-gta-vi-logo/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5982/gallery-6bfd11b3bb72ed47a2e6f307da2f189a/photo-ec0be40ca397faee4905916998fcad65.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-20T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "addon-lancia-delta-s4-pag",
-   "nombre": "[Addon] Lancia Delta S4",
-   "descripcion": "🚗 Lancia Delta S4 (Complemento) para GTA VI",
+   "id": "trailblazer-pmesp-pag",
+   "nombre": "TRAILBLAZER PMESP",
+   "descripcion": "fully functional PMESP vehicle.",
    "categoria": "Vehículos",
-   "pagina": "https://gta6-mods.fr/es/addon-lancia-delta-s4/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4674/gallery-aadeb8291a9703ec8ee36c11cf3f3dbf/photo-62e6330e7a71172111235b4bd84b91db.webp",
+   "pagina": "https://gta6-mods.fr/es/trailblazer-pmesp/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5915/gallery-8ae8de06a005b537ee72275b8438ba7f/photo-4ff4596abad51e15b363a18d54f27124.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-20T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
    "id": "navidrome-pag",
@@ -7423,15 +7981,15 @@
    "alta": "2026-12-20T19:09:14.954Z"
   },
   {
-   "id": "octane-pag",
-   "nombre": "Octane",
-   "descripcion": "A trainer for GTA VI story mode (build 1.0.2.1), on ViceHook. Version 2 is written from scratch. It has only been tried on jaxe so far.",
+   "id": "app-dock-pag",
+   "nombre": "App Dock",
+   "descripcion": "App Dock puts compatible mod apps behind one Apps tile on the in-game phone. Open the tile and use the D-pad and A to launch an app. B returns to the phone home screen.",
    "categoria": "Menús",
-   "pagina": "https://github.com/Nihtmaere/Octane",
-   "foto": "https://raw.githubusercontent.com/Nihtmaere/Octane/main/art/octane-logo-light.png",
+   "pagina": "https://github.com/alladeen321123/app-dock",
+   "foto": "https://avatars.githubusercontent.com/u/360527942?v=4",
    "motivo": "trae un cargador que choca con otros mods",
    "web": "portwatch",
-   "alta": "2026-12-18T00:56:05.420Z"
+   "alta": "2026-12-19T23:27:07.828Z"
   },
   {
    "id": "gorevi-brutal-fistfights-violence-pag",
@@ -7454,34 +8012,44 @@
    "alta": "2026-12-18T12:00:00Z"
   },
   {
-   "id": "liverpool-kit-replacer-for-the-bri-pag",
-   "nombre": "Liverpool Kit replacer for the Briggs 49 Jersey",
-   "descripcion": "Convierte la **Briggs 49 Jersey (White & Blue)** de Jason de la tienda Endzone en un uniforme local rojo del Liverpool.",
+   "id": "jason-as-kodak-black-pag",
+   "nombre": "Jason as Kodak Black",
+   "descripcion": "Juega como Kodak Black durante todo el juego. Jason lleva su cara, cuerpo, pelo y ropa, pero por debajo sigue siendo Jason, con las mismas animaciones, teléfono y progreso de la historia. Esto no es un intercambio de modelo, y está diseñado para evitar los pro…",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/liverpool-kit-replacer-for-the-briggs-49-jersey/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2058/gallery-873803485a99731a8fa1a30cad0fe2b8/photo-df415d98390b0096f6256a487728b9c8.webp",
+   "pagina": "https://gta6-mods.fr/es/jason-as-kodak-black/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1934/gallery-82cdc044e01d1f27f5900df425b813ac/photo-c90a15fd2358ff0d7669365862aacb7d.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-21T12:00:00Z"
   },
   {
-   "id": "silkpath-phone-shop-and-four-new-d-pag",
-   "nombre": "SilkPath — Phone shop and four new drug effects",
-   "descripcion": "Descargar SilkPath 0.6.3 e instalar con Reworld · ZIP de la versión original",
+   "id": "leonida-speedometer-digital-km-h-h-pag",
+   "nombre": "Leonida Speedometer | Digital km/h HUD for Cars & Bikes",
+   "descripcion": "See your speed at a glance. Leonida adds a small, translucent km/h display to the lower right of the screen when you get in a car or hop on a bike. A slim bar fills as you accelerate. The MAX readout keeps your top speed through stops and resets when you leave…",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/silkpath-phone-shop-and-four-new-drug-effects/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5681/gallery-6fcd85c1b1e6e196b663f2317bb3308f/photo-af209a54b9e626fbc08b50804daa3f05.webp",
+   "pagina": "https://gta6-mods.fr/es/leonida-speedometer-digital-km-h-hud-for-cars-bikes/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6138/gallery-752de2c80070964648be7097d83e5bf1/photo-d0af3b669289dcfde25fe0ee4090e455.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "pronemod-native-prone-movement-pag",
-   "nombre": "ProneMod – native prone movement",
-   "descripcion": "Vuelve a introducir en el juego las animaciones de estar boca abajo y gatear que faltaban. Mantén pulsado O o B en el mando para tumbarte boca abajo. Aún puedes descansar por accidente si te quedas quieto -_-",
+   "id": "apple-music-app-on-phone-pag",
+   "nombre": "apple music app on phone",
+   "descripcion": "Authentic Apple Music integration for GTA VI. Access your music through an in-game smartphone app or a dedicated radio station. Connect your own Apple Music account to enjoy your personal library, playlists, and the entire Apple Music catalog directly in-game.",
    "categoria": "Varios",
-   "pagina": "https://gta6-mods.fr/es/pronemod-native-prone-movement/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4185/gallery-057826a850702baec9fad4002c5367ed/photo-fd1b4868d8d55681c2fe851870005ec6.webp",
+   "pagina": "https://gta6-mods.fr/es/apple-music-app-on-phone/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5979/gallery-ce9ab6a29c6b19ef02db0ecbab1421f9/photo-1d93bf2636e59e5d603eefa5ecace738.webp",
+   "motivo": "su página solo enlaza letilav0/vise (lo que necesita, no el mod)",
+   "alta": "2026-12-22T12:00:00Z"
+  },
+  {
+   "id": "addon-ford-racing-puma-1999-pag",
+   "nombre": "[Addon] Ford Racing Puma 1999",
+   "descripcion": "The 1999 Ford Racing Puma as a new add-on car for GTA VI. It does not replace any vehicle. Includes its own engine bay, interior, opening doors and bonnet, and working windows. Handling and sound are based on the Futo.",
+   "categoria": "Vehículos",
+   "pagina": "https://gta6-mods.fr/es/addon-ford-racing-puma-1999/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5788/gallery-be87130119f414386ad9c9878541acde/photo-44fe3bcbc93cfd3581eabb62ae764b23.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-20T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
    "id": "pengvin-custom-radio-pag",
@@ -7495,6 +8063,67 @@
    "alta": "2026-12-20T03:05:57.173Z"
   },
   {
+   "id": "octane-pag",
+   "nombre": "Octane",
+   "descripcion": "A trainer for GTA VI story mode (build 1.0.2.1), on ViceHook. Version 2 is written from scratch. It has only been tried on jaxe so far.",
+   "categoria": "Menús",
+   "pagina": "https://github.com/Nihtmaere/Octane",
+   "foto": "https://raw.githubusercontent.com/Nihtmaere/Octane/main/art/octane-logo-light.png",
+   "motivo": "trae un cargador que choca con otros mods",
+   "web": "portwatch",
+   "alta": "2026-12-18T00:56:05.420Z"
+  },
+  {
+   "id": "sprint-indoors-hotel-fast-travel-pag",
+   "nombre": "Sprint Indoors & Hotel Fast Travel",
+   "descripcion": "Dos funciones de calidad de vida para el modo historia de GTA VI.",
+   "categoria": "Herramientas",
+   "pagina": "https://gta6-mods.fr/es/sprint-indoors-hotel-fast-travel/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-770/gallery-ed0954d4bd59d43c1e25aa9e77b26367/photo-8b14eea0e112f04e3d3ad62f0f8f7a3e.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-13T12:00:00Z"
+  },
+  {
+   "id": "fat-asf-pag",
+   "nombre": "Fat ASF",
+   "descripcion": "FAT ASF — Beta 0.5.0 🍔Jason y Lucia, edición XXL. Un mod de GTA VI",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/fat-asf/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1236/gallery-e9978fe0b980611af468a1c8b9557b84/photo-a7bb9b62b60da5bf27d38e6cdf33fc77.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "leonida-motels-rentable-motel-room-pag",
+   "nombre": "Leonida Motels – Rentable Motel Rooms",
+   "descripcion": "This mod makes 13 motel rooms at four motels rentable. Most of them are locked, boarded up or only used in a mission, so the mod unlocks the doors, adds a rent prompt to each room and gets the bed and wardrobe inside working.",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/leonida-motels/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-19260ea28d437393f1ecc82f8e146d20/photo-780380838325d76625025b6c216117da.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-22T12:00:00Z"
+  },
+  {
+   "id": "viscord-discord-rich-presence-span-pag",
+   "nombre": "Viscord – Discord Rich Presence (Spanish + GTA VI Logo)",
+   "descripcion": "Versión en español de Viscord (v0.2.0) preconfigurada para mostrar « Jugando a Grand Theft Auto VI » junto con el logo oficial de Xbox en tu perfil de Discord, sin tener que configurar nada.",
+   "categoria": "Varios",
+   "pagina": "https://gta6-mods.fr/es/viscord-discord-rich-presence-spanish-gta-vi-logo/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5982/gallery-1433ba3493a4a9c46cac3366b528f968/photo-e6908d3589e5fd00d518e3dc09f5a194.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-22T12:00:00Z"
+  },
+  {
+   "id": "addon-peugeot-205-t16-evolution-2-pag",
+   "nombre": "[Addon] Peugeot 205 T16 Evolution 2",
+   "descripcion": "🚗 Peugeot 205 T16 Evo 2 (Add-On) para GTA VI",
+   "categoria": "Vehículos",
+   "pagina": "https://gta6-mods.fr/es/addons-peugeot-205-t16-evolution-2/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4674/gallery-2053f0c1d231279329a13fc6bef2ac44/photo-53d62383cda08445b5b20b3e06d1a1e7.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-20T12:00:00Z"
+  },
+  {
    "id": "skyline-pag",
    "nombre": "Skyline",
    "descripcion": "An in-game mod menu. Works from a mods folder, with VISE , and on PengVIn . Download · Install · Lua scripts · Themes",
@@ -7506,14 +8135,114 @@
    "alta": "2026-12-17T16:29:45.792Z"
   },
   {
-   "id": "smp-six-multiplayer-pag",
-   "nombre": "SMP – Six Multiplayer",
-   "descripcion": "SMP — Multijugador para GTA VI",
+   "id": "hot-reload-allows-hot-swapping-of-pag",
+   "nombre": "Hot Reload (allows hot swapping of mods while game is runnin",
+   "descripcion": "HotReload para GTA VI (ViceHook)===============================",
    "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/smp-six-multiplayer/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1910/gallery-39ae37a294c5e5d74bb6af8082d95eb6/photo-136dab9e2f24c5e7e8df6517a7e5ac3a.webp",
+   "pagina": "https://gta6-mods.fr/es/hot-reload-allows-hot-swapping-of-mods-while-game-is-running/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-547/gallery-fa7ef2f0dd1e61daa1550ab63a43ba78/photo-f1789a2917137f63cf68d4c2ed09d9a2.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-17T12:00:00Z"
+   "alta": "2026-12-13T12:00:00Z"
+  },
+  {
+   "id": "football-shirts-pack-inter-miami-r-pag",
+   "nombre": "Football Shirts Pack – Inter Miami, Real Madrid, Barcelona &",
+   "descripcion": "Cuatro camisetas de fútbol para Jason y Lucia, con su nombre y el número 10 en la espalda: Real Madrid, FC Barcelona, Malaga CF e Inter Miami.",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/football-shirts-pack-inter-miami-real-madrid-barcelona-malaga-jason-lucia/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4633/gallery-3fdfad18fd93c244c3372ebd2bae6241/photo-a0523e83d434ada96fd13f60da72e7ca.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "cigarrete-in-mouth-pag",
+   "nombre": "CIgarrete in Mouth",
+   "descripcion": "DESCRIPTION———–Lets your character smoke with the cigarette in their mouth, like people doevery day: they take a puff, leave the cigarette between their lips, let goof it and carry on walking, driving or standing around with the game’s normalanimations. Whenev…",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/cigarrete-in-mouth/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5864/gallery-01151680341b7c2ca327c793579ff850/photo-2a9cc8aca1ddab58f6e574ea75b7a2e1.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-22T12:00:00Z"
+  },
+  {
+   "id": "simple-screenshot-pag",
+   "nombre": "Simple screenshot",
+   "descripcion": "ScreenshotP — Capturas de pantalla instantáneas en el juego con una sola tecla",
+   "categoria": "Varios",
+   "pagina": "https://gta6-mods.fr/es/simple-screenshot/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-622/gallery-cc3264a940c157bdc4dc95a671e728ad/photo-f6f21f05ee954210da1e45752c132c8f.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "addon-volkswagen-golf-mk1-gti-1983-pag",
+   "nombre": "[Addon] Volkswagen Golf MK1 GTI 1983",
+   "descripcion": "🚗 Volkswagen Golf GTI Mk1 1983 (Complemento) para GTA VI",
+   "categoria": "Vehículos",
+   "pagina": "https://gta6-mods.fr/es/addon-volkswagen-golf-mk1-gti-1983/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4674/gallery-807beed51dbe883dcf162c976aad80d2/photo-3e2813523bd876c070c03d345fd609ed.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-20T12:00:00Z"
+  },
+  {
+   "id": "lootgoblin-tracker-pag",
+   "nombre": "LootGoblin Tracker",
+   "descripcion": "¿Estás explorando Leonida y te preguntas qué coleccionables te has perdido? LootGoblin Tracker coloca tu posición en vivo, tu colección y tu progreso de la historia en un solo mapa. Elige un objeto que te falte, selecciona un punto de aparición y envíalo direc…",
+   "categoria": "Herramientas",
+   "pagina": "https://gta6-mods.fr/es/lootgoblin-tracker/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-912e56652c7dd9f839882c5fbed9b181/photo-543797dbd2e43b388b5102e42175088a.webp",
+   "motivo": "trae un cargador que choca con otros mods",
+   "alta": "2026-12-12T12:00:00Z"
+  },
+  {
+   "id": "liverpool-kit-replacer-for-the-bri-pag",
+   "nombre": "Liverpool Kit replacer for the Briggs 49 Jersey",
+   "descripcion": "Convierte la **Briggs 49 Jersey (White & Blue)** de Jason de la tienda Endzone en un uniforme local rojo del Liverpool.",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/liverpool-kit-replacer-for-the-briggs-49-jersey/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2058/gallery-873803485a99731a8fa1a30cad0fe2b8/photo-df415d98390b0096f6256a487728b9c8.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "galleryexporter-export-phone-galle-pag",
+   "nombre": "GalleryExporter — export phone gallery photos to JPEG",
+   "descripcion": "GalleryExporter is a lightweight plugin for the PC build of GTA 6 (GTA VI) that automatically saves your in-game phone photos straight to your computer as regular JPEG files. Since photos taken with the protagonist’s phone camera stay locked inside the game, t…",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/galleryexporter-export-phone-gallery-photos-to-jpeg/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3490/gallery-cae299d3d676ea46da63185ebea69f46/photo-fac0e0a27726a33d191c190a51ab745a.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-22T12:00:00Z"
+  },
+  {
+   "id": "simple-indoor-sprint-pag",
+   "nombre": "Simple Indoor Sprint",
+   "descripcion": "Te permite correr en interiores",
+   "categoria": "Varios",
+   "pagina": "https://gta6-mods.fr/es/simple-indoor-sprint/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4923/gallery-103bf6cc001b764807c59d9a273fd7cb/photo-bc7262126a12ba8c4dd4259a696eaeb3.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-20T12:00:00Z"
+  },
+  {
+   "id": "addon-lancia-delta-s4-pag",
+   "nombre": "[Addon] Lancia Delta S4",
+   "descripcion": "🚗 Lancia Delta S4 (Complemento) para GTA VI",
+   "categoria": "Vehículos",
+   "pagina": "https://gta6-mods.fr/es/addon-lancia-delta-s4/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4674/gallery-aadeb8291a9703ec8ee36c11cf3f3dbf/photo-62e6330e7a71172111235b4bd84b91db.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-20T12:00:00Z"
+  },
+  {
+   "id": "leonida-vr-pag",
+   "nombre": "Leonida VR",
+   "descripcion": "LarpCity de desplazamiento libre con seguimiento de cabeza para el Oculus Rift S.",
+   "categoria": "Herramientas",
+   "pagina": "https://gta6-mods.fr/es/leonida-vr/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-cb5d385df4fe28f278010c5d60845a12/photo-d944d1c81310c32f111b914b59ff3d2e.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-10T12:00:00Z"
   },
   {
    "id": "galatasaray-home-kit-briggs-49-jer-pag",
@@ -7526,13 +8255,73 @@
    "alta": "2026-12-21T12:00:00Z"
   },
   {
-   "id": "roof-rack-pag",
-   "nombre": "Roof Rack",
-   "descripcion": "¡Lleva tus aventuras al siguiente nivel!",
+   "id": "realistic-bike-cam-pag",
+   "nombre": "Realistic BIKE CAM",
+   "descripcion": "Knee Down turns Vodka’s first-person view on bikes into a properonboard ride. Your view looks through the corner before the bike getsthere. The deeper you lean, the further it drops towards the tank. Ittips back when you open the throttle and dives when you gr…",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/roof-rack/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5481/gallery-fe6b88aac27dbbe1d132053c1137bce7/photo-49957ab7bbbca75ed2b7f9e969bf5242.webp",
-   "motivo": "sin release descargable",
+   "pagina": "https://gta6-mods.fr/es/realistic-bike-cam/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5883/gallery-fd76a7600528858f9937945b623e823c/photo-2ce1c7f5e77def394cb582928b75bf1a.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-22T12:00:00Z"
+  },
+  {
+   "id": "vichievements-xbox-achievements-in-pag",
+   "nombre": "Vichievements – Xbox Achievements In-Game",
+   "descripcion": "Vichievements trae los 55 logros de Xbox (1.000 Gamerscore) al juego para la compilación 1.0.2.1 de Xbox Series jugada en PC a través de VODKA. Bajo una capa de compatibilidad no hay cuenta de Xbox, así que nada registra tus logros. Vichievements los guarda po…",
+   "categoria": "Varios",
+   "pagina": "https://gta6-mods.fr/es/vichievements-xbox-achievements-in-game/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3114/gallery-4dd89e008b222215f581d3136dae2a85/photo-24ac2158269df97c3517afc6f132820a.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-20T12:00:00Z"
+  },
+  {
+   "id": "the-burnt-peanut-playable-characte-pag",
+   "nombre": "The Burnt Peanut – Playable Character [VicePeds]",
+   "descripcion": "The Burnt Peanut has officially arrived in GTA VI! 🥜",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/the-burnt-peanut-playable-character-vicepeds/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-78ab4e4006d9de1019883216c863029d/photo-3b58d8e39f095db90c9279f46ffa92c2.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-20T12:00:00Z"
+  },
+  {
+   "id": "fr-drugs-dealer-simulator-vi-viceh-pag",
+   "nombre": "[FR] Drugs Dealer Simulator VI (VICEHUSTLING)",
+   "descripcion": "VICEHUSTLING – Versión francesa ampliada",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/vicehustling-fr-2-0/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5854/gallery-25058b23ff2d6c9340ad08becbc31529/photo-a59f36a65e6c647921da2ac3f0ce8514.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-22T12:00:00Z"
+  },
+  {
+   "id": "pronemod-native-prone-movement-pag",
+   "nombre": "ProneMod – native prone movement",
+   "descripcion": "Vuelve a introducir en el juego las animaciones de estar boca abajo y gatear que faltaban. Mantén pulsado O o B en el mando para tumbarte boca abajo. Aún puedes descansar por accidente si te quedas quieto -_-",
+   "categoria": "Varios",
+   "pagina": "https://gta6-mods.fr/es/pronemod-native-prone-movement/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4185/gallery-057826a850702baec9fad4002c5367ed/photo-fd1b4868d8d55681c2fe851870005ec6.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-20T12:00:00Z"
+  },
+  {
+   "id": "corinthians-home-jersey-jason-pag",
+   "nombre": "Corinthians Home Jersey (Jason)",
+   "descripcion": "A Corinthians game jersey for Jason, with a white body, black raglan sleeves, and the club crest centered below the Nike logo. Version 1.1 fixes the pinkish areas that appeared around the shoulders, collar, sides, and hem.",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/corinthians-home-jersey-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-2c162d04f47916c32a69c58b1c1830f4/photo-b5800b804f80543bee5e3252a2a27d26.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-20T12:00:00Z"
+  },
+  {
+   "id": "gta6-menu-plus-addon-pag",
+   "nombre": "GTA6 Menu Plus « Addon »",
+   "descripcion": "First you must download Travers GTA6 Internal Menu and install it.",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/gta6-menu-plus/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5758/gallery-c27d15fcbb10937c6cf81047c8eb8991/photo-2e1c8a416ed1c9ad09a8b00b96b6c93c.webp",
+   "motivo": "sin GitHub",
    "alta": "2026-12-21T12:00:00Z"
   },
   {
@@ -7546,34 +8335,24 @@
    "alta": "2026-12-19T12:00:00Z"
   },
   {
-   "id": "audacity-6-modloader-pag",
-   "nombre": "Audacity 6 – Modloader",
-   "descripcion": "Un cargador de mods y SDK de Rust para GTA VI. El cargador (a6modloader.dll) descubre paquetes de mods en modsa6<id>, los carga, impulsa su tick por fotograma, aísla fallos (panics y violaciones de acceso) y admite recarga en caliente. Es independiente de cual…",
-   "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/audacity-6-modloader/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-964a6f15e215eee6e3008c1618b83824/photo-b89c47d2ee42a21514eb2860a547b663.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-13T12:00:00Z"
-  },
-  {
-   "id": "the-burnt-peanut-playable-characte-pag",
-   "nombre": "The Burnt Peanut – Playable Character [VicePeds]",
-   "descripcion": "The Burnt Peanut has officially arrived in GTA VI! 🥜",
+   "id": "cyber-leek-playable-tactical-veget-pag",
+   "nombre": "Cyber Leek – Playable Tactical Vegetable [VicePeds]",
+   "descripcion": "SOLO ARREGLANDO ALGUNAS FUGAS",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/the-burnt-peanut-playable-character-vicepeds/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-78ab4e4006d9de1019883216c863029d/photo-3b58d8e39f095db90c9279f46ffa92c2.webp",
+   "pagina": "https://gta6-mods.fr/es/cyber-leek-playable-tactical-vegetable-vicepeds/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-bba2bb70af7bde30c1254d8f8fb29c1d/photo-1670df8c95fe0cd1dbf353c935f523d9.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "trucker-company-pag",
-   "nombre": "trucker company",
-   "descripcion": "Un mod que añade una vida de empresario camionero al juego. Montas tu transportista: alquilas (y después compras) oficinas, contratas conductores, haces entregas de carga por el mapa y vas creciendo con el dinero y la reputación. Tiene su propia progresión, in…",
+   "id": "friendly-fire-pag",
+   "nombre": "Friendly Fire",
+   "descripcion": "GTA 4 style weapon freedom for GTA VI, single player only.",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/trucker-company/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2728/gallery-63c9514c3051722b1ba99b2d7dfda121/photo-832dc9e9a21464032dd0b946496747ab.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/friendly-fire/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5825/gallery-f098fe0d4397c5763b331d343b770d6e/photo-8e0eca59428755560a23db27cc6b4abd.webp",
+   "motivo": "su GitHub no existe",
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
    "id": "makefriends-no-more-boring-npc-v1-pag",
@@ -7586,34 +8365,24 @@
    "alta": "2026-12-19T12:00:00Z"
   },
   {
-   "id": "sprint-indoors-hotel-fast-travel-pag",
-   "nombre": "Sprint Indoors & Hotel Fast Travel",
-   "descripcion": "Dos funciones de calidad de vida para el modo historia de GTA VI.",
-   "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/sprint-indoors-hotel-fast-travel/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-770/gallery-ed0954d4bd59d43c1e25aa9e77b26367/photo-8b14eea0e112f04e3d3ad62f0f8f7a3e.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-13T12:00:00Z"
-  },
-  {
-   "id": "corinthians-home-jersey-jason-pag",
-   "nombre": "Corinthians Home Jersey (Jason)",
-   "descripcion": "A Corinthians game jersey for Jason, with a white body, black raglan sleeves, and the club crest centered below the Nike logo. Version 1.1 fixes the pinkish areas that appeared around the shoulders, collar, sides, and hem.",
+   "id": "tesla-optimus-playable-humanoid-ro-pag",
+   "nombre": "Tesla Optimus – Playable Humanoid Robot [VicePeds]",
+   "descripcion": "¡Tesla Optimus ha llegado a Vice City!",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/corinthians-home-jersey-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-2c162d04f47916c32a69c58b1c1830f4/photo-b5800b804f80543bee5e3252a2a27d26.webp",
+   "pagina": "https://gta6-mods.fr/es/tesla-optimus-playable-humanoid-robot-vicepeds/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-4faeff948fa3844559d2c31b30ac68a6/photo-d511316b34c49024d35a10950c893293.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "coastline-auto-drive-pag",
-   "nombre": "Coastline Auto Drive",
-   "descripcion": "Establece un punto de ruta y pulsa N para seguir el GPS mientras miras alrededor de Vice City con la cámara normal. Sin punto de ruta ni ruta activa, el conductor circula libremente. No se requiere modo cinemático ni Kerosene Trainer.",
+   "id": "living-leonida-traffic-mod-pag",
+   "nombre": "Living Leonida Traffic Mod",
+   "descripcion": "Escala dinámicamente el tráfico vial, los barcos en aguas abiertas, las embarcaciones atracadas en puertos/marinas, los peatones de aceras/escenarios, las multitudes de clubes nocturnos y el audio de murmullo ambiental de multitudes según el reloj en vivo del…",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/coastline-auto-drive-gps-free-drive-without-cinematic-mode/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3341/gallery-4f6838063a717084f3bbe9df3238227e/photo-febdbd2ea2ae7e9ca9a0c8137ff89b97.webp",
+   "pagina": "https://gta6-mods.fr/es/living-leonida-traffic-mod/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4549/gallery-f207f7092527b0eeb6a9f7c6a9d84e16/photo-dc2cbd88ab02c323b928c0ffdaf1243d.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
    "id": "jf-pc-native-controls-phone-touchs-pag",
@@ -7626,34 +8395,24 @@
    "alta": "2026-12-19T12:00:00Z"
   },
   {
-   "id": "hot-reload-allows-hot-swapping-of-pag",
-   "nombre": "Hot Reload (allows hot swapping of mods while game is runnin",
-   "descripcion": "HotReload para GTA VI (ViceHook)===============================",
-   "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/hot-reload-allows-hot-swapping-of-mods-while-game-is-running/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-547/gallery-fa7ef2f0dd1e61daa1550ab63a43ba78/photo-f1789a2917137f63cf68d4c2ed09d9a2.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-13T12:00:00Z"
-  },
-  {
-   "id": "cyber-leek-playable-tactical-veget-pag",
-   "nombre": "Cyber Leek – Playable Tactical Vegetable [VicePeds]",
-   "descripcion": "SOLO ARREGLANDO ALGUNAS FUGAS",
+   "id": "gr-mio-home-jersey-10-jason-pag",
+   "nombre": "Grêmio Home Jersey #10 (Jason)",
+   "descripcion": "Faded Flamingos T-Shirt (Stained White Heather Melange)",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/cyber-leek-playable-tactical-vegetable-vicepeds/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-bba2bb70af7bde30c1254d8f8fb29c1d/photo-1670df8c95fe0cd1dbf353c935f523d9.webp",
+   "pagina": "https://gta6-mods.fr/es/gremio-home-jersey-10-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-aa2f398c0151e6367096f80fb10513ce/photo-79fa83966ed22a5fd72c516f265ebd98.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "safe-speed-smooth-keyboard-speed-l-pag",
-   "nombre": "Safe Speed – Smooth Keyboard Speed Limiter (PS5 Safe-Driving",
-   "descripcion": "Conduce al límite de velocidad con el teclado, como el modo de conducción segura del mando de PS5.",
+   "id": "ready-for-hunting-and-fishing-pag",
+   "nombre": "Ready for Hunting and Fishing",
+   "descripcion": "**READY FOR HUNTING AND FISHING** · 0.9.0 beta · GTA VI",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/safe-speed-smooth-keyboard-speed-limiter-ps5-safe-driving-style/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5296/gallery-f0d6cd0af5ccc13fb6176a6d8b680668/photo-64cb1d65289296adc9b90e397fca030c.webp",
+   "pagina": "https://gta6-mods.fr/es/ready-for-hunting-and-fishing/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1236/gallery-02fc2b3cbf06d44dd6acb44e955a287b/photo-9723f12a4f467d58e9c856d6bf32cf27.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
    "id": "vichroma-pag",
@@ -7666,23 +8425,23 @@
    "alta": "2026-12-18T12:00:00Z"
   },
   {
-   "id": "tesla-optimus-playable-humanoid-ro-pag",
-   "nombre": "Tesla Optimus – Playable Humanoid Robot [VicePeds]",
-   "descripcion": "¡Tesla Optimus ha llegado a Vice City!",
+   "id": "botafogo-home-jersey-7-jason-pag",
+   "nombre": "Botafogo Home Jersey #7 (Jason)",
+   "descripcion": "Botafogo black-and-white shirt for Jason, with the Lone Star on the chest and the number 7 on the back. Version 1.2 improves the alignment of the stripes on the shoulders and sleeves. The mod replaces the Imponte Ruiner T-Shirt (Faded Black) in story mode.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/tesla-optimus-playable-humanoid-robot-vicepeds/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-4faeff948fa3844559d2c31b30ac68a6/photo-d511316b34c49024d35a10950c893293.webp",
+   "pagina": "https://gta6-mods.fr/es/botafogo-home-jersey-7-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-27f15dfb90962fbf643b94eff0eedbf0/photo-9b65f458ba830e7d8db242174cb5236b.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "hitmarker-kill-sfx-1-0-7-pag",
-   "nombre": "Hitmarker & Kill SFX 1.0.7",
-   "descripcion": "Pequeño script para añadir un hitmarker y SFX de muerte personalizables. Los archivos .wav incluidos en el mod se pueden reemplazar por los sonidos que elijas.",
+   "id": "nmodmenu-unofficial-single-player-pag",
+   "nombre": "nModMenu – Unofficial single-player mod menu for Grand Theft",
+   "descripcion": "nModMenu is an unofficial single-player mod menu for Grand Theft Auto VI on the Xbox Series / GDK PC build 1.0.2.1. It is a native Rust DLL (nModMenu.dll) for compatible Windows runtimes with ViceHook and native mod support.",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/hitmarker-kill-sfx-1-0-7/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5149/gallery-d4e63083c09df53dea35d37ae5cd251f/photo-4400845baf64c4bcd2ed29ec2f42f5f4.webp",
-   "motivo": "sin GitHub",
+   "pagina": "https://gta6-mods.fr/es/nmodmenu-unofficial-single-player-mod-menu-for-grand-theft-auto-vi/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5755/gallery-0c8714e2e1dddd5f34d875ed1022047f/photo-de00d40e27d790651e39c4031689bcd6.webp",
+   "motivo": "trae un cargador que choca con otros mods",
    "alta": "2026-12-21T12:00:00Z"
   },
   {
@@ -7696,32 +8455,22 @@
    "alta": "2026-12-18T12:00:00Z"
   },
   {
-   "id": "leonida-vr-pag",
-   "nombre": "Leonida VR",
-   "descripcion": "LarpCity de desplazamiento libre con seguimiento de cabeza para el Oculus Rift S.",
-   "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/leonida-vr/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-cb5d385df4fe28f278010c5d60845a12/photo-d944d1c81310c32f111b914b59ff3d2e.webp",
-   "motivo": "sin release descargable",
-   "alta": "2026-12-10T12:00:00Z"
-  },
-  {
-   "id": "gr-mio-home-jersey-10-jason-pag",
-   "nombre": "Grêmio Home Jersey #10 (Jason)",
-   "descripcion": "Faded Flamingos T-Shirt (Stained White Heather Melange)",
+   "id": "bahia-tricolor-jersey-jason-pag",
+   "nombre": "Bahia Tricolor Jersey (Jason)",
+   "descripcion": "Camiseta tricolor del Esporte Clube Bahia para Jason, con rayas espejadas, mangas azules, cuello blanco en V y escudo con dos estrellas. En la espalda, el detalle BBMP · 1931 rinde homenaje al club. Sustituye a la Briggs 49 Jersey (White & Blue) en el modo his…",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/gremio-home-jersey-10-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-aa2f398c0151e6367096f80fb10513ce/photo-79fa83966ed22a5fd72c516f265ebd98.webp",
+   "pagina": "https://gta6-mods.fr/es/bahia-tricolor-jersey-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-9e8d1d11b2441b99964b5beba94482b2/photo-163fa3f6dd7652fd7b50f3d22885cc7c.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "smokers-delight-pag",
-   "nombre": "Smokers Delight",
-   "descripcion": "Smoker’s Delight v1.6 ya está disponibleSi probaste una versión anterior: cambiaron muchas cosas. Los problemas principales eran que fumar todavía podía costarte salud y que el beneficio de Adrenalina era bastante débil. Ambos están corregidos.Qué hace ahoraFu…",
+   "id": "the-void-sentry-pag",
+   "nombre": "The Void (Sentry)",
+   "descripcion": "« ¿Por qué obedecería un dios órdenes de alguien? »",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/smokers-delight/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5231/gallery-f8e502a88a20c720a182dc22e410270c/photo-3430b0215b87cd7ed64fa5e4728f08cc.webp",
+   "pagina": "https://gta6-mods.fr/es/the-void-sentry/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1982/gallery-3725132f145a1379a1f449ffc441e7c1/photo-0174708da8e1586f10cd4d09a360714d.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-21T12:00:00Z"
   },
@@ -7736,22 +8485,22 @@
    "alta": "2026-12-17T12:00:00Z"
   },
   {
-   "id": "botafogo-home-jersey-7-jason-pag",
-   "nombre": "Botafogo Home Jersey #7 (Jason)",
-   "descripcion": "Botafogo black-and-white shirt for Jason, with the Lone Star on the chest and the number 7 on the back. Version 1.2 improves the alignment of the stripes on the shoulders and sleeves. The mod replaces the Imponte Ruiner T-Shirt (Faded Black) in story mode.",
+   "id": "shared-tattoos-mod-jason-lucia-all-pag",
+   "nombre": "Shared Tattoos Mod (Jason & Lucia — All Parlors)",
+   "descripcion": "Hace que los 737 tatuajes únicos de Grand Theft Auto VI estén disponibles para Jason y Lucia en todos los estudios de tatuajes, en las 11 zonas del cuerpo.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/botafogo-home-jersey-7-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-27f15dfb90962fbf643b94eff0eedbf0/photo-9b65f458ba830e7d8db242174cb5236b.webp",
+   "pagina": "https://gta6-mods.fr/es/shared-tattoos-mod-jason-lucia-all-parlors/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4549/gallery-db263a2be065332be04d2976b0a0daa5/photo-870174e8ecb1900bab3669c9867eccc7.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "swipe-better-relationship-beta-pag",
-   "nombre": "Swipe – Better Relationship [BETA]",
-   "descripcion": "VERSIÓN BETA: este mod aún se está probando, así que espera errores. Haz una copia de seguridad de tu partida antes de usarlo.",
+   "id": "tournament-fishing-pag",
+   "nombre": "Tournament Fishing",
+   "descripcion": "Torneos de Pesca de Leonida Bass & Bay (GTA VI / VISE)Convierte los lagos y bahías de Leonida en competidas carreras de pesca de alto riesgo. Acércate a cualquiera de los cuatro marcadores personalizados de torneo en el mapa, entra en el anillo azul brillante,…",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/swipe-better-relationship-beta/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3083/gallery-66c426d929943fd9b98614f4ece82a26/photo-9927bcbcf2a7ffbaff2837fb96197a6a.webp",
+   "pagina": "https://gta6-mods.fr/es/tournament-fishing/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-622/gallery-61de938b078ada9ddd5ba42e7e6a0375/photo-30a7645615c0c9a4f83448aa301dbf50.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-21T12:00:00Z"
   },
@@ -7766,22 +8515,22 @@
    "alta": "2026-12-17T12:00:00Z"
   },
   {
-   "id": "bahia-tricolor-jersey-jason-pag",
-   "nombre": "Bahia Tricolor Jersey (Jason)",
-   "descripcion": "Camiseta tricolor del Esporte Clube Bahia para Jason, con rayas espejadas, mangas azules, cuello blanco en V y escudo con dos estrellas. En la espalda, el detalle BBMP · 1931 rinde homenaje al club. Sustituye a la Briggs 49 Jersey (White & Blue) en el modo his…",
+   "id": "vinny-vinesauce-s-hat-pag",
+   "nombre": "Vinny Vinesauce’s Hat",
+   "descripcion": "Convierte la Gorra Buck and Bait (logotipo del ciervo negro) en el famoso sombrero que lleva vinny vinesauce.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/bahia-tricolor-jersey-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-9e8d1d11b2441b99964b5beba94482b2/photo-163fa3f6dd7652fd7b50f3d22885cc7c.webp",
-   "motivo": "sin GitHub",
+   "pagina": "https://gta6-mods.fr/es/vinny-vinesauces-hat/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4598/gallery-564a76db80f164a2d3655a51820e32aa/photo-7fd63174e68a6068da7154b65ac1ba5b.webp",
+   "motivo": "su página solo enlaza 0x000null/vicerpf (lo que necesita, no el mod)",
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "1world-speedhud-pag",
-   "nombre": "1World-SpeedHUD",
-   "descripcion": "1World-SpeedHUD – Multi-Theme Speedometer & Vehicle Telemetry HUD",
+   "id": "bounty-hunters-persistent-rdr2-sty-pag",
+   "nombre": "Bounty Hunters — Persistent RDR2-style bounties",
+   "descripcion": "Descargar Bounty Hunters 1.0.0 e instalar con Reworld · ZIP de la versión original",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/1world-speedhud/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4966/gallery-6c3a1f1883d7a38badb24ab9aed2b836/photo-dc3c31844ee160fb598d7e2a5fa4e9cd.webp",
+   "pagina": "https://gta6-mods.fr/es/bounty-hunters-persistent-rdr2-style-bounties/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5681/gallery-c17180bdd8be235fd17b198c463317cd/photo-6bd37f5d7b1e757ed40e0e3ab317a328.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-21T12:00:00Z"
   },
@@ -7796,46 +8545,6 @@
    "alta": "2026-12-12T12:00:00Z"
   },
   {
-   "id": "shared-tattoos-mod-jason-lucia-all-pag",
-   "nombre": "Shared Tattoos Mod (Jason & Lucia — All Parlors)",
-   "descripcion": "Hace que los 737 tatuajes únicos de Grand Theft Auto VI estén disponibles para Jason y Lucia en todos los estudios de tatuajes, en las 11 zonas del cuerpo.",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/shared-tattoos-mod-jason-lucia-all-parlors/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4549/gallery-db263a2be065332be04d2976b0a0daa5/photo-870174e8ecb1900bab3669c9867eccc7.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-20T12:00:00Z"
-  },
-  {
-   "id": "no-vacancy-pag",
-   "nombre": "NO VACANCY",
-   "descripcion": "NO VACANCY 0.1 beta, mod de GTA VI",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/no-vacancy/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1236/gallery-dd706640176beac898fd3e3cfdbf18c4/photo-0cedd7476c3e8d93c46191c0712060c2.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
-  },
-  {
-   "id": "vinny-vinesauce-s-hat-pag",
-   "nombre": "Vinny Vinesauce’s Hat",
-   "descripcion": "Convierte la Gorra Buck and Bait (logotipo del ciervo negro) en el famoso sombrero que lleva vinny vinesauce.",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/vinny-vinesauces-hat/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4598/gallery-564a76db80f164a2d3655a51820e32aa/photo-7fd63174e68a6068da7154b65ac1ba5b.webp",
-   "motivo": "su página solo enlaza 0x000null/vicerpf (lo que necesita, no el mod)",
-   "alta": "2026-12-20T12:00:00Z"
-  },
-  {
-   "id": "better-burnouts-pag",
-   "nombre": "Better Burnouts",
-   "descripcion": "More Smoke and Smoke Lingers When Doing Burn Out",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/better-burnouts/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4034/gallery-185bd4c2f8ba0aee9694958f50ae5c07/photo-1d260b42312165c3592a0fa001e773bd.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
-  },
-  {
    "id": "psg-jordan-2026-27-endzone-collect-pag",
    "nombre": "PSG × Jordan 2026/27 — Endzone Collection",
    "descripcion": "Find the PSG × Jordan 2026/27 collection at Endzone in Washington Beach, near Bean Machine Coffee. Look for the PSG crests in the window, then the Paris Jordan banner above the jersey wall.",
@@ -7846,13 +8555,13 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "my-apps-real-phone-game-cam-60-fps-pag",
-   "nombre": "My Apps – Real Phone, Game Cam & 60 FPS Recorder on Your Pho",
-   "descripcion": "El teléfono del juego ahora tiene aplicaciones reales. My Apps añade un mosaico « My Apps » al teléfono de GTA VI con cuatro herramientas: usa tu teléfono real en el juego, convierte el juego en una webcam, graba tu partida y añade tu micrófono.",
+   "id": "silkpath-phone-shop-and-four-new-d-pag",
+   "nombre": "SilkPath — Phone shop and four new drug effects",
+   "descripcion": "Descargar SilkPath 0.6.3 e instalar con Reworld · ZIP de la versión original",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/my-apps-real-phone-game-cam-60-fps-recorder-on-your-phone/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2970/gallery-ec479b8d0edbea7d3cee3ac246757012/photo-fe7c593cf2d0e6e78142654cfb34c77f.webp",
-   "motivo": "trae programas raros (.scr/.vbs)",
+   "pagina": "https://gta6-mods.fr/es/silkpath-phone-shop-and-four-new-drug-effects/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5681/gallery-6fcd85c1b1e6e196b663f2317bb3308f/photo-af209a54b9e626fbc08b50804daa3f05.webp",
+   "motivo": "sin GitHub",
    "alta": "2026-12-21T12:00:00Z"
   },
   {
@@ -7866,13 +8575,13 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "pok-ball-throw-it-catch-anyone-let-pag",
-   "nombre": "Poké Ball – Throw It, Catch Anyone, Let Them Out",
-   "descripcion": "¡Hazte con todos… en Vice City! Lanza una Poké Ball de verdad a cualquier persona o animal, mírala temblar tres veces… ¡Gotcha! Luego lánzala de nuevo para dejarlos salir donde caiga.",
+   "id": "roof-rack-pag",
+   "nombre": "Roof Rack",
+   "descripcion": "¡Lleva tus aventuras al siguiente nivel!",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/poke-ball-throw-it-catch-anyone-let-them-out/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2970/gallery-79bcaf88bc111bfc403c31f2ec0c76ed/photo-fee2cbfe970ff151c601c962e187c77f.webp",
-   "motivo": "sin GitHub",
+   "pagina": "https://gta6-mods.fr/es/roof-rack/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5481/gallery-fe6b88aac27dbbe1d132053c1137bce7/photo-49957ab7bbbca75ed2b7f9e969bf5242.webp",
+   "motivo": "sin release descargable",
    "alta": "2026-12-21T12:00:00Z"
   },
   {
@@ -7886,14 +8595,14 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "fath-s-speedometer-pag",
-   "nombre": "Fath’s Speedometer",
-   "descripcion": "Dale a tu panel un aspecto de atardecer de Leonida. Fath’s Speedometer añade una llamativa lectura digital de velocidad en la esquina inferior derecha mientras estás en un vehículo, con dígitos dorados, naranjas, rosas y violetas y una barra segmentada a juego…",
+   "id": "trucker-company-pag",
+   "nombre": "trucker company",
+   "descripcion": "Trucker Company adds the life of a trucking entrepreneur to the game. Set up your own transport company: create your company with a name and logo, rent (and later buy) offices, hire drivers, make cargo deliveries across the map and watch your company grow with…",
    "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/faths-speedometer/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-c40a78ed9d22a8b77ba51a21c5ff5502/photo-e2027730f1d863cad150193d6795e3b7.webp",
+   "pagina": "https://gta6-mods.fr/es/trucker-company/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2728/gallery-63c9514c3051722b1ba99b2d7dfda121/photo-65d171b3bc7bdcb31b0cf2c0c0672161.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-20T12:00:00Z"
+   "alta": "2026-12-21T12:00:00Z"
   },
   {
    "id": "fluminense-jersey-crop-top-jason-a-pag",
@@ -7902,6 +8611,206 @@
    "categoria": "Jugador",
    "pagina": "https://gta6-mods.fr/es/fluminense-jersey-crop-top-jason-and-lucia/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-005e18c7eb01f118151466a69bdd5e6a/photo-2137b839335292e6f321989392f0363a.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-20T12:00:00Z"
+  },
+  {
+   "id": "coastline-auto-drive-pag",
+   "nombre": "Coastline Auto Drive",
+   "descripcion": "Establece un punto de ruta y pulsa N para seguir el GPS mientras miras alrededor de Vice City con la cámara normal. Sin punto de ruta ni ruta activa, el conductor circula libremente. No se requiere modo cinemático ni Kerosene Trainer.",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/coastline-auto-drive-gps-free-drive-without-cinematic-mode/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3341/gallery-4f6838063a717084f3bbe9df3238227e/photo-febdbd2ea2ae7e9ca9a0c8137ff89b97.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "flamengo-home-jersey-de-arrascaeta-pag",
+   "nombre": "Flamengo Home Jersey – De Arrascaeta #10 (Jason)",
+   "descripcion": "Flamengo’s red-and-black jersey for Jason, featuring the name « DE ARRASCAETA » and the number 10 on the back.After installing the mod, look for the « Vice City Manatees Jersey (Black) » at the Eris Downtown store; it costs $119 in-game.An installation tutoria…",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/flamengo-home-jersey-de-arrascaeta-10-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-54310b5eb1e817a39429c73bdd418c07/photo-7942c3841bdf8e1efa94bd53fe6f383b.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-20T12:00:00Z"
+  },
+  {
+   "id": "safe-speed-smooth-keyboard-speed-l-pag",
+   "nombre": "Safe Speed – Smooth Keyboard Speed Limiter (PS5 Safe-Driving",
+   "descripcion": "Conduce al límite de velocidad con el teclado, como el modo de conducción segura del mando de PS5.",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/safe-speed-smooth-keyboard-speed-limiter-ps5-safe-driving-style/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5296/gallery-f0d6cd0af5ccc13fb6176a6d8b680668/photo-64cb1d65289296adc9b90e397fca030c.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "ghost-mw4-for-jason-call-of-duty-pag",
+   "nombre": "Ghost MW4 for Jason | Call of Duty",
+   "descripcion": "Juega como Simon “Ghost” Riley de Call of Duty en el modo historia de GTA VI. Este atuendo completo para Jason incluye la máscara de calavera, los auriculares, el poncho de dos caras, el equipo táctico, los guantes y las botas. Los guantes están riggeados en 3…",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/ghost-mw4-for-jason-call-of-duty/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2907/gallery-6b4787321a52875b6365a8157b54353c/photo-aa97b2255621b6ba4487a74c8cc41123.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-18T12:00:00Z"
+  },
+  {
+   "id": "deadcity-pag",
+   "nombre": "DeadCity",
+   "descripcion": "A post-apocalyptic city mod for GTA VI — empty streets, driverless cars left with their doors hanging open, abandoned traffic frozen mid-rush, driverless police roadblocks, and a wandering zombie horde that hears your running, your engine and your gunshots.",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/deadcity/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5266/gallery-bc007f64db93c1274ce43449868caf72/photo-e5928de5bfcf06acea8dcdd9bb57b4d6.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "animal-play-pag",
+   "nombre": "Animal play",
+   "descripcion": "Te permite jugar como cualquier animal del juego y transformar partes de animales en ti",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/animalsplay/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2780/gallery-22026448b3b9f82a5b9dc8920debe6cb/photo-a63b0233849f98cb87994fab7acce797.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-18T12:00:00Z"
+  },
+  {
+   "id": "hitmarker-kill-sfx-1-0-7-pag",
+   "nombre": "Hitmarker & Kill SFX 1.0.7",
+   "descripcion": "Pequeño script para añadir un hitmarker y SFX de muerte personalizables. Los archivos .wav incluidos en el mod se pueden reemplazar por los sonidos que elijas.",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/hitmarker-kill-sfx-1-0-7/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5149/gallery-d4e63083c09df53dea35d37ae5cd251f/photo-4400845baf64c4bcd2ed29ec2f42f5f4.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "glove-compartment-glove-customizat-pag",
+   "nombre": "Glove Compartment – Glove Customization",
+   "descripcion": "Elige entre 127 pares de guantes para Jason y 112 para Lucia en el propio vestuario del juego, incluidos estilos ocultos, exclusivos de la historia y de PNJ.",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/glove-compartment-glove-customization/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-cfe24af71b1c68fa92757c5214474ee9/photo-9590a7c7965be066408117a4d567633c.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-17T12:00:00Z"
+  },
+  {
+   "id": "smokers-delight-pag",
+   "nombre": "Smokers Delight",
+   "descripcion": "Smoker’s Delight v1.6 ya está disponibleSi probaste una versión anterior: cambiaron muchas cosas. Los problemas principales eran que fumar todavía podía costarte salud y que el beneficio de Adrenalina era bastante débil. Ambos están corregidos.Qué hace ahoraFu…",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/smokers-delight/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5231/gallery-f8e502a88a20c720a182dc22e410270c/photo-3430b0215b87cd7ed64fa5e4728f08cc.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "bodykit-body-shape-and-live-weight-pag",
+   "nombre": "BodyKit: Body Shape and Live Weight Gain",
+   "descripcion": "BodyKit 0.2.2: Forma corporal y aumento de peso en vivo para Jason y Lucia",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/bodykit-body-shape-and-live-weight-gain/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1153/gallery-1feefa9d10f926e903da17c202c7d973/photo-d5e99e92b0cb89afb271b9c86b7dca08.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "swipe-better-relationship-beta-pag",
+   "nombre": "Swipe – Better Relationship [BETA]",
+   "descripcion": "VERSIÓN BETA: este mod aún se está probando, así que espera errores. Haz una copia de seguridad de tu partida antes de usarlo.",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/swipe-better-relationship-beta/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3083/gallery-66c426d929943fd9b98614f4ece82a26/photo-9927bcbcf2a7ffbaff2837fb96197a6a.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "guilty-pleasure-striper-model-swap-pag",
+   "nombre": "Guilty Pleasure – Striper Model Swaper",
+   "descripcion": "Usa solo 1. El entrenador tiene una función extra. La fuente está dentro para ambos.Permite intercambiar principalmente a las bailarinas de Strip Club por Vicky, Mandy y Lucia. El entrenador añade un Jason un poco con errores como bailarina.",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/guilty-pleasure-striper-model-swaper-lucia-swaper/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1008/gallery-8f3e9955e4a5e1978a82bd570befd720/photo-b5a8c187c9d53bc29f3edc37e5ae023c.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "1world-dashboard-pag",
+   "nombre": "1World-Dashboard",
+   "descripcion": "OverviewNote: 1World-Dashboard is the full evolution of 1World-SpeedHUD and directly supersedes it. Every single car speedometer theme and layout from SpeedHUD is built right in – if you only want the classic minimal speedometer setup, you can recreate it in s…",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/1world-speedhud/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4966/gallery-6c3a1f1883d7a38badb24ab9aed2b836/photo-8f82d8b5452f5be817e10a35504ab748.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "too-much-baggage-stash-bag-customi-pag",
+   "nombre": "Too Much Baggage – Stash Bag Customization",
+   "descripcion": "Choose from 19 stash bags in the game’s own wardrobe, and give each of Jason and Lucia’s outfits its own bag.",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/too-much-baggage-stash-bag-customization/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-e40e3c7433cc5cfa04840c602e2beb26/photo-f15469aecf30edfcae142a60a4a8ec08.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-13T12:00:00Z"
+  },
+  {
+   "id": "no-vacancy-pag",
+   "nombre": "NO VACANCY",
+   "descripcion": "NO VACANCY 0.1 beta, mod de GTA VI",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/no-vacancy/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1236/gallery-dd706640176beac898fd3e3cfdbf18c4/photo-0cedd7476c3e8d93c46191c0712060c2.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "vicky-love-pag",
+   "nombre": "Vicky Love",
+   "descripcion": "Juega todo el juego como Vicky, en lugar de Lucia: jugabilidad, misiones y cinemáticas. Un solo archivo, sin menú, nada que configurar.",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/vicky-love/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-0eb96072e91802b659a1eea86f9e002d/photo-6df26a70c19849a7f0bcb54c4a673fb0.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-11T12:00:00Z"
+  },
+  {
+   "id": "better-burnouts-pag",
+   "nombre": "Better Burnouts",
+   "descripcion": "Más humo y el humo permanece más tiempo al hacer un burnout",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/better-burnouts/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4034/gallery-185bd4c2f8ba0aee9694958f50ae5c07/photo-1d260b42312165c3592a0fa001e773bd.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "my-apps-real-phone-game-cam-60-fps-pag",
+   "nombre": "My Apps – Real Phone, Game Cam & 60 FPS Recorder on Your Pho",
+   "descripcion": "El teléfono del juego ahora tiene aplicaciones reales. My Apps añade un mosaico « My Apps » al teléfono de GTA VI con cuatro herramientas: usa tu teléfono real en el juego, convierte el juego en una webcam, graba tu partida y añade tu micrófono.",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/my-apps-real-phone-game-cam-60-fps-recorder-on-your-phone/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2970/gallery-ec479b8d0edbea7d3cee3ac246757012/photo-fe7c593cf2d0e6e78142654cfb34c77f.webp",
+   "motivo": "trae programas raros (.scr/.vbs)",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "pok-ball-throw-it-catch-anyone-let-pag",
+   "nombre": "Poké Ball – Throw It, Catch Anyone, Let Them Out",
+   "descripcion": "¡Hazte con todos… en Vice City! Lanza una Poké Ball de verdad a cualquier persona o animal, mírala temblar tres veces… ¡Gotcha! Luego lánzala de nuevo para dejarlos salir donde caiga.",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/poke-ball-throw-it-catch-anyone-let-them-out/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2970/gallery-79bcaf88bc111bfc403c31f2ec0c76ed/photo-fee2cbfe970ff151c601c962e187c77f.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
+  },
+  {
+   "id": "fath-s-speedometer-pag",
+   "nombre": "Fath’s Speedometer",
+   "descripcion": "Dale a tu panel un aspecto de atardecer de Leonida. Fath’s Speedometer añade una llamativa lectura digital de velocidad en la esquina inferior derecha mientras estás en un vehículo, con dígitos dorados, naranjas, rosas y violetas y una barra segmentada a juego…",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/faths-speedometer/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-c40a78ed9d22a8b77ba51a21c5ff5502/photo-e2027730f1d863cad150193d6795e3b7.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
@@ -7916,16 +8825,6 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "flamengo-home-jersey-de-arrascaeta-pag",
-   "nombre": "Flamengo Home Jersey – De Arrascaeta #10 (Jason)",
-   "descripcion": "Flamengo’s red-and-black jersey for Jason, featuring the name « DE ARRASCAETA » and the number 10 on the back.After installing the mod, look for the « Vice City Manatees Jersey (Black) » at the Eris Downtown store; it costs $119 in-game.An installation tutoria…",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/flamengo-home-jersey-de-arrascaeta-10-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-54310b5eb1e817a39429c73bdd418c07/photo-7942c3841bdf8e1efa94bd53fe6f383b.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-20T12:00:00Z"
-  },
-  {
    "id": "status-auto-imports-high-end-car-d-pag",
    "nombre": "Status Auto Imports – High-End Car Dealership",
    "descripcion": "Nota rápida: Algunos coches superan los 2 m, que es el límite del juego, pero ese límite se puede eliminar si sabes cómo. ;) (no es difícil)",
@@ -7934,16 +8833,6 @@
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4926/gallery-d44c861ad121162e6fce4d60281743d9/photo-d73ad4f8a761ee4dedc28ac53ac9e980.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
-  },
-  {
-   "id": "ghost-mw4-for-jason-call-of-duty-pag",
-   "nombre": "Ghost MW4 for Jason | Call of Duty",
-   "descripcion": "Juega como Simon “Ghost” Riley de Call of Duty en el modo historia de GTA VI. Este atuendo completo para Jason incluye la máscara de calavera, los auriculares, el poncho de dos caras, el equipo táctico, los guantes y las botas. Los guantes están riggeados en 3…",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/ghost-mw4-for-jason-call-of-duty/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2907/gallery-6b4787321a52875b6365a8157b54353c/photo-aa97b2255621b6ba4487a74c8cc41123.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-18T12:00:00Z"
   },
   {
    "id": "photo-mode-anywhere-pag",
@@ -7956,16 +8845,6 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "animal-play-pag",
-   "nombre": "Animal play",
-   "descripcion": "Te permite jugar como cualquier animal del juego y transformar partes de animales en ti",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/animalsplay/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2780/gallery-22026448b3b9f82a5b9dc8920debe6cb/photo-a63b0233849f98cb87994fab7acce797.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-18T12:00:00Z"
-  },
-  {
    "id": "flying-cars-any-car-flies-like-a-p-pag",
    "nombre": "Flying Cars – Any Car Flies Like a Plane",
    "descripcion": "✈️ COCHES VOLADORES v1.0: cualquier coche que conduzcas se convierte en un avión.",
@@ -7974,16 +8853,6 @@
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2970/gallery-458cdf6e3aa900e4307e443576fcc565/photo-b2b54e372404ff27d7a243b7633a267c.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
-  },
-  {
-   "id": "glove-compartment-glove-customizat-pag",
-   "nombre": "Glove Compartment – Glove Customization",
-   "descripcion": "Desbloquea 237 pares de guantes para Jason y Lucia, incluidos estilos ocultos, exclusivos de la historia y de PNJ. Glove Compartment añade una fila Guantes bajo Accesorios en el menú nativo del vestidor. Pruébate pares en tiempo real, cambia entre estilos y gu…",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/glove-compartment-glove-customization/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-cfe24af71b1c68fa92757c5214474ee9/photo-9590a7c7965be066408117a4d567633c.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-17T12:00:00Z"
   },
   {
    "id": "panic-spread-panic-is-contagious-pag",
@@ -7996,19 +8865,19 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "bodykit-body-shape-and-live-weight-pag",
-   "nombre": "BodyKit: Body Shape and Live Weight Gain",
-   "descripcion": "BodyKit 0.2.2: Forma corporal y aumento de peso en vivo para Jason y Lucia",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/bodykit-body-shape-and-live-weight-gain/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1153/gallery-1feefa9d10f926e903da17c202c7d973/photo-d5e99e92b0cb89afb271b9c86b7dca08.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-14T12:00:00Z"
+   "id": "slide-and-shootdodge-pag",
+   "nombre": "Slide and Shootdodge",
+   "descripcion": "Deslízate por el suelo mientras corres, o lánzate en cualquier dirección, y sigue apuntando y disparando. Un script de modo historia para VISE. Solo usa las animaciones y los sonidos propios del juego y no modifica ningún archivo del juego.",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/slide-mod/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4010/gallery-5ee3275bbec00e70365f0d4b7104ec0b/photo-9ba5d3282f838fe3e88fd43068bf7b45.webp",
+   "motivo": "su página solo enlaza letilav0/vise (lo que necesita, no el mod)",
+   "alta": "2026-12-20T12:00:00Z"
   },
   {
    "id": "vicebet-online-casino-phone-app-pag",
    "nombre": "ViceBet – Online Casino Phone App",
-   "descripcion": "VICEBET – Casino en línea clandestino (aplicación de teléfono) para GTA VI",
+   "descripcion": "ViceBet – Underground Online Casino brings a high-roller, Monte Carlo-inspired VIP casino tablet directly onto your GTA VI smartphone! Play 5 complete casino games using your real GTA VI character’s cash (BuckMe-safe Wallet sync + ViceBet Vault) or standalone…",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/vicebet-online-casino-phone-app/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2913/gallery-9156d7fc7dfc3b2d407f86e812908de7/photo-e1463973ada396573e09ac7989a55d90.webp",
@@ -8016,34 +8885,14 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "guilty-pleasure-striper-model-swap-pag",
-   "nombre": "Guilty Pleasure – Striper Model Swaper",
-   "descripcion": "Usa solo 1. El entrenador tiene una función extra. La fuente está dentro para ambos.Permite intercambiar principalmente a las bailarinas de Strip Club por Vicky, Mandy y Lucia. El entrenador añade un Jason un poco con errores como bailarina.",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/guilty-pleasure-striper-model-swaper-lucia-swaper/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1008/gallery-8f3e9955e4a5e1978a82bd570befd720/photo-b5a8c187c9d53bc29f3edc37e5ae023c.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-14T12:00:00Z"
-  },
-  {
    "id": "joeysmod-pag",
    "nombre": "JoeysMod",
-   "descripcion": "JoeysMod es un mod al estilo de Garry’s Mod para el free roam local de LarpCity (CNF Larp Community).",
+   "descripcion": "JoeysMod is a Garry’s Mod-style mod for LarpCity (CNF Larp Community) local free roam.",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/joeysmod/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4456/gallery-47791077bf7202e529e4d7791493e012/photo-5c51e968051f83fd417bb13702ef0991.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
-  },
-  {
-   "id": "too-much-baggage-stash-bag-customi-pag",
-   "nombre": "Too Much Baggage – Stash Bag Customization",
-   "descripcion": "Desbloquea las 15 variantes existentes de bolsas de alijo para Jason y Lucia directamente a través del vestuario nativo.",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/too-much-baggage-stash-bag-customization/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-e40e3c7433cc5cfa04840c602e2beb26/photo-f15469aecf30edfcae142a60a4a8ec08.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-13T12:00:00Z"
   },
   {
    "id": "phantom-menu-pag",
@@ -8054,16 +8903,6 @@
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4384/gallery-f16b5d200fa3fd89bf72fc558108d79c/photo-085032373b5177f6b724c5eab7b4e1e5.webp",
    "motivo": "sin release descargable",
    "alta": "2026-12-20T12:00:00Z"
-  },
-  {
-   "id": "vicky-love-pag",
-   "nombre": "Vicky Love",
-   "descripcion": "Juega todo el juego como Vicky, en lugar de Lucia: jugabilidad, misiones y cinemáticas. Un solo archivo, sin menú, nada que configurar.",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/vicky-love/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-0eb96072e91802b659a1eea86f9e002d/photo-6df26a70c19849a7f0bcb54c4a673fb0.webp",
-   "motivo": "sin release descargable",
-   "alta": "2026-12-11T12:00:00Z"
   },
   {
    "id": "fair-races-pag",
@@ -8098,7 +8937,7 @@
   {
    "id": "thor-god-of-thunder-pag",
    "nombre": "Thor – God of Thunder",
-   "descripcion": "HOLD END for 1 second to turn into Thor. Don’t tap it, hold it.",
+   "descripcion": "Conviértete en Thor en GTA VI.",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/thor-god-of-thunder/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1982/gallery-6ef78127fcee4edfac1227e1f1317821/photo-c37932bd8c2b3461021744793d837b88.webp",
@@ -8188,10 +9027,10 @@
   {
    "id": "tallaloko-resort-membership-pag",
    "nombre": "Tallaloko Resort Membership",
-   "descripcion": "¿Cansado de que la seguridad del Tallaloko Lakeside Resort te eche de la propiedad? Compra una membresía de por vida y entra como un invitado.",
+   "descripcion": "Tip (description): Select everything below (Ctrl + A), copy (Ctrl + C) and paste it into the « Description » field of the mod page (Ctrl + V). The bold headings are preserved.",
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/tallaloko-resort-membership/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3689/gallery-90c53922c7a247740b715f6e92992c3e/photo-f40053c51846045897aca5f425799d50.webp",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3689/gallery-90c53922c7a247740b715f6e92992c3e/photo-5647d4a763385bdc8ad4ca594bb726df.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-19T12:00:00Z"
   },
@@ -8306,6 +9145,16 @@
    "alta": "2026-12-19T12:00:00Z"
   },
   {
+   "id": "super-menu-pag",
+   "nombre": "SUPER MENU",
+   "descripcion": "Super Menu es un menú de mods sencillo (no tan bueno) con toneladas de mods, que incluyen jugador, armas, vehículos y ¡mucho más!",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/super-menu/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3229/gallery-9dc3db91b637e85a2e7211b1d567228d/photo-93218ebea273a29ac86a3b06192d87b9.webp",
+   "motivo": "trae un cargador que choca con otros mods",
+   "alta": "2026-12-19T12:00:00Z"
+  },
+  {
    "id": "vodka-first-person-enhanced-pag",
    "nombre": "VODKA First Person Enhanced",
    "descripcion": "Mejoras y correcciones de errores para la vista en primera persona de VODKA (F7). Sin teclas nuevas, un interruptor opcional en el menú VISE. Instálalo y olvídate.",
@@ -8386,6 +9235,16 @@
    "alta": "2026-12-18T12:00:00Z"
   },
   {
+   "id": "all-vehicle-unlock-register-avur-pag",
+   "nombre": "All Vehicle Unlock Register (AVUR)",
+   "descripcion": "1. Desbloquea vehículos que el juego no te deja robar",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/all-vehicle-unlock-register-avur/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1256/gallery-67ce308ff73360df28a5bc387825bc55/photo-62bcf493ed310f4ec0708946544b1cb8.webp",
+   "motivo": "su GitHub no existe",
+   "alta": "2026-12-18T12:00:00Z"
+  },
+  {
    "id": "quick-arsenal-weapon-menu-pag",
    "nombre": "Quick Arsenal – weapon menu",
    "descripcion": "Quick Arsenal es un menú de armas para que no tengas que ir a tu maletero cada vez que quieras cambiar de arma y hacer clic manualmente por todas tus armas para encontrar la que quieres.",
@@ -8462,7 +9321,7 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/radio-volume-control/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-ae73a92b10e3ba01c4ad5f4af4960758/photo-2ba81a9cd600a9d78258afc9004acd5b.webp",
-   "motivo": "sin GitHub",
+   "motivo": "trae un cargador que choca con otros mods",
    "alta": "2026-12-17T12:00:00Z"
   },
   {
@@ -8492,16 +9351,6 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/worldsmith-trainer-protagonist-swap-character-creator-first-person-own-any-car/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2050/gallery-1b665a412c7eb64289f777437576ad6c/photo-8d6ab3a4434c226c72766ffc1ed21b43.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-17T12:00:00Z"
-  },
-  {
-   "id": "pet-menu-pag",
-   "nombre": "Pet Menu",
-   "descripcion": "Menú de mascotas para ViceHook",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/pet-menu/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-e3fc034922d42a529451f7661dfe0915/photo-8a647472414291c2b3af0ff46002ecc2.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-17T12:00:00Z"
   },
@@ -8546,6 +9395,26 @@
    "alta": "2026-12-16T12:00:00Z"
   },
   {
+   "id": "the-contractor-hitman-contracts-st-pag",
+   "nombre": "The Contractor – Hitman Contracts, Story Mode, Disguises and",
+   "descripcion": "*⚠️ ANTIVIRUS: ES UN FALSO POSITIVO / ANTIVIRUS: IT’S A FALSE POSITIVE*FR: Algunos antivirus pueden marcar este mod. Como cualquier script extender, se carga en el juego y modifica su memoria, y eso es lo que detecta el antivirus. El mod es de código abierto (…",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/the-contractor-hitman-contracts-disguise-system-gta-6-mod/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1471/gallery-7740fbc00ad594a662aba35279480f51/photo-afbf0b4e5dce8523c5ce9612c089ed36.webp",
+   "motivo": "trae un cargador que choca con otros mods",
+   "alta": "2026-12-16T12:00:00Z"
+  },
+  {
+   "id": "leonida-exchange-dynamic-stock-mar-pag",
+   "nombre": "Leonida Exchange – Dynamic Stock Market & Crypto",
+   "descripcion": "Leonida Exchange 1.2.5 — Market Reactions",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/leonida-exchange-dynamic-stock-market-crypto/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1389/gallery-92082dc16734816c41b146ae7e515f71/photo-e1a8f9b77ffb62e1f7969ab6900d836c.webp",
+   "motivo": "trae un cargador que choca con otros mods",
+   "alta": "2026-12-16T12:00:00Z"
+  },
+  {
    "id": "vinet-pag",
    "nombre": "ViNet",
    "descripcion": "VINet: un host de scripts .NET (C#) para GTA VI",
@@ -8586,6 +9455,16 @@
    "alta": "2026-12-14T12:00:00Z"
   },
   {
+   "id": "vicehustling-the-drug-dealing-mod-pag",
+   "nombre": "VICEHUSTLING (the drug dealing mod) BUGFIX UPDATE",
+   "descripcion": "# 🌴 VICEHUSTLING — De una bolsita a toda la ciudad",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/vicehustling/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1145/gallery-8e338fe3d7b8bc9c6e3ebaca1170b8bf/photo-dc750cf5ccf9c97de05cdabf42d21548.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-14T12:00:00Z"
+  },
+  {
    "id": "save-vehicles-and-trailers-anywher-pag",
    "nombre": "Save Vehicles and Trailers anywhere in the World!",
    "descripcion": "Te permite guardar coches y remolques en cualquier lugar; guarda los mods del taller de mods y del trainer, pero tienes que « guardar preajuste » en WorldSmith después de cada coche que modifiques), así como las lanchas en los remolques. Sin embargo, tienes qu…",
@@ -8603,6 +9482,16 @@
    "pagina": "https://gta6-mods.fr/es/fight-club-mod/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-7152ca74e6b251afd21333b620f8d403/photo-d94d27243bbe359e203a3b2aa0e08f42.webp",
    "motivo": "sin GitHub",
+   "alta": "2026-12-14T12:00:00Z"
+  },
+  {
+   "id": "leonida-voices-pag",
+   "nombre": "Leonida Voices",
+   "descripcion": "Leonida Voices es un mod de GTA VI que te permite hablar con cualquier PNJ con tu propio micrófono. Mantén pulsada una tecla, di lo que quieras y la persona que tienes delante responde en voz alta con su propia voz y acento — y luego hace de verdad lo que ha a…",
+   "categoria": "Scripts",
+   "pagina": "https://gta6-mods.fr/es/leonida-voices/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-ed558194309bc739d937c0888175e76c/photo-36732728ece8b04652841a780421009d.webp",
+   "motivo": "trae un cargador que choca con otros mods",
    "alta": "2026-12-14T12:00:00Z"
   },
   {
@@ -8626,16 +9515,6 @@
    "alta": "2026-12-14T12:00:00Z"
   },
   {
-   "id": "vi-radio-apple-music-edition-pag",
-   "nombre": "VI Radio – Apple Music Edition",
-   "descripcion": "Este proyecto adapta el mod de radio de código abierto de GTA VI de c4k3ss para usar Apple Music para Windows mientras conserva el motor de radio original. Los controles de sesión de Apple Music y la captura de audio del proceso usan las API de Windows. El pro…",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/vi-radio-apple-music-edition/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-08afdcbd172bff7770ed7b042ffb6597/photo-d4e6e7b18aca8c55109edaa0584083d7.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-14T12:00:00Z"
-  },
-  {
    "id": "morality-tweak-pag",
    "nombre": "Morality Tweak",
    "descripcion": "Haz lo que quieras: tu karma no se moverá.",
@@ -8652,16 +9531,6 @@
    "categoria": "Scripts",
    "pagina": "https://gta6-mods.fr/es/rising-ocean-tsunami-flood-mod/",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-95af84b3d3976dc2d220ec2fb933cf1a/photo-b7b451453e7a404f5a35ba3e06200516.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-13T12:00:00Z"
-  },
-  {
-   "id": "meritline-achievement-experience-o-pag",
-   "nombre": "Meritline – Achievement experience on PC",
-   "descripcion": "Una superposición de logros nativa y ligera para entornos de ejecución no oficiales de GTA VI en PC, diseñada para restaurar en PC la experiencia de logros de consola.",
-   "categoria": "Scripts",
-   "pagina": "https://gta6-mods.fr/es/meritline-achievement-experience-on-pc/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-2832f7c0e9b0f943094f6926ce2891ed/photo-1e16bd0e6ad4cd3d2f3906e26796ec54.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-13T12:00:00Z"
   },
