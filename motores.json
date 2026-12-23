@@ -169,19 +169,6 @@
     "fuente": "portwatch",
     "cerrado": "borrado",
     "cerradoFecha": "2026-12-22T21:40:45+00:00"
-   },
-   "buildwatch": {
-    "nota": 94,
-    "nueva": false,
-    "nombre": "vodka",
-    "graficas": [
-     "NVIDIA",
-     "AMD"
-    ],
-    "sistemas": [
-     "Windows",
-     "Linux"
-    ]
    }
   },
   {
@@ -331,10 +318,10 @@
    "descripcion": "Solo versiones larp. Insert: menú de rendimiento (DLSS/FSR, ajustes). F3: entrenador (F4 es del Kerosene).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v2.1.1/M0-Mod-Menu-v2.1.1-Manual-Windows-x64.zip",
-   "sha": "469fe3d18451b7c7af0a71b7ac06dac2b8d078937d517293887dff8f5e53eb8e",
-   "tam": 2840558,
-   "fecha": "2026-12-21T19:13:50+00:00",
+   "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v2.2.0/M0-Mod-Menu-v2.2.0-Manual-Windows-x64.zip",
+   "sha": "d215996615e9b44a623995d19eb982511838c937a39b731269e1cd7d595bc48f",
+   "tam": 2858469,
+   "fecha": "2026-12-23T02:55:36+00:00",
    "archivo": "mod-m0-mod-menu-20261213132822.zip",
    "ini": [
     {
@@ -360,7 +347,7 @@
      "bin/M0ModMenu/"
     ]
    ],
-   "fuenteVersion": "v2.1.1",
+   "fuenteVersion": "v2.2.0",
    "categoria": "Menús",
    "tecla": {
     "archivo": "M0ModMenu/M0Config.ini",
@@ -489,13 +476,13 @@
    "descripcion": "Solo versiones larp. Lo necesitan muchos mods (se activa solo con ellos). F4: su menú. Coordenadas abajo a la izquierda: en el menú pulsa Ctrl+F, escribe «telemetry» y activa «Live Telemetry HUD». Velocímetro: busca «speedometer» y activa «Speedometer HUD» (KM/H o MPH); sale al ir en coche y se queda guardado. No puede ir a la vez que Kerosene: los dos usan el mismo archivo.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/letilav0/VISE/releases/download/v0.9.7/VISE-Runner-Bundle-0.9.7-windows-x64.zip",
-   "sha": "22a939caae53e8982e54e299b98d354dc501dd2632234c28a84c3f2228f204e8",
-   "tam": 16076139,
-   "fecha": "2026-12-22T07:01:47+00:00",
+   "url": "https://github.com/letilav0/VISE/releases/download/v0.9.8/VISE-Runner-Bundle-0.9.8-windows-x64.zip",
+   "sha": "5d1e76c053630d163497635390da769f77dca5f99097079c472ed06bf4919f35",
+   "tam": 17525573,
+   "fecha": "2026-12-23T02:55:36+00:00",
    "fuenteId": "1482758370",
    "fuenteZip": "^VISE-Runner-Bundle-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.9.7",
+   "fuenteVersion": "v0.9.8",
    "categoria": "Necesarios",
    "aplanar": true,
    "mapa": [
@@ -1230,13 +1217,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.30.0/ViceHook-0.30.0-windows-x64.zip",
-   "sha": "90ec70e736395ad0056415c52eebeee943bbeac30d0d3ea7bf9e3f1087329e06",
-   "tam": 15910519,
-   "fecha": "2026-12-22T21:40:58+00:00",
+   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.31.0/ViceHook-0.31.0-windows-x64.zip",
+   "sha": "f28c4b142b94ff1127463a40ebeed7840bb9ad4f5985aed4bb51d05098b0f367",
+   "tam": 16602907,
+   "fecha": "2026-12-23T02:55:41+00:00",
    "fuenteId": "1478483229",
    "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.30.0",
+   "fuenteVersion": "v0.31.0",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
    "mapa": [
@@ -7608,8 +7595,19 @@
    "vodkardna",
    "whiskey"
   ],
-  "pendientes": [],
-  "fecha": "2026-12-22T21:40:47+00:00"
+  "pendientes": [
+   {
+    "clave": "larpamdrdna1",
+    "nombre": "larp-amd-rdna1",
+    "titulo": "larp-amd-rdna1",
+    "autor": "my-git-mirrors",
+    "marca": "AMD",
+    "nota": 3,
+    "web": "https://github.com/my-git-mirrors/larp-amd-rdna1",
+    "desc": ""
+   }
+  ],
+  "fecha": "2026-12-23T02:55:35+00:00"
  },
  "modsWeb": [
   {
