@@ -226,7 +226,7 @@
     "zipAutor": "LarpMoreBetter-0.8.1.zip"
    },
    "buildwatch": {
-    "nota": 95,
+    "nota": 94,
     "nueva": false,
     "nombre": "larp-more-better",
     "graficas": [
@@ -635,13 +635,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.0/ModmeeCharacterEditor-0.42.0-Universal.zip",
-   "sha": "539060348214b0d50101976461106e525e22d15ce60091eb7f08540b2ffe1db9",
-   "tam": 19082675,
-   "fecha": "2026-12-22T07:01:48+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.1/ModmeeCharacterEditor-0.42.1-Universal.zip",
+   "sha": "c24c67a69dd70e7d0075187e2a4aa98da625bbd96588b8032551afeddde9d19b",
+   "tam": 20400821,
+   "fecha": "2026-12-23T11:50:09+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.42.0",
+   "fuenteVersion": "v0.42.1",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -1790,11 +1790,11 @@
    "activo": true,
    "foto": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/foto-palmshift-0-1-d26edb-20261214163858.webp",
    "categoria": "Scripts",
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/mod-palmshift-0-1-d26edb-20261214163829.zip",
-   "sha": "268b111b0979315d14609af0dfbb613b0e667d12b7a2d334256481c76d4e5ea4",
-   "tam": 17391587,
+   "url": "https://github.com/Piixell/Palmshift/releases/download/v2.0.0/Palmshift-2.0.0-win64.zip",
+   "sha": "5b8ab23e25a0b87f7bd7830fa27e974a4fed9449c508a3b52292240876b2211c",
+   "tam": 18953453,
    "archivo": "mod-palmshift-0-1-d26edb-20261214163829.zip",
-   "fecha": "2026-12-14T16:38:34Z",
+   "fecha": "2026-12-23T11:50:15+00:00",
    "descripcion": "Solo versiones larp. Tienda de coches en el móvil del juego: 155 coches con fotos, compáralos (velocidad, aceleración, manejo, frenada), cómpralos con el dinero del banco y gestiona un garaje de dos coches con entrega. Cómo se usa: en el modo historia saca el móvil (iFruit) y abre la app «Palmshift RT». Ojo: las compras gastan el dinero del banco del juego; prueba primero en otra partida guardada. Necesita VISE (se activa solo).",
    "requiere": [
     "vise"
@@ -1844,7 +1844,7 @@
    "teclaAuto": false,
    "fuenteId": "1494711473",
    "fuenteZip": "^Palmshift\\-.*\\.zip$",
-   "fuenteVersion": "v0.1.1",
+   "fuenteVersion": "v2.0.0",
    "origen": {
     "repo": "Piixell/Palmshift"
    },
@@ -7607,7 +7607,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-23T02:55:35+00:00"
+  "fecha": "2026-12-23T11:50:06+00:00"
  },
  "modsWeb": [
   {
