@@ -226,7 +226,7 @@
     "zipAutor": "LarpMoreBetter-0.8.1.zip"
    },
    "buildwatch": {
-    "nota": 93,
+    "nota": 94,
     "nueva": false,
     "nombre": "larp-more-better",
     "graficas": [
@@ -476,13 +476,13 @@
    "descripcion": "Solo versiones larp. Lo necesitan muchos mods (se activa solo con ellos). F4: su menú. Coordenadas abajo a la izquierda: en el menú pulsa Ctrl+F, escribe «telemetry» y activa «Live Telemetry HUD». Velocímetro: busca «speedometer» y activa «Speedometer HUD» (KM/H o MPH); sale al ir en coche y se queda guardado. No puede ir a la vez que Kerosene: los dos usan el mismo archivo.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/letilav0/VISE/releases/download/v0.9.9/VISE-Runner-Bundle-0.9.9-windows-x64.zip",
-   "sha": "7889c68a31f7b776918aaeafe818ec5568b9f1dc57898ec33d30ccd3dfaa92f1",
-   "tam": 17792714,
-   "fecha": "2026-12-24T00:47:59+00:00",
+   "url": "https://github.com/letilav0/VISE/releases/download/v0.9.10/VISE-Runner-Bundle-0.9.10-windows-x64.zip",
+   "sha": "41347f3544e188437c1a8f82ca8f8cfaa033301bb4f0f22086ae75ad530d2468",
+   "tam": 17798413,
+   "fecha": "2026-12-24T09:21:21+00:00",
    "fuenteId": "1482758370",
    "fuenteZip": "^VISE-Runner-Bundle-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.9.9",
+   "fuenteVersion": "v0.9.10",
    "categoria": "Necesarios",
    "aplanar": true,
    "mapa": [
@@ -1042,13 +1042,13 @@
    "descripcion": "Solo versiones larp. Modo zombis por oleadas con armas, caja misteriosa y puntos. Cómo se usa: carga tu partida, pulsa F4, elige «Start zombie mode» y una zona. Flechas para moverte por el menú. Abrir el menú pausa a los zombis. Necesita Kerosene (se activa solo, trae ViceHook). F4 lo usa también VISE: no los tengas a la vez.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.5.0/LeonidaUndead-v1.5.0.zip",
-   "sha": "e7f5161694869f3a25c426cc1cbcaf2612899eb60742784b54b0aff80032c562",
-   "tam": 53697615,
-   "fecha": "2026-12-24T00:48:04+00:00",
+   "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.6.0/LeonidaUndead-v1.6.0.zip",
+   "sha": "9d911c4037387be5622fa6b4def7a7491d4df32a1a86aed010e832294d4a70e5",
+   "tam": 54561756,
+   "fecha": "2026-12-24T09:21:27+00:00",
    "fuenteId": "1492708380",
    "fuenteZip": "^LeonidaUndead-.*\\.zip$",
-   "fuenteVersion": "v1.5.0",
+   "fuenteVersion": "v1.6.0",
    "categoria": "Scripts",
    "aplanar": true,
    "mapa": [
@@ -8451,7 +8451,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-24T00:47:58+00:00"
+  "fecha": "2026-12-24T09:21:19+00:00"
  },
  "modsWeb": [
   {
