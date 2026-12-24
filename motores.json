@@ -305,10 +305,10 @@
    "descripcion": "Solo versiones larp. Insert: menú de rendimiento (DLSS/FSR, ajustes). F3: entrenador (F4 es del Kerosene).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v2.2.0/M0-Mod-Menu-v2.2.0-Manual-Windows-x64.zip",
-   "sha": "d215996615e9b44a623995d19eb982511838c937a39b731269e1cd7d595bc48f",
-   "tam": 2858469,
-   "fecha": "2026-12-23T02:55:36+00:00",
+   "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v3.0.0/M0-Mod-Menu-v3.0.0-Manual-Windows-x64.zip",
+   "sha": "31e1da408615795e1d6e7630ae4b2dbe2ac4fce88f457de84d5fccb62f44caa6",
+   "tam": 2956510,
+   "fecha": "2026-12-24T17:26:53+00:00",
    "archivo": "mod-m0-mod-menu-20261213132822.zip",
    "ini": [
     {
@@ -334,7 +334,7 @@
      "bin/M0ModMenu/"
     ]
    ],
-   "fuenteVersion": "v2.2.0",
+   "fuenteVersion": "v3.0.0",
    "categoria": "Menús",
    "tecla": {
     "archivo": "M0ModMenu/M0Config.ini",
