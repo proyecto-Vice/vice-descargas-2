@@ -239,6 +239,54 @@ def release_forge(host, repo):
     return None, None
 
 
+def ver_clave(t):
+    """Para ordenar versiones: 0.9.0 > 0.9.0-rc.4 > 0.8.1 (como el launcher)."""
+    core, _, pre = (t or '').strip().lstrip('vV').partition('-')
+    nums = [int(x) for x in re.findall(r'\d+', core)][:4]
+    n = re.findall(r'\d+', pre)
+    return (nums + [0] * (4 - len(nums)), 0 if pre else 1, int(n[-1]) if n else 0)
+
+
+def forja_autor(host, repo):
+    """(25-dic) La versión más nueva de una fork de un Forgejo/Gitea (GTA Hub), sin bajarla ni subirla: sus enlaces (el .zip entero o
+    sus trozos .001, .002...) y el SHA-256 del .zip entero. El launcher la baja de allí y la comprueba (campo «autor»)."""
+    mejor = None
+    for r in json.loads(get('https://%s/api/v1/repos/%s/releases?limit=20' % (host, repo)) or '[]'):
+        tag = r.get('tag_name') or ''
+        if r.get('draft') or not re.fullmatch(r'[A-Za-z0-9._+-]{1,40}', tag): continue
+        if mejor and ver_clave(tag) <= ver_clave(mejor['version']): continue
+        zips, sumas, propias = {}, None, {}
+        for a in r.get('assets') or []:
+            n, u = a.get('name') or '', a.get('browser_download_url') or ''
+            if not u.lower().startswith('https://' + host.lower() + '/') or '|' in u: continue  # solo de esa misma página
+            if re.search(r'sha256sums', n, re.I) and 'shaders' not in n.lower(): sumas = u; continue
+            if n.lower().endswith('.sha256'): propias[n[:-7]] = u; continue
+            t = re.fullmatch(r'(.+\.zip)\.(\d{3})', n, re.I)
+            base = t.group(1) if t else n
+            if not base.lower().endswith('.zip') or re.search(r'dropin|delta|patch|source|src|linux|mac|debug|symbols|pdb|shaders', base, re.I): continue
+            zips.setdefault(base, {})[int(t.group(2)) if t else 0] = (u, int(a.get('size') or 0))
+        buenos = [k for k, v in zips.items() if (sumas or k in propias) and (0 in v or max(v) == len(v))]
+        if not buenos: continue
+        peso = lambda k: zips[k][0][1] if 0 in zips[k] else sum(x[1] for x in zips[k].values())
+        k = sorted(buenos, key=lambda k: (0 if re.search(r'universal|win|x64', k, re.I) else 1, -peso(k)))[0]
+        txt = get(propias.get(k) or sumas) or ''
+        m = re.search(r'(?im)^([0-9a-f]{64})[ \t]+\*?(?:\./)?' + re.escape(k) + r'[ \t]*\r?$', txt) or (k in propias and re.search(r'(?i)\b([0-9a-f]{64})\b', txt))
+        if not m: continue
+        v = zips[k]
+        mejor = {'version': tag, 'urls': [v[0][0]] if 0 in v else [v[i][0] for i in sorted(v)], 'sha': m.group(1).lower(), 'tam': peso(k)}
+    return mejor
+
+
+def forja_pon(b, a, n, pedida):
+    """Apunta en la fork la versión de su página si es más nueva, si su autor la ha rehecho o si se pide en el Admin."""
+    v = b.get('autor') or {}
+    if not n or not (ver_clave(n['version']) > ver_clave(a.get('version')) or (v.get('version') == n['version'] and v != n) or (pedida and v != n)): return False
+    if a.get('version') and b.get('descripcion'):
+        b['descripcion'] = b['descripcion'].replace(a['version'].lstrip('vV'), n['version'].lstrip('vV'))
+    a['version'] = n['version']; b['autor'] = n; b['fecha'] = ahora()
+    return True
+
+
 def licencia_forge(host, repo):
     info = json.loads(get('https://%s/api/v1/repos/%s' % (host, repo)) or '{}')
     rama = info.get('default_branch') or 'main'
@@ -1145,6 +1193,11 @@ def buildwatch(mj):
         if est == 'borrado': continue
         if b.get('oculto') and not ya_pedida:
             say('Fork oculta (solo con «Actualizar ahora»):', b.get('nombre')); continue
+        if a['repo'].count('/') >= 2:  # (25-dic) GTA Hub: se apunta su enlace y su SHA-256; no se copia en nuestro GitHub
+            try:
+                if forja_pon(b, a, forja_autor(*a['repo'].split('/', 1)), ya_pedida): cambio = True; say('Fork actualizada (de su página):', b.get('nombre'), a['version'])
+            except Exception as ex: say('! No se pudo mirar la página de', b.get('nombre'), ex)
+            continue
         try:
             r, asset = release(a['repo'])
             # (22-dic) En un Forgejo, la misma versión se rehace si se puso otro .zip (larp-more-better 0.8.1 se publicó con el «dropin»)
