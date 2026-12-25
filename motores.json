@@ -296,6 +296,27 @@
      "Linux"
     ]
    }
+  },
+  {
+   "id": "yotikz",
+   "nombre": "YOTIKZ",
+   "color": "#2CC8E0",
+   "tipo": "motor",
+   "marca": "NVIDIA",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-yotikz-4.3.zip",
+   "sha": "fca0e18aca371b5195d1c540cda3dcbc370f5d624ea8ce08e10742c97cc4dba2",
+   "tam": 17215626,
+   "fecha": "2026-12-25T16:16:18+00:00",
+   "acceso": "YOTIKZ",
+   "descripcion": "yotikz 4.3: n.º 1 en PortWatch (NVIDIA). De Kosko4578 (GPL-3.0). Añadido solo.",
+   "auto": {
+    "repo": "Kosko4578/yotikz",
+    "version": "v4.3",
+    "web": "https://github.com/Kosko4578/yotikz",
+    "fuente": "portwatch",
+    "zipAutor": "yotikz-v4.3-windows-x64.zip"
+   },
+   "exeOriginal": "yotikz.exe"
   }
  ],
  "mods": [
@@ -8929,7 +8950,8 @@
    "shadder",
    "vodka072",
    "vodkardna",
-   "whiskey"
+   "whiskey",
+   "yotikz"
   ],
   "pendientes": [
    {
@@ -8943,7 +8965,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-25T16:03:56+00:00"
+  "fecha": "2026-12-25T16:16:24+00:00"
  },
  "modsWeb": [
   {
