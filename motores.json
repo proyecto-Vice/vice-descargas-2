@@ -264,17 +264,23 @@
    "sha": "a9a9f7b00a24cac64735ddd80dcc8290cafe593b723177d57c2b506ff5d59abc",
    "tam": 16533242,
    "fecha": "2026-12-20T13:55:25+00:00",
-   "descripcion": "vodka-rdna 1.5.0-pre.2: n.º 1 en PortWatch (AMD). De VGLALALA (GPL-3.0). Añadido solo.",
+   "descripcion": "vodka-rdna 1.5.0-pre.4: n.º 1 en PortWatch (AMD). De VGLALALA (GPL-3.0). Añadido solo.",
    "acceso": "VODKA-RDNA",
-   "exeOriginal": "vodka-znver5.exe",
+   "exeOriginal": "vodka.exe",
    "launcherExe": "vodka-launcher.exe",
    "auto": {
-    "repo": "VGLALALA/vodka-rdna",
-    "version": "v1.5.0-pre.2",
-    "web": "https://github.com/VGLALALA/vodka-rdna",
-    "fuente": "portwatch",
-    "cerrado": "borrado",
-    "cerradoFecha": "2026-12-22T21:40:47+00:00"
+    "repo": "git.gtahub.st/VGLALALA/vodka-rdna",
+    "version": "v1.5.0-pre.4",
+    "web": "https://git.gtahub.st/VGLALALA/vodka-rdna/releases",
+    "fuente": "portwatch"
+   },
+   "autor": {
+    "version": "v1.5.0-pre.4",
+    "urls": [
+     "https://git.gtahub.st/VGLALALA/vodka-rdna/releases/download/v1.5.0-pre.4/vodka-rdna-win64.zip"
+    ],
+    "sha": "ce8721146304e045c42729e328ec75c24c6047611973aa0129961e26909b7764",
+    "tam": 26632031
    },
    "cacheDe": "vodka",
    "buildwatch": {
