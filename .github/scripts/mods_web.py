@@ -243,17 +243,18 @@ def ver_clave(t):
     """Para ordenar versiones: 0.9.0 > 0.9.0-rc.4 > 0.8.1 (como el launcher)."""
     core, _, pre = (t or '').strip().lstrip('vV').partition('-')
     nums = [int(x) for x in re.findall(r'\d+', core)][:4]
-    n = re.findall(r'\d+', pre)
-    return (nums + [0] * (4 - len(nums)), 0 if pre else 1, int(n[-1]) if n else 0)
+    return (nums + [0] * (4 - len(nums)), 0 if pre else 1, [int(x) for x in re.findall(r'\d+', pre)])  # pre.4.1 > pre.4
 
 
-def forja_autor(host, repo):
+def forja_autor(host, repo, estables=False):
     """(25-dic) La versión más nueva de una fork de un Forgejo/Gitea (GTA Hub), sin bajarla ni subirla: sus enlaces (el .zip entero o
     sus trozos .001, .002...) y el SHA-256 del .zip entero. El launcher la baja de allí y la comprueba (campo «autor»)."""
     mejor = None
     for r in json.loads(get('https://%s/api/v1/repos/%s/releases?limit=20' % (host, repo)) or '[]'):
         tag = r.get('tag_name') or ''
         if r.get('draft') or not re.fullmatch(r'[A-Za-z0-9._+-]{1,40}', tag): continue
+        if estables and r.get('prerelease'): continue  # auto.soloEstables: sin versiones de prueba
+        tag = re.sub(r'^[A-Za-z][A-Za-z_-]*-(?=v?\d)', '', tag)  # vodka-continued-1.0.2 -> 1.0.2
         if mejor and ver_clave(tag) <= ver_clave(mejor['version']): continue
         zips, sumas, propias = {}, None, {}
         for a in r.get('assets') or []:
@@ -1197,7 +1198,7 @@ def buildwatch(mj):
             say('Fork oculta (solo con «Actualizar ahora»):', b.get('nombre')); continue
         if a['repo'].count('/') >= 2:  # (25-dic) GTA Hub: se apunta su enlace y su SHA-256; no se copia en nuestro GitHub
             try:
-                if forja_pon(b, a, forja_autor(*a['repo'].split('/', 1)), ya_pedida): cambio = True; say('Fork actualizada (de su página):', b.get('nombre'), a['version'])
+                if forja_pon(b, a, forja_autor(*a['repo'].split('/', 1), estables=bool(a.get('soloEstables'))), ya_pedida): cambio = True; say('Fork actualizada (de su página):', b.get('nombre'), a['version'])
             except Exception as ex: say('! No se pudo mirar la página de', b.get('nombre'), ex)
             continue
         try:
