@@ -242,7 +242,7 @@
     "zipAutor": "LarpMoreBetter-0.8.1.zip"
    },
    "buildwatch": {
-    "nota": 92,
+    "nota": 93,
     "nueva": false,
     "nombre": "larp-more-better",
     "graficas": [
@@ -345,7 +345,7 @@
    },
    "exeOriginal": "yotikz.exe",
    "buildwatch": {
-    "nota": 93,
+    "nota": 30,
     "nueva": false,
     "nombre": "yotikz",
     "graficas": [
@@ -400,10 +400,10 @@
    "descripcion": "Solo versiones larp. Insert: menú de rendimiento (DLSS/FSR, ajustes). F3: entrenador (F4 es del Kerosene).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v3.0.0/M0-Mod-Menu-v3.0.0-Manual-Windows-x64.zip",
-   "sha": "31e1da408615795e1d6e7630ae4b2dbe2ac4fce88f457de84d5fccb62f44caa6",
-   "tam": 2956510,
-   "fecha": "2026-12-24T17:26:53+00:00",
+   "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v3.1.0/M0-Mod-Menu-v3.1.0-Manual-Windows-x64.zip",
+   "sha": "9714f6ee322b96975d813d146251d6c2d64e4a4a38219e41f4f3cb80bb730c6b",
+   "tam": 2927390,
+   "fecha": "2026-12-25T21:36:22+00:00",
    "archivo": "mod-m0-mod-menu-20261213132822.zip",
    "ini": [
     {
@@ -429,7 +429,7 @@
      "bin/M0ModMenu/"
     ]
    ],
-   "fuenteVersion": "v3.0.0",
+   "fuenteVersion": "v3.1.0",
    "categoria": "Menús",
    "tecla": {
     "archivo": "M0ModMenu/M0Config.ini",
@@ -637,13 +637,13 @@
    "descripcion": "Solo versiones larp. Luces de emergencia: hace que las luces rojas y azules de los coches de policía y emergencias iluminen la calle, los edificios y los coches de alrededor. Solo se nota en coches con sirena. Cómo se usa: súbete a un coche de policía y pulsa el botón de la sirena del juego (una vez: solo luces, otra: persecución con sirena, otra: apagado). Fin: siguiente patrón de luces, AvPág: el anterior. Abajo a la derecha sale su panel (necesita Pantalla en ventana o sin bordes). Se ajusta en mods\\VIbrant.ini.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/properrrr/VIbrant/releases/download/0.15.7/VIbrant-v0.15.7.zip",
-   "sha": "b13fde471a3f82e137bd1bb2b295203d50323c879acc0cc41993712ecd6429b0",
-   "tam": 1510798,
-   "fecha": "2026-12-19T23:30:27+00:00",
+   "url": "https://github.com/properrrr/VIbrant/releases/download/v0.15.8/VIbrant-v0.15.8-Source.zip",
+   "sha": "caaad6c27134f8f9973e48688e3bf7976a7b2cfa4a3e74d25364e8bf76666737",
+   "tam": 1581368,
+   "fecha": "2026-12-25T21:36:23+00:00",
    "fuenteId": "1494509915",
    "fuenteZip": "^VIbrant-.*\\.zip$",
-   "fuenteVersion": "0.15.7",
+   "fuenteVersion": "v0.15.8",
    "categoria": "Gráficos",
    "mapa": [
     [
@@ -717,13 +717,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.9/ModmeeCharacterEditor-0.42.9-Universal.zip",
-   "sha": "dd6764f0f4148251affe0bf8245923e4a545bc8cbbbbcb4ee457eb58ed65b4de",
-   "tam": 5718117,
-   "fecha": "2026-12-25T15:58:13+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.0/ModmeeCharacterEditor-0.43.0-Universal.zip",
+   "sha": "47809800dfcb148bb49ad638bf502aa474a704f8bec8b6e881d4c0f93213d2e3",
+   "tam": 5771827,
+   "fecha": "2026-12-25T21:36:23+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.42.9",
+   "fuenteVersion": "v0.43.0",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -912,13 +912,13 @@
    "descripcion": "Solo versiones larp. Deja abierta la puerta de la cámara acorazada del banco. No tiene teclas: funciona solo al acercarte a la puerta (a menos de 10 metros). Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-7/OpenVault-0.2.0-build7.zip",
-   "sha": "794c6c1c710038af5bc321e517e126768560ce83126d8e7fc08acc8c3cad3a15",
-   "tam": 187862,
-   "fecha": "2026-12-25T06:57:13+00:00",
+   "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-9/OpenVault-0.2.0-build9.zip",
+   "sha": "e58a5df2f4c09c0f124f95c32e5ed2f3368ca8855b526e14be0c37967d4f54fd",
+   "tam": 187887,
+   "fecha": "2026-12-25T21:36:24+00:00",
    "fuenteId": "1494602158",
    "fuenteZip": "^OpenVault-.*\\.zip$",
-   "fuenteVersion": "build-7",
+   "fuenteVersion": "build-9",
    "categoria": "Mapas",
    "mapa": [
     [
@@ -1124,13 +1124,13 @@
    "descripcion": "Solo versiones larp. Modo zombis por oleadas con armas, caja misteriosa y puntos. Cómo se usa: carga tu partida, pulsa F4, elige «Start zombie mode» y una zona. Flechas para moverte por el menú. Abrir el menú pausa a los zombis. Necesita Kerosene (se activa solo, trae ViceHook). F4 lo usa también VISE: no los tengas a la vez.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.6.0/LeonidaUndead-v1.6.0.zip",
-   "sha": "9d911c4037387be5622fa6b4def7a7491d4df32a1a86aed010e832294d4a70e5",
-   "tam": 54561756,
-   "fecha": "2026-12-24T09:21:27+00:00",
+   "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.7.0/LeonidaUndead-v1.7.0.zip",
+   "sha": "d5b0b59b1009d10391c968471cb7c11b42dbe0305250131ea300970642ff6d47",
+   "tam": 54585052,
+   "fecha": "2026-12-25T21:36:26+00:00",
    "fuenteId": "1492708380",
    "fuenteZip": "^LeonidaUndead-.*\\.zip$",
-   "fuenteVersion": "v1.6.0",
+   "fuenteVersion": "v1.7.0",
    "categoria": "Scripts",
    "aplanar": true,
    "mapa": [
@@ -1299,13 +1299,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.33.2/ViceHook-0.33.2-windows-x64.zip",
-   "sha": "b0a4f3bbdaa775d09825b7f945e5c8ba200df9705a279ca1f4392bcf3e6d9ed5",
-   "tam": 17367963,
-   "fecha": "2026-12-25T15:58:17+00:00",
+   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.34.0/ViceHook-0.34.0-windows-x64.zip",
+   "sha": "08189f38ab1953d3db2ff893494fdfcc9906bdcde581e91ddd4e817b85391940",
+   "tam": 17608638,
+   "fecha": "2026-12-25T21:36:27+00:00",
    "fuenteId": "1478483229",
    "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.33.2",
+   "fuenteVersion": "v0.34.0",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
    "mapa": [
@@ -9392,7 +9392,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-25T16:54:05+00:00"
+  "fecha": "2026-12-25T21:36:22+00:00"
  },
  "modsWeb": [
   {
