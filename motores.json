@@ -215,7 +215,7 @@
     "zipAutor": "LarpMoreBetter-0.8.1.zip"
    },
    "buildwatch": {
-    "nota": 93,
+    "nota": 92,
     "nueva": false,
     "nombre": "larp-more-better",
     "graficas": [
@@ -272,10 +272,10 @@
    "descripcion": "Solo versiones larp. F5: menú (coches, ropa, teletransporte...). F11: noclip. Fin: observador fantasma. Lleva ViceHook (lo usan otros mods). No puede ir a la vez que VISE.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.14.5-alpha/Kerosene-0.14.5-alpha-larp.zip",
-   "sha": "499cdbd3e5a0d3d32eba5689a3531c4bdc996dbf641d42320f0de3c4d23463ea",
-   "tam": 11870655,
-   "fecha": "2026-12-22T07:01:45+00:00",
+   "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.15.0-alpha/Kerosene-0.15.0-alpha-larp.zip",
+   "sha": "480609eb6048bfa68319c38ed4b0310e8ff0346d68ae27d82520bc67fb3f90bc",
+   "tam": 12251134,
+   "fecha": "2026-12-25T15:58:12+00:00",
    "ini": [
     {
      "archivo": "../mods/Kerosene/settings.ini",
@@ -286,7 +286,7 @@
    ],
    "fuenteId": "1482713329",
    "fuenteZip": "^Kerosene-.*-larp\\.zip$",
-   "fuenteVersion": "v0.14.5-alpha",
+   "fuenteVersion": "v0.15.0-alpha",
    "categoria": "Menús",
    "choca": [
     "vise"
@@ -624,13 +624,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.7/ModmeeCharacterEditor-0.42.7-Universal.zip",
-   "sha": "7654b96d65889da805b17e10ae5a103f6bc6a19eafb371a83de3d701642ca25b",
-   "tam": 5642032,
-   "fecha": "2026-12-25T06:57:12+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.9/ModmeeCharacterEditor-0.42.9-Universal.zip",
+   "sha": "dd6764f0f4148251affe0bf8245923e4a545bc8cbbbbcb4ee457eb58ed65b4de",
+   "tam": 5718117,
+   "fecha": "2026-12-25T15:58:13+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.42.7",
+   "fuenteVersion": "v0.42.9",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -1160,13 +1160,13 @@
    "descripcion": "Solo versiones larp. Las personas de la calle hablan y reaccionan con IA. Necesita una clave de IA tuya (por ejemplo de openrouter.ai, de pago): la primera vez sale un asistente en el navegador para ponerla. En el juego: F3 y escribes a la persona que tienes delante, o mantén N y habla. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/trevaun23/ViceNET/releases/download/2.2.32/ViceNet-2.2.33-vise.zip",
-   "sha": "ece62126bc6edc7fcd6f20de8c96044e6baaf9f63c807712f8b0288d799a979c",
-   "tam": 14967522,
-   "fecha": "2026-12-24T23:14:50+00:00",
+   "url": "https://github.com/trevaun23/ViceNET/releases/download/2.2.40/ViceNet-2.2.40-vise.zip",
+   "sha": "6695332b475684efa976dee17757b0856abaf41aa71aa52812dba9836ff550ce",
+   "tam": 15324651,
+   "fecha": "2026-12-25T15:58:17+00:00",
    "fuenteId": "1490656392",
    "fuenteZip": "^ViceNet-.*-vise\\.zip$",
-   "fuenteVersion": "2.2.32",
+   "fuenteVersion": "2.2.40",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-f72524ebb36ef7b50bd670f56990e5a1/photo-af05edf4e23a1b7c13adc71d9f078dc8.webp",
    "aplanar": true,
@@ -1206,13 +1206,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.33.0/ViceHook-0.33.0-windows-x64.zip",
-   "sha": "fe1a0c6b2d06091e6fbbc8fbf82490d1c0173b8677d25c5ce14e82376d687aa3",
-   "tam": 17366308,
-   "fecha": "2026-12-25T06:57:17+00:00",
+   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.33.2/ViceHook-0.33.2-windows-x64.zip",
+   "sha": "b0a4f3bbdaa775d09825b7f945e5c8ba200df9705a279ca1f4392bcf3e6d9ed5",
+   "tam": 17367963,
+   "fecha": "2026-12-25T15:58:17+00:00",
    "fuenteId": "1478483229",
    "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.33.0",
+   "fuenteVersion": "v0.33.2",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
    "mapa": [
@@ -8910,7 +8910,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-25T06:57:09+00:00"
+  "fecha": "2026-12-25T15:58:12+00:00"
  },
  "modsWeb": [
   {
