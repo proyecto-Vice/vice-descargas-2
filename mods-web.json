@@ -11,7 +11,7 @@
     "https://gta6-mods.fr/es/sprint-indoors-hotel-fast-travel/": {
       "titulo": "Sprint Indoors & Hotel Fast Travel",
       "estado": "no se puede",
-      "mirado": "2026-12-23T16:39:16+00:00",
+      "mirado": "2026-12-25T16:37:30+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-770/gallery-ed0954d4bd59d43c1e25aa9e77b26367/photo-8b14eea0e112f04e3d3ad62f0f8f7a3e.webp",
       "visto": "2026-12-21T15:00:12+00:00",
@@ -22,7 +22,7 @@
     "https://gta6-mods.fr/es/hot-reload-allows-hot-swapping-of-mods-while-game-is-running/": {
       "titulo": "Hot Reload (allows hot swapping of mods while game is running)",
       "estado": "no se puede",
-      "mirado": "2026-12-23T16:39:21+00:00",
+      "mirado": "2026-12-25T16:37:35+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-547/gallery-fa7ef2f0dd1e61daa1550ab63a43ba78/photo-f1789a2917137f63cf68d4c2ed09d9a2.webp",
       "visto": "2026-12-21T15:00:17+00:00",
@@ -615,14 +615,14 @@
     "https://gta6-mods.fr/es/audacity-6-modloader/": {
       "titulo": "Audacity 6 – Modloader",
       "estado": "añadido",
-      "mirado": "2026-12-23T16:39:10+00:00",
+      "mirado": "2026-12-25T16:37:25+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-964a6f15e215eee6e3008c1618b83824/photo-b89c47d2ee42a21514eb2860a547b663.webp",
       "visto": "2026-12-21T15:00:07+00:00",
       "publicado": "2026-12-13T12:00:00Z",
       "id": "audacity-6-modloader-web",
       "repo": "Audacity6L/Audacity-6-Modloader",
-      "tag": "v1.0.0",
+      "tag": "v1.0.1",
       "prep": 3
     },
     "https://gta6-mods.fr/es/deezer-radio/": {
@@ -872,7 +872,7 @@
     "https://gta6-mods.fr/es/brutal-fistfights-standalone/": {
       "titulo": "Brutal Fistfights (Standalone)",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:34:34+00:00",
+      "mirado": "2026-12-25T16:39:40+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-711/gallery-d57a77109c9b5d381ad8323a49b2a5b3/photo-16a21707d1a167d7b6608a8eff3682c9.webp",
       "visto": "2026-12-21T15:17:17+00:00",
@@ -1101,7 +1101,7 @@
     "https://gta6-mods.fr/es/cptntrainer/": {
       "titulo": "CptnTrainer – WorldEditor / Mod Menu",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:35:38+00:00",
+      "mirado": "2026-12-25T16:40:34+00:00",
       "categoria": "Mapas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-412/gallery-069b755498cb17721a9d7eb965c07f81/photo-8c70d77a44be7af4d5351e295db6be7d.webp",
       "visto": "2026-12-21T15:17:32+00:00",
@@ -1194,7 +1194,7 @@
     "https://gta6-mods.fr/es/district-logos-always/": {
       "titulo": "district logos always",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:34:30+00:00",
+      "mirado": "2026-12-25T16:39:35+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1440/gallery-51aff633cbe6e8b4a8b51517aa5aaba9/photo-0ebd00f8a586cd77a9e83a4b401fa53b.webp",
       "id": "district-logos-always-web",
@@ -1205,7 +1205,7 @@
     "https://gta6-mods.fr/es/gta-6-driving-overhaul/": {
       "titulo": "GTA 6 Driving Overhaul",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:38:50+00:00",
+      "mirado": "2026-12-25T16:43:21+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1612/gallery-7819737256d64cd428ffbbf58e8ef810/photo-31ffe86226f589dab041700fc7c76960.webp",
       "visto": "2026-12-21T15:18:04+00:00",
@@ -1226,7 +1226,7 @@
     "https://gta6-mods.fr/es/nmvi-native-menus-vi/": {
       "titulo": "NMVI — Native Menus VI",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:32:23+00:00",
+      "mirado": "2026-12-25T16:37:16+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-27f41a1aa5ee0de8db8e4fd2f232b2f6/photo-a87ead9db2ac99893c00cafbaf38726c.webp",
       "id": "nmvi-native-menus-vi-web",
@@ -1248,7 +1248,7 @@
     "https://gta6-mods.fr/es/viceline-studio/": {
       "titulo": "ViceLine Studio",
       "estado": "añadido",
-      "mirado": "2026-12-23T16:39:07+00:00",
+      "mirado": "2026-12-25T16:37:19+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1893/gallery-3b51d6ba0ca4163c4ff8c0bdf5adc3cf/photo-09f6f9741a49648f68a4bd013e6a0806.webp",
       "visto": "2026-12-21T22:21:56+00:00",
@@ -1931,13 +1931,14 @@
     "https://gta6-mods.fr/es/frame-generation-but-better/": {
       "titulo": "frame generation but better",
       "estado": "no se puede",
-      "mirado": "2026-12-18T15:59:24+00:00",
+      "mirado": "2026-12-25T16:39:32+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2643/gallery-4c54aa947d7769787f0cd625bb3d64de/photo-2a5e1a7229b60cf212b4c55077b13d7d.webp",
-      "desc": "generación de fotogramas, pero mejor",
+      "visto": "2026-12-25T16:39:32+00:00",
+      "publicado": "2026-12-18T12:00:00Z",
+      "desc": "Hubo una nueva actualización en Vodka RDNA que básicamente te da el mismo resultado que « generación de fotogramas pero mejor » (« frame generation but better »).",
       "repo": "tpheremk/frame-generation-but-better",
-      "motivo": "sin release descargable",
-      "publicado": "2026-12-18T12:00:00Z"
+      "motivo": "sin release descargable"
     },
     "https://gta6-mods.fr/es/gta-vi-tidal-radio/": {
       "titulo": "GTA VI TIDAL Radio",
@@ -2009,7 +2010,7 @@
     "https://gta6-mods.fr/es/nyxara/": {
       "titulo": "Nyxara",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:32:18+00:00",
+      "mirado": "2026-12-25T16:37:13+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1207/gallery-fec4be74050cffe96069564354613188/photo-b92eb095dbedba2a431aafa0fb1c4d51.webp",
       "visto": "2026-12-21T22:21:16+00:00",
@@ -2361,7 +2362,7 @@
     "https://gta6-mods.fr/es/xbox-controller-setup-guide-melee-hud/": {
       "titulo": "Xbox Controller Setup/Guide – Melee HUD",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:32:15+00:00",
+      "mirado": "2026-12-25T16:37:09+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4268/gallery-6144bd4fc98489713df3fc49458db3dc/photo-42a70e3e87441de850b64fbddb1230fb.webp",
       "visto": "2026-12-21T14:59:45+00:00",
@@ -2819,7 +2820,7 @@
     "https://gta6-mods.fr/es/nofilter/": {
       "titulo": "NoFilter",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:34:27+00:00",
+      "mirado": "2026-12-25T16:39:29+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3642/gallery-3f9211a6a02971a9d97fc17046f2734d/photo-ac58ae32527fa6ec4e7ed09d01307ff4.webp",
       "id": "nofilter-web",
@@ -2839,7 +2840,7 @@
     "https://gta6-mods.fr/es/faths-sandevistan-mod-v1/": {
       "titulo": "Fath’s Sandevistan Mod V1",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:39:09+00:00",
+      "mirado": "2026-12-25T16:44:04+00:00",
       "categoria": "Armas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-5b5335859410ed8d2696f540b8dd0209/photo-8678b079cabe4407c2f185fe08810875.webp",
       "visto": "2026-12-21T15:18:14+00:00",
@@ -2850,7 +2851,7 @@
     "https://gta6-mods.fr/es/kingys-add-on-weapon-pack-13-add-on-weapons/": {
       "titulo": "Kingy’s Add-On Weapon Pack (13 Add-On Weapons)",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:39:14+00:00",
+      "mirado": "2026-12-25T16:44:09+00:00",
       "categoria": "Armas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1468/gallery-1f68e91cc175ed37b3b8ecb659a13602/photo-72a2b0e9b7049c0f2158eabedc8d7590.webp",
       "visto": "2026-12-21T15:18:19+00:00",
@@ -3366,7 +3367,7 @@
     "https://gta6-mods.fr/es/live-in-memory-reputation/": {
       "titulo": "Live in memory reputation",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:32:10+00:00",
+      "mirado": "2026-12-25T16:37:04+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4523/gallery-bd5a7e2a2c3ffdfe5bca9d99f597e06c/photo-3aa48ab73e319b76744650ab70854070.jpg",
       "visto": "2026-12-21T14:59:40+00:00",
@@ -3577,16 +3578,16 @@
       "listado": "2026-12-17T05:33:36.806Z"
     },
     "https://gta6-mods.fr/es/vise-mod-studio/": {
-      "titulo": "VISE Mod Studio",
+      "titulo": "[Updated!] VISE Mod Studio v1.0.4",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:32:05+00:00",
+      "mirado": "2026-12-25T16:36:59+00:00",
       "categoria": "Herramientas",
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4718/gallery-8963203a5988b4d532b1090a2ad022c0/photo-eb1f552cb47720838346b49bd0de4e6e.webp",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4718/gallery-8963203a5988b4d532b1090a2ad022c0/photo-bb750a1fd4c7fbbe6dc13851cf5df605.webp",
       "visto": "2026-12-21T14:59:35+00:00",
       "publicado": "2026-12-20T12:00:00Z",
       "id": "vise-mod-studio-web",
       "repo": "triksterismm/VISE-Mod-Studio",
-      "tag": "v1.0.2",
+      "tag": "v1.0.4",
       "prep": 3
     },
     "https://gta6-mods.fr/es/s21s-carloader/": {
@@ -4043,7 +4044,7 @@
     "https://gta6-mods.fr/es/clear-water-clear-view-under-water/": {
       "titulo": "Clear Water – Clear View Under Water",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:34:24+00:00",
+      "mirado": "2026-12-25T16:39:26+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2075/gallery-3303f316c232fd7d75a8d1bd6c4aea38/photo-53bb8ee8388bb8317b34f9f6d57a15cf.webp",
       "visto": "2026-12-21T15:17:06+00:00",
@@ -4056,7 +4057,7 @@
     "https://gta6-mods.fr/es/addons-peugeot-205-t16-evolution-2/": {
       "titulo": "[Addon] Peugeot 205 T16 Evolution 2",
       "estado": "no se puede",
-      "mirado": "2026-12-23T17:06:32+00:00",
+      "mirado": "2026-12-25T16:43:08+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4674/gallery-2053f0c1d231279329a13fc6bef2ac44/photo-53d62383cda08445b5b20b3e06d1a1e7.webp",
       "visto": "2026-12-21T15:17:47+00:00",
@@ -4067,7 +4068,7 @@
     "https://gta6-mods.fr/es/addon-volkswagen-golf-mk1-gti-1983/": {
       "titulo": "[Addon] Volkswagen Golf MK1 GTI 1983",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:38:43+00:00",
+      "mirado": "2026-12-25T16:43:13+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4674/gallery-807beed51dbe883dcf162c976aad80d2/photo-3e2813523bd876c070c03d345fd609ed.webp",
       "visto": "2026-12-21T15:17:52+00:00",
@@ -4078,7 +4079,7 @@
     "https://gta6-mods.fr/es/addon-lancia-delta-s4/": {
       "titulo": "[Addon] Lancia Delta S4",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:38:47+00:00",
+      "mirado": "2026-12-25T16:43:18+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4674/gallery-aadeb8291a9703ec8ee36c11cf3f3dbf/photo-62e6330e7a71172111235b4bd84b91db.webp",
       "visto": "2026-12-21T15:17:57+00:00",
@@ -5037,7 +5038,7 @@
     "https://gta6-mods.fr/es/checking-out-chapter-2-safehouse-restored-starlet-motel/": {
       "titulo": "Checking Out – Chapter 2 Safehouse Restored (Starlet Motel)",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:35:33+00:00",
+      "mirado": "2026-12-25T16:40:29+00:00",
       "categoria": "Mapas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-12424795de230e39cfc25dde7936bb96/photo-5d2a240a4ad19986021e95a3cbb2f8c6.webp",
       "visto": "2026-12-22T17:33:24+00:00",
@@ -5048,7 +5049,7 @@
     "https://gta6-mods.fr/es/celta-2014/": {
       "titulo": "CELTA 2014",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:38:38+00:00",
+      "mirado": "2026-12-25T16:42:52+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5915/gallery-e309fca2e411f928cb3168779a0e35ac/photo-c41278fbe438397ac624105af4aec025.webp",
       "visto": "2026-12-22T17:33:39+00:00",
@@ -5072,7 +5073,7 @@
     "https://gta6-mods.fr/es/trailblazer-pmesp/": {
       "titulo": "TRAILBLAZER PMESP",
       "estado": "no se puede",
-      "mirado": "2026-12-23T17:06:19+00:00",
+      "mirado": "2026-12-25T16:42:58+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5915/gallery-8ae8de06a005b537ee72275b8438ba7f/photo-4ff4596abad51e15b363a18d54f27124.webp",
       "visto": "2026-12-22T17:33:49+00:00",
@@ -5083,7 +5084,7 @@
     "https://gta6-mods.fr/es/addon-ford-racing-puma-1999/": {
       "titulo": "[Addon] Ford Racing Puma 1999",
       "estado": "no se puede",
-      "mirado": "2026-12-23T17:06:25+00:00",
+      "mirado": "2026-12-25T16:43:03+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5788/gallery-be87130119f414386ad9c9878541acde/photo-69695e7a45f402a479de763c8a081c1a.webp",
       "visto": "2026-12-22T17:33:55+00:00",
@@ -5358,14 +5359,14 @@
     "https://gta6-mods.fr/es/project-oasis/": {
       "titulo": "PROJECT OASIS",
       "estado": "añadido",
-      "mirado": "2026-12-23T16:38:25+00:00",
+      "mirado": "2026-12-25T16:36:52+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6539/gallery-c3380f3ecb36ffd1e0b59292ce019d8b/photo-23d735518e6cae14e6ff0f658b6913ab.webp",
       "visto": "2026-12-23T16:38:25+00:00",
       "publicado": "2026-12-23T12:00:00Z",
       "id": "project-oasis-web",
       "repo": "zzXTion/PROJECT-OASIS",
-      "tag": "v0.16.17",
+      "tag": "v1.0.3",
       "prep": 3
     },
     "https://gta6-mods.fr/es/gang-colors-addon/": {
@@ -5837,7 +5838,7 @@
     "https://gta6-mods.fr/es/faths-bullet-impacts/": {
       "titulo": "Fath’s Bullet Impacts",
       "estado": "no se puede",
-      "mirado": "2026-12-23T17:04:46+00:00",
+      "mirado": "2026-12-25T16:39:13+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-0e9824a8adc813af9bf3c92fc3ac0718/photo-277448c6e72647bee6404119a2e605c7.webp",
       "visto": "2026-12-23T17:04:46+00:00",
@@ -5848,18 +5849,18 @@
     "https://gta6-mods.fr/es/real-brands-car-badges-jerseys-weapons-clothing/": {
       "titulo": "Real Florida Brands: car badges, jerseys, weapons & clothing",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:34:17+00:00",
+      "mirado": "2026-12-25T16:39:18+00:00",
       "categoria": "Gráficos",
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5696/gallery-5f9e4b6e18ca965a4b07356e59b64c93/photo-896041ef653c709b9561f472c3757c5e.webp",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5696/gallery-5f9e4b6e18ca965a4b07356e59b64c93/photo-5ac3e7fff44ab91b6f991c4c661a38cd.webp",
       "visto": "2026-12-23T17:04:51+00:00",
       "publicado": "2026-12-22T12:00:00Z",
-      "desc": "Real car, gun and clothing brands:",
+      "desc": "Real car, gun and clothing brands: 1,123 names, 1,107 textures, 36 cars with real badges, 114 wheel caps with 33 real makers and 80 stickers for vans, trucks, boats and race cars. Real jerseys for the Miami Heat, Dolphins and Marlins, and more than 280 real prints on the clothes.",
       "motivo": "sin GitHub"
     },
     "https://gta6-mods.fr/es/faths-muzzle-blast/": {
       "titulo": "Fath’s Muzzle Blast",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:34:21+00:00",
+      "mirado": "2026-12-25T16:39:23+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-8a8443bb5300bff954ce9b2060b91480/photo-0d632122aa69bbde7854d398f465dc5c.webp",
       "visto": "2026-12-23T17:04:57+00:00",
@@ -5883,18 +5884,18 @@
     "https://gta6-mods.fr/es/addon-opel-corsa-b-gsi-16v-1993/": {
       "titulo": "[Addon] Opel Corsa B GSI 16v 1993",
       "estado": "no se puede",
-      "mirado": "2026-12-23T17:05:45+00:00",
+      "mirado": "2026-12-25T16:43:31+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5788/gallery-70547a0a0ab86c58d7d6b99e393ef1df/photo-a6ca930c54cdfddd83e8fadef7a9b771.webp",
       "visto": "2026-12-23T17:05:45+00:00",
       "publicado": "2026-12-23T12:00:00Z",
-      "desc": "Small, light and always in a hurry. The Corsa B GSi 16V was the car half of Europe wanted parked outside the arcade in the nineties, and now it has a new home in Vice City.",
+      "desc": "The Opel Corsa B GSi 16V, the little nineties hot hatch, as a new add-on car for GTA VI. It does not replace any vehicle.",
       "motivo": "sin GitHub"
     },
     "https://gta6-mods.fr/es/bmw-m-1000rr/": {
       "titulo": "BMW M 1000RR",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:37:24+00:00",
+      "mirado": "2026-12-25T16:43:36+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5915/gallery-3fac2790b882826629ccf4c2d07d2d60/photo-f14804ee66d6dce8272586d2aeee2f0a.webp",
       "visto": "2026-12-23T17:05:51+00:00",
@@ -5903,14 +5904,14 @@
       "motivo": "sin GitHub"
     },
     "https://gta6-mods.fr/es/garage-leonida-yamaha-tmax-560-tech-max-sur-ron-light-bee-x-add-on-pack/": {
-      "titulo": "[BETA] Garage Leonida | Yamaha TMAX 560 Tech MAX & Sur-Ron Light Bee X [Add-On Pack]",
+      "titulo": "Yamaha TMAX + Suron",
       "estado": "no se puede",
-      "mirado": "2026-12-23T17:05:56+00:00",
+      "mirado": "2026-12-25T16:43:41+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6138/gallery-0d8148b976b4563c574ee8f962a34d57/photo-978697ef0ca43cf575f4d1471bbea48e.webp",
       "visto": "2026-12-23T17:05:56+00:00",
       "publicado": "2026-12-23T12:00:00Z",
-      "desc": "Garage Leonida • Public Beta 1.0.0.0",
+      "desc": "I gathered three finishes of the Yamaha TMAX 560 and my Sur-Ron Light Bee X in the same garage for GTA VI story mode.",
       "motivo": "sin GitHub"
     },
     "https://gta6-mods.fr/es/royal-enfield-bullet-350-addon/": {
@@ -5926,7 +5927,7 @@
     "https://gta6-mods.fr/es/saveiro/": {
       "titulo": "Saveiro",
       "estado": "no se puede",
-      "mirado": "2026-12-23T17:06:04+00:00",
+      "mirado": "2026-12-25T16:43:47+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5915/gallery-ba46e07fb817d38c41acef5cf546840e/photo-34d9209e9db844de58207376556d96b2.webp",
       "visto": "2026-12-23T17:06:04+00:00",
@@ -5935,9 +5936,9 @@
       "motivo": "sin GitHub"
     },
     "https://gta6-mods.fr/es/subwoofer-first-version-sub-mtx-for-shafter-s-only-vodka/": {
-      "titulo": "SUBWOOFER++ V 1.5.1 [ BIG UPDATE ] 103 CARS COMPATIBLE FOR VODKA/LARP",
+      "titulo": "SUBWOOFER++ V 1.5.2 [ BIG UPDATE ] 103 CARS COMPATIBLE FOR VODKA/LARP",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:38:33+00:00",
+      "mirado": "2026-12-25T16:42:47+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4783/gallery-79aafc59e39fa41791764dc6a45ad924/photo-8919af27171595e2bc0b8e511415fdcc.webp",
       "visto": "2026-12-23T17:06:09+00:00",
@@ -5948,7 +5949,7 @@
     "https://gta6-mods.fr/es/faths-real-gun-names/": {
       "titulo": "Fath’s Real Gun Names",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:39:04+00:00",
+      "mirado": "2026-12-25T16:43:59+00:00",
       "categoria": "Armas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-f970380d249b1b2aa7bbda4bf3884a4d/photo-2cd4fd92948464f18ca2dcdf5460c787.webp",
       "visto": "2026-12-23T17:06:54+00:00",
@@ -5970,14 +5971,14 @@
     "https://gta6-mods.fr/es/bumper-stickers/": {
       "titulo": "Bumper Stickers!",
       "estado": "añadido",
-      "mirado": "2026-12-23T17:07:23+00:00",
+      "mirado": "2026-12-25T16:44:19+00:00",
       "categoria": "Pinturas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6540/gallery-fca4c00936819d5f0966033b0da12f2b/photo-9e342b6a6d073f55c515cb9e9c2537c0.webp",
       "visto": "2026-12-23T17:07:23+00:00",
       "publicado": "2026-12-23T12:00:00Z",
       "id": "bumper-stickers-web",
       "repo": "DarthPotato/bumper-stickers",
-      "tag": "v0.1.0",
+      "tag": "v0.1.2",
       "prep": 3
     },
     "https://gta6-mods.fr/es/gta-6-vr-for-quest-3-gta6-vr/": {
@@ -6045,7 +6046,7 @@
     "https://portwatch-vi.xyz/mods/#vice-motor-vault": {
       "titulo": "Vice Motor Vault",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:57+00:00",
+      "mirado": "2026-12-25T16:46:45+00:00",
       "categoria": "Scripts",
       "foto": "https://raw.githubusercontent.com/PedroFlaminio/vice-motor-vault/main/docs/screenshots/special-vehicles.png",
       "visto": "2026-12-23T17:10:24+00:00",
@@ -6092,7 +6093,7 @@
     "https://portwatch-vi.xyz/mods/#kronos-true-traffic": {
       "titulo": "Kronos True Traffic",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:58+00:00",
+      "mirado": "2026-12-25T16:46:46+00:00",
       "categoria": "Varios",
       "foto": "https://avatars.githubusercontent.com/u/168056902?v=4",
       "visto": "2026-12-23T17:10:27+00:00",
@@ -6106,7 +6107,7 @@
     "https://portwatch-vi.xyz/mods/#fair-witness": {
       "titulo": "Fair Witness",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:58+00:00",
+      "mirado": "2026-12-25T16:46:46+00:00",
       "categoria": "Scripts",
       "foto": "https://raw.githubusercontent.com/PrometheusOW/FairWitness/main/assets/fair-witness-banner.png",
       "visto": "2026-12-23T17:10:30+00:00",
@@ -6120,7 +6121,7 @@
     "https://portwatch-vi.xyz/mods/#carsleep": {
       "titulo": "CarSleep",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:59+00:00",
+      "mirado": "2026-12-25T16:46:47+00:00",
       "categoria": "Scripts",
       "foto": "https://raw.githubusercontent.com/eeoonf/ViceCarSleep/main/assets/banner.jpg",
       "visto": "2026-12-23T17:10:33+00:00",
@@ -6134,13 +6135,13 @@
     "https://portwatch-vi.xyz/mods/#fire-without-screen-shake": {
       "titulo": "Fire without screen shake",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:42:01+00:00",
+      "mirado": "2026-12-25T16:46:51+00:00",
       "categoria": "Herramientas",
       "foto": "https://avatars.githubusercontent.com/u/18130865?v=4",
       "visto": "2026-12-23T17:10:36+00:00",
       "id": "fire-without-screen-shake-web",
       "repo": "yuroBH/FireWithoutScreenShake",
-      "tag": "v1.0.1",
+      "tag": "v1.0.2",
       "prep": 3,
       "pwCat": "Arreglos",
       "listado": "2026-12-23T09:36:34.150Z"
@@ -6162,7 +6163,7 @@
     "https://portwatch-vi.xyz/mods/#viphoneapp": {
       "titulo": "VIPhoneApp",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:42:01+00:00",
+      "mirado": "2026-12-25T16:46:52+00:00",
       "categoria": "Varios",
       "foto": "https://avatars.githubusercontent.com/u/172078059?v=4",
       "visto": "2026-12-23T17:10:39+00:00",
@@ -6176,7 +6177,7 @@
     "https://portwatch-vi.xyz/mods/#gta-vc-menu-sounds": {
       "titulo": "GTA:VC Menu Sounds",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:42:02+00:00",
+      "mirado": "2026-12-25T16:46:52+00:00",
       "categoria": "Scripts",
       "foto": "https://avatars.githubusercontent.com/u/372588627?v=4",
       "visto": "2026-12-23T17:10:42+00:00",
@@ -6190,7 +6191,7 @@
     "https://portwatch-vi.xyz/mods/#gviro-aim": {
       "titulo": "gVIro Aim",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:42:04+00:00",
+      "mirado": "2026-12-25T16:46:53+00:00",
       "categoria": "Herramientas",
       "foto": "https://raw.githubusercontent.com/SixEyedVixen/gVIro-Aim/main/screenshots/overlay.jpg",
       "visto": "2026-12-23T17:10:46+00:00",
@@ -6356,7 +6357,7 @@
     "https://gta6-mods.fr/es/vicce-in-game-map-editor-and-loader/": {
       "titulo": "VICCE – In-Game Map Editor and Loader",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:30:51+00:00",
+      "mirado": "2026-12-25T16:36:34+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4068/gallery-10c5f9518657184c2b72848ca03c331b/photo-c7ba744561b75fc4ee441ff5c18aba33.webp",
       "visto": "2026-12-24T16:30:51+00:00",
@@ -6379,7 +6380,7 @@
     "https://gta6-mods.fr/es/gta5-to-gta6-car-covert-lckcarmaker/": {
       "titulo": "GTA5 TO GTA6 CAR COVERT LCKCARMAKER",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:30:58+00:00",
+      "mirado": "2026-12-25T16:36:39+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7180/gallery-b04026b16a5ee769ac9831938908f202/photo-c2ab9c3b2da81f5634417caf3e7da709.webp",
       "visto": "2026-12-24T16:30:58+00:00",
@@ -6390,7 +6391,7 @@
     "https://gta6-mods.fr/es/taco-bell-vice-city-standalone-installer/": {
       "titulo": "Taco Bell Vice City – Standalone Installer",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:34:52+00:00",
+      "mirado": "2026-12-25T16:39:48+00:00",
       "categoria": "Mapas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1893/gallery-fe647078a272bcaf7528a27bf268dd8b/photo-e986cee0f7a8d8842f900ae89f7a50a7.webp",
       "visto": "2026-12-24T16:34:52+00:00",
@@ -6414,7 +6415,7 @@
     "https://gta6-mods.fr/es/unmarked-slick-top-21-dodge-durango/": {
       "titulo": "All Blue Slick Top 21′ Dodge Durango [Add-On]",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:35:56+00:00",
+      "mirado": "2026-12-25T16:42:02+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6295/gallery-caa9b84f4784f72da82d31776b032f2e/photo-4e9e7b058cafe04dc82c89c83142851e.webp",
       "visto": "2026-12-24T16:35:56+00:00",
@@ -6425,7 +6426,7 @@
     "https://gta6-mods.fr/es/twelve-oclock-wheelie-bike-life-mod/": {
       "titulo": "Twelve O’Clock (Wheelie/Bike Life Mod)",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:36:00+00:00",
+      "mirado": "2026-12-25T16:42:05+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-722/gallery-ea96a1d329e4378c05fff0e9d9d8708e/photo-5cf6344f5200428ed4a93fbacb29ad9e.webp",
       "visto": "2026-12-24T16:36:00+00:00",
@@ -6438,7 +6439,7 @@
     "https://gta6-mods.fr/es/2021-dodge-durango-police-interceptor-add-on-beta/": {
       "titulo": "Red & Blue 21′ Dodge Durango [Add-On]",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:36:05+00:00",
+      "mirado": "2026-12-25T16:42:10+00:00",
       "categoria": "Vehículos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6295/gallery-d9fcb0093c570d91e65d435947680def/photo-5582e8a6c6d03b15ebd6f272b68cdcae.webp",
       "visto": "2026-12-24T16:36:05+00:00",
@@ -6469,26 +6470,27 @@
       "motivo": "sin GitHub"
     },
     "https://gta6-mods.fr/es/bgs-better-gun-sounds/": {
-      "titulo": "BGS – Better Gun Sounds",
+      "titulo": "BGS – Better Gun Sounds (VISE and ViceHook)",
       "estado": "no se puede",
-      "mirado": "2026-12-24T16:38:59+00:00",
+      "mirado": "2026-12-25T16:43:54+00:00",
       "categoria": "Armas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6395/gallery-19993e11def535dac760262d3d1ed805/photo-053215484f9c1b2978bbce37bcd03fe8.webp",
       "visto": "2026-12-24T16:38:59+00:00",
       "publicado": "2026-12-24T12:00:00Z",
-      "desc": "Procedural audio improvements for weapons",
-      "motivo": "sin GitHub"
+      "desc": "Procedural audio improvements for weapons, compatible with both VISE and ViceHook (autodetected).",
+      "repo": "Kepyyy/BGS-Better-Gun-Sounds",
+      "motivo": "sin release descargable"
     },
     "https://portwatch-vi.xyz/mods/#auxvi-spotify-library-in-the-radio-menu": {
       "titulo": "AuxVI: Spotify library in the radio menu",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:40:30+00:00",
+      "mirado": "2026-12-25T16:46:03+00:00",
       "categoria": "Scripts",
-      "foto": "https://raw.githubusercontent.com/MenfaMAN/auxvi/main/docs/media/home.jpg",
+      "foto": "https://raw.githubusercontent.com/MenfaMAN/auxvi/main/docs/media/film.jpg",
       "visto": "2026-12-24T16:40:30+00:00",
       "id": "auxvi-spotify-library-in-the-radio-menu-web",
       "repo": "MenfaMAN/auxvi",
-      "tag": "v0.7.0",
+      "tag": "v0.8.1",
       "prep": 3,
       "pwCat": "Diversión",
       "listado": "2026-12-24T14:24:06.601Z"
@@ -6496,7 +6498,7 @@
     "https://portwatch-vi.xyz/mods/#professional-lock-v1-0-1": {
       "titulo": "Professional Lock v1.0.1",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:06+00:00",
+      "mirado": "2026-12-25T16:46:05+00:00",
       "categoria": "Varios",
       "foto": "https://raw.githubusercontent.com/Ghosty224/Professional-Lock/main/assets/banner.jpg",
       "visto": "2026-12-24T16:41:06+00:00",
@@ -6510,13 +6512,13 @@
     "https://portwatch-vi.xyz/mods/#patchbay": {
       "titulo": "Patchbay",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:13+00:00",
+      "mirado": "2026-12-25T16:46:09+00:00",
       "categoria": "Scripts",
       "foto": "https://raw.githubusercontent.com/abyssalcurse/Patchbay/main/images/game_people.jpg",
       "visto": "2026-12-24T16:41:13+00:00",
       "id": "patchbay-web",
       "repo": "abyssalcurse/Patchbay",
-      "tag": "v0.65.3",
+      "tag": "v0.69.1",
       "prep": 3,
       "pwCat": "Diversión",
       "listado": "2026-12-24T10:24:52.047Z"
@@ -6558,7 +6560,7 @@
     "https://portwatch-vi.xyz/mods/#discord-rich-presence-gta-vi": {
       "titulo": "Discord Rich Presence GTA VI",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:17+00:00",
+      "mirado": "2026-12-25T16:46:10+00:00",
       "categoria": "Scripts",
       "foto": "https://github.com/user-attachments/assets/4efe720b-34b5-46b0-b695-f9e6dd06f03b",
       "visto": "2026-12-24T16:41:17+00:00",
@@ -6572,7 +6574,7 @@
     "https://portwatch-vi.xyz/mods/#vice-versa": {
       "titulo": "Vice-Versa",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:19+00:00",
+      "mirado": "2026-12-25T16:46:11+00:00",
       "categoria": "Scripts",
       "foto": "https://raw.githubusercontent.com/elmariolo/vice-versa/main/cover.png",
       "visto": "2026-12-24T16:41:19+00:00",
@@ -6586,13 +6588,13 @@
     "https://portwatch-vi.xyz/mods/#bikelifevice": {
       "titulo": "BikeLifeVice",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:21+00:00",
+      "mirado": "2026-12-25T16:46:14+00:00",
       "categoria": "Scripts",
       "foto": "https://avatars.githubusercontent.com/u/361494755?v=4",
       "visto": "2026-12-24T16:41:21+00:00",
       "id": "bikelifevice-web",
       "repo": "DatSavageCactus/BikeLifeVice",
-      "tag": "v1.0.0",
+      "tag": "v1.1.2",
       "prep": 3,
       "pwCat": "Diversión",
       "listado": "2026-12-24T02:56:46.933Z"
@@ -6600,13 +6602,13 @@
     "https://portwatch-vi.xyz/mods/#realistic-trunks": {
       "titulo": "Realistic Trunks",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:24+00:00",
+      "mirado": "2026-12-25T16:46:18+00:00",
       "categoria": "Varios",
       "foto": "https://raw.githubusercontent.com/Tokochev23/realistic-trunks/main/cover.jpg",
       "visto": "2026-12-24T16:41:24+00:00",
       "id": "realistic-trunks-web",
       "repo": "Tokochev23/realistic-trunks",
-      "tag": "v1.0.0",
+      "tag": "v1.0.2",
       "prep": 3,
       "pwCat": "Otros",
       "listado": "2026-12-24T02:10:31.129Z"
@@ -6614,7 +6616,7 @@
     "https://portwatch-vi.xyz/mods/#thebigradvio": {
       "titulo": "TheBigRadVIo",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:27+00:00",
+      "mirado": "2026-12-25T16:46:20+00:00",
       "categoria": "Herramientas",
       "foto": "https://raw.githubusercontent.com/SixEyedVixen/TheBigRadVIo-Mod/main/assets/screenshots/radio-wheel.webp",
       "visto": "2026-12-24T16:41:27+00:00",
@@ -6628,7 +6630,7 @@
     "https://portwatch-vi.xyz/mods/#wardrobe-freedom": {
       "titulo": "Wardrobe Freedom",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:29+00:00",
+      "mirado": "2026-12-25T16:46:20+00:00",
       "categoria": "Varios",
       "foto": "https://avatars.githubusercontent.com/u/90187613?v=4",
       "visto": "2026-12-24T16:41:29+00:00",
@@ -6642,7 +6644,7 @@
     "https://portwatch-vi.xyz/mods/#volumetric-drift-smoke": {
       "titulo": "Volumetric Drift Smoke",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:31+00:00",
+      "mirado": "2026-12-25T16:46:21+00:00",
       "categoria": "Gráficos",
       "foto": "https://raw.githubusercontent.com/robin00795/gta6-volumetric-drift-smoke/main/docs/drift-roadster.webp",
       "visto": "2026-12-24T16:41:31+00:00",
@@ -6656,7 +6658,7 @@
     "https://portwatch-vi.xyz/mods/#vice-lights": {
       "titulo": "Vice Lights",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:34+00:00",
+      "mirado": "2026-12-25T16:46:22+00:00",
       "categoria": "Scripts",
       "foto": "https://raw.githubusercontent.com/corgan2222/vice-lights/main/docs/media/header.webp",
       "visto": "2026-12-24T16:41:34+00:00",
@@ -6670,7 +6672,7 @@
     "https://portwatch-vi.xyz/mods/#remove-honor": {
       "titulo": "Remove Honor",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:36+00:00",
+      "mirado": "2026-12-25T16:46:23+00:00",
       "categoria": "Varios",
       "foto": "https://raw.githubusercontent.com/Audacity6L/Remove-Honor/main/assets/banner.png",
       "visto": "2026-12-24T16:41:36+00:00",
@@ -6684,7 +6686,7 @@
     "https://portwatch-vi.xyz/mods/#skip-checkpoint": {
       "titulo": "Skip Checkpoint",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:38+00:00",
+      "mirado": "2026-12-25T16:46:24+00:00",
       "categoria": "Herramientas",
       "foto": "https://raw.githubusercontent.com/ywsav/skip-checkpoint/main/docs/banner.png",
       "visto": "2026-12-24T16:41:38+00:00",
@@ -6698,7 +6700,7 @@
     "https://portwatch-vi.xyz/mods/#free-radio-fm": {
       "titulo": "Free Radio FM",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:41+00:00",
+      "mirado": "2026-12-25T16:46:24+00:00",
       "categoria": "Varios",
       "foto": "https://raw.githubusercontent.com/corgan2222/pc-free-radio-fm/main/docs/img/trailer.webp",
       "visto": "2026-12-24T16:41:41+00:00",
@@ -6712,7 +6714,7 @@
     "https://portwatch-vi.xyz/mods/#extras-menu": {
       "titulo": "Extras Menu",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:43+00:00",
+      "mirado": "2026-12-25T16:46:25+00:00",
       "categoria": "Varios",
       "foto": "https://raw.githubusercontent.com/Vausito/extras-menu/main/screenshots/cover.png",
       "visto": "2026-12-24T16:41:43+00:00",
@@ -6726,7 +6728,7 @@
     "https://portwatch-vi.xyz/mods/#kronoswagerfightclub": {
       "titulo": "KronosWagerFightClub",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:45+00:00",
+      "mirado": "2026-12-25T16:46:34+00:00",
       "categoria": "Scripts",
       "foto": "https://avatars.githubusercontent.com/u/168056902?v=4",
       "visto": "2026-12-24T16:41:45+00:00",
@@ -6740,17 +6742,405 @@
     "https://portwatch-vi.xyz/mods/#gta-6-100": {
       "titulo": "GTA 6 · Настоящие 100% — чек-лист",
       "estado": "añadido",
-      "mirado": "2026-12-24T16:41:48+00:00",
+      "mirado": "2026-12-25T16:46:44+00:00",
       "categoria": "Herramientas",
       "foto": "https://raw.githubusercontent.com/PoiSoNsosal/gta6-checklist/main/docs/banner.png",
       "visto": "2026-12-24T16:41:48+00:00",
       "id": "gta-6-100-web",
       "repo": "PoiSoNsosal/gta6-checklist",
-      "tag": "v2.1.1",
+      "tag": "v2.1.2",
       "prep": 3,
       "pwCat": "Hooks",
       "listado": "2026-12-23T17:35:11.153Z"
+    },
+    "https://gta6-mods.fr/es/mod-store-in-game-mod-manager-beta/": {
+      "titulo": "Mod Store – In-Game Mod Manager [BETA]",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:36:23+00:00",
+      "categoria": "Herramientas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7297/gallery-5d163363d4bbf8043c16bc370942f759/photo-4982b580c803c2b77b8798b463af7805.webp",
+      "visto": "2026-12-25T16:36:23+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "id": "mod-store-in-game-mod-manager-beta-web",
+      "repo": "black-crow-dev/ModStore6",
+      "tag": "v0.19.2",
+      "prep": 3
+    },
+    "https://gta6-mods.fr/es/gta-6-hotkey-manager-v1-1/": {
+      "titulo": "GTA 6 Hotkey Manager v1.1",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:36:29+00:00",
+      "categoria": "Herramientas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7932/gallery-4685206d853868c3f21ff3b836e83989/photo-a718aa11810df20cab876e7771617f09.webp",
+      "visto": "2026-12-25T16:36:29+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "id": "gta-6-hotkey-manager-v1-1-web",
+      "repo": "vmirzoyan88/gta-hotkey-manager",
+      "tag": "v1.1",
+      "prep": 3
+    },
+    "https://gta6-mods.fr/es/gta-vi-car-tool/": {
+      "titulo": "GTA VI Car Tool",
+      "estado": "no se puede",
+      "mirado": "2026-12-25T16:36:44+00:00",
+      "categoria": "Herramientas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4384/gallery-1dbe2e4f4b2938e77a2901650414fab6/photo-e5dae4cb150d5069086429cf22ee89e9.webp",
+      "visto": "2026-12-25T16:36:44+00:00",
+      "publicado": "2026-12-23T12:00:00Z",
+      "desc": "GTA VI CAR TOOL 3.6Built by TH-Scripts. Free and open source.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/police-bright-area-lights/": {
+      "titulo": "Police Bright Area Lights",
+      "estado": "no se puede",
+      "mirado": "2026-12-25T16:38:58+00:00",
+      "categoria": "Gráficos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5758/gallery-6619eab0458718e9190d2ddbafb6e16c/photo-8d91294133b560ac6e95b63a065ecc8c.webp",
+      "visto": "2026-12-25T16:38:58+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Adds 4 alternating beams of light around police vehicle sirens red/blue to light up areas at night!",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/valoria-weather/": {
+      "titulo": "Valoria Weather",
+      "estado": "no se puede",
+      "mirado": "2026-12-25T16:39:03+00:00",
+      "categoria": "Gráficos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6886/gallery-54dfe9e80b1f4b3a197189e51a27988c/photo-904f775d56960fad57cf36252133901f.webp",
+      "visto": "2026-12-25T16:39:03+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "🎄 Valoria Christmas — Native Snow Mod",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/shift-pops-flames-shift-pops-larp/": {
+      "titulo": "Shift Pops & Flames (shift-pops-larp)",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:39:08+00:00",
+      "categoria": "Gráficos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7873/gallery-b1fac73ecc881c4e2b9e9140e0d3b773/photo-cfc89a81d7d99b46ea72533f08cfae7b.webp",
+      "visto": "2026-12-25T16:39:08+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "id": "shift-pops-flames-shift-pops-larp-web",
+      "repo": "charliik/shift-pops-larp",
+      "tag": "v1.1.0",
+      "prep": 3
+    },
+    "https://gta6-mods.fr/es/holocatts-hd-flhtp-electra-glide-police/": {
+      "titulo": "Holocatt’s HD FLHTP-Electra Glide Police",
+      "estado": "no se puede",
+      "mirado": "2026-12-25T16:41:20+00:00",
+      "categoria": "Vehículos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1934/gallery-18110a4fc64e785de694312b4ef92e3f/photo-0fa26d9781afccc8d22e7d205130e24e.webp",
+      "visto": "2026-12-25T16:41:20+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Electra Glide Police BUT I managed to make more realistic police lighting that actually lights up the area around it.",
+      "motivo": "su página solo enlaza 0x000null/vicerpf (lo que necesita, no el mod)"
+    },
+    "https://gta6-mods.fr/es/ford-fusion-2016/": {
+      "titulo": "Ford Fusion 2016",
+      "estado": "no se puede",
+      "mirado": "2026-12-25T16:41:23+00:00",
+      "categoria": "Vehículos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7353/gallery-0681b4b1d8ede1b9e6c8d7b00a7c392b/photo-3a4d644e75bd4985d68c1ad6a1d2a6ac.webp",
+      "visto": "2026-12-25T16:41:23+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "FEATURES- Loweredsuspension– Working taillights, brake lights and reverse lights– Opening doors, hood and trunk– 3D engine under the hood– Sound system in the trunk– Glass sunroof",
+      "motivo": "su GitHub no existe"
+    },
+    "https://gta6-mods.fr/es/volkswagen-jetta-2012/": {
+      "titulo": "Volkswagen Jetta 2012",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:41:29+00:00",
+      "categoria": "Vehículos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7353/gallery-c4292b3ff8a63fb819ca9c2571b1e876/photo-f82cb5ce4898b3f63c9411e3c3ac751b.webp",
+      "visto": "2026-12-25T16:41:29+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "id": "volkswagen-jetta-2012-web",
+      "repo": "Lqpv/Czft",
+      "tag": "v1.7.0",
+      "prep": 3
+    },
+    "https://gta6-mods.fr/es/chevrolet-vectra-cd-2003-2-2-16v-add-on/": {
+      "titulo": "Chevrolet Vectra CD 2003 2.2 16V [Add-On]",
+      "estado": "ya estaba",
+      "mirado": "2026-12-25T16:41:31+00:00",
+      "categoria": "Vehículos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7353/gallery-7e627f46c63df5238ad84b0f4df48d4b/photo-3579887ae954871891ca5d95b8cd93d2.webp",
+      "visto": "2026-12-25T16:41:31+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "repo": "Lqpv/Czft"
+    },
+    "https://gta6-mods.fr/es/holocatts-suzuki-hayabusa-1300/": {
+      "titulo": "HoloCatt’s Suzuki Hayabusa 1300",
+      "estado": "no se puede",
+      "mirado": "2026-12-25T16:41:36+00:00",
+      "categoria": "Vehículos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1934/gallery-de2070ecb0979f1143e04a10ad3e9a93/photo-84991c8a38d2193faffd1a7299c2a52a.webp",
+      "visto": "2026-12-25T16:41:36+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Suzuki Hayabusa GSX1300R Recently imported in to the great state of Leonida!It’s a true add-on: it gets its own spawn name and replaces nothing in the game.Converted to work by own software from my own Assetto mod.Spawn name: h1300featuresworking paintworking tire swapworking window tintlights function INCLUDING UNDERGLOW IN SHOPS OR VIA APEX CUSTOMS IN MENYOOexhaust effectsproper hand placementmore to come as well as more bikes.",
+      "motivo": "su página solo enlaza 0x000null/vicerpf (lo que necesita, no el mod)"
+    },
+    "https://gta6-mods.fr/es/gta-iv-handling-for-gta-vi-body-roll-weight-drift/": {
+      "titulo": "GTA IV Handling for GTA VI – Body Roll, Weight & Drift",
+      "estado": "no se puede",
+      "mirado": "2026-12-25T16:41:41+00:00",
+      "categoria": "Vehículos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4806/gallery-1a0d0736a9e6c9d2c1af285f18ed555d/photo-8f2d48c74cde6a1d3e6b2886a6bf6456.webp",
+      "visto": "2026-12-25T16:41:41+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "More wheelspin when you pull away– Press End to switch between GTA IV and stock handling while you drive– Everything can be adjusted in the ini file, even while you play",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/audi-abt-rs7rreplaces-obey-animus/": {
+      "titulo": "Audi ABT RS7R(replaces ALL Obey Animus)",
+      "estado": "no se puede",
+      "mirado": "2026-12-25T16:41:46+00:00",
+      "categoria": "Vehículos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7871/gallery-59e34c9e8450c11f3a5a399973e47f9c/photo-99961686f79007b66cc58701ff614446.webp",
+      "visto": "2026-12-25T16:41:46+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "desc": "This mod replaces ALL the Obey Animus with the Audi ABT RS7-R (C8), bringing an aggressive real-world performance car to GTA VI.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/viinversepower-dynamic-drift-torque-grip-physics-vise/": {
+      "titulo": "VIInversePower – Dynamic Drift Torque & Grip Physics (VISE)",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:41:52+00:00",
+      "categoria": "Vehículos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6837/gallery-838b464143e72ac493d83850e1cfd4ca/photo-2ee11c0937f96942b025969b47f7359b.webp",
+      "visto": "2026-12-25T16:41:52+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "id": "viinversepower-dynamic-drift-torque-grip-web",
+      "repo": "Bepsiii/VIInversePower",
+      "tag": "v2.4.0",
+      "prep": 3
+    },
+    "https://gta6-mods.fr/es/holovatts-suzuki-gsx-r750/": {
+      "titulo": "HoloCatt’s Suzuki GSX-R750",
+      "estado": "no se puede",
+      "mirado": "2026-12-25T16:41:57+00:00",
+      "categoria": "Vehículos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1934/gallery-4e08a81dfb9c20f575a71fde6d5c7f3b/photo-ca747145431313f56967e6ec646f8e5d.webp",
+      "visto": "2026-12-25T16:41:57+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "desc": "Suzuki GSX-R750. Recently imported in to the great state of Leonida!It’s a true add-on: it gets its own spawn name and replaces nothing in the game.Converted to work by own software from my own Assetto mod. The bike installer will work for all future bikes as well!Spawn name: gsxr750featuresworking paintworking tire swapworking window tintlights functionexhaust effectsproper hand placementmore to come as well as more bikes.",
+      "motivo": "su página solo enlaza 0x000null/vicerpf (lo que necesita, no el mod)"
+    },
+    "https://gta6-mods.fr/es/mercedes-amg-c43-replaces-schafter-s/": {
+      "titulo": "Mercedes-AMG C43 (Replaces Schafter S)",
+      "estado": "no se puede",
+      "mirado": "2026-12-25T16:43:26+00:00",
+      "categoria": "Vehículos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1158/gallery-312937a258c69c31bc246e649d380070/photo-d4406e7b6ffeee409c81b8b88a24d5d2.webp",
+      "visto": "2026-12-25T16:43:26+00:00",
+      "publicado": "2026-12-23T12:00:00Z",
+      "desc": "Replaces the Schafter S with a Mercedes-AMG C43 sedan.Spawn name: schafters",
+      "motivo": "sin GitHub"
+    },
+    "https://portwatch-vi.xyz/mods/#engine-n-drivetrain-swaps": {
+      "titulo": "Engine n’ Drivetrain Swaps",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:45:01+00:00",
+      "categoria": "Varios",
+      "foto": "https://raw.githubusercontent.com/Tokochev23/engine-n-drivetrain-swaps/main/cover.jpg",
+      "visto": "2026-12-25T16:45:01+00:00",
+      "id": "engine-n-drivetrain-swaps-web",
+      "repo": "Tokochev23/engine-n-drivetrain-swaps",
+      "tag": "v1.0.0",
+      "prep": 3,
+      "pwCat": "Otros",
+      "listado": "2026-12-25T14:36:58.851Z"
+    },
+    "https://portwatch-vi.xyz/mods/#policeecologyoptimize": {
+      "titulo": "PoliceEcologyOptimize",
+      "estado": "no se puede",
+      "mirado": "2026-12-25T16:45:03+00:00",
+      "categoria": "Scripts",
+      "foto": "https://github.com/user-attachments/assets/5b15a361-05c1-4149-b84e-ec62af88cf12",
+      "visto": "2026-12-25T16:45:03+00:00",
+      "desc": "An external, memory-only police ecosystem overhaul suite for GTA VI (v1.0.2.1) — zero game file modifications.",
+      "repo": "Frost-Flash/PoliceEcologyOptimize",
+      "tag": "1.54",
+      "motivo": "trae un cargador que choca con otros mods",
+      "pwCat": "Diversión",
+      "listado": "2026-12-25T10:36:03.931Z"
+    },
+    "https://portwatch-vi.xyz/mods/#mod-store-in-game-mod-manager-beta": {
+      "titulo": "Mod Store – In-Game Mod Manager [BETA]",
+      "estado": "ya estaba",
+      "mirado": "2026-12-25T16:45:03+00:00",
+      "categoria": "Varios",
+      "foto": "https://raw.githubusercontent.com/black-crow-dev/ModStore6/master/images/cover.png",
+      "visto": "2026-12-25T16:45:03+00:00",
+      "pwCat": "Otros",
+      "listado": "2026-12-25T07:54:37.145Z"
+    },
+    "https://portwatch-vi.xyz/mods/#rock-hard": {
+      "titulo": "Rock Hard",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:45:28+00:00",
+      "categoria": "Scripts",
+      "foto": "https://raw.githubusercontent.com/JickDohnson/rock-hard/main/mod/images/1-sunset.jpg",
+      "visto": "2026-12-25T16:45:28+00:00",
+      "id": "rock-hard-web",
+      "repo": "JickDohnson/rock-hard",
+      "tag": "v0.3.0",
+      "prep": 3,
+      "pwCat": "Diversión",
+      "listado": "2026-12-25T06:59:04.903Z"
+    },
+    "https://portwatch-vi.xyz/mods/#real-brands-vi": {
+      "titulo": "Real Brands VI",
+      "estado": "ya estaba",
+      "mirado": "2026-12-25T16:45:28+00:00",
+      "categoria": "Gráficos",
+      "foto": "https://raw.githubusercontent.com/ZBGC/Real-Brands-VI/main/docs/banner.jpg",
+      "visto": "2026-12-25T16:45:28+00:00",
+      "repo": "ZBGC/Real-Brands-VI",
+      "pwCat": "Gráficos",
+      "listado": "2026-12-24T23:37:04.439Z"
+    },
+    "https://portwatch-vi.xyz/mods/#divine": {
+      "titulo": "DiVIne",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:45:32+00:00",
+      "categoria": "Menús",
+      "foto": "https://raw.githubusercontent.com/balukaa00/DiVIne/main/docs/banner.png",
+      "visto": "2026-12-25T16:45:32+00:00",
+      "id": "divine-web",
+      "repo": "balukaa00/DiVIne",
+      "tag": "v2.3",
+      "prep": 3,
+      "pwCat": "Menús",
+      "listado": "2026-12-24T22:18:34.226Z"
+    },
+    "https://portwatch-vi.xyz/mods/#viceeditor": {
+      "titulo": "ViceEditor",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:45:37+00:00",
+      "categoria": "Herramientas",
+      "foto": "https://raw.githubusercontent.com/ttolerantss/ViceEditor/main/assets/hero.webp",
+      "visto": "2026-12-25T16:45:37+00:00",
+      "id": "viceeditor-web",
+      "repo": "ttolerantss/ViceEditor",
+      "tag": "v0.1.2",
+      "prep": 3,
+      "pwCat": "Hooks",
+      "listado": "2026-12-24T21:19:17.687Z"
+    },
+    "https://portwatch-vi.xyz/mods/#no-star-glare": {
+      "titulo": "No star glare",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:45:40+00:00",
+      "categoria": "Gráficos",
+      "foto": "https://github.com/user-attachments/assets/3da227b2-34c8-4c53-ac69-b46dd5aaafb6",
+      "visto": "2026-12-25T16:45:40+00:00",
+      "id": "no-star-glare-web",
+      "repo": "FeelFried/No-star-glare-GTA6",
+      "tag": "1.0",
+      "prep": 3,
+      "pwCat": "Gráficos",
+      "listado": "2026-12-24T21:18:17.415Z"
+    },
+    "https://portwatch-vi.xyz/mods/#diamond-casino": {
+      "titulo": "Diamond Casino",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:45:44+00:00",
+      "categoria": "Scripts",
+      "foto": "https://raw.githubusercontent.com/itzdaimy/DiamondCasino/main/assets/branding/social.png",
+      "visto": "2026-12-25T16:45:44+00:00",
+      "id": "diamond-casino-web",
+      "repo": "itzdaimy/DiamondCasino",
+      "tag": "v0.4.0",
+      "prep": 3,
+      "pwCat": "Diversión",
+      "listado": "2026-12-24T20:40:08.333Z"
+    },
+    "https://portwatch-vi.xyz/mods/#custom-gta6-radio": {
+      "titulo": "Custom GTA6 radio",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:45:48+00:00",
+      "categoria": "Varios",
+      "foto": "https://avatars.githubusercontent.com/u/373276134?v=4",
+      "visto": "2026-12-25T16:45:48+00:00",
+      "id": "custom-gta6-radio-web",
+      "repo": "4denz/gta6-custom-radio",
+      "tag": "v0.1.0",
+      "prep": 3,
+      "pwCat": "Otros",
+      "listado": "2026-12-24T19:39:22.282Z"
+    },
+    "https://portwatch-vi.xyz/mods/#perfect-aim": {
+      "titulo": "Perfect Aim",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:45:51+00:00",
+      "categoria": "Varios",
+      "foto": "https://raw.githubusercontent.com/garuspl/gta6-perfect-aim/main/docs/banner.png",
+      "visto": "2026-12-25T16:45:51+00:00",
+      "id": "perfect-aim-web",
+      "repo": "garuspl/gta6-perfect-aim",
+      "tag": "v1.1.0",
+      "prep": 3,
+      "pwCat": "Otros",
+      "listado": "2026-12-24T19:25:06.091Z"
+    },
+    "https://portwatch-vi.xyz/mods/#radio-importer-vi": {
+      "titulo": "Radio Importer VI",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:45:55+00:00",
+      "categoria": "Scripts",
+      "foto": "https://github.com/user-attachments/assets/28b8a22d-b290-4959-ac1f-dd7a86772bec",
+      "visto": "2026-12-25T16:45:55+00:00",
+      "id": "radio-importer-vi-web",
+      "repo": "SlopCityMods/RadioImporterVI",
+      "tag": "v1.0",
+      "prep": 3,
+      "pwCat": "Diversión",
+      "listado": "2026-12-24T18:12:19.766Z"
+    },
+    "https://portwatch-vi.xyz/mods/#unlock-doors": {
+      "titulo": "Unlock Doors",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:45:58+00:00",
+      "categoria": "Varios",
+      "foto": "https://raw.githubusercontent.com/JamesCicada/unlock-doors/main/images/prompt-controller.webp",
+      "visto": "2026-12-25T16:45:58+00:00",
+      "id": "unlock-doors-web",
+      "repo": "JamesCicada/unlock-doors",
+      "tag": "v1.0.0",
+      "prep": 3,
+      "pwCat": "Otros",
+      "listado": "2026-12-24T17:56:48.802Z"
+    },
+    "https://portwatch-vi.xyz/mods/#redline-automotive-overhaul": {
+      "titulo": "Redline Automotive Overhaul",
+      "estado": "no se puede",
+      "mirado": "2026-12-25T16:46:04+00:00",
+      "categoria": "Scripts",
+      "foto": "https://raw.githubusercontent.com/ywsav/redline-suite/main/images/1-banner.jpg",
+      "visto": "2026-12-25T16:46:04+00:00",
+      "desc": "Your build finally sounds like your build. Engine sound, turbo, supercharger, exhaust pops, flames and downshifts for GTA VI story mode. Tuned against real vehicles and driven by the parts on your car.",
+      "repo": "ywsav/redline-suite",
+      "tag": "v1.0.3",
+      "motivo": "no trae ningún .asi, .dll ni script",
+      "pwCat": "Diversión",
+      "listado": "2026-12-24T12:31:23.536Z"
+    },
+    "https://portwatch-vi.xyz/mods/#gallery-30-private-car-gallery": {
+      "titulo": "Gallery 30 — Private Car Gallery",
+      "estado": "añadido",
+      "mirado": "2026-12-25T16:46:33+00:00",
+      "categoria": "Herramientas",
+      "foto": "https://raw.githubusercontent.com/psd8p9czyk-lang/Gallery30/main/cover.png",
+      "visto": "2026-12-25T16:46:33+00:00",
+      "id": "gallery-30-private-car-gallery-web",
+      "repo": "psd8p9czyk-lang/Gallery30",
+      "tag": "v2.7",
+      "prep": 3,
+      "pwCat": "Arreglos",
+      "listado": "2026-12-23T19:10:57.119Z"
     }
   },
-  "mirado": "2026-12-24T16:43:19+00:00"
+  "mirado": "2026-12-25T16:47:59+00:00"
 }
