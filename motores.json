@@ -255,6 +255,33 @@
    }
   },
   {
+   "id": "vodkacontinued",
+   "nombre": "VODKA CONTINUED",
+   "color": "#FF5CA8",
+   "tipo": "motor",
+   "marca": "NVIDIA",
+   "fecha": "2026-12-25T16:49:03+00:00",
+   "acceso": "VODKA CONTINUED",
+   "descripcion": "Sigue donde se quedó VODKA 0.9.2: gasta menos VRAM y corrige fallos. Pensada para NVIDIA de 12 GB. De ClemEsBot1 (GPL-3.0).",
+   "auto": {
+    "repo": "git.gtahub.st/ClemEsBot1/vodka-continued",
+    "version": "1.0.2",
+    "web": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases",
+    "fuente": "admin",
+    "soloEstables": true
+   },
+   "exeOriginal": "vodka-continued.exe",
+   "launcherExe": "vodka-continued-launcher.exe",
+   "autor": {
+    "version": "1.0.2",
+    "urls": [
+     "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.0.2/vodka-continued-win64.zip"
+    ],
+    "sha": "26655c85443877f55bf45eaab52181fd27d0946d74fa9746b0fdbfda266f1efe",
+    "tam": 26796762
+   }
+  },
+  {
    "id": "vodkardna",
    "nombre": "VODKA-RDNA",
    "color": "#2CC8E0",
