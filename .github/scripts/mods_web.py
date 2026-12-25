@@ -974,6 +974,8 @@ def bw_clave(nombre):
 
 COLORES_BW = ['#E0902C', '#2CC8E0', '#7CE02C', '#E02C6E', '#B48CFF', '#FFD23C', '#3CE6A0', '#FF6A3C']
 NO_EXE = re.compile(r'launcher|setup|install|update|uninst|crash|helper', re.I)
+# (25-dic) Hechos solo para algunos procesadores (vodka-znver5.exe: AMD Zen 5): en los demas no arrancan. Solo si no hay otro.
+SOLO_CPU = re.compile(r'znver\d|zen[-_ ]?\d|avx[-_]?512|x86[-_]64[-_]v4', re.I)
 
 
 def bw_motor(mj, e, viejo=None):
@@ -1005,7 +1007,7 @@ def bw_motor(mj, e, viejo=None):
     if not ('scripts/get-runtimes.ps1' in rel or 'larp.exe' in rel or any(k.startswith('shader-replace/') for k in rel)):
         say('BuildWatch:', e['nombre'], 'no es de la familia larp: no se añade solo'); return False
     exes = [k for k in rel if '/' not in k and k.lower().endswith('.exe')]
-    exe = 'larp.exe' if 'larp.exe' in rel else max((k for k in exes if not NO_EXE.search(k)), key=lambda k: zi.getinfo(rel[k]).file_size, default=None)
+    exe = 'larp.exe' if 'larp.exe' in rel else max((k for k in exes if not NO_EXE.search(k)), key=lambda k: (not SOLO_CPU.search(k), zi.getinfo(rel[k]).file_size), default=None)
     if not exe: raise Exception('no hay exe de motor')
     mid = (viejo or {}).get('id') or re.sub(r'[^a-z0-9]', '', e['nombre'].lower())[:20] or 'motor'
     ids = {b.get('id') for b in mj.get('botones', [])}
