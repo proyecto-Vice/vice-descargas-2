@@ -83,7 +83,23 @@
    "oculto": true
   },
   {
-   "id": "vodka","auto":{"repo":"git.gtahub.st/github/git.vodka.build--skuza--vodka","version":"v0.9.2","web":"https://git.gtahub.st/github/git.vodka.build--skuza--vodka/releases","fuente":"admin"},"exeOriginal":"vodka.exe","launcherExe":"vodka-launcher.exe","autor":{"version":"v0.9.2","urls":["https://git.gtahub.st/AlphaJack/vodka_backup/releases/download/v0.9.2/vodka-win64.zip"],"sha":"8661734d7297ecf32f295c882f81f193d0ed5b208aa2a840608133d46a92fb3c","tam":28463785},
+   "id": "vodka",
+   "auto": {
+    "repo": "git.gtahub.st/github/git.vodka.build--skuza--vodka",
+    "version": "v0.9.2",
+    "web": "https://git.gtahub.st/github/git.vodka.build--skuza--vodka/releases",
+    "fuente": "admin"
+   },
+   "exeOriginal": "vodka.exe",
+   "launcherExe": "vodka-launcher.exe",
+   "autor": {
+    "version": "v0.9.2",
+    "urls": [
+     "https://git.gtahub.st/AlphaJack/vodka_backup/releases/download/v0.9.2/vodka-win64.zip"
+    ],
+    "sha": "8661734d7297ecf32f295c882f81f193d0ed5b208aa2a840608133d46a92fb3c",
+    "tam": 0
+   },
    "nombre": "VODKA",
    "color": "#B44CFF",
    "tipo": "motor",
@@ -91,7 +107,7 @@
    "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-vodka.zip",
    "sha": "2413c5064b646c822492d50d8da1fd28c40ce407887788b6d9b71fb1cc831862",
    "tam": 12461237,
-   "fecha": "2026-12-13T11:42:30Z",
+   "fecha": "2026-12-25T16:03:54+00:00",
    "parches": [
     {
      "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-vodka-act-20261213112341.zip",
@@ -190,7 +206,18 @@
    }
   },
   {
-   "id": "larpmorebetter","autor":{"version":"v0.8.1","urls":["https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip.001","https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip.002","https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip.003","https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip.004"],"sha":"4366518eda1362ad040477a591da75699098dbb70355e000490974cc29d7c724","tam":227701264},
+   "id": "larpmorebetter",
+   "autor": {
+    "version": "v0.8.1",
+    "urls": [
+     "https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip.001",
+     "https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip.002",
+     "https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip.003",
+     "https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip.004"
+    ],
+    "sha": "4366518eda1362ad040477a591da75699098dbb70355e000490974cc29d7c724",
+    "tam": 227701264
+   },
    "recomendado": true,
    "nombre": "MORE BETTER",
    "color": "#E0902C",
@@ -8910,7 +8937,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-25T15:58:12+00:00"
+  "fecha": "2026-12-25T16:03:56+00:00"
  },
  "modsWeb": [
   {
