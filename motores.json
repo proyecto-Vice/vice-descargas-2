@@ -181,7 +181,9 @@
     "nota": 30,
     "nueva": false,
     "nombre": "SHADDER",
-    "graficas": [],
+    "graficas": [
+     "NVIDIA"
+    ],
     "sistemas": [
      "Windows"
     ]
@@ -622,13 +624,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.6/ModmeeCharacterEditor-0.42.6-Universal.zip",
-   "sha": "92ddbaec8e2dd2e1e6520c5c85b51c97ff8bbcc891032de520b7d6bc62e3ba57",
-   "tam": 5449741,
-   "fecha": "2026-12-24T23:14:46+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.7/ModmeeCharacterEditor-0.42.7-Universal.zip",
+   "sha": "7654b96d65889da805b17e10ae5a103f6bc6a19eafb371a83de3d701642ca25b",
+   "tam": 5642032,
+   "fecha": "2026-12-25T06:57:12+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.42.6",
+   "fuenteVersion": "v0.42.7",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -817,13 +819,13 @@
    "descripcion": "Solo versiones larp. Deja abierta la puerta de la cámara acorazada del banco. No tiene teclas: funciona solo al acercarte a la puerta (a menos de 10 metros). Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-6/OpenVault-0.2.0-build6.zip",
-   "sha": "67f269a96f7dfe75136b7ca88d453e7aff753c928200aa7f385b84aca748e203",
-   "tam": 187796,
-   "fecha": "2026-12-16T03:57:02+00:00",
+   "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-7/OpenVault-0.2.0-build7.zip",
+   "sha": "794c6c1c710038af5bc321e517e126768560ce83126d8e7fc08acc8c3cad3a15",
+   "tam": 187862,
+   "fecha": "2026-12-25T06:57:13+00:00",
    "fuenteId": "1494602158",
    "fuenteZip": "^OpenVault-.*\\.zip$",
-   "fuenteVersion": "build-6",
+   "fuenteVersion": "build-7",
    "categoria": "Mapas",
    "mapa": [
     [
@@ -1204,13 +1206,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.32.0/ViceHook-0.32.0-windows-x64.zip",
-   "sha": "49547065a747fb35c4c8dbe725c6ce5f843843f7f1e7806f62508e9c99a64a4a",
-   "tam": 17317759,
-   "fecha": "2026-12-24T23:14:50+00:00",
+   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.33.0/ViceHook-0.33.0-windows-x64.zip",
+   "sha": "fe1a0c6b2d06091e6fbbc8fbf82490d1c0173b8677d25c5ce14e82376d687aa3",
+   "tam": 17366308,
+   "fecha": "2026-12-25T06:57:17+00:00",
    "fuenteId": "1478483229",
    "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.32.0",
+   "fuenteVersion": "v0.33.0",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
    "mapa": [
@@ -8903,12 +8905,12 @@
     "titulo": "larp-amd-rdna1",
     "autor": "my-git-mirrors",
     "marca": "AMD",
-    "nota": 3,
+    "nota": 0,
     "web": "https://github.com/my-git-mirrors/larp-amd-rdna1",
     "desc": ""
    }
   ],
-  "fecha": "2026-12-24T23:14:45+00:00"
+  "fecha": "2026-12-25T06:57:09+00:00"
  },
  "modsWeb": [
   {
