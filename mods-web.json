@@ -1101,7 +1101,7 @@
     "https://gta6-mods.fr/es/cptntrainer/": {
       "titulo": "CptnTrainer – WorldEditor / Mod Menu",
       "estado": "no se puede",
-      "mirado": "2026-12-26T15:48:55+00:00",
+      "mirado": "2026-12-27T16:15:03+00:00",
       "categoria": "Mapas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-412/gallery-069b755498cb17721a9d7eb965c07f81/photo-8c70d77a44be7af4d5351e295db6be7d.webp",
       "visto": "2026-12-21T15:17:32+00:00",
@@ -2841,7 +2841,7 @@
     "https://gta6-mods.fr/es/faths-sandevistan-mod-v1/": {
       "titulo": "Fath’s Sandevistan Mod V1",
       "estado": "no se puede",
-      "mirado": "2026-12-26T15:51:52+00:00",
+      "mirado": "2026-12-27T16:16:30+00:00",
       "categoria": "Armas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-5b5335859410ed8d2696f540b8dd0209/photo-8678b079cabe4407c2f185fe08810875.webp",
       "visto": "2026-12-21T15:18:14+00:00",
@@ -2852,7 +2852,7 @@
     "https://gta6-mods.fr/es/kingys-add-on-weapon-pack-13-add-on-weapons/": {
       "titulo": "Kingy’s Add-On Weapon Pack (13 Add-On Weapons)",
       "estado": "no se puede",
-      "mirado": "2026-12-26T15:51:57+00:00",
+      "mirado": "2026-12-27T16:16:35+00:00",
       "categoria": "Armas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1468/gallery-1f68e91cc175ed37b3b8ecb659a13602/photo-72a2b0e9b7049c0f2158eabedc8d7590.webp",
       "visto": "2026-12-21T15:18:19+00:00",
@@ -5039,7 +5039,7 @@
     "https://gta6-mods.fr/es/checking-out-chapter-2-safehouse-restored-starlet-motel/": {
       "titulo": "Checking Out – Chapter 2 Safehouse Restored (Starlet Motel)",
       "estado": "no se puede",
-      "mirado": "2026-12-25T16:40:29+00:00",
+      "mirado": "2026-12-27T16:14:58+00:00",
       "categoria": "Mapas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-12424795de230e39cfc25dde7936bb96/photo-5d2a240a4ad19986021e95a3cbb2f8c6.webp",
       "visto": "2026-12-22T17:33:24+00:00",
@@ -5950,7 +5950,7 @@
     "https://gta6-mods.fr/es/faths-real-gun-names/": {
       "titulo": "Fath’s Real Gun Names",
       "estado": "no se puede",
-      "mirado": "2026-12-26T15:51:47+00:00",
+      "mirado": "2026-12-27T16:16:25+00:00",
       "categoria": "Armas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-f970380d249b1b2aa7bbda4bf3884a4d/photo-2cd4fd92948464f18ca2dcdf5460c787.webp",
       "visto": "2026-12-23T17:06:54+00:00",
@@ -5972,14 +5972,14 @@
     "https://gta6-mods.fr/es/bumper-stickers/": {
       "titulo": "Bumper Stickers!",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:52:06+00:00",
+      "mirado": "2026-12-27T16:16:44+00:00",
       "categoria": "Pinturas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6540/gallery-fca4c00936819d5f0966033b0da12f2b/photo-9e342b6a6d073f55c515cb9e9c2537c0.webp",
       "visto": "2026-12-23T17:07:23+00:00",
       "publicado": "2026-12-23T12:00:00Z",
       "id": "bumper-stickers-web",
       "repo": "DarthPotato/bumper-stickers",
-      "tag": "v0.1.3",
+      "tag": "v0.1.4",
       "prep": 3
     },
     "https://gta6-mods.fr/es/gta-6-vr-for-quest-3-gta6-vr/": {
@@ -6338,7 +6338,7 @@
       "repo": "KingofKFCJamal/Modesty-GTA6",
       "tag": "v0.22",
       "prep": 3,
-      "pwCat": "Diversión",
+      "pwCat": "Otros",
       "listado": "2026-12-22T20:28:08.206Z"
     },
     "https://portwatch-vi.xyz/mods/#localmember": {
@@ -6392,7 +6392,7 @@
     "https://gta6-mods.fr/es/taco-bell-vice-city-standalone-installer/": {
       "titulo": "Taco Bell Vice City – Standalone Installer",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:47:43+00:00",
+      "mirado": "2026-12-27T16:14:17+00:00",
       "categoria": "Mapas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1893/gallery-fe647078a272bcaf7528a27bf268dd8b/photo-e986cee0f7a8d8842f900ae89f7a50a7.webp",
       "visto": "2026-12-24T16:34:52+00:00",
@@ -6942,7 +6942,7 @@
     "https://portwatch-vi.xyz/mods/#engine-n-drivetrain-swaps": {
       "titulo": "Engine n’ Drivetrain Swaps",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:17+00:00",
+      "mirado": "2026-12-27T16:19:04+00:00",
       "categoria": "Varios",
       "foto": "https://raw.githubusercontent.com/Tokochev23/engine-n-drivetrain-swaps/main/cover.jpg",
       "visto": "2026-12-25T16:45:01+00:00",
@@ -6980,7 +6980,7 @@
     "https://portwatch-vi.xyz/mods/#rock-hard": {
       "titulo": "Rock Hard",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:17+00:00",
+      "mirado": "2026-12-27T16:19:05+00:00",
       "categoria": "Scripts",
       "foto": "https://raw.githubusercontent.com/JickDohnson/rock-hard/main/mod/images/1-sunset.jpg",
       "visto": "2026-12-25T16:45:28+00:00",
@@ -7005,7 +7005,7 @@
     "https://portwatch-vi.xyz/mods/#divine": {
       "titulo": "DiVIne",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:18+00:00",
+      "mirado": "2026-12-27T16:19:05+00:00",
       "categoria": "Menús",
       "foto": "https://raw.githubusercontent.com/balukaa00/DiVIne/main/docs/banner.png",
       "visto": "2026-12-25T16:45:32+00:00",
@@ -7019,13 +7019,13 @@
     "https://portwatch-vi.xyz/mods/#viceeditor": {
       "titulo": "ViceEditor",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:21+00:00",
+      "mirado": "2026-12-27T16:19:08+00:00",
       "categoria": "Herramientas",
       "foto": "https://raw.githubusercontent.com/ttolerantss/ViceEditor/main/assets/hero.webp",
       "visto": "2026-12-25T16:45:37+00:00",
       "id": "viceeditor-web",
       "repo": "ttolerantss/ViceEditor",
-      "tag": "v0.1.3",
+      "tag": "v0.1.4",
       "prep": 3,
       "pwCat": "Hooks",
       "listado": "2026-12-24T21:19:17.687Z"
@@ -7033,7 +7033,7 @@
     "https://portwatch-vi.xyz/mods/#no-star-glare": {
       "titulo": "No star glare",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:22+00:00",
+      "mirado": "2026-12-27T16:19:09+00:00",
       "categoria": "Gráficos",
       "foto": "https://github.com/user-attachments/assets/3da227b2-34c8-4c53-ac69-b46dd5aaafb6",
       "visto": "2026-12-25T16:45:40+00:00",
@@ -7047,7 +7047,7 @@
     "https://portwatch-vi.xyz/mods/#diamond-casino": {
       "titulo": "Diamond Casino",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:23+00:00",
+      "mirado": "2026-12-27T16:19:10+00:00",
       "categoria": "Scripts",
       "foto": "https://raw.githubusercontent.com/itzdaimy/DiamondCasino/main/assets/branding/social.png",
       "visto": "2026-12-25T16:45:44+00:00",
@@ -7061,7 +7061,7 @@
     "https://portwatch-vi.xyz/mods/#custom-gta6-radio": {
       "titulo": "Custom GTA6 radio",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:24+00:00",
+      "mirado": "2026-12-27T16:19:10+00:00",
       "categoria": "Varios",
       "foto": "https://avatars.githubusercontent.com/u/373276134?v=4",
       "visto": "2026-12-25T16:45:48+00:00",
@@ -7075,7 +7075,7 @@
     "https://portwatch-vi.xyz/mods/#perfect-aim": {
       "titulo": "Perfect Aim",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:24+00:00",
+      "mirado": "2026-12-27T16:19:11+00:00",
       "categoria": "Varios",
       "foto": "https://raw.githubusercontent.com/garuspl/gta6-perfect-aim/main/docs/banner.png",
       "visto": "2026-12-25T16:45:51+00:00",
@@ -7191,7 +7191,7 @@
     "https://gta6-mods.fr/es/open-all-doors-for-vise/": {
       "titulo": "Open All Doors for VISE",
       "estado": "no se puede",
-      "mirado": "2026-12-26T15:47:40+00:00",
+      "mirado": "2026-12-27T16:14:14+00:00",
       "categoria": "Mapas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6024/gallery-ad76fa8733bc36243e5bb460875fd966/photo-0eaf422ef238a967fa77e79cff8d487f.webp",
       "visto": "2026-12-26T15:47:40+00:00",
@@ -7383,7 +7383,7 @@
     "https://portwatch-vi.xyz/mods/#spidervi": {
       "titulo": "SpiderVI",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:52:47+00:00",
+      "mirado": "2026-12-27T16:17:59+00:00",
       "categoria": "Scripts",
       "foto": "https://raw.githubusercontent.com/meowyami/SpiderVI/main/docs/swing.png",
       "visto": "2026-12-26T15:52:47+00:00",
@@ -7397,7 +7397,7 @@
     "https://portwatch-vi.xyz/mods/#first-person-for-vi": {
       "titulo": "First Person for VI",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:52:49+00:00",
+      "mirado": "2026-12-27T16:18:00+00:00",
       "categoria": "Gráficos",
       "foto": "https://avatars.githubusercontent.com/u/211191409?v=4",
       "visto": "2026-12-26T15:52:49+00:00",
@@ -7411,7 +7411,7 @@
     "https://portwatch-vi.xyz/mods/#flamingo": {
       "titulo": "Flamingo",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:52:51+00:00",
+      "mirado": "2026-12-27T16:18:01+00:00",
       "categoria": "Menús",
       "foto": "https://raw.githubusercontent.com/BlackPaw21/Flamingo/main/docs/banner.png",
       "visto": "2026-12-26T15:52:51+00:00",
@@ -7425,7 +7425,7 @@
     "https://portwatch-vi.xyz/mods/#just-quit": {
       "titulo": "Just Quit",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:52:54+00:00",
+      "mirado": "2026-12-27T16:18:01+00:00",
       "categoria": "Varios",
       "foto": "https://avatars.githubusercontent.com/u/1208700?v=4",
       "visto": "2026-12-26T15:52:54+00:00",
@@ -7439,7 +7439,7 @@
     "https://portwatch-vi.xyz/mods/#better-shopping": {
       "titulo": "Better Shopping",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:52:56+00:00",
+      "mirado": "2026-12-27T16:18:02+00:00",
       "categoria": "Varios",
       "foto": "https://raw.githubusercontent.com/clock-worked/better-shopping/main/docs/images/thumbnail.jpg",
       "visto": "2026-12-26T15:52:56+00:00",
@@ -7453,7 +7453,7 @@
     "https://portwatch-vi.xyz/mods/#better-atms": {
       "titulo": "Better ATMs",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:52:58+00:00",
+      "mirado": "2026-12-27T16:18:03+00:00",
       "categoria": "Varios",
       "foto": "https://raw.githubusercontent.com/clock-worked/better-atms/main/docs/images/thumbnail.jpg",
       "visto": "2026-12-26T15:52:58+00:00",
@@ -7480,7 +7480,7 @@
     "https://portwatch-vi.xyz/mods/#eatme": {
       "titulo": "EatMe",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:53:35+00:00",
+      "mirado": "2026-12-27T16:18:37+00:00",
       "categoria": "Varios",
       "foto": "https://raw.githubusercontent.com/Vausito/eatme/main/screenshots/cover.png",
       "visto": "2026-12-26T15:53:35+00:00",
@@ -7494,7 +7494,7 @@
     "https://portwatch-vi.xyz/mods/#auto-jacket-restore-ajr": {
       "titulo": "Auto Jacket Restore (AJR)",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:53:37+00:00",
+      "mirado": "2026-12-27T16:18:38+00:00",
       "categoria": "Herramientas",
       "foto": "https://raw.githubusercontent.com/kAly-59/auto-jacket-restore/main/media/lucia-demo.gif",
       "visto": "2026-12-26T15:53:37+00:00",
@@ -7508,7 +7508,7 @@
     "https://portwatch-vi.xyz/mods/#vicedrive-auto-pilot-chauffeur-safe-fast": {
       "titulo": "ViceDrive - Auto-Pilot Chauffeur & Safe Fast-Travel",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:53:39+00:00",
+      "mirado": "2026-12-27T16:18:38+00:00",
       "categoria": "Varios",
       "foto": "https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-autopilot-chauffeur/main/assets/gallery/01_phone_app_preview.jpg",
       "visto": "2026-12-26T15:53:39+00:00",
@@ -7522,7 +7522,7 @@
     "https://portwatch-vi.xyz/mods/#adaptive-fps-guardian": {
       "titulo": "Adaptive FPS Guardian",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:53:41+00:00",
+      "mirado": "2026-12-27T16:18:39+00:00",
       "categoria": "Herramientas",
       "foto": "https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-adaptive-fps-guardian/main/assets/gallery/01_stutter_vs_smooth.jpg",
       "visto": "2026-12-26T15:53:41+00:00",
@@ -7536,7 +7536,7 @@
     "https://portwatch-vi.xyz/mods/#golden-hour-neon-vice-lighting-director": {
       "titulo": "Golden Hour & Neon Vice Lighting Director",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:53:43+00:00",
+      "mirado": "2026-12-27T16:18:40+00:00",
       "categoria": "Gráficos",
       "foto": "https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-golden-hour-director/main/assets/gallery/01_before_after.jpg",
       "visto": "2026-12-26T15:53:43+00:00",
@@ -7573,13 +7573,13 @@
     "https://portwatch-vi.xyz/mods/#gas-can-refuel": {
       "titulo": "Gas Can Refuel",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:53:46+00:00",
+      "mirado": "2026-12-27T16:18:42+00:00",
       "categoria": "Varios",
       "foto": "https://avatars.githubusercontent.com/u/144418538?v=4",
       "visto": "2026-12-26T15:53:46+00:00",
       "id": "gas-can-refuel-web",
       "repo": "marksam95/VI-Gas-Can-Refuel",
-      "tag": "0.1.2",
+      "tag": "0.1.3",
       "prep": 3,
       "pwCat": "Otros",
       "listado": "2026-12-25T23:15:43.022Z"
@@ -7587,13 +7587,13 @@
     "https://portwatch-vi.xyz/mods/#surfnida": {
       "titulo": "Surfnida",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:01+00:00",
+      "mirado": "2026-12-27T16:18:58+00:00",
       "categoria": "Scripts",
-      "foto": "https://raw.githubusercontent.com/xuzxultue/Surfnida/main/docs/grab.jpg",
+      "foto": "https://raw.githubusercontent.com/xuzxultue/Surfnida/main/docs/video.jpg",
       "visto": "2026-12-26T15:54:01+00:00",
       "id": "surfnida-web",
       "repo": "xuzxultue/Surfnida",
-      "tag": "v0.80",
+      "tag": "v0.82",
       "prep": 3,
       "pwCat": "Diversión",
       "listado": "2026-12-25T22:49:56.478Z"
@@ -7601,7 +7601,7 @@
     "https://portwatch-vi.xyz/mods/#bigger-wallet": {
       "titulo": "Bigger Wallet",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:04+00:00",
+      "mirado": "2026-12-27T16:18:59+00:00",
       "categoria": "Scripts",
       "foto": "https://raw.githubusercontent.com/huarata/BiggerWallet/main/thumbnail.png",
       "visto": "2026-12-26T15:54:04+00:00",
@@ -7615,7 +7615,7 @@
     "https://portwatch-vi.xyz/mods/#vitals": {
       "titulo": "VItals",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:08+00:00",
+      "mirado": "2026-12-27T16:19:00+00:00",
       "categoria": "Varios",
       "foto": "https://raw.githubusercontent.com/MistaOmega/VItals/main/docs/results.png",
       "visto": "2026-12-26T15:54:08+00:00",
@@ -7629,13 +7629,13 @@
     "https://portwatch-vi.xyz/mods/#shrike": {
       "titulo": "Shrike",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:11+00:00",
+      "mirado": "2026-12-27T16:19:02+00:00",
       "categoria": "Herramientas",
       "foto": "https://avatars.githubusercontent.com/u/82279230?v=4",
       "visto": "2026-12-26T15:54:11+00:00",
       "id": "shrike-web",
       "repo": "chencu5958/Shrike",
-      "tag": "v2.3.0-preview",
+      "tag": "v2.4.0",
       "prep": 3,
       "pwCat": "Hooks",
       "listado": "2026-12-25T20:28:42.636Z"
@@ -7643,7 +7643,7 @@
     "https://portwatch-vi.xyz/mods/#functional-rollback": {
       "titulo": "Functional Rollback",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:13+00:00",
+      "mirado": "2026-12-27T16:19:03+00:00",
       "categoria": "Herramientas",
       "foto": "https://raw.githubusercontent.com/BJ-Hawk/RubbleRollback/main/docs/lineup.png",
       "visto": "2026-12-26T15:54:13+00:00",
@@ -7657,7 +7657,7 @@
     "https://portwatch-vi.xyz/mods/#vi-snow": {
       "titulo": "VI-Snow",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:54:16+00:00",
+      "mirado": "2026-12-27T16:19:04+00:00",
       "categoria": "Gráficos",
       "foto": "https://raw.githubusercontent.com/IkBrian/VI-Snow/main/docs/banner.png",
       "visto": "2026-12-26T15:54:16+00:00",
@@ -7667,7 +7667,231 @@
       "prep": 3,
       "pwCat": "Gráficos",
       "listado": "2026-12-25T20:20:08.615Z"
+    },
+    "https://gta6-mods.fr/es/otaria-mattias-yacht/": {
+      "titulo": "Otaria – Mattia’s Yacht",
+      "estado": "no se puede",
+      "mirado": "2026-12-27T16:13:55+00:00",
+      "categoria": "Mapas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-57e23bc64ab8b850c3e4da662d276e05/photo-a344a89278ce8e16d9ccea557c757fda.webp",
+      "visto": "2026-12-27T16:13:55+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "Brings Mattia’s yacht back to Vice City as a home, with a working bed and the game’s own wardrobe.",
+      "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)"
+    },
+    "https://gta6-mods.fr/es/rauls-houseboat/": {
+      "titulo": "Raul’s Houseboat",
+      "estado": "no se puede",
+      "mirado": "2026-12-27T16:14:00+00:00",
+      "categoria": "Mapas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-6e4663f261ee7c2ad2a8aeace2190b38/photo-40312d255d7be4a3c538fac04ca89055.webp",
+      "visto": "2026-12-27T16:14:00+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "Restores Raul’s houseboat at its Chapter 3 dock as a home, with a working bed and the game’s own wardrobe.",
+      "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)"
+    },
+    "https://gta6-mods.fr/es/the-y-hotel-chapter-4-safehouse/": {
+      "titulo": "The Y Hotel – Chapter 4 Safehouse",
+      "estado": "no se puede",
+      "mirado": "2026-12-27T16:14:05+00:00",
+      "categoria": "Mapas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-c9cbf76ee6eeba20edd3b49e746d0fd9/photo-34cb1a1bf3f27cb3a05166ecef7a560f.webp",
+      "visto": "2026-12-27T16:14:05+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "You lose the suite at the Y Hotel when Chapter 4 ends, and the lift no longer takes you to its floor. This mod gives it back, so you can keep using it as a safehouse.",
+      "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)"
+    },
+    "https://gta6-mods.fr/es/bayside-safehouse-chapter-3/": {
+      "titulo": "Bayside Safehouse (Chapter 3)",
+      "estado": "no se puede",
+      "mirado": "2026-12-27T16:14:10+00:00",
+      "categoria": "Mapas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-34904e420a9fb7a473947a1b75254cb5/photo-60487af8b24e289913595d1efd06eaa5.webp",
+      "visto": "2026-12-27T16:14:10+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "You lose the flat in Bayside when Chapter 3 ends. This mod gives it back, so you can keep using it as a safehouse in later chapters.",
+      "motivo": "sin GitHub"
+    },
+    "https://portwatch-vi.xyz/mods/#realdeath": {
+      "titulo": "RealDeath",
+      "estado": "añadido",
+      "mirado": "2026-12-27T16:17:25+00:00",
+      "categoria": "Scripts",
+      "foto": "https://raw.githubusercontent.com/itzdaimy/RealDeath/main/assets/branding/social.png",
+      "visto": "2026-12-27T16:17:25+00:00",
+      "id": "realdeath-web",
+      "repo": "itzdaimy/RealDeath",
+      "tag": "v0.3.0",
+      "prep": 3,
+      "pwCat": "Diversión",
+      "listado": "2026-12-27T10:56:58.510Z"
+    },
+    "https://portwatch-vi.xyz/mods/#deadline-contract-based-missions": {
+      "titulo": "Deadline | Contract-based missions",
+      "estado": "añadido",
+      "mirado": "2026-12-27T16:17:29+00:00",
+      "categoria": "Scripts",
+      "foto": "https://raw.githubusercontent.com/KingofKFCJamal/Dead-Line-GTA6/main/media/Banner-1280x720.png",
+      "visto": "2026-12-27T16:17:29+00:00",
+      "id": "deadline-contract-based-missions-web",
+      "repo": "KingofKFCJamal/Dead-Line-GTA6",
+      "tag": "v1.1",
+      "prep": 3,
+      "pwCat": "Diversión",
+      "listado": "2026-12-27T07:47:23.324Z"
+    },
+    "https://portwatch-vi.xyz/mods/#carryall": {
+      "titulo": "CarryAll",
+      "estado": "añadido",
+      "mirado": "2026-12-27T16:17:32+00:00",
+      "categoria": "Scripts",
+      "foto": "https://raw.githubusercontent.com/mrbolton93/CarryAll/main/CarryAll.jpg",
+      "visto": "2026-12-27T16:17:32+00:00",
+      "id": "carryall-web",
+      "repo": "mrbolton93/CarryAll",
+      "tag": "v0.3.3",
+      "prep": 3,
+      "pwCat": "Diversión",
+      "listado": "2026-12-27T07:18:33.359Z"
+    },
+    "https://portwatch-vi.xyz/mods/#doloresgotchi-viphoneapp": {
+      "titulo": "Doloresgotchi | VIPhoneApp",
+      "estado": "añadido",
+      "mirado": "2026-12-27T16:17:36+00:00",
+      "categoria": "Scripts",
+      "foto": "https://raw.githubusercontent.com/KingofKFCJamal/Doloresgotchi-GTA-6-VISE-App/main/docs/banner.png",
+      "visto": "2026-12-27T16:17:36+00:00",
+      "id": "doloresgotchi-viphoneapp-web",
+      "repo": "KingofKFCJamal/Doloresgotchi-GTA-6-VISE-App",
+      "tag": "v1.0.0",
+      "prep": 3,
+      "pwCat": "Diversión",
+      "listado": "2026-12-27T06:22:54.876Z"
+    },
+    "https://portwatch-vi.xyz/mods/#dumpster-esq": {
+      "titulo": "Dumpster.esq",
+      "estado": "no se puede",
+      "mirado": "2026-12-27T16:17:36+00:00",
+      "categoria": "Varios",
+      "foto": "https://avatars.githubusercontent.com/u/109030462?v=4",
+      "visto": "2026-12-27T16:17:36+00:00",
+      "repo": "a-smart-cow/dumpster.esq",
+      "motivo": "sin release descargable",
+      "pwCat": "Multijugador",
+      "listado": "2026-12-27T04:45:31.328Z"
+    },
+    "https://portwatch-vi.xyz/mods/#codetap-key-presses-for-codes": {
+      "titulo": "Codetap - Key presses for codes",
+      "estado": "añadido",
+      "mirado": "2026-12-27T16:17:39+00:00",
+      "categoria": "Varios",
+      "foto": "https://raw.githubusercontent.com/KingofKFCJamal/CodeTap-GTA6/main/art/CodeTap-Banner.png",
+      "visto": "2026-12-27T16:17:39+00:00",
+      "id": "codetap-key-presses-for-codes-web",
+      "repo": "KingofKFCJamal/CodeTap-GTA6",
+      "tag": "v1.0.0",
+      "prep": 3,
+      "pwCat": "Otros",
+      "listado": "2026-12-27T03:41:44.764Z"
+    },
+    "https://portwatch-vi.xyz/mods/#snake-viphoneapp": {
+      "titulo": "Snake - VIPhoneApp",
+      "estado": "añadido",
+      "mirado": "2026-12-27T16:17:43+00:00",
+      "categoria": "Varios",
+      "foto": "https://avatars.githubusercontent.com/u/172078059?v=4",
+      "visto": "2026-12-27T16:17:43+00:00",
+      "id": "snake-viphoneapp-web",
+      "repo": "grosskeks/Snake",
+      "tag": "1.0.0",
+      "prep": 3,
+      "pwCat": "Otros",
+      "listado": "2026-12-27T00:58:13.593Z"
+    },
+    "https://portwatch-vi.xyz/mods/#coil-fsd": {
+      "titulo": "Coil FSD",
+      "estado": "añadido",
+      "mirado": "2026-12-27T16:17:46+00:00",
+      "categoria": "Varios",
+      "foto": "https://raw.githubusercontent.com/sephirods/coil-fsd/main/docs/images/overtaking_live.png",
+      "visto": "2026-12-27T16:17:46+00:00",
+      "id": "coil-fsd-web",
+      "repo": "sephirods/coil-fsd",
+      "tag": "v2.0.0",
+      "prep": 3,
+      "pwCat": "Otros",
+      "listado": "2026-12-27T00:27:49.122Z"
+    },
+    "https://portwatch-vi.xyz/mods/#sandbox-mode": {
+      "titulo": "Sandbox Mode",
+      "estado": "añadido",
+      "mirado": "2026-12-27T16:17:48+00:00",
+      "categoria": "Scripts",
+      "foto": "https://raw.githubusercontent.com/Mickstad/sandbox-mode/main/docs/menu-pad.png",
+      "visto": "2026-12-27T16:17:48+00:00",
+      "id": "sandbox-mode-web",
+      "repo": "Mickstad/sandbox-mode",
+      "tag": "v0.5.1",
+      "prep": 3,
+      "pwCat": "Diversión",
+      "listado": "2026-12-26T23:32:52.740Z"
+    },
+    "https://portwatch-vi.xyz/mods/#darkgrittydrivingvi-gta-4-handling-vocal": {
+      "titulo": "DarkGrittyDrivingVI (GTA 4 Handling & Vocal GPS)",
+      "estado": "añadido",
+      "mirado": "2026-12-27T16:17:51+00:00",
+      "categoria": "Scripts",
+      "foto": "https://avatars.githubusercontent.com/u/372588627?v=4",
+      "visto": "2026-12-27T16:17:51+00:00",
+      "id": "darkgrittydrivingvi-gta-4-handling-vocal-web",
+      "repo": "SlopCityMods/DarkGrittyDrivingVI",
+      "tag": "v1.0",
+      "prep": 3,
+      "pwCat": "Diversión",
+      "listado": "2026-12-26T22:23:14.890Z"
+    },
+    "https://portwatch-vi.xyz/mods/#leonida-link": {
+      "titulo": "Leonida Link",
+      "estado": "añadido",
+      "mirado": "2026-12-27T16:17:54+00:00",
+      "categoria": "Varios",
+      "foto": "https://raw.githubusercontent.com/KatanaCZ/leonida-link/main/docs/banner.webp",
+      "visto": "2026-12-27T16:17:54+00:00",
+      "id": "leonida-link-web",
+      "repo": "KatanaCZ/leonida-link",
+      "tag": "v1.4.0",
+      "prep": 3,
+      "pwCat": "Otros",
+      "listado": "2026-12-26T20:57:56.445Z"
+    },
+    "https://portwatch-vi.xyz/mods/#vicewave-radio": {
+      "titulo": "VicePulse — Your own radio.",
+      "estado": "añadido",
+      "mirado": "2026-12-27T16:17:56+00:00",
+      "categoria": "Varios",
+      "foto": "https://raw.githubusercontent.com/Ghosty224/VicePulse-Your-own-radio/main/assets/readme/menu-playback.png",
+      "visto": "2026-12-27T16:17:56+00:00",
+      "id": "vicepulse-your-own-radio-web",
+      "repo": "Ghosty224/VicePulse-Your-own-radio",
+      "tag": "v2.2.0",
+      "prep": 3,
+      "pwCat": "Otros",
+      "listado": "2026-12-26T18:43:50.155Z"
+    },
+    "https://portwatch-vi.xyz/mods/#more-app-slots": {
+      "titulo": "More App Slots",
+      "estado": "añadido",
+      "mirado": "2026-12-27T16:17:59+00:00",
+      "categoria": "Varios",
+      "foto": "https://raw.githubusercontent.com/grosskeks/More-App-slots/main/icon.png",
+      "visto": "2026-12-27T16:17:59+00:00",
+      "id": "more-app-slots-web",
+      "repo": "grosskeks/More-App-slots",
+      "tag": "1.0.0",
+      "prep": 3,
+      "pwCat": "Otros",
+      "listado": "2026-12-26T15:27:19.229Z"
     }
   },
-  "mirado": "2026-12-26T15:55:53+00:00"
+  "mirado": "2026-12-27T16:20:25+00:00"
 }
