@@ -282,7 +282,7 @@
     "tam": 34874803
    },
    "buildwatch": {
-    "nota": 96,
+    "nota": 95,
     "nueva": false,
     "nombre": "vodka-continued",
     "graficas": [
@@ -325,7 +325,7 @@
    },
    "cacheDe": "vodka",
    "buildwatch": {
-    "nota": 90,
+    "nota": 89,
     "nueva": false,
     "nombre": "vodka-rdna",
     "graficas": [
@@ -730,13 +730,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.3/ModmeeCharacterEditor-0.43.3-Universal.zip",
-   "sha": "df6f157a98a9288d5cb4d1c66317fca3180226c3ce43892f02768a58900f76c0",
-   "tam": 5833063,
-   "fecha": "2026-12-27T06:33:30+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.4/ModmeeCharacterEditor-0.43.4-Universal.zip",
+   "sha": "e43283a82da8c1171a4ff0ee6eec1ea21359fb6deb7b091870eaec14e1dca637",
+   "tam": 5880191,
+   "fecha": "2026-12-27T10:40:48+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.43.3",
+   "fuenteVersion": "v0.43.4",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -9932,12 +9932,12 @@
     "titulo": "larp-amd-rdna1",
     "autor": "my-git-mirrors",
     "marca": "AMD",
-    "nota": 0,
+    "nota": 3,
     "web": "https://github.com/my-git-mirrors/larp-amd-rdna1",
     "desc": ""
    }
   ],
-  "fecha": "2026-12-27T06:33:29+00:00"
+  "fecha": "2026-12-27T10:40:46+00:00"
  },
  "modsWeb": [
   {
