@@ -208,12 +208,15 @@
   {
    "id": "larpmorebetter",
    "autor": {
-    "version": "v0.9.0",
+    "version": "v0.8.1",
     "urls": [
-     "https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.9.0/LarpMoreBetter-0.9.0-Moonshot.zip"
+     "https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip.001",
+     "https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip.002",
+     "https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip.003",
+     "https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.8.1/LarpMoreBetter-0.8.1.zip.004"
     ],
-    "sha": "34c116ac915a5f92837eb8f46fc3e67650c3c96d0df014c5ce8ea36ea7a47516",
-    "tam": 243009532
+    "sha": "4366518eda1362ad040477a591da75699098dbb70355e000490974cc29d7c724",
+    "tam": 227701264
    },
    "recomendado": true,
    "nombre": "MORE BETTER",
@@ -224,7 +227,7 @@
    "sha": "f6e9dcbc814e57ddbab05fe84c1b35492a315404fba4bac2c9f287e08f4b6c02",
    "tam": 200693980,
    "fecha": "2026-12-26T15:55:33+00:00",
-   "descripcion": "MORE BETTER 0.9.0: n.º 1 en PortWatch (NVIDIA). De larp-more-better (GPL-3.0). Añadido solo.",
+   "descripcion": "MORE BETTER 0.8.1: n.º 1 en PortWatch (NVIDIA). De larp-more-better (GPL-3.0). Añadido solo.",
    "acceso": "MORE BETTER",
    "exeOriginal": "larp.exe",
    "env": {
@@ -233,7 +236,8 @@
    },
    "auto": {
     "repo": "git.gtahub.st/larp-more-better/larp-more-better",
-    "version": "v0.9.0",
+    "version": "v0.8.1",
+    "hasta": "0.8.99",
     "web": "https://git.gtahub.st/larp-more-better/larp-more-better/releases",
     "fuente": "portwatch",
     "zipAutor": "LarpMoreBetter-0.8.1.zip"
