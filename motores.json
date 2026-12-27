@@ -243,7 +243,7 @@
     "zipAutor": "LarpMoreBetter-0.8.1.zip"
    },
    "buildwatch": {
-    "nota": 94,
+    "nota": 93,
     "nueva": false,
     "nombre": "larp-more-better",
     "graficas": [
@@ -355,7 +355,7 @@
    },
    "cacheDe": "vodka",
    "buildwatch": {
-    "nota": 89,
+    "nota": 90,
     "nueva": false,
     "nombre": "vodka-rdna",
     "graficas": [
@@ -924,13 +924,13 @@
    "descripcion": "Solo versiones larp. Recupera la casa de Key Lento por dentro y por fuera para volver a usarla. Cómo se usa: ve cerca de la casa y pulsa Ctrl+Mayús+F8. Ctrl+Mayús+F11: lo apaga hasta que cierres el juego. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/sjackp/Home-Sweet-Home/releases/download/v0.4.1/HomeSweetHome-v0.4.1.zip",
-   "sha": "3c35edb3590d472a9971bee641c8e9ce7bf3a65295b7775db76a31b41cb98177",
-   "tam": 254624,
-   "fecha": "2026-12-22T12:40:10+00:00",
+   "url": "https://github.com/sjackp/Home-Sweet-Home/releases/download/v0.4.2/HomeSweetHome-v0.4.2.zip",
+   "sha": "c331a1f6c586aced4d3a1de6842bc4e0282599ca393d099de43209a362c35127",
+   "tam": 254664,
+   "fecha": "2026-12-27T13:58:06+00:00",
    "fuenteId": "1491754220",
    "fuenteZip": "^HomeSweetHome-.*\\.zip$",
-   "fuenteVersion": "v0.4.1",
+   "fuenteVersion": "v0.4.2",
    "categoria": "Mapas",
    "mapa": [
     [
@@ -9967,7 +9967,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-27T10:40:46+00:00"
+  "fecha": "2026-12-27T13:58:02+00:00"
  },
  "modsWeb": [
   {
