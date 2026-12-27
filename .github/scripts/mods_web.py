@@ -246,7 +246,7 @@ def ver_clave(t):
     return (nums + [0] * (4 - len(nums)), 0 if pre else 1, [int(x) for x in re.findall(r'\d+', pre)])  # pre.4.1 > pre.4
 
 
-def forja_autor(host, repo, estables=False):
+def forja_autor(host, repo, estables=False, hasta=None):
     """(25-dic) La versión más nueva de una fork de un Forgejo/Gitea (GTA Hub), sin bajarla ni subirla: sus enlaces (el .zip entero o
     sus trozos .001, .002...) y el SHA-256 del .zip entero. El launcher la baja de allí y la comprueba (campo «autor»)."""
     mejor = None
@@ -254,7 +254,9 @@ def forja_autor(host, repo, estables=False):
         tag = r.get('tag_name') or ''
         if r.get('draft') or not re.fullmatch(r'[A-Za-z0-9._+-]{1,40}', tag): continue
         if estables and r.get('prerelease'): continue  # auto.soloEstables: sin versiones de prueba
-        tag = re.sub(r'^[A-Za-z][A-Za-z_-]*-(?=v?\d)', '', tag)  # vodka-continued-1.0.2 -> 1.0.2
+        # (27-dic) vodka-continued-1.0.2 -> 1.0.2 (solo el nombre de la fork: native-renderer-test-3 no es la version 3)
+        tag = re.sub(r'(?i)^' + re.escape(repo.split('/')[-1]) + r'-(?=v?\d)', '', tag)
+        if not re.match(r'[vV]?\d', tag) or (hasta and ver_clave(tag) > ver_clave(hasta)): continue  # auto.hasta: las de despues no van con el launcher
         if mejor and ver_clave(tag) <= ver_clave(mejor['version']): continue
         zips, sumas, propias = {}, None, {}
         for a in r.get('assets') or []:
@@ -278,10 +280,23 @@ def forja_autor(host, repo, estables=False):
     return mejor
 
 
+def forja_vale(n, exe):
+    """(27-dic) Baja la version y mira que traiga el motor (larp.exe o su exe), como hara el launcher. MORE BETTER 0.9.0 ya no lo trae."""
+    data = b''.join(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=300).read() for u in n['urls'])
+    if hashlib.sha256(data).hexdigest() != n['sha']: raise Exception('el SHA-256 no coincide')
+    ns = [x.replace('\\', '/') for x in zipfile.ZipFile(io.BytesIO(data)).namelist() if not x.endswith('/')]
+    tops = {x.split('/')[0] for x in ns}
+    if len(tops) == 1 and all('/' in x for x in ns): ns = [x.split('/', 1)[1] for x in ns]
+    ns = {x.lower() for x in ns}
+    return bool(ns & {'larp.exe', 'bin/larp.exe', (exe or 'larp.exe').lower()})
+
+
 def forja_pon(b, a, n, pedida):
     """Apunta en la fork la versión de su página si es más nueva, si su autor la ha rehecho o si se pide en el Admin."""
     v = b.get('autor') or {}
     if not n or not (ver_clave(n['version']) > ver_clave(a.get('version')) or (v.get('version') == n['version'] and v != n) or (pedida and v != n)): return False
+    if not forja_vale(n, b.get('exeOriginal')):
+        say('! No se pone', b.get('nombre'), n['version'] + ': no trae el motor'); return False
     if a.get('version') and b.get('descripcion'):
         b['descripcion'] = b['descripcion'].replace(a['version'].lstrip('vV'), n['version'].lstrip('vV'))
     a['version'] = n['version']; b['autor'] = n; b['fecha'] = ahora()
@@ -1198,7 +1213,7 @@ def buildwatch(mj):
             say('Fork oculta (solo con «Actualizar ahora»):', b.get('nombre')); continue
         if a['repo'].count('/') >= 2:  # (25-dic) GTA Hub: se apunta su enlace y su SHA-256; no se copia en nuestro GitHub
             try:
-                if forja_pon(b, a, forja_autor(*a['repo'].split('/', 1), estables=bool(a.get('soloEstables'))), ya_pedida): cambio = True; say('Fork actualizada (de su página):', b.get('nombre'), a['version'])
+                if forja_pon(b, a, forja_autor(*a['repo'].split('/', 1), estables=bool(a.get('soloEstables')), hasta=a.get('hasta')), ya_pedida): cambio = True; say('Fork actualizada (de su página):', b.get('nombre'), a['version'])
             except Exception as ex: say('! No se pudo mirar la página de', b.get('nombre'), ex)
             continue
         try:
