@@ -316,8 +316,7 @@
      "AMD"
     ],
     "sistemas": [
-     "Windows",
-     "Linux"
+     "Windows"
     ]
    }
   },
@@ -327,18 +326,18 @@
    "color": "#2CC8E0",
    "tipo": "motor",
    "marca": "NVIDIA",
-   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-yotikz-4.4.3.zip",
-   "sha": "1c19c51db11c7f3f6d72be027475c3ad8ba4019ae701453af13231ba07a9cb25",
-   "tam": 17382485,
-   "fecha": "2026-12-26T15:55:45+00:00",
+   "url": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/motores/motor-yotikz-4.5.2.zip",
+   "sha": "019eeb6c3e33a605599b291d8f6d903cdecc30d000b1052d94212a8d25cdefd7",
+   "tam": 17415389,
+   "fecha": "2026-12-27T00:02:04+00:00",
    "acceso": "YOTIKZ",
-   "descripcion": "YOTIKZ 4.4.3: n.º 1 en PortWatch (NVIDIA). De Kosko4578 (GPL-3.0). Añadido solo.",
+   "descripcion": "YOTIKZ 4.5.2: n.º 1 en PortWatch (NVIDIA). De Kosko4578 (GPL-3.0). Añadido solo.",
    "auto": {
     "repo": "Kosko4578/yotikz",
-    "version": "v4.4.3",
+    "version": "v4.5.2",
     "web": "https://github.com/Kosko4578/yotikz",
     "fuente": "portwatch",
-    "zipAutor": "yotikz-v4.4.3-windows-x64.zip"
+    "zipAutor": "yotikz-v4.5.2-windows-x64.zip"
    },
    "exeOriginal": "yotikz.exe",
    "buildwatch": {
@@ -9921,7 +9920,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-26T20:28:50+00:00"
+  "fecha": "2026-12-27T00:02:04+00:00"
  },
  "modsWeb": [
   {
