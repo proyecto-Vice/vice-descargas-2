@@ -243,7 +243,7 @@
     "zipAutor": "LarpMoreBetter-0.8.1.zip"
    },
    "buildwatch": {
-    "nota": 93,
+    "nota": 94,
     "nueva": false,
     "nombre": "larp-more-better",
     "graficas": [
@@ -760,13 +760,13 @@
    "descripcion": "Solo versiones larp. Cambia cara, pelo, cuerpo, tatuajes y ropa de Jason y Lucía. F5: abre el editor (mando: mantén RB y pulsa cruceta derecha). Tu cuerpo, cara y personajes guardados se quedan aunque cambies de versión del motor o lo desactives y lo vuelvas a activar. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.4/ModmeeCharacterEditor-0.43.4-Universal.zip",
-   "sha": "e43283a82da8c1171a4ff0ee6eec1ea21359fb6deb7b091870eaec14e1dca637",
-   "tam": 5880191,
-   "fecha": "2026-12-27T10:40:48+00:00",
+   "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.5/ModmeeCharacterEditor-0.43.5-Universal.zip",
+   "sha": "230ca8c7f861fe87517f0aa3690af5a40b01b7945e77f09d03f248b6ed81f2b5",
+   "tam": 6132527,
+   "fecha": "2026-12-27T19:09:07+00:00",
    "fuenteId": "1487978985",
    "fuenteZip": "^ModmeeCharacterEditor-.*\\.zip$",
-   "fuenteVersion": "v0.43.4",
+   "fuenteVersion": "v0.43.5",
    "categoria": "Jugador",
    "mapa": [
     [
@@ -1296,13 +1296,13 @@
    "descripcion": "Solo versiones larp. Las personas de la calle hablan y reaccionan con IA. Necesita una clave de IA tuya (por ejemplo de openrouter.ai, de pago): la primera vez sale un asistente en el navegador para ponerla. En el juego: F3 y escribes a la persona que tienes delante, o mantén N y habla. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/trevaun23/ViceNET/releases/download/2.2.40/ViceNet-2.2.40-vise.zip",
-   "sha": "6695332b475684efa976dee17757b0856abaf41aa71aa52812dba9836ff550ce",
-   "tam": 15324651,
-   "fecha": "2026-12-25T15:58:17+00:00",
+   "url": "https://github.com/trevaun23/ViceNET/releases/download/2.2.67/ViceNet-2.2.71-vise.zip",
+   "sha": "2a60ebbe770817983e73f635f7c1c0f30b14bbb4b7525088735fd36f346d3ac1",
+   "tam": 16514693,
+   "fecha": "2026-12-27T19:09:11+00:00",
    "fuenteId": "1490656392",
    "fuenteZip": "^ViceNet-.*-vise\\.zip$",
-   "fuenteVersion": "2.2.40",
+   "fuenteVersion": "2.2.67",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-f72524ebb36ef7b50bd670f56990e5a1/photo-af05edf4e23a1b7c13adc71d9f078dc8.webp",
    "aplanar": true,
@@ -1342,13 +1342,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.35.0/ViceHook-0.35.0-windows-x64.zip",
-   "sha": "0af7a78e013e787a2da5bc1a30c0bae83143ce22ef85f88f5a1d4d7f3673f6e3",
-   "tam": 20923003,
-   "fecha": "2026-12-26T20:29:01+00:00",
+   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.36.0/ViceHook-0.36.0-windows-x64.zip",
+   "sha": "327f61c78a29b6a2cea4ffe23f5f874ee2fd238bcc43ca085907a323a97c41f0",
+   "tam": 24481356,
+   "fecha": "2026-12-27T19:09:11+00:00",
    "fuenteId": "1478483229",
    "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.35.0",
+   "fuenteVersion": "v0.36.0",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
    "mapa": [
@@ -10252,12 +10252,12 @@
     "titulo": "larp-amd-rdna1",
     "autor": "my-git-mirrors",
     "marca": "AMD",
-    "nota": 3,
+    "nota": 0,
     "web": "https://github.com/my-git-mirrors/larp-amd-rdna1",
     "desc": ""
    }
   ],
-  "fecha": "2026-12-27T16:20:16+00:00"
+  "fecha": "2026-12-27T19:09:05+00:00"
  },
  "modsWeb": [
   {
