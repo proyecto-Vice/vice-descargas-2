@@ -256,6 +256,36 @@
    }
   },
   {
+   "id": "larpmorebetter09",
+   "nombre": "MORE BETTER 0.9",
+   "color": "#F2B84B",
+   "tipo": "motor",
+   "marca": "NVIDIA",
+   "nativo": true,
+   "abrirLauncher": true,
+   "exeOriginal": "larp.exe",
+   "launcherExe": "larp-launcher.exe",
+   "acceso": "MORE BETTER 0.9",
+   "fecha": "2026-12-27T11:00:00+00:00",
+   "descripcion": "MORE BETTER 0.9.0, sin probar aún: JUGAR abre su launcher (en inglés), que prepara el juego la primera vez. Pide unos 65 GB libres. Los mods y ajustes se ponen allí. De larp-more-better (GPL-3.0).",
+   "autor": {
+    "version": "v0.9.0",
+    "urls": [
+     "https://git.gtahub.st/larp-more-better/larp-more-better/releases/download/v0.9.0/LarpMoreBetter-0.9.0-Moonshot.zip"
+    ],
+    "sha": "34c116ac915a5f92837eb8f46fc3e67650c3c96d0df014c5ce8ea36ea7a47516",
+    "tam": 243009532
+   },
+   "auto": {
+    "repo": "git.gtahub.st/larp-more-better/larp-more-better",
+    "version": "v0.9.0",
+    "desde": "0.9.0",
+    "web": "https://git.gtahub.st/larp-more-better/larp-more-better/releases",
+    "fuente": "admin",
+    "soloEstables": true
+   }
+  },
+  {
    "id": "vodkacontinued",
    "nombre": "VODKA CONTINUED",
    "color": "#FF5CA8",
