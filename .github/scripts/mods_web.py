@@ -280,7 +280,7 @@ def forja_autor(host, repo, estables=False, hasta=None):
     return mejor
 
 
-def forja_vale(n, exe):
+def forja_vale(n, exe, nativo=None):
     """(27-dic) Baja la version y mira que traiga el motor (larp.exe o su exe), como hara el launcher. MORE BETTER 0.9.0 ya no lo trae."""
     data = b''.join(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=300).read() for u in n['urls'])
     if hashlib.sha256(data).hexdigest() != n['sha']: raise Exception('el SHA-256 no coincide')
@@ -288,6 +288,7 @@ def forja_vale(n, exe):
     tops = {x.split('/')[0] for x in ns}
     if len(tops) == 1 and all('/' in x for x in ns): ns = [x.split('/', 1)[1] for x in ns]
     ns = {x.lower() for x in ns}
+    if nativo: return {nativo.lower(), 'tools/larp-convert.exe'} <= ns  # (27-dic) «nativo»: su launcher fabrica el motor en el PC del jugador
     return bool(ns & {'larp.exe', 'bin/larp.exe', (exe or 'larp.exe').lower()})
 
 
@@ -295,7 +296,7 @@ def forja_pon(b, a, n, pedida):
     """Apunta en la fork la versión de su página si es más nueva, si su autor la ha rehecho o si se pide en el Admin."""
     v = b.get('autor') or {}
     if not n or not (ver_clave(n['version']) > ver_clave(a.get('version')) or (v.get('version') == n['version'] and v != n) or (pedida and v != n)): return False
-    if not forja_vale(n, b.get('exeOriginal')):
+    if not forja_vale(n, b.get('exeOriginal'), b.get('launcherExe') if b.get('nativo') else None):
         say('! No se pone', b.get('nombre'), n['version'] + ': no trae el motor'); return False
     if a.get('version') and b.get('descripcion'):
         b['descripcion'] = b['descripcion'].replace(a['version'].lstrip('vV'), n['version'].lstrip('vV'))
