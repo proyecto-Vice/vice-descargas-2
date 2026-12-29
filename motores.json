@@ -243,7 +243,7 @@
     "zipAutor": "LarpMoreBetter-0.8.1.zip"
    },
    "buildwatch": {
-    "nota": 97,
+    "nota": 96,
     "nueva": false,
     "nombre": "larp-more-better",
     "graficas": [
@@ -291,12 +291,12 @@
    "color": "#FF5CA8",
    "tipo": "motor",
    "marca": "NVIDIA",
-   "fecha": "2026-12-28T00:16:28+00:00",
+   "fecha": "2026-12-29T21:33:28+00:00",
    "acceso": "VODKA CONTINUED",
    "descripcion": "Sigue donde se quedó VODKA 0.9.2: gasta menos VRAM y corrige fallos. Pensada para NVIDIA de 12 GB. De ClemEsBot1 (GPL-3.0).",
    "auto": {
     "repo": "git.gtahub.st/ClemEsBot1/vodka-continued",
-    "version": "1.1.3",
+    "version": "1.1.4",
     "web": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases",
     "fuente": "admin",
     "soloEstables": true
@@ -304,12 +304,12 @@
    "exeOriginal": "vodka-continued.exe",
    "launcherExe": "vodka-continued-launcher.exe",
    "autor": {
-    "version": "1.1.3",
+    "version": "1.1.4",
     "urls": [
-     "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.3/vodka-continued-win64.zip"
+     "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.4/vodka-continued-win64.zip"
     ],
-    "sha": "1354c980b8685088cabe33ceeed6ee4e179333a92aef202f55e2f0b01c5bc964",
-    "tam": 34899590
+    "sha": "53bab274f4f54d1a3e7fbef260e9fb7196be7a64b2b1ca7b32d7426ed1c6f892",
+    "tam": 39148343
    },
    "buildwatch": {
     "nota": 96,
@@ -690,13 +690,13 @@
    "descripcion": "Solo versiones larp. Luces de emergencia: hace que las luces rojas y azules de los coches de policía y emergencias iluminen la calle, los edificios y los coches de alrededor. Solo se nota en coches con sirena. Cómo se usa: súbete a un coche de policía y pulsa el botón de la sirena del juego (una vez: solo luces, otra: persecución con sirena, otra: apagado). Fin: siguiente patrón de luces, AvPág: el anterior. Abajo a la derecha sale su panel (necesita Pantalla en ventana o sin bordes). Se ajusta en mods\\VIbrant.ini.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/properrrr/VIbrant/releases/download/v0.15.9/VIbrant-v0.15.9-Source.zip",
-   "sha": "acd14a76e0928a4638aa517c3f3e3166c078416cc9e22951a6fa88b06e847e38",
-   "tam": 1608157,
-   "fecha": "2026-12-26T02:38:18+00:00",
+   "url": "https://github.com/properrrr/VIbrant/releases/download/v0.15.10/VIbrant-v0.15.10-Source.zip",
+   "sha": "01dcd7ce500f9eef45594b1cbd001788d51160a23613522dac156decf8b00d66",
+   "tam": 1608822,
+   "fecha": "2026-12-29T21:33:39+00:00",
    "fuenteId": "1494509915",
    "fuenteZip": "^VIbrant-.*\\.zip$",
-   "fuenteVersion": "v0.15.9",
+   "fuenteVersion": "v0.15.10",
    "categoria": "Gráficos",
    "mapa": [
     [
@@ -1177,13 +1177,13 @@
    "descripcion": "Solo versiones larp. Modo zombis por oleadas con armas, caja misteriosa y puntos. Cómo se usa: carga tu partida, pulsa F4, elige «Start zombie mode» y una zona. Flechas para moverte por el menú. Abrir el menú pausa a los zombis. Necesita Kerosene (se activa solo, trae ViceHook). F4 lo usa también VISE: no los tengas a la vez.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v2.2.1/LeonidaUndead-v2.2.1.zip",
-   "sha": "7e8fdb158e486f6a79865f1b4964f071b66cb56c5f7b5720df2d92229aa64834",
-   "tam": 41362479,
-   "fecha": "2026-12-29T13:03:31+00:00",
+   "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v2.3.0/LeonidaUndead-v2.3.0.zip",
+   "sha": "35eb2fb7a8681f22b5b03b7817a9f7eb5aa6a42a0183e3184eec9dbd74ed5bc4",
+   "tam": 110717417,
+   "fecha": "2026-12-29T21:33:42+00:00",
    "fuenteId": "1492708380",
    "fuenteZip": "^LeonidaUndead-.*\\.zip$",
-   "fuenteVersion": "v2.2.1",
+   "fuenteVersion": "v2.3.0",
    "categoria": "Scripts",
    "aplanar": true,
    "mapa": [
@@ -1306,13 +1306,13 @@
    "descripcion": "Solo versiones larp. Las personas de la calle hablan y reaccionan con IA. Necesita una clave de IA tuya (por ejemplo de openrouter.ai, de pago): la primera vez sale un asistente en el navegador para ponerla. En el juego: F3 y escribes a la persona que tienes delante, o mantén N y habla. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/trevaun23/ViceNET/releases/download/2.4.3/ViceNet-2.4.3-vise.zip",
-   "sha": "a5559b66e1d07678a84c9380c13ce33200004ae1df1ec049d0f147d775f769fe",
-   "tam": 16979627,
-   "fecha": "2026-12-29T13:03:32+00:00",
+   "url": "https://github.com/trevaun23/ViceNET/releases/download/2.4.9/ViceNet-2.4.9-vise.zip",
+   "sha": "02765c44a6f79a1c514424dd6b86ea2c893ae4f5669eedb8da1fccece0a64374",
+   "tam": 17203895,
+   "fecha": "2026-12-29T21:33:44+00:00",
    "fuenteId": "1490656392",
    "fuenteZip": "^ViceNet-.*-vise\\.zip$",
-   "fuenteVersion": "2.4.3",
+   "fuenteVersion": "2.4.9",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-f72524ebb36ef7b50bd670f56990e5a1/photo-af05edf4e23a1b7c13adc71d9f078dc8.webp",
    "aplanar": true,
@@ -1352,13 +1352,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.37.0/ViceHook-0.37.0-windows-x64.zip",
-   "sha": "462dfc678114650eea09d7da14a243538deab382b1a9a5778999b6f740312fe6",
-   "tam": 24582332,
-   "fecha": "2026-12-28T19:26:19+00:00",
+   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.38.0/ViceHook-0.38.0-windows-x64.zip",
+   "sha": "9fbaefaf41d96b9007270a4aa0e3f0de3afb3123f1acea5e84a92ee502976bd4",
+   "tam": 24879906,
+   "fecha": "2026-12-29T21:33:44+00:00",
    "fuenteId": "1478483229",
    "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.37.0",
+   "fuenteVersion": "v0.38.0",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
    "mapa": [
@@ -10927,7 +10927,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-29T13:03:26+00:00"
+  "fecha": "2026-12-29T21:33:37+00:00"
  },
  "modsWeb": [
   {
