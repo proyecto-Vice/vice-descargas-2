@@ -194,7 +194,7 @@
     "fuente": "portwatch"
    },
    "buildwatch": {
-    "nota": 88,
+    "nota": 30,
     "nueva": false,
     "nombre": "SHADDER",
     "graficas": [
@@ -243,7 +243,7 @@
     "zipAutor": "LarpMoreBetter-0.8.1.zip"
    },
    "buildwatch": {
-    "nota": 95,
+    "nota": 97,
     "nueva": false,
     "nombre": "larp-more-better",
     "graficas": [
@@ -312,7 +312,7 @@
     "tam": 34899590
    },
    "buildwatch": {
-    "nota": 95,
+    "nota": 96,
     "nueva": false,
     "nombre": "vodka-continued",
     "graficas": [
@@ -353,19 +353,7 @@
     "sha": "751959842f48141bd405df05f172b41517d0d30c1a6dd350fd8d427e92eabd51",
     "tam": 26639439
    },
-   "cacheDe": "vodka",
-   "buildwatch": {
-    "nota": 89,
-    "nueva": false,
-    "nombre": "vodka-rdna",
-    "graficas": [
-     "NVIDIA",
-     "AMD"
-    ],
-    "sistemas": [
-     "Windows"
-    ]
-   }
+   "cacheDe": "vodka"
   },
   {
    "id": "yotikz",
@@ -1189,13 +1177,13 @@
    "descripcion": "Solo versiones larp. Modo zombis por oleadas con armas, caja misteriosa y puntos. Cómo se usa: carga tu partida, pulsa F4, elige «Start zombie mode» y una zona. Flechas para moverte por el menú. Abrir el menú pausa a los zombis. Necesita Kerosene (se activa solo, trae ViceHook). F4 lo usa también VISE: no los tengas a la vez.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v2.2.0/LeonidaUndead-v2.2.0.zip",
-   "sha": "71362b08f3f5f6f829003e96a6934fc0db6a1026a7972e2cf715d82b8337fea0",
-   "tam": 41361849,
-   "fecha": "2026-12-29T03:13:13+00:00",
+   "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v2.2.1/LeonidaUndead-v2.2.1.zip",
+   "sha": "7e8fdb158e486f6a79865f1b4964f071b66cb56c5f7b5720df2d92229aa64834",
+   "tam": 41362479,
+   "fecha": "2026-12-29T13:03:31+00:00",
    "fuenteId": "1492708380",
    "fuenteZip": "^LeonidaUndead-.*\\.zip$",
-   "fuenteVersion": "v2.2.0",
+   "fuenteVersion": "v2.2.1",
    "categoria": "Scripts",
    "aplanar": true,
    "mapa": [
@@ -1318,13 +1306,13 @@
    "descripcion": "Solo versiones larp. Las personas de la calle hablan y reaccionan con IA. Necesita una clave de IA tuya (por ejemplo de openrouter.ai, de pago): la primera vez sale un asistente en el navegador para ponerla. En el juego: F3 y escribes a la persona que tienes delante, o mantén N y habla. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/trevaun23/ViceNET/releases/download/2.3.2/ViceNet-2.3.2-vise.zip",
-   "sha": "abb5ef03aa03c9afa7c6fac0454ebf39a1ff1b8e15951dbb13e92c24b6d1a916",
-   "tam": 16605474,
-   "fecha": "2026-12-28T00:16:39+00:00",
+   "url": "https://github.com/trevaun23/ViceNET/releases/download/2.4.3/ViceNet-2.4.3-vise.zip",
+   "sha": "a5559b66e1d07678a84c9380c13ce33200004ae1df1ec049d0f147d775f769fe",
+   "tam": 16979627,
+   "fecha": "2026-12-29T13:03:32+00:00",
    "fuenteId": "1490656392",
    "fuenteZip": "^ViceNet-.*-vise\\.zip$",
-   "fuenteVersion": "2.3.2",
+   "fuenteVersion": "2.4.3",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-f72524ebb36ef7b50bd670f56990e5a1/photo-af05edf4e23a1b7c13adc71d9f078dc8.webp",
    "aplanar": true,
@@ -10939,7 +10927,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-29T03:13:09+00:00"
+  "fecha": "2026-12-29T13:03:26+00:00"
  },
  "modsWeb": [
   {
