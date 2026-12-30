@@ -418,10 +418,10 @@
    "descripcion": "Solo versiones larp. F5: menú (coches, ropa, teletransporte...). F11: noclip. Fin: observador fantasma. Lleva ViceHook (lo usan otros mods). No puede ir a la vez que VISE.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.15.0-alpha/Kerosene-0.15.0-alpha-larp.zip",
-   "sha": "480609eb6048bfa68319c38ed4b0310e8ff0346d68ae27d82520bc67fb3f90bc",
-   "tam": 12251134,
-   "fecha": "2026-12-25T15:58:12+00:00",
+   "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.15.5-alpha/Kerosene-0.15.5-alpha-larp.zip",
+   "sha": "d8c1159554286f4cb423ab3f9dc8732b1d1e8a0ceef175598af71cc74eb6534f",
+   "tam": 13324806,
+   "fecha": "2026-12-30T12:16:28+00:00",
    "ini": [
     {
      "archivo": "../mods/Kerosene/settings.ini",
@@ -432,7 +432,7 @@
    ],
    "fuenteId": "1482713329",
    "fuenteZip": "^Kerosene-.*-larp\\.zip$",
-   "fuenteVersion": "v0.15.0-alpha",
+   "fuenteVersion": "v0.15.5-alpha",
    "categoria": "Menús",
    "choca": [
     "vise"
@@ -1306,13 +1306,13 @@
    "descripcion": "Solo versiones larp. Las personas de la calle hablan y reaccionan con IA. Necesita una clave de IA tuya (por ejemplo de openrouter.ai, de pago): la primera vez sale un asistente en el navegador para ponerla. En el juego: F3 y escribes a la persona que tienes delante, o mantén N y habla. Necesita VISE (se activa solo).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/trevaun23/ViceNET/releases/download/2.4.9/ViceNet-2.4.9-vise.zip",
-   "sha": "02765c44a6f79a1c514424dd6b86ea2c893ae4f5669eedb8da1fccece0a64374",
-   "tam": 17203895,
-   "fecha": "2026-12-29T21:33:44+00:00",
+   "url": "https://github.com/trevaun23/ViceNET/releases/download/2.5.2/ViceNet-2.5.2-vise.zip",
+   "sha": "c4e3f892700d62932f4ad29b8650c2f7a42df02bc63fe805b9899f4722c1b04f",
+   "tam": 17314208,
+   "fecha": "2026-12-30T12:16:33+00:00",
    "fuenteId": "1490656392",
    "fuenteZip": "^ViceNet-.*-vise\\.zip$",
-   "fuenteVersion": "2.4.9",
+   "fuenteVersion": "2.5.2",
    "categoria": "Scripts",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-f72524ebb36ef7b50bd670f56990e5a1/photo-af05edf4e23a1b7c13adc71d9f078dc8.webp",
    "aplanar": true,
@@ -10922,7 +10922,7 @@
     "titulo": "Suspect",
     "autor": "DKSus17",
     "marca": "NVIDIA",
-    "nota": 97.1,
+    "nota": 97.6,
     "web": "https://github.com/DKSus17/Suspect",
     "desc": "",
     "repo": "DKSus17/Suspect",
@@ -10943,7 +10943,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-30T02:59:44+00:00"
+  "fecha": "2026-12-30T12:16:28+00:00"
  },
  "modsWeb": [
   {
