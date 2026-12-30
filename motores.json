@@ -291,12 +291,12 @@
    "color": "#FF5CA8",
    "tipo": "motor",
    "marca": "NVIDIA",
-   "fecha": "2026-12-29T21:33:28+00:00",
+   "fecha": "2026-12-30T19:54:02+00:00",
    "acceso": "VODKA CONTINUED",
    "descripcion": "Sigue donde se quedó VODKA 0.9.2: gasta menos VRAM y corrige fallos. Pensada para NVIDIA de 12 GB. De ClemEsBot1 (GPL-3.0).",
    "auto": {
     "repo": "git.gtahub.st/ClemEsBot1/vodka-continued",
-    "version": "1.1.4",
+    "version": "1.1.5",
     "web": "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases",
     "fuente": "admin",
     "soloEstables": true
@@ -304,12 +304,12 @@
    "exeOriginal": "vodka-continued.exe",
    "launcherExe": "vodka-continued-launcher.exe",
    "autor": {
-    "version": "1.1.4",
+    "version": "1.1.5",
     "urls": [
-     "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.4/vodka-continued-win64.zip"
+     "https://git.gtahub.st/ClemEsBot1/vodka-continued/releases/download/vodka-continued-1.1.5/vodka-continued-win64.zip"
     ],
-    "sha": "53bab274f4f54d1a3e7fbef260e9fb7196be7a64b2b1ca7b32d7426ed1c6f892",
-    "tam": 39148343
+    "sha": "4326affaeb2796c209f64518490b2c024860bda5dbb43def6421dcdac7e570be",
+    "tam": 39556599
    },
    "buildwatch": {
     "nota": 96,
@@ -1352,13 +1352,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.38.0/ViceHook-0.38.0-windows-x64.zip",
-   "sha": "9fbaefaf41d96b9007270a4aa0e3f0de3afb3123f1acea5e84a92ee502976bd4",
-   "tam": 24879906,
-   "fecha": "2026-12-29T21:33:44+00:00",
+   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.38.1/ViceHook-0.38.1-windows-x64.zip",
+   "sha": "7c1ad35883c9d06b59e9238a6772ce161a09c485adcce8e7097673f35210977e",
+   "tam": 25061114,
+   "fecha": "2026-12-30T19:54:34+00:00",
    "fuenteId": "1478483229",
    "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.38.0",
+   "fuenteVersion": "v0.38.1",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
    "mapa": [
@@ -10926,11 +10926,11 @@
     "web": "https://github.com/DKSus17/Suspect",
     "desc": "",
     "repo": "DKSus17/Suspect",
-    "version": "v3.2.0",
-    "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.0/Suspect-v3.2.0-licenses.zip",
-    "archivo": "Suspect-v3.2.0-licenses.zip",
-    "tam": 601753,
-    "sha": "256d33d739f704c6a50ee9b7c6dcc658092599b7554d45e5fa2a05d866a07f12"
+    "version": "v3.2.2",
+    "url": "https://github.com/DKSus17/Suspect/releases/download/v3.2.2/Suspect-v3.2.2-licenses.zip",
+    "archivo": "Suspect-v3.2.2-licenses.zip",
+    "tam": 603852,
+    "sha": "8da1a568cb133bd4c09295a6179f679d9a12f1287fad4ce79b590fde63d6ab68"
    },
    {
     "clave": "larpamdrdna1",
@@ -10943,7 +10943,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-30T12:16:28+00:00"
+  "fecha": "2026-12-30T19:54:28+00:00"
  },
  "modsWeb": [
   {
