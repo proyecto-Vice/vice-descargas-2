@@ -22,7 +22,7 @@
     "https://gta6-mods.fr/es/hot-reload-allows-hot-swapping-of-mods-while-game-is-running/": {
       "titulo": "Hot Reload (allows hot swapping of mods while game is running)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:06:01+00:00",
+      "mirado": "2026-12-30T17:02:48+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-547/gallery-fa7ef2f0dd1e61daa1550ab63a43ba78/photo-f1789a2917137f63cf68d4c2ed09d9a2.webp",
       "visto": "2026-12-21T15:00:17+00:00",
@@ -38,16 +38,12 @@
     },
     "https://gta6-mods.fr/es/lootgoblin-tracker/": {
       "titulo": "LootGoblin Tracker",
-      "estado": "no se puede",
-      "mirado": "2026-12-21T22:22:21+00:00",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:02:48+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-912e56652c7dd9f839882c5fbed9b181/photo-543797dbd2e43b388b5102e42175088a.webp",
       "visto": "2026-12-21T15:00:40+00:00",
-      "publicado": "2026-12-12T12:00:00Z",
-      "desc": "¿Estás explorando Leonida y te preguntas qué coleccionables te has perdido? LootGoblin Tracker coloca tu posición en vivo, tu colección y tu progreso de la historia en un solo mapa. Elige un objeto que te falte, selecciona un punto de aparición y envíalo directamente al GPS del juego.",
-      "repo": "Matotoru/LootGoblinTracker",
-      "tag": "v1.6.3",
-      "motivo": "trae un cargador que choca con otros mods"
+      "publicado": "2026-12-12T12:00:00Z"
     },
     "https://gta6-mods.fr/es/vicemon-performance-overlay/": {
       "titulo": "ViceMon performance overlay",
@@ -75,7 +71,7 @@
     "https://gta6-mods.fr/es/leonida-vr/": {
       "titulo": "Leonida VR",
       "estado": "no se puede",
-      "mirado": "2026-12-21T22:22:24+00:00",
+      "mirado": "2026-12-30T17:02:51+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-cb5d385df4fe28f278010c5d60845a12/photo-d944d1c81310c32f111b914b59ff3d2e.webp",
       "visto": "2026-12-21T22:22:24+00:00",
@@ -110,7 +106,7 @@
     "https://gta6-mods.fr/es/too-much-baggage-stash-bag-customization/": {
       "titulo": "Too Much Baggage – Stash Bag Customization",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:13:30+00:00",
+      "mirado": "2026-12-30T17:09:22+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-e40e3c7433cc5cfa04840c602e2beb26/photo-f15469aecf30edfcae142a60a4a8ec08.webp",
       "visto": "2026-12-21T15:03:09+00:00",
@@ -121,7 +117,7 @@
     "https://gta6-mods.fr/es/vicky-love/": {
       "titulo": "Vicky Love",
       "estado": "no se puede",
-      "mirado": "2026-12-21T22:25:38+00:00",
+      "mirado": "2026-12-30T17:09:25+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-0eb96072e91802b659a1eea86f9e002d/photo-6df26a70c19849a7f0bcb54c4a673fb0.webp",
       "visto": "2026-12-21T22:25:38+00:00",
@@ -558,7 +554,7 @@
     "https://gta6-mods.fr/es/enable-japanese-language-setting/": {
       "titulo": "Enable Japanese language setting",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:37:41+00:00",
+      "mirado": "2026-12-30T17:40:06+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-644/gallery-eaa4333e549d7bf4c7671e7f6457c35d/photo-6a5facef5cdf46239ca6f7308fa6927e.webp",
       "visto": "2026-12-21T15:20:34+00:00",
@@ -615,7 +611,7 @@
     "https://gta6-mods.fr/es/audacity-6-modloader/": {
       "titulo": "Audacity 6 – Modloader",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:05:51+00:00",
+      "mirado": "2026-12-30T17:02:11+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-964a6f15e215eee6e3008c1618b83824/photo-b89c47d2ee42a21514eb2860a547b663.webp",
       "visto": "2026-12-21T15:00:07+00:00",
@@ -661,7 +657,7 @@
     "https://gta6-mods.fr/es/guilty-pleasure-striper-model-swaper-lucia-swaper/": {
       "titulo": "Guilty Pleasure – Striper Model Swaper",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:13:25+00:00",
+      "mirado": "2026-12-30T17:09:17+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1008/gallery-8f3e9955e4a5e1978a82bd570befd720/photo-b5a8c187c9d53bc29f3edc37e5ae023c.webp",
       "visto": "2026-12-21T15:03:04+00:00",
@@ -872,7 +868,7 @@
     "https://gta6-mods.fr/es/brutal-fistfights-standalone/": {
       "titulo": "Brutal Fistfights (Standalone)",
       "estado": "no se puede",
-      "mirado": "2026-12-26T15:47:31+00:00",
+      "mirado": "2026-12-30T17:31:28+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-711/gallery-d57a77109c9b5d381ad8323a49b2a5b3/photo-16a21707d1a167d7b6608a8eff3682c9.webp",
       "visto": "2026-12-21T15:17:17+00:00",
@@ -908,12 +904,12 @@
     "https://gta6-mods.fr/es/dlss-5-for-larp/": {
       "titulo": "DLSS 5 for Larp+vodka",
       "estado": "no se puede",
-      "mirado": "2026-12-21T22:40:17+00:00",
+      "mirado": "2026-12-30T17:31:31+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1087/gallery-412eafc9c0df300a501a92fafa5addd7/photo-97e652ed33bc44ca5370a36df8cbcd8a.webp",
       "visto": "2026-12-21T22:40:17+00:00",
       "publicado": "2026-12-14T12:00:00Z",
-      "desc": "This is a port of existing tools into a Larp Community folder or a Vodka folder. I did not create GITC Uplift, ReShade, or the NVIDIA runtime.",
+      "desc": "Esta es una adaptación de herramientas existentes a una carpeta de Larp Community o a una carpeta de Vodka. No creé GITC Uplift, ReShade ni el entorno de ejecución de NVIDIA.",
       "motivo": "trae ReShade: hay que bajarlo desde la web"
     },
     "https://gta6-mods.fr/es/taxi-leonida/": {
@@ -995,7 +991,7 @@
     "https://gta6-mods.fr/es/mandys-relove/": {
       "titulo": "Mandys ReLove",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:13:20+00:00",
+      "mirado": "2026-12-30T17:09:12+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1060/gallery-b58ce257e8160ddc7a1051677a69bca4/photo-c687060238718870141316f5b98fa918.webp",
       "visto": "2026-12-21T22:25:24+00:00",
@@ -1019,7 +1015,7 @@
     "https://gta6-mods.fr/es/bodykit-body-shape-and-live-weight-gain/": {
       "titulo": "BodyKit: Body Shape and Live Weight Gain",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:13:13+00:00",
+      "mirado": "2026-12-30T17:09:09+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1153/gallery-1feefa9d10f926e903da17c202c7d973/photo-d5e99e92b0cb89afb271b9c86b7dca08.webp",
       "visto": "2026-12-21T15:02:56+00:00",
@@ -1099,14 +1095,13 @@
     },
     "https://gta6-mods.fr/es/cptntrainer/": {
       "titulo": "CptnTrainer – WorldEditor / Mod Menu",
-      "estado": "no se puede",
-      "mirado": "2026-12-27T16:15:03+00:00",
-      "categoria": "Mapas",
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-412/gallery-069b755498cb17721a9d7eb965c07f81/photo-8c70d77a44be7af4d5351e295db6be7d.webp",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:02:07+00:00",
+      "categoria": "Herramientas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-412/gallery-069b755498cb17721a9d7eb965c07f81/photo-ec27bf6c05435812977f112e2db1436c.webp",
       "visto": "2026-12-21T15:17:32+00:00",
       "publicado": "2026-12-15T12:00:00Z",
-      "desc": "Me alegra compartir que el Modo Editor de CptnTrainer para GTA VI está listo para pruebas públicas: un editor de objetos completo dentro del juego que funciona en el juego real, sin necesidad de herramientas externas.",
-      "motivo": "sin GitHub"
+      "repo": "CptnMathh/CptnTrainer"
     },
     "https://gta6-mods.fr/es/vinet/": {
       "titulo": "ViNet",
@@ -1193,7 +1188,7 @@
     "https://gta6-mods.fr/es/district-logos-always/": {
       "titulo": "district logos always",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:16:15+00:00",
+      "mirado": "2026-12-30T17:31:23+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1440/gallery-51aff633cbe6e8b4a8b51517aa5aaba9/photo-0ebd00f8a586cd77a9e83a4b401fa53b.webp",
       "id": "district-logos-always-web",
@@ -1225,7 +1220,7 @@
     "https://gta6-mods.fr/es/nmvi-native-menus-vi/": {
       "titulo": "NMVI — Native Menus VI",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:05:45+00:00",
+      "mirado": "2026-12-30T17:02:01+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-27f41a1aa5ee0de8db8e4fd2f232b2f6/photo-a87ead9db2ac99893c00cafbaf38726c.webp",
       "id": "nmvi-native-menus-vi-web",
@@ -1247,7 +1242,7 @@
     "https://gta6-mods.fr/es/viceline-studio/": {
       "titulo": "ViceLine Studio",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:05:47+00:00",
+      "mirado": "2026-12-30T17:02:04+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1893/gallery-3b51d6ba0ca4163c4ff8c0bdf5adc3cf/photo-09f6f9741a49648f68a4bd013e6a0806.webp",
       "visto": "2026-12-21T22:21:56+00:00",
@@ -1272,7 +1267,7 @@
     "https://gta6-mods.fr/es/glove-compartment-glove-customization/": {
       "titulo": "Glove Compartment – Glove Customization",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:12:59+00:00",
+      "mirado": "2026-12-30T17:08:55+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-cfe24af71b1c68fa92757c5214474ee9/photo-9590a7c7965be066408117a4d567633c.webp",
       "visto": "2026-12-21T15:02:42+00:00",
@@ -1283,7 +1278,7 @@
     "https://gta6-mods.fr/es/vicepeds/": {
       "titulo": "VicePeds",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:13:02+00:00",
+      "mirado": "2026-12-30T17:08:59+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-962/gallery-8a8d221fc5521f002d14f68a6d918f1e/photo-e240457cc17d7aee558e4b5d0588e600.webp",
       "visto": "2026-12-21T22:25:13+00:00",
@@ -1426,7 +1421,7 @@
     "https://gta6-mods.fr/es/netsix-for-ifruit/": {
       "titulo": "Netsix for iFruit",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:37:20+00:00",
+      "mirado": "2026-12-30T17:39:23+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1893/gallery-13267599e1e878daf1b4aec76b544a08/photo-f3523a34cf7bddd57debb7873bee143c.webp",
       "visto": "2026-12-21T22:44:10+00:00",
@@ -1439,7 +1434,7 @@
     "https://gta6-mods.fr/es/sixify-for-ifruit/": {
       "titulo": "Sixify for iFruit",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:37:23+00:00",
+      "mirado": "2026-12-30T17:39:26+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1893/gallery-54492aab9a7f74cc5e27efa8b9b8e7a8/photo-4e34bfc8be78a48cafbe88b3b87ab18a.webp",
       "visto": "2026-12-21T22:44:38+00:00",
@@ -1452,7 +1447,7 @@
     "https://gta6-mods.fr/es/digamma-for-ifruit/": {
       "titulo": "Digamma for iFruit",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:37:26+00:00",
+      "mirado": "2026-12-30T17:39:29+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1893/gallery-ff8e6d31f79f6bd526561bcc2a878e45/photo-250cf273a798f7d545952e962285eba6.webp",
       "visto": "2026-12-21T22:44:57+00:00",
@@ -1553,7 +1548,7 @@
     "https://gta6-mods.fr/es/persian-subtitle/": {
       "titulo": "persian subtitle",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:37:17+00:00",
+      "mirado": "2026-12-30T17:39:20+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1946/gallery-685daf09442c2a294630c8b97a774df9/photo-b6d1c9bd979dc56e1b9633c4362d0506.webp",
       "visto": "2026-12-21T15:20:15+00:00",
@@ -1574,7 +1569,7 @@
     "https://gta6-mods.fr/es/plonk-explorer-browse-preview-and-edit-game-files/": {
       "titulo": "Plonk Explorer: browse, preview and edit game files",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:05:41+00:00",
+      "mirado": "2026-12-30T17:01:58+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2555/gallery-fce1c7a3ce7305219c15b2a2dbbb236d/photo-b24dee91c2f0250afb0d9bb277bdca91.jpg",
       "visto": "2026-12-21T22:21:26+00:00",
@@ -1587,7 +1582,7 @@
     "https://gta6-mods.fr/es/animalsplay/": {
       "titulo": "Animal play",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:12:09+00:00",
+      "mirado": "2026-12-30T17:07:38+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2780/gallery-22026448b3b9f82a5b9dc8920debe6cb/photo-a63b0233849f98cb87994fab7acce797.webp",
       "visto": "2026-12-21T15:02:10+00:00",
@@ -1955,7 +1950,7 @@
     "https://gta6-mods.fr/es/real-android-phone/": {
       "titulo": "Real Android Phone",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:37:05+00:00",
+      "mirado": "2026-12-30T17:39:12+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2656/gallery-9340c4b039003a473b43d96212c706eb/photo-cd0468fe89d6979d43d4df601495c9ec.webp",
       "visto": "2026-12-21T22:43:34+00:00",
@@ -1976,7 +1971,7 @@
     "https://gta6-mods.fr/es/vi-dualsense-audio/": {
       "titulo": "VI DualSense Audio",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:37:08+00:00",
+      "mirado": "2026-12-30T17:39:15+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-35357c11a960d370db165a753df1ec89/photo-5e60aafa3fd227e07ad07355b69bc1cb.webp",
       "id": "vi-dualsense-audio-web",
@@ -2025,7 +2020,7 @@
     "https://gta6-mods.fr/es/camera-tools-by-fbx/": {
       "titulo": "FBX Camera Tools – Drift Camera & Head Tracking",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:05:38+00:00",
+      "mirado": "2026-12-30T17:01:55+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2828/gallery-ae441b53c0a231c70a3430ea93926013/photo-6bb76731819e419f2b05ab61226fcd41.webp",
       "visto": "2026-12-28T20:05:38+00:00",
@@ -2038,7 +2033,7 @@
     "https://gta6-mods.fr/es/ghost-mw4-for-jason-call-of-duty/": {
       "titulo": "Ghost MW4 for Jason | Call of Duty",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:12:03+00:00",
+      "mirado": "2026-12-30T17:07:33+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2907/gallery-6b4787321a52875b6365a8157b54353c/photo-aa97b2255621b6ba4487a74c8cc41123.webp",
       "visto": "2026-12-21T15:02:04+00:00",
@@ -2333,7 +2328,7 @@
     "https://gta6-mods.fr/es/makefriends-no-more-boring-npc/": {
       "titulo": "MakeFriends – No more boring NPC V1.4",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:36:45+00:00",
+      "mirado": "2026-12-30T17:38:59+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2780/gallery-5a66b9ecb67f5d41439d69915eaab6b6/photo-f9eca948488696838219afdca59eecd5.webp",
       "visto": "2026-12-21T15:19:51+00:00",
@@ -2344,7 +2339,7 @@
     "https://gta6-mods.fr/es/jf-pc-native-controls-phone-touchscreen-emulation/": {
       "titulo": "JF PC Native Controls & Phone Touchscreen Emulation",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:36:50+00:00",
+      "mirado": "2026-12-30T17:39:04+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2430/gallery-565c79bd9d9a2bb399dbbe434472a7eb/photo-8ea29f8157cb6a6aac31927140123c68.webp",
       "visto": "2026-12-21T15:19:56+00:00",
@@ -2355,7 +2350,7 @@
     "https://gta6-mods.fr/es/vichroma/": {
       "titulo": "ViChroma",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:36:55+00:00",
+      "mirado": "2026-12-30T17:39:09+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3114/gallery-10b595bff661afea3a84a6029dc91d8f/photo-4253edbb75c418a333501633e256bf89.webp",
       "visto": "2026-12-21T15:20:01+00:00",
@@ -2366,7 +2361,7 @@
     "https://gta6-mods.fr/es/xbox-controller-setup-guide-melee-hud/": {
       "titulo": "Xbox Controller Setup/Guide – Melee HUD",
       "estado": "no se puede",
-      "mirado": "2026-12-26T15:44:18+00:00",
+      "mirado": "2026-12-30T17:01:45+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4268/gallery-6144bd4fc98489713df3fc49458db3dc/photo-42a70e3e87441de850b64fbddb1230fb.webp",
       "visto": "2026-12-21T14:59:45+00:00",
@@ -2377,18 +2372,18 @@
     "https://gta6-mods.fr/es/psg-x-jordan-2026-27-endzone-collection/": {
       "titulo": "PSG × Jordan 2026/27 — Endzone Collection",
       "estado": "no se puede",
-      "mirado": "2026-12-21T22:23:39+00:00",
+      "mirado": "2026-12-30T17:07:07+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4353/gallery-b08a1843f56553ff06eea5d7c8c8c1ec/photo-c518e39f41d23ecd3209fa44d8965d53.webp",
       "visto": "2026-12-21T15:01:40+00:00",
       "publicado": "2026-12-20T12:00:00Z",
-      "desc": "Find the PSG × Jordan 2026/27 collection at Endzone in Washington Beach, near Bean Machine Coffee. Look for the PSG crests in the window, then the Paris Jordan banner above the jersey wall.",
+      "desc": "Encuentra la colección PSG × Jordan 2026/27 en Endzone en Washington Beach, cerca de Bean Machine Coffee. Busca los escudos del PSG en el escaparate y luego el cartel de Paris Jordan sobre la pared de camisetas.",
       "motivo": "su página solo enlaza 0x000null/vicerpf (lo que necesita, no el mod)"
     },
     "https://gta6-mods.fr/es/vasco-da-gama-home-jersey-jason/": {
       "titulo": "Vasco da Gama Home Jersey (Jason)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:11:43+00:00",
+      "mirado": "2026-12-30T17:07:12+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-6f4416450e415e46aa4070782b5f5d31/photo-fe3857f27edcec3abeefb152aa12a8ba.webp",
       "visto": "2026-12-21T15:01:45+00:00",
@@ -2399,7 +2394,7 @@
     "https://gta6-mods.fr/es/bangu-home-jersey-jason/": {
       "titulo": "Bangu Home Jersey (Jason)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:11:48+00:00",
+      "mirado": "2026-12-30T17:07:17+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-1e2dc3e8637ef04c13df3494aa2c0e3a/photo-ac84ae38098c309cee22aa21b9078a26.webp",
       "visto": "2026-12-21T15:01:50+00:00",
@@ -2410,7 +2405,7 @@
     "https://gta6-mods.fr/es/fluminense-jersey-crop-top-jason-and-lucia/": {
       "titulo": "Fluminense Jersey & Crop Top (Jason and Lucia)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:11:53+00:00",
+      "mirado": "2026-12-30T17:07:22+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-005e18c7eb01f118151466a69bdd5e6a/photo-2137b839335292e6f321989392f0363a.webp",
       "visto": "2026-12-21T15:01:54+00:00",
@@ -2421,7 +2416,7 @@
     "https://gta6-mods.fr/es/flamengo-home-jersey-de-arrascaeta-10-jason/": {
       "titulo": "Flamengo Home Jersey – De Arrascaeta #10 (Jason)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:11:58+00:00",
+      "mirado": "2026-12-30T17:07:27+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-54310b5eb1e817a39429c73bdd418c07/photo-7942c3841bdf8e1efa94bd53fe6f383b.webp",
       "visto": "2026-12-21T15:01:59+00:00",
@@ -2824,7 +2819,7 @@
     "https://gta6-mods.fr/es/nofilter/": {
       "titulo": "NoFilter",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:16:12+00:00",
+      "mirado": "2026-12-30T17:31:20+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3642/gallery-3f9211a6a02971a9d97fc17046f2734d/photo-ac58ae32527fa6ec4e7ed09d01307ff4.webp",
       "id": "nofilter-web",
@@ -2844,7 +2839,7 @@
     "https://gta6-mods.fr/es/faths-sandevistan-mod-v1/": {
       "titulo": "Fath’s Sandevistan Mod V1",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:31:06+00:00",
+      "mirado": "2026-12-30T17:34:55+00:00",
       "categoria": "Armas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-5b5335859410ed8d2696f540b8dd0209/photo-8678b079cabe4407c2f185fe08810875.webp",
       "visto": "2026-12-21T15:18:14+00:00",
@@ -2855,7 +2850,7 @@
     "https://gta6-mods.fr/es/kingys-add-on-weapon-pack-13-add-on-weapons/": {
       "titulo": "Kingy’s Add-On Weapon Pack (13 Add-On Weapons)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:31:12+00:00",
+      "mirado": "2026-12-30T17:35:00+00:00",
       "categoria": "Armas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1468/gallery-1f68e91cc175ed37b3b8ecb659a13602/photo-72a2b0e9b7049c0f2158eabedc8d7590.webp",
       "visto": "2026-12-21T15:18:19+00:00",
@@ -2866,7 +2861,7 @@
     "https://gta6-mods.fr/es/apple-music-vi/": {
       "titulo": "Apple Music VI",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:36:25+00:00",
+      "mirado": "2026-12-30T17:38:39+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4309/gallery-b79dc69ac5b2e8c0ebdc2405b78b981b/photo-8f039d35560436f4436639b46c700a4a.webp",
       "visto": "2026-12-21T15:19:32+00:00",
@@ -2879,7 +2874,7 @@
     "https://gta6-mods.fr/es/pronemod-native-prone-movement/": {
       "titulo": "ProneMod – native prone movement",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:36:30+00:00",
+      "mirado": "2026-12-30T17:38:44+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4185/gallery-057826a850702baec9fad4002c5367ed/photo-fd1b4868d8d55681c2fe851870005ec6.webp",
       "visto": "2026-12-21T15:19:36+00:00",
@@ -2890,7 +2885,7 @@
     "https://gta6-mods.fr/es/viscord-discord-rich-presence/": {
       "titulo": "Viscord – Discord Rich Presence",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:36:35+00:00",
+      "mirado": "2026-12-30T17:38:48+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3114/gallery-6f6096c8ebbd0294dd218c2a15743e18/photo-b76152dcd9eff7cd3a7a16a1fd587b88.webp",
       "visto": "2026-12-21T15:19:41+00:00",
@@ -3371,7 +3366,7 @@
     "https://gta6-mods.fr/es/live-in-memory-reputation/": {
       "titulo": "Live in memory reputation",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:05:33+00:00",
+      "mirado": "2026-12-30T17:01:40+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4523/gallery-bd5a7e2a2c3ffdfe5bca9d99f597e06c/photo-3aa48ab73e319b76744650ab70854070.jpg",
       "visto": "2026-12-21T14:59:40+00:00",
@@ -3382,7 +3377,7 @@
     "https://gta6-mods.fr/es/vinny-vinesauces-hat/": {
       "titulo": "Vinny Vinesauce’s Hat",
       "estado": "no se puede",
-      "mirado": "2026-12-22T00:07:32+00:00",
+      "mirado": "2026-12-30T17:07:02+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4598/gallery-564a76db80f164a2d3655a51820e32aa/photo-7fd63174e68a6068da7154b65ac1ba5b.webp",
       "visto": "2026-12-22T00:07:32+00:00",
@@ -3616,7 +3611,7 @@
     "https://gta6-mods.fr/es/the-burnt-peanut-playable-character-vicepeds/": {
       "titulo": "The Burnt Peanut – Playable Character [VicePeds]",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:11:03+00:00",
+      "mirado": "2026-12-30T17:06:21+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-78ab4e4006d9de1019883216c863029d/photo-3b58d8e39f095db90c9279f46ffa92c2.webp",
       "visto": "2026-12-21T15:00:56+00:00",
@@ -3627,7 +3622,7 @@
     "https://gta6-mods.fr/es/corinthians-home-jersey-jason/": {
       "titulo": "Corinthians Home Jersey (Jason)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:11:08+00:00",
+      "mirado": "2026-12-30T17:06:26+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-2c162d04f47916c32a69c58b1c1830f4/photo-b5800b804f80543bee5e3252a2a27d26.webp",
       "visto": "2026-12-21T15:01:01+00:00",
@@ -3638,7 +3633,7 @@
     "https://gta6-mods.fr/es/cyber-leek-playable-tactical-vegetable-vicepeds/": {
       "titulo": "Cyber Leek – Playable Tactical Vegetable [VicePeds]",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:11:13+00:00",
+      "mirado": "2026-12-30T17:06:31+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-bba2bb70af7bde30c1254d8f8fb29c1d/photo-1670df8c95fe0cd1dbf353c935f523d9.webp",
       "visto": "2026-12-21T15:01:06+00:00",
@@ -3649,7 +3644,7 @@
     "https://gta6-mods.fr/es/tesla-optimus-playable-humanoid-robot-vicepeds/": {
       "titulo": "Tesla Optimus – Playable Humanoid Robot [VicePeds]",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:11:18+00:00",
+      "mirado": "2026-12-30T17:06:36+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-4faeff948fa3844559d2c31b30ac68a6/photo-d511316b34c49024d35a10950c893293.webp",
       "visto": "2026-12-21T15:01:13+00:00",
@@ -3660,7 +3655,7 @@
     "https://gta6-mods.fr/es/gremio-home-jersey-10-jason/": {
       "titulo": "Grêmio Home Jersey #10 (Jason)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:11:23+00:00",
+      "mirado": "2026-12-30T17:06:42+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-aa2f398c0151e6367096f80fb10513ce/photo-79fa83966ed22a5fd72c516f265ebd98.webp",
       "visto": "2026-12-21T15:01:18+00:00",
@@ -3671,7 +3666,7 @@
     "https://gta6-mods.fr/es/botafogo-home-jersey-7-jason/": {
       "titulo": "Botafogo Home Jersey #7 (Jason)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:11:28+00:00",
+      "mirado": "2026-12-30T17:06:47+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-27f15dfb90962fbf643b94eff0eedbf0/photo-9b65f458ba830e7d8db242174cb5236b.webp",
       "visto": "2026-12-21T15:01:23+00:00",
@@ -3682,7 +3677,7 @@
     "https://gta6-mods.fr/es/bahia-tricolor-jersey-jason/": {
       "titulo": "Bahia Tricolor Jersey (Jason)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:11:33+00:00",
+      "mirado": "2026-12-30T17:06:52+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-9e8d1d11b2441b99964b5beba94482b2/photo-163fa3f6dd7652fd7b50f3d22885cc7c.webp",
       "visto": "2026-12-21T15:01:28+00:00",
@@ -3693,7 +3688,7 @@
     "https://gta6-mods.fr/es/shared-tattoos-mod-jason-lucia-all-parlors/": {
       "titulo": "Shared Tattoos Mod (Jason & Lucia — All Parlors)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:11:38+00:00",
+      "mirado": "2026-12-30T17:06:57+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4549/gallery-db263a2be065332be04d2976b0a0daa5/photo-870174e8ecb1900bab3669c9867eccc7.webp",
       "visto": "2026-12-21T15:01:33+00:00",
@@ -4048,7 +4043,7 @@
     "https://gta6-mods.fr/es/clear-water-clear-view-under-water/": {
       "titulo": "Clear Water – Clear View Under Water",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:16:09+00:00",
+      "mirado": "2026-12-30T17:31:17+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2075/gallery-3303f316c232fd7d75a8d1bd6c4aea38/photo-53bb8ee8388bb8317b34f9f6d57a15cf.webp",
       "visto": "2026-12-21T15:17:06+00:00",
@@ -4094,7 +4089,7 @@
     "https://gta6-mods.fr/es/cop-scanner-subtitles/": {
       "titulo": "cop scanner subtitles",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:36:17+00:00",
+      "mirado": "2026-12-30T17:38:26+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1335/gallery-d9df80b54132e9c146863794e3760b80/photo-90af7f761d2a4b3da5e812d65691a148.webp",
       "visto": "2026-12-21T15:19:11+00:00",
@@ -4116,7 +4111,7 @@
     "https://gta6-mods.fr/es/simple-indoor-sprint/": {
       "titulo": "Simple Indoor Sprint",
       "estado": "no se puede",
-      "mirado": "2026-12-23T17:08:49+00:00",
+      "mirado": "2026-12-30T17:38:31+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4923/gallery-103bf6cc001b764807c59d9a273fd7cb/photo-bc7262126a12ba8c4dd4259a696eaeb3.webp",
       "visto": "2026-12-21T15:19:21+00:00",
@@ -4127,7 +4122,7 @@
     "https://gta6-mods.fr/es/vichievements-xbox-achievements-in-game/": {
       "titulo": "Vichievements – Xbox Achievements In-Game",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:36:22+00:00",
+      "mirado": "2026-12-30T17:38:36+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3114/gallery-4dd89e008b222215f581d3136dae2a85/photo-24ac2158269df97c3517afc6f132820a.webp",
       "visto": "2026-12-21T15:19:26+00:00",
@@ -4362,7 +4357,7 @@
     "https://gta6-mods.fr/es/liverpool-kit-replacer-for-the-briggs-49-jersey/": {
       "titulo": "Liverpool Kit replacer for the Briggs 49 Jersey",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:10:58+00:00",
+      "mirado": "2026-12-30T17:06:16+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2058/gallery-873803485a99731a8fa1a30cad0fe2b8/photo-df415d98390b0096f6256a487728b9c8.webp",
       "visto": "2026-12-21T18:58:46+00:00",
@@ -4475,7 +4470,7 @@
     "https://gta6-mods.fr/es/fat-asf/": {
       "titulo": "Fat ASF",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:10:48+00:00",
+      "mirado": "2026-12-30T17:06:06+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1236/gallery-e9978fe0b980611af468a1c8b9557b84/photo-a7bb9b62b60da5bf27d38e6cdf33fc77.webp",
       "visto": "2026-12-21T22:22:42+00:00",
@@ -4486,7 +4481,7 @@
     "https://gta6-mods.fr/es/football-shirts-pack-inter-miami-real-madrid-barcelona-malaga-jason-lucia/": {
       "titulo": "Football Shirts Pack – Inter Miami, Real Madrid, Barcelona & Málaga (Jason & Lucia)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:10:53+00:00",
+      "mirado": "2026-12-30T17:06:11+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4633/gallery-3fdfad18fd93c244c3372ebd2bae6241/photo-039a22e12a5b6a7c953f0cfdef8b6aef.webp",
       "visto": "2026-12-21T22:22:48+00:00",
@@ -4685,7 +4680,7 @@
     "https://gta6-mods.fr/es/jason-as-kodak-black/": {
       "titulo": "Jason as Kodak Black",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:10:42+00:00",
+      "mirado": "2026-12-30T17:06:01+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1934/gallery-82cdc044e01d1f27f5900df425b813ac/photo-c90a15fd2358ff0d7669365862aacb7d.webp",
       "visto": "2026-12-22T00:06:23+00:00",
@@ -4726,7 +4721,7 @@
     "https://gta6-mods.fr/es/tommy-vercetti/": {
       "titulo": "Tommy Vercetti",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:10:32+00:00",
+      "mirado": "2026-12-30T17:05:50+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2213/gallery-345c7e43c159d90adb174132830bd0d3/photo-c7e59527724a1e6bf65d595171e3fa29.webp",
       "visto": "2026-12-22T16:48:06+00:00",
@@ -4737,7 +4732,7 @@
     "https://gta6-mods.fr/es/harley-quinn-gta-vi/": {
       "titulo": "HARLEY QUINN GTA VI",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:10:37+00:00",
+      "mirado": "2026-12-30T17:05:55+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2213/gallery-f383af487b33cda6c42548f88375a86e/photo-899b60c178ea3763f3626dc16fa1bc8b.webp",
       "visto": "2026-12-22T16:48:11+00:00",
@@ -5099,7 +5094,7 @@
     "https://gta6-mods.fr/es/gta-6-mod-team-11-claude-agents-for-making-mods/": {
       "titulo": "GTA 6 Mod Team – 11 Claude agents for making mods",
       "estado": "no se puede",
-      "mirado": "2026-12-23T17:08:07+00:00",
+      "mirado": "2026-12-30T17:37:23+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6047/gallery-714d905cc455505ac8eac6165e97318f/photo-9a75c5acb90a4eb336923c7c51998d6a.webp",
       "visto": "2026-12-22T17:35:38+00:00",
@@ -5124,7 +5119,7 @@
     "https://gta6-mods.fr/es/fully-clean-save-files-selective-none-side-missions-and-encounters/": {
       "titulo": "FULLY CLEAN Save Files / Selective – NONE side missions and encounters",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:35:59+00:00",
+      "mirado": "2026-12-30T17:37:34+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6024/gallery-93fb6704800d06e3da1b89dac770562e/photo-10a91a44ec4765e97fe6bd506574b30b.webp",
       "visto": "2026-12-22T17:35:48+00:00",
@@ -5135,7 +5130,7 @@
     "https://gta6-mods.fr/es/viscord-discord-rich-presence-english-official-gta-vi-logo/": {
       "titulo": "Viscord – Discord Rich Presence (English + Official GTA VI Logo)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:36:04+00:00",
+      "mirado": "2026-12-30T17:37:38+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5982/gallery-6bfd11b3bb72ed47a2e6f307da2f189a/photo-ec0be40ca397faee4905916998fcad65.webp",
       "visto": "2026-12-22T17:35:55+00:00",
@@ -5146,9 +5141,9 @@
     "https://gta6-mods.fr/es/apple-music-app-on-phone/": {
       "titulo": "apple music app on phone",
       "estado": "no se puede",
-      "mirado": "2026-12-22T17:36:01+00:00",
+      "mirado": "2026-12-30T17:37:43+00:00",
       "categoria": "Varios",
-      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5979/gallery-ce9ab6a29c6b19ef02db0ecbab1421f9/photo-1d93bf2636e59e5d603eefa5ecace738.webp",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5979/gallery-ce9ab6a29c6b19ef02db0ecbab1421f9/photo-7bd385e59896497b168c06497729abd4.webp",
       "visto": "2026-12-22T17:36:01+00:00",
       "publicado": "2026-12-22T12:00:00Z",
       "desc": "Authentic Apple Music integration for GTA VI. Access your music through an in-game smartphone app or a dedicated radio station. Connect your own Apple Music account to enjoy your personal library, playlists, and the entire Apple Music catalog directly in-game.",
@@ -5157,7 +5152,7 @@
     "https://gta6-mods.fr/es/viscord-discord-rich-presence-spanish-gta-vi-logo/": {
       "titulo": "Viscord – Discord Rich Presence (Spanish + GTA VI Logo)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:36:09+00:00",
+      "mirado": "2026-12-30T17:37:48+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5982/gallery-1433ba3493a4a9c46cac3366b528f968/photo-e6908d3589e5fd00d518e3dc09f5a194.webp",
       "visto": "2026-12-22T17:36:09+00:00",
@@ -5168,7 +5163,7 @@
     "https://gta6-mods.fr/es/pronerestored-vi/": {
       "titulo": "ProneRestored-VI",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:36:13+00:00",
+      "mirado": "2026-12-30T17:37:51+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2378/gallery-ae5eeaad8aa027c9c3bfd93761389d31/photo-2d7ed5e3d74c91329d62a4217f879111.webp",
       "visto": "2026-12-22T17:36:14+00:00",
@@ -5351,7 +5346,7 @@
     "https://gta6-mods.fr/es/aviary-mod-manager/": {
       "titulo": "Aviary Mod Manager",
       "estado": "no se puede",
-      "mirado": "2026-12-23T16:38:17+00:00",
+      "mirado": "2026-12-30T17:01:32+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-674/gallery-9da1a700ddb013f28b6606188a3ac7ed/photo-c39ff7430d9cc3e04d1e3c3f176696ab.webp",
       "visto": "2026-12-23T16:38:17+00:00",
@@ -5363,7 +5358,7 @@
     "https://gta6-mods.fr/es/project-oasis/": {
       "titulo": "PROJECT OASIS",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:05:24+00:00",
+      "mirado": "2026-12-30T17:01:35+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6539/gallery-c3380f3ecb36ffd1e0b59292ce019d8b/photo-23d735518e6cae14e6ff0f658b6913ab.webp",
       "visto": "2026-12-23T16:38:25+00:00",
@@ -5376,7 +5371,7 @@
     "https://gta6-mods.fr/es/gang-colors-addon/": {
       "titulo": "Gang colors addon – Mask, shoes & rags",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:10:06+00:00",
+      "mirado": "2026-12-30T17:09:30+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1934/gallery-e78bc2cdcd7f579fe457d7a895aa1c34/photo-6ee731f5fddba96ff9006df274a6c823.webp",
       "visto": "2026-12-23T16:39:41+00:00",
@@ -5387,7 +5382,7 @@
     "https://gta6-mods.fr/es/fortnite-dr-doom-variant/": {
       "titulo": "Fortnite Dr Doom Variant",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:10:11+00:00",
+      "mirado": "2026-12-30T17:09:35+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6338/gallery-ba6642f02cf671d1b508a53cf42d0e0f/photo-5253f9740ef695fb1a4918bedd4735d1.webp",
       "visto": "2026-12-23T16:39:46+00:00",
@@ -5398,7 +5393,7 @@
     "https://gta6-mods.fr/es/vipers-tattoos-for-lucia/": {
       "titulo": "Viper’s Tattoos for Lucia",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:10:16+00:00",
+      "mirado": "2026-12-30T17:09:40+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-13/gallery-6137d04b48b97677ea6dc723010e54fa/photo-cf9c6f85d7e9fd9ee0c6fbd9a48b3541.webp",
       "visto": "2026-12-23T16:39:52+00:00",
@@ -5409,7 +5404,7 @@
     "https://gta6-mods.fr/es/kingys-functional-backpack-mod-wearable-bag-for-jason-lucia/": {
       "titulo": "Kingys Functional Backpack Mod (Wearable Bag for Jason & Lucia)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:10:22+00:00",
+      "mirado": "2026-12-30T17:09:45+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1468/gallery-913162ab2184b32c36e894bad6436d53/photo-0a8f88ff0bda597c67f2ba8f529f9341.webp",
       "visto": "2026-12-23T16:39:57+00:00",
@@ -5420,7 +5415,7 @@
     "https://gta6-mods.fr/es/carl-johnson-in-gta-vi/": {
       "titulo": "CARL JOHNSON IN GTA VI",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:10:27+00:00",
+      "mirado": "2026-12-30T17:05:39+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2213/gallery-e11a6ffd27e6454271e03baa9a29c588/photo-a27699a791d9da616796702993c199af.webp",
       "visto": "2026-12-23T16:40:02+00:00",
@@ -5842,7 +5837,7 @@
     "https://gta6-mods.fr/es/faths-bullet-impacts/": {
       "titulo": "Fath’s Bullet Impacts",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:15:56+00:00",
+      "mirado": "2026-12-30T17:31:04+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-0e9824a8adc813af9bf3c92fc3ac0718/photo-277448c6e72647bee6404119a2e605c7.webp",
       "visto": "2026-12-23T17:04:46+00:00",
@@ -5853,7 +5848,7 @@
     "https://gta6-mods.fr/es/real-brands-car-badges-jerseys-weapons-clothing/": {
       "titulo": "Real Florida Brands: car badges, jerseys, weapons & clothing",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:16:01+00:00",
+      "mirado": "2026-12-30T17:31:09+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5696/gallery-5f9e4b6e18ca965a4b07356e59b64c93/photo-5ac3e7fff44ab91b6f991c4c661a38cd.webp",
       "visto": "2026-12-23T17:04:51+00:00",
@@ -5864,7 +5859,7 @@
     "https://gta6-mods.fr/es/faths-muzzle-blast/": {
       "titulo": "Fath’s Muzzle Blast",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:16:06+00:00",
+      "mirado": "2026-12-30T17:31:14+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-8a8443bb5300bff954ce9b2060b91480/photo-0d632122aa69bbde7854d398f465dc5c.webp",
       "visto": "2026-12-23T17:04:57+00:00",
@@ -5953,7 +5948,7 @@
     "https://gta6-mods.fr/es/faths-real-gun-names/": {
       "titulo": "Fath’s Real Gun Names",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:31:00+00:00",
+      "mirado": "2026-12-30T17:34:50+00:00",
       "categoria": "Armas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-f970380d249b1b2aa7bbda4bf3884a4d/photo-2cd4fd92948464f18ca2dcdf5460c787.webp",
       "visto": "2026-12-23T17:06:54+00:00",
@@ -5964,7 +5959,7 @@
     "https://gta6-mods.fr/es/55-stanier-taxi-kit/": {
       "titulo": "’55 Stanier Taxi Kit",
       "estado": "no se puede",
-      "mirado": "2026-12-23T17:07:18+00:00",
+      "mirado": "2026-12-30T17:35:15+00:00",
       "categoria": "Pinturas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1807/gallery-f13de4778d4e1898cfe48372572345cf/photo-94d8c20bed53b3497608e755bc5f8a61.webp",
       "visto": "2026-12-23T17:07:18+00:00",
@@ -5975,7 +5970,7 @@
     "https://gta6-mods.fr/es/bumper-stickers/": {
       "titulo": "Bumper Stickers!",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:31:32+00:00",
+      "mirado": "2026-12-30T17:35:18+00:00",
       "categoria": "Pinturas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6540/gallery-fca4c00936819d5f0966033b0da12f2b/photo-9e342b6a6d073f55c515cb9e9c2537c0.webp",
       "visto": "2026-12-23T17:07:23+00:00",
@@ -6001,7 +5996,7 @@
     "https://gta6-mods.fr/es/grand-bird-watch/": {
       "titulo": "Grand Bird Watch",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:35:45+00:00",
+      "mirado": "2026-12-30T17:37:10+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6801/gallery-3ed0163bcba2be6c633c7ccc69ceaad8/photo-27dedd5b36a84b4175f6c6b74571e7d7.webp",
       "visto": "2026-12-23T17:07:51+00:00",
@@ -6014,7 +6009,7 @@
     "https://gta6-mods.fr/es/more-photos-raises-photo-limit/": {
       "titulo": "More Photos (Raises Photo Limit to 63)",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:35:51+00:00",
+      "mirado": "2026-12-30T17:37:13+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6540/gallery-3a13d41ac9bf37814ac82701bad3b074/photo-0e58099ac7758fd54c555f023604a149.webp",
       "visto": "2026-12-23T17:07:56+00:00",
@@ -6027,7 +6022,7 @@
     "https://gta6-mods.fr/es/boobtube-music-vi/": {
       "titulo": "BoobTube/YouTube Music VI",
       "estado": "no se puede",
-      "mirado": "2026-12-23T17:08:01+00:00",
+      "mirado": "2026-12-30T17:37:18+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6473/gallery-e3d85498710559319c3275773b349039/photo-e2a802ba60d44a9863e376996e82c901.webp",
       "visto": "2026-12-23T17:08:01+00:00",
@@ -6036,14 +6031,14 @@
       "motivo": "su página solo enlaza letilav0/vise (lo que necesita, no el mod)"
     },
     "https://gta6-mods.fr/es/gta-vi-total-pain-mod/": {
-      "titulo": "GTA VI – Total Pain MOD",
+      "titulo": "GTA VI – Total Pain MOD · R61 Beta (Any Runner Update)",
       "estado": "no se puede",
-      "mirado": "2026-12-23T17:08:04+00:00",
+      "mirado": "2026-12-30T17:37:21+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6411/gallery-9135f0a3247d07742a8516a9f82d0350/photo-68316fddfdcdf33f46736866a031b9bc.webp",
       "visto": "2026-12-23T17:08:04+00:00",
       "publicado": "2026-12-22T12:00:00Z",
-      "desc": "Press F3 to open Total Pain. The new key avoids a conflict with the VISE menu. Controller users still hold L1 / LB and click both sticks.",
+      "desc": "R61 Beta · Any Runner Update · Expect some jank.",
       "repo": "realityoverlaystudio/GTA-VI-Total-Pain-MOD",
       "motivo": "sin release descargable"
     },
@@ -6361,7 +6356,7 @@
     "https://gta6-mods.fr/es/vicce-in-game-map-editor-and-loader/": {
       "titulo": "VICCE – In-Game Map Editor and Loader",
       "estado": "no se puede",
-      "mirado": "2026-12-26T15:43:05+00:00",
+      "mirado": "2026-12-30T17:01:25+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4068/gallery-10c5f9518657184c2b72848ca03c331b/photo-c7ba744561b75fc4ee441ff5c18aba33.webp",
       "visto": "2026-12-24T16:30:51+00:00",
@@ -6384,7 +6379,7 @@
     "https://gta6-mods.fr/es/gta5-to-gta6-car-covert-lckcarmaker/": {
       "titulo": "GTA5 TO GTA6 CAR COVERT LCKCARMAKER",
       "estado": "no se puede",
-      "mirado": "2026-12-26T15:43:10+00:00",
+      "mirado": "2026-12-30T17:01:30+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7180/gallery-b04026b16a5ee769ac9831938908f202/photo-c2ab9c3b2da81f5634417caf3e7da709.webp",
       "visto": "2026-12-24T16:30:58+00:00",
@@ -6395,7 +6390,7 @@
     "https://gta6-mods.fr/es/taco-bell-vice-city-standalone-installer/": {
       "titulo": "Taco Bell Vice City – Standalone Installer",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:16:33+00:00",
+      "mirado": "2026-12-30T17:31:48+00:00",
       "categoria": "Mapas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1893/gallery-fe647078a272bcaf7528a27bf268dd8b/photo-e986cee0f7a8d8842f900ae89f7a50a7.webp",
       "visto": "2026-12-24T16:34:52+00:00",
@@ -6771,7 +6766,7 @@
     "https://gta6-mods.fr/es/gta-6-hotkey-manager-v1-1/": {
       "titulo": "GTA 6 Hotkey Manager v2.0",
       "estado": "añadido",
-      "mirado": "2026-12-26T15:43:00+00:00",
+      "mirado": "2026-12-30T17:01:20+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7932/gallery-4685206d853868c3f21ff3b836e83989/photo-7a2f5b472da3bd76a1c5211cf7b13dd8.webp",
       "visto": "2026-12-25T16:36:29+00:00",
@@ -6795,7 +6790,7 @@
     "https://gta6-mods.fr/es/police-bright-area-lights/": {
       "titulo": "Police Bright Area Lights",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:15:43+00:00",
+      "mirado": "2026-12-30T17:30:51+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5758/gallery-6619eab0458718e9190d2ddbafb6e16c/photo-8d91294133b560ac6e95b63a065ecc8c.webp",
       "visto": "2026-12-25T16:38:58+00:00",
@@ -6806,7 +6801,7 @@
     "https://gta6-mods.fr/es/valoria-weather/": {
       "titulo": "Valoria Weather",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:15:48+00:00",
+      "mirado": "2026-12-30T17:30:56+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6886/gallery-54dfe9e80b1f4b3a197189e51a27988c/photo-904f775d56960fad57cf36252133901f.webp",
       "visto": "2026-12-25T16:39:03+00:00",
@@ -6817,7 +6812,7 @@
     "https://gta6-mods.fr/es/shift-pops-flames-shift-pops-larp/": {
       "titulo": "Shift Pops & Flames (shift-pops-larp)",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:15:51+00:00",
+      "mirado": "2026-12-30T17:30:59+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7873/gallery-b1fac73ecc881c4e2b9e9140e0d3b773/photo-cfc89a81d7d99b46ea72533f08cfae7b.webp",
       "visto": "2026-12-25T16:39:08+00:00",
@@ -7145,7 +7140,7 @@
     "https://gta6-mods.fr/es/forceinput/": {
       "titulo": "ForceInput",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:03:07+00:00",
+      "mirado": "2026-12-30T17:01:11+00:00",
       "categoria": "Herramientas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8449/gallery-4c3e0716a25d13be784394a1b52069a1/photo-c9ac7b227126a5f044d2f3aa4abbd2dc.webp",
       "visto": "2026-12-26T15:42:48+00:00",
@@ -7158,7 +7153,7 @@
     "https://gta6-mods.fr/es/faths-shockwave/": {
       "titulo": "Fath’s Shockwave",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:15:34+00:00",
+      "mirado": "2026-12-30T17:30:46+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-56a95ff8c08ef0bf676ca5396fedc08b/photo-bb196456b82aeff1ad87691190ae4280.webp",
       "visto": "2026-12-26T15:46:43+00:00",
@@ -7192,7 +7187,7 @@
     "https://gta6-mods.fr/es/open-all-doors-for-vise/": {
       "titulo": "Open All Doors for VISE",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:16:29+00:00",
+      "mirado": "2026-12-30T17:31:45+00:00",
       "categoria": "Mapas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6024/gallery-ad76fa8733bc36243e5bb460875fd966/photo-0eaf422ef238a967fa77e79cff8d487f.webp",
       "visto": "2026-12-26T15:47:40+00:00",
@@ -7705,7 +7700,7 @@
     "https://gta6-mods.fr/es/bayside-safehouse-chapter-3/": {
       "titulo": "Bayside Safehouse (Chapter 3)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:16:24+00:00",
+      "mirado": "2026-12-30T17:31:40+00:00",
       "categoria": "Mapas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-34904e420a9fb7a473947a1b75254cb5/photo-60487af8b24e289913595d1efd06eaa5.webp",
       "visto": "2026-12-27T16:14:10+00:00",
@@ -7932,7 +7927,7 @@
     "https://gta6-mods.fr/es/chrome-hearts-horse-shoe-tee-shirt/": {
       "titulo": "Chrome Hearts Horse Shoe Tee Shirt for jason and lucia",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:07:07+00:00",
+      "mirado": "2026-12-30T17:04:37+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4779/gallery-761d74682191d3ddc9b05cafc7c3ab5c/photo-6e20fe02862442a94eef1a96edf628c3.webp",
       "visto": "2026-12-28T20:07:07+00:00",
@@ -7989,7 +7984,7 @@
     "https://gta6-mods.fr/es/universidad-de-chile-clothing-pack-for-jason-and-lucia/": {
       "titulo": "Universidad de Chile Clothing Pack for Jason and Lucia",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:08:45+00:00",
+      "mirado": "2026-12-30T17:04:40+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9010/gallery-acccd78d50d2da68904dde2615a848cd/photo-add5d407be2bce68861d4caf58eb96b5.webp",
       "visto": "2026-12-28T20:08:45+00:00",
@@ -8014,7 +8009,7 @@
     "https://gta6-mods.fr/es/87-football-shirts-shop-for-jason-and-lucia/": {
       "titulo": "87 Football Shirts Shop for Jason and Lucia",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:08:53+00:00",
+      "mirado": "2026-12-30T17:04:45+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7687/gallery-2291cdd527f5251663c36d52e845f9d1/photo-776c2da2d0009227e55c186b35efa9fb.webp",
       "visto": "2026-12-28T20:08:53+00:00",
@@ -8025,7 +8020,7 @@
     "https://gta6-mods.fr/es/argentina-football-shirt-pack-camisetas-de-futbol-de-argentina-afa-river-boca/": {
       "titulo": "Argentina Football Shirt – Pack Camisetas de Fútbol de Argentina AFA River Boca",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:08:58+00:00",
+      "mirado": "2026-12-30T17:04:50+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8711/gallery-8b32b17fd70b10180dd59bddc683bf1e/photo-2f08c91da97088bfab7fef85026bf561.webp",
       "visto": "2026-12-28T20:08:58+00:00",
@@ -8036,7 +8031,7 @@
     "https://gta6-mods.fr/es/tattoo-studio-custom-tattoos-from-your-own-pngs/": {
       "titulo": "Tattoo Studio",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:09:03+00:00",
+      "mirado": "2026-12-30T17:04:55+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8625/gallery-d7b5d8407798667d5c6a46d7a529f100/photo-dd36af6a788f51fa32ee5399817570c9.webp",
       "visto": "2026-12-28T20:09:03+00:00",
@@ -8047,7 +8042,7 @@
     "https://gta6-mods.fr/es/vice-clothes/": {
       "titulo": "Vice Clothes",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:09:11+00:00",
+      "mirado": "2026-12-30T17:04:59+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8510/gallery-58c2b1e75e4ed4001d2675a6eb5fbe71/photo-d6babd4b499b20fb65f88f9b090dbaaf.webp",
       "visto": "2026-12-28T20:09:11+00:00",
@@ -8060,7 +8055,7 @@
     "https://gta6-mods.fr/es/french-stockings-v0-1-0/": {
       "titulo": "French Stockings v0.1.0",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:09:16+00:00",
+      "mirado": "2026-12-30T17:05:04+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5312/gallery-68540fb521729f02a3bd8b332cc47ec7/photo-98f6ea320b576b014c6a58c2375982b5.webp",
       "visto": "2026-12-28T20:09:16+00:00",
@@ -8082,7 +8077,7 @@
     "https://gta6-mods.fr/es/fenerbahce-120th-anniversary-jersey-1907-2027-for-jason-2048px-hd/": {
       "titulo": "Fenerbahce 120th Anniversary Jersey (1907-2027) for Jason [2048px HD]",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:09:26+00:00",
+      "mirado": "2026-12-30T17:05:25+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7735/gallery-3a6123e058ba94f6a2178ba9c1e74bae/photo-9d2067bd493c384e0105d9b35809dafd.webp",
       "visto": "2026-12-28T20:09:26+00:00",
@@ -8106,7 +8101,7 @@
     "https://gta6-mods.fr/es/purchasable-and-wearable-gloves-mod/": {
       "titulo": "Purchasable And Wearable Gloves Mod",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:09:53+00:00",
+      "mirado": "2026-12-30T17:05:34+00:00",
       "categoria": "Jugador",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6927/gallery-0ce8516bc1faaa9a037d5bd400df881f/photo-4da728d5e72b2bdcedf63b09921c82bd.webp",
       "visto": "2026-12-28T20:09:53+00:00",
@@ -8140,7 +8135,7 @@
     "https://gta6-mods.fr/es/vice-city-3d/": {
       "titulo": "Vice City 3D",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:14:57+00:00",
+      "mirado": "2026-12-30T17:30:39+00:00",
       "categoria": "Gráficos",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2656/gallery-72181835c9869b95c732eac2a006e167/photo-d1d1c99b4898a7e3154206a81735a882.webp",
       "visto": "2026-12-28T20:14:57+00:00",
@@ -8255,7 +8250,7 @@
     "https://gta6-mods.fr/es/custom-plates/": {
       "titulo": "Custom Plates",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:31:25+00:00",
+      "mirado": "2026-12-30T17:35:10+00:00",
       "categoria": "Pinturas",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7942/gallery-3c8b8e9903745233077f18e22e1c90d5/photo-bca9265c3c07cc6dfdfd6e39072398bd.webp",
       "visto": "2026-12-28T20:31:25+00:00",
@@ -8338,7 +8333,7 @@
     "https://gta6-mods.fr/es/touchpad-scrolling-dualsense-only/": {
       "titulo": "Touchpad scrolling (DUALSENSE ONLY)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:33:26+00:00",
+      "mirado": "2026-12-30T17:36:04+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7656/gallery-9d5ca910507879edc795c0242039040d/photo-d33c900f673cdbf83c51b09405a5148f.webp",
       "visto": "2026-12-28T20:33:26+00:00",
@@ -8349,7 +8344,7 @@
     "https://gta6-mods.fr/es/car-screen/": {
       "titulo": "Car Screen",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:33:33+00:00",
+      "mirado": "2026-12-30T17:36:07+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8549/gallery-4ad9978bf039fc10edd2159d343c6082/photo-c60bb37dbe07a4bacc25b4ea1f04ab26.webp",
       "visto": "2026-12-28T20:33:33+00:00",
@@ -8470,7 +8465,7 @@
     "https://gta6-mods.fr/es/title-french-podcasts-native-french-subtitles-20-episodes/": {
       "titulo": "Title: French Podcasts — Native French Subtitles (20 episodes)",
       "estado": "no se puede",
-      "mirado": "2026-12-28T20:35:03+00:00",
+      "mirado": "2026-12-30T17:36:55+00:00",
       "categoria": "Varios",
       "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7235/gallery-838f30f770ed4930b4bcd6f514779c5d/photo-0f73787b4defa6aa4fe89a1dc7836679.webp",
       "visto": "2026-12-28T20:35:03+00:00",
@@ -8500,7 +8495,7 @@
     "https://portwatch-vi.xyz/mods/#scooterfam": {
       "titulo": "ScooterFam",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:37:46+00:00",
+      "mirado": "2026-12-30T17:42:33+00:00",
       "categoria": "Herramientas",
       "foto": "https://raw.githubusercontent.com/ttolerantss/ScooterFam/main/assets/hero.webp",
       "visto": "2026-12-28T20:37:46+00:00",
@@ -8528,7 +8523,7 @@
     "https://portwatch-vi.xyz/mods/#no-man-s-sea-no-map-limit": {
       "titulo": "No Man's Sea — No Map Limit",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:37:53+00:00",
+      "mirado": "2026-12-30T17:42:37+00:00",
       "categoria": "Herramientas",
       "foto": "https://raw.githubusercontent.com/Victorcin/NoMansSea/main/arte/cartel.png",
       "visto": "2026-12-28T20:37:53+00:00",
@@ -8542,7 +8537,7 @@
     "https://portwatch-vi.xyz/mods/#formula-gta": {
       "titulo": "Formula GTA",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:38:00+00:00",
+      "mirado": "2026-12-30T17:42:38+00:00",
       "categoria": "Scripts",
       "foto": "https://raw.githubusercontent.com/pancakeofwallst/formulagta/main/docs/settings.png",
       "visto": "2026-12-28T20:38:00+00:00",
@@ -8550,7 +8545,7 @@
       "repo": "pancakeofwallst/formulagta",
       "tag": "v1.0.0-rc.1",
       "prep": 3,
-      "pwCat": "Diversión",
+      "pwCat": "Arreglos",
       "listado": "2026-12-28T15:39:09.650Z"
     },
     "https://portwatch-vi.xyz/mods/#knotstar-phone": {
@@ -8582,7 +8577,7 @@
     "https://portwatch-vi.xyz/mods/#true-hulls": {
       "titulo": "True Hulls",
       "estado": "añadido",
-      "mirado": "2026-12-28T20:38:06+00:00",
+      "mirado": "2026-12-30T17:42:39+00:00",
       "categoria": "Scripts",
       "foto": "https://avatars.githubusercontent.com/u/96357947?v=4",
       "visto": "2026-12-28T20:38:06+00:00",
@@ -8792,7 +8787,1399 @@
       "prep": 3,
       "pwCat": "Hooks",
       "listado": "2026-12-27T17:03:39.587Z"
+    },
+    "https://gta6-mods.fr/es/palmtree-gta-vi-modding-tool-early-beta/": {
+      "titulo": "Palmtree – GTA VI Modding Tool (Early Beta)",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:00:54+00:00",
+      "categoria": "Herramientas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10110/gallery-cf5b4c2eb10e41ee0aa4ce2f0eef1f80/photo-ba9e23ad1f9dc38d555019ade17646f0.webp",
+      "visto": "2026-12-30T17:00:54+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Palmtree — The GTA VI Modding Tool (Early Beta)",
+      "repo": "skpc97/palmtree-releases",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/mangrove-manager/": {
+      "titulo": "Mangrove Manager",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:00:59+00:00",
+      "categoria": "Herramientas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10562/gallery-a9c2dae18d6c6dd9fe3b63b92599766b/photo-188dfd852068e597e4bf154e887c995e.webp",
+      "visto": "2026-12-30T17:00:59+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "A mod manager for GTA VI story mode on PC, for people who already have their game running. One Windows program, no installer, about 9 MB, and free.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/plugvice-mod-manager/": {
+      "titulo": "PlugVice – Mod Manager",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:01:09+00:00",
+      "categoria": "Herramientas",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7322/gallery-c88aec2cf5ef87ebbdf4d9862de6aa65/photo-516865fad7e01c9bf19d137fa7a97860.webp",
+      "visto": "2026-12-30T17:01:09+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "PlugVice puts mods in the right place for you. Drag the ZIP onto the window, read what the mod does and click Install. Did not like it? Click Undo.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/mandy-love-for-larp-more-better-play-as-mandy/": {
+      "titulo": "Mandy Love for Larp More Better (Play as Mandy)",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:03:20+00:00",
+      "categoria": "Jugador",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-11660/gallery-4b0fe85d0ea1f1488d14d98e42abb6f7/photo-b38ae6157b34405166f861fa8cf61812.webp",
+      "visto": "2026-12-30T17:03:20+00:00",
+      "publicado": "2026-12-30T12:00:00Z",
+      "desc": "Play as Mandy in place of Lucia on Larp More Better 0.9.x, in gameplay, missions and cutscenes.",
+      "repo": "jayed2003/Mandy-love-LMB",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/cal-kestis-in-vice-city/": {
+      "titulo": "Cal Kestis in Vice City",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:03:28+00:00",
+      "categoria": "Jugador",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9217/gallery-9bf42706be17b52877d3f7908285c5d4/photo-ed791567d91eda7f0e1ceae1be4bf358.webp",
+      "visto": "2026-12-30T17:03:28+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Play as Cal Kestis from star wars jedi survivor",
+      "repo": "Callmemaui/gta-character-cal-kestis",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/hair-studio/": {
+      "titulo": "Hair Studio",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:04:08+00:00",
+      "categoria": "Jugador",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10117/gallery-062abbb9c498c4ad85749dacb8b82350/photo-987d6e88010e54812f0069828da95219.webp",
+      "visto": "2026-12-30T17:04:08+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Hair Studio – Edit your characters hairstyles directly in game (Lucia only for now)",
+      "repo": "Heliumrich/hair-studio",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/vasco-da-gama-away-jersey-sosa-5-jason/": {
+      "titulo": "Vasco da Gama Away Jersey – Sosa 5 (Jason)",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:04:11+00:00",
+      "categoria": "Jugador",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3619/gallery-092adec0cc83a025de2ddf24741bd672/photo-268e4db5874f77ffc7a0d8ca5c560dbf.webp",
+      "visto": "2026-12-30T17:04:11+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "repo": "Bentley734/ViceLine-Studio"
+    },
+    "https://gta6-mods.fr/es/vasco-da-gama-home-jersey-t-mendes-23-jason/": {
+      "titulo": "Vasco da Gama Home Jersey – T. Mendes 23 (Jason)",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:04:24+00:00",
+      "categoria": "Jugador",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3619/gallery-5ddd49d0f700f37d8bf76f0c8d4f4f16/photo-00898ead16b6a049dbbe59a2401078d3.webp",
+      "visto": "2026-12-30T17:04:24+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "repo": "Bentley734/ViceLine-Studio"
+    },
+    "https://gta6-mods.fr/es/alpine-stars-racing-boots/": {
+      "titulo": "Alpine Stars Racing Boots",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:04:27+00:00",
+      "categoria": "Jugador",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8220/gallery-5883d3f3b622f76206fccab0fab62ff6/photo-e4acae249d7d84a9cb83de5bdcbd2701.webp",
+      "visto": "2026-12-30T17:04:27+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Motorcycle racing boots for Jason in four colours. They are new items in the thrift shop and replace none of the game’s boots.",
+      "repo": "kdnatividad/gta6-mods",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/principe-corse-riding-jacket/": {
+      "titulo": "Principe Corse Riding Jacket",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:04:30+00:00",
+      "categoria": "Jugador",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8220/gallery-2e6f08092068ccad7de28b7d5f1b3155/photo-d0f57f5b664b6c79a4039a46a003f939.webp",
+      "visto": "2026-12-30T17:04:30+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "A red, white and black leather racer jacket for Jason, in the style of a factory race team. It is a new item in the thrift shop and replaces none of the game’s jackets.",
+      "repo": "kdnatividad/gta6-mods",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/accurate-airpods-max/": {
+      "titulo": "Accurate AirPods Max",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:04:34+00:00",
+      "categoria": "Jugador",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10049/gallery-7ea9efa33e8b75ab827f9cb4382f346f/photo-4ca729ecb03aea20f25d9bde76ca6147.webp",
+      "visto": "2026-12-30T17:04:34+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Replace the Clef Headphones in GTA VI with AirPods Max for Lucia and Jason.",
+      "repo": "ILemonsU/AirPods-Max-VI",
+      "tag": "v4.0.0",
+      "motivo": "no trae ningún .asi, .dll ni script"
+    },
+    "https://gta6-mods.fr/es/native-65-jason-mod/": {
+      "titulo": "Native 6’5 Jason Mod",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:05:12+00:00",
+      "categoria": "Jugador",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7000/gallery-779da6da9201c36c113ba0920f0aa278/photo-36561d08bd7908e68574e0bceb3c6447.webp",
+      "visto": "2026-12-30T17:05:12+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "A simple native Mod that makes Jason a 6’5 mogger.",
+      "repo": "maintress/6-5-Jason-Mod",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/dr-doom-powers-vfx-voice-lines-model-framework-included/": {
+      "titulo": "DR DOOM 1.92 (Powers, VFX, Voice Lines, Model, Framework Included) (check attached video)",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:05:20+00:00",
+      "categoria": "Jugador",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3986/gallery-e373f13ffd5b4edd2e6b3040c47a3d97/photo-9266bdbc42b31c8f3b5010f8bfe2df99.webp",
+      "visto": "2026-12-30T17:05:20+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "repo": "ACDevkit/Kerosene"
+    },
+    "https://gta6-mods.fr/es/vyne-mod-menu/": {
+      "titulo": "VYNE Mod Menu",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:10:48+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-11610/gallery-2939e3aff7b757763aa1406d8566f41b/photo-6ae2053c076b0e4607ab0821d59381c7.webp",
+      "visto": "2026-12-30T17:10:48+00:00",
+      "publicado": "2026-12-30T12:00:00Z",
+      "desc": "VYNE is a free, open source story mode menu for GTA VI on PC. Tested on Larp and Vodka, with Linux support through PengVIn. Built on the ViceHook SDK. Offline only.",
+      "repo": "VYNEMenu/VYNE",
+      "tag": "v1.0.5",
+      "motivo": "trae un cargador que choca con otros mods"
+    },
+    "https://gta6-mods.fr/es/bitvice-graphics-cards-mining-rigs-and-a-crypto-app-on-the-in-game-phone-vise/": {
+      "titulo": "BitVice: Graphics Cards, Mining Rigs and a Crypto App on the In-Game Phone [VISE]",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:11:33+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10856/gallery-5b6de281e5ea299d0f8419a79a8165d3/photo-9bd481f54b2e3ac33e923e78e97db3d8.webp",
+      "visto": "2026-12-30T17:11:33+00:00",
+      "publicado": "2026-12-30T12:00:00Z",
+      "repo": "letilav0/VISE"
+    },
+    "https://gta6-mods.fr/es/hud-manager-speed-fuel-range-weather-hunger-and-tiredness-vise/": {
+      "titulo": "HUD Manager: Speed, Fuel Range, Weather, Hunger and Tiredness [VISE]",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:11:35+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10856/gallery-96e4efa4f4eb15b755395b0e1aec4aca/photo-9e0a3f5036b04b8569ec524d347883e3.webp",
+      "visto": "2026-12-30T17:11:35+00:00",
+      "publicado": "2026-12-30T12:00:00Z",
+      "repo": "letilav0/VISE"
+    },
+    "https://gta6-mods.fr/es/rsc-rework-improved-crashes-deformation-relative-speed-crumple/": {
+      "titulo": "RSC Rework: Improved crashes & deformation (Relative Speed Crumple)",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:12:24+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2922/gallery-5a339af18a7be866e4795e8feafc5ff1/photo-0f077c885a66106f8aed840bf06f30ee.webp",
+      "visto": "2026-12-30T17:12:24+00:00",
+      "publicado": "2026-12-30T12:00:00Z",
+      "desc": "RSC Rework is a VISE plugin for GTA VI (game build 1.0.2.1), tested on Vodka 0.9.1. It is a rework of the previous version, RelativeSpeedCrumple, based on RealisticDamage by LoronsoDev (MIT License).",
+      "repo": "Kainey/GTA6-Mods",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/flatbed-bros-immersive-vehicle-delivery-management/": {
+      "titulo": "Flatbed Bros – Immersive Vehicle Delivery & Management",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:12:34+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9621/gallery-65f47771c592d8d6b16b12f00c99dbe9/photo-3d77239ee53eea7e8c08ac2c88e6b710.webp",
+      "visto": "2026-12-30T17:12:34+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Use more of your cars, and think about where you leave them.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/vice-turfs-more-gang-activity-2-real-gangs/": {
+      "titulo": "Vice Turfs (More Gang activity / 2 Real gangs)",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:12:36+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10544/gallery-7df4a6c130d3f1583ad54341f067514a/photo-84162ddd0894770c276afb3f83664325.webp",
+      "visto": "2026-12-30T17:12:36+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "This is still work in progress. Please report Bugs or your wishes for new features in the comment!",
+      "motivo": "su GitHub no existe"
+    },
+    "https://gta6-mods.fr/es/police-patrol-mod-v03/": {
+      "titulo": "Police Patrol Mod V03",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:12:44+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10331/gallery-4f3404d05028ba234c71e51b11fd3ea4/photo-9d453536914cfeceb83a31565eb6b0d3.webp",
+      "visto": "2026-12-30T17:12:44+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Criminal NPCs now get real wanted stars, and you can play as a cop.",
+      "repo": "goox-oss/JusticeMod",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/keep-engine-running/": {
+      "titulo": "Keep Engine Running",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:12:52+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4852/gallery-64c31f8b9a135b06357b876a541e690d/photo-8d2538c9c24b306c127e9e84f476a5cc.webp",
+      "visto": "2026-12-30T17:12:52+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Keeps a vehicle engine running when you leave the driver’s seat with one normalexit press (Xbox Y, PlayStation Triangle, or the keyboard vehicle-exit key).It does not start an engine that was already off and does not override damage,fuel, or scripted shutdowns.",
+      "repo": "PAPOMADEIT/Keep-Engine-Running",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/vice-dial-radio-on-demand-track-selector/": {
+      "titulo": "Vice Dial – Radio & On-Demand Track Selector",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:12:55+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8553/gallery-870aa1c737ed3d7c3fac6ae606bd21ff/photo-e317bf65b407e90cece2760bea7f1f6e.webp",
+      "visto": "2026-12-30T17:12:55+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Vice Dial puts 25 radio lists in a keyboard-controlled panel with a Brazilian Portuguese interface. Browse 844 musical selections, including cue points inside mixes, plus 46 talk segments from The Wipe and WKTT.",
+      "repo": "RenanBucci/ViceDial",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/scooterfam/": {
+      "titulo": "ScooterFam",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:12:55+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7892/gallery-66ff480f89527d9f5adc8ad94250ac1f/photo-64b1190ed1186248bfa63afa445b5b13.webp",
+      "visto": "2026-12-30T17:12:55+00:00"
+    },
+    "https://gta6-mods.fr/es/the-word-is-yours-free-roam-overhaul/": {
+      "titulo": "The Word Is Yours (Free roam Overhaul)",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:13:05+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6042/gallery-24dd497a5cda6f4e8f890de16b21443a/photo-14bce865db7ab4c816061ae115bfa984.webp",
+      "visto": "2026-12-30T17:13:05+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "THE WORLD IS YOURS – FREE ROAM OVERHAULVersion 1.0.1 | Story mode | PC",
+      "repo": "boink821-ux/TheWorldIsYours",
+      "tag": "v1.0.1",
+      "motivo": "trae un cargador que choca con otros mods"
+    },
+    "https://gta6-mods.fr/es/grand-land-lord/": {
+      "titulo": "Grand Land Lord",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:13:40+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10400/gallery-a68ef5ac1f85633bbcc07ccb68ea3af9/photo-0adbcf0433d5bb492a196086f57ab439.webp",
+      "visto": "2026-12-30T17:13:40+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "repo": "pictoe/vice-living"
+    },
+    "https://gta6-mods.fr/es/better-preview/": {
+      "titulo": "Better Preview",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:13:40+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6154/gallery-e2f055b95c0e277a22e07af08ed93a1a/photo-96abaa156be6fd3e3e7ae097e917de85.webp",
+      "visto": "2026-12-30T17:13:40+00:00"
+    },
+    "https://gta6-mods.fr/es/firma-drug-dealer-gang-management-territory-wars/": {
+      "titulo": "FIRMA – Drug Dealer, Gang Management & Territory Wars",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:13:45+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9329/gallery-df60bf94da357a7c121c30948da0da21/photo-1c61b1b3dd6a8da32aa94d860317f899.webp",
+      "visto": "2026-12-30T17:13:45+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "FIRMA – Build Your Own Drug Empire in GTA 6",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/ramiel-from-evangelion-work-in-progress/": {
+      "titulo": "Ramiel From Evangelion (Work in progress)",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:13:48+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10286/gallery-33cd90406296c54a19c148eeb9e2e738/photo-8fdcff6fae8e09b18b21a5f88ba69ea3.webp",
+      "visto": "2026-12-30T17:13:48+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "This mod adds the 5th angel from Neon Genesis Evangelion to the map.He floats around and will attack the player when shot at.",
+      "repo": "Noihurt/Ramiel-GTA-6",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/keep-it-professional-criminal-profile-rebalance/": {
+      "titulo": "Keep It Professional – Criminal profile rebalance",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:13:56+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8426/gallery-4d016aad60a68f78e93543a748ff3a13/photo-9ce8181b29f004497800035fac13a669.webp",
+      "visto": "2026-12-30T17:13:56+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Sometimes you just want to play GTA like GTA.",
+      "repo": "crussong/keep-it-professional",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/virtualcockpit-version-1-0-0-hud-ecran-numerique-en-fpv-25-brands-cars-compatible/": {
+      "titulo": "VirtualCockpit++ Version 1.0.0 / HUD & Ecran Numérique en FPV / 25 BRANDS CARS COMPATIBLE",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:13:59+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4783/gallery-cf365cb4983d80c0d974ba29e13bc41b/photo-f000a99c359659a72c7c8ee340acf29c.webp",
+      "visto": "2026-12-30T17:13:59+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "🏎️ VIRTUALCOCKPIT++ by Jeffaz",
+      "repo": "jeffazmods/virtualcockpit-plus-sources",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/stable-relationship-slower-relationship-decay/": {
+      "titulo": "Stable Relationship – Slower relationship decay",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:14:02+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8426/gallery-013bc514ebae241de9a381f27b05a4c3/photo-37acdf2985cda09475cf325665ea830b.webp",
+      "visto": "2026-12-30T17:14:02+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "One evening on your own and they are already drifting apart?The game takes 5 points off Jason and Lucia’s relationship about every 6 game hours. That is roughly every 30 minutes of play, and Hot Together is gone before you know it.",
+      "repo": "crussong/stable-relationship",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/invasion-extraterrestre-chapitre-2-la-traque/": {
+      "titulo": "Invasion extraterrestre – Chapitre 2 : La Traque",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:14:15+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6033/gallery-a13eab6c72493866cb8ac6144e5ff672/photo-029d850985e599390f49073ff643cf02.webp",
+      "visto": "2026-12-30T17:14:15+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "C’est la suite de mon mod « Invasion extraterrestre ». La ville est tombée. Maintenant, ils descendent… et ils te cherchent.",
+      "repo": "zdix795-blip/invasion-extraterrestre",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/invasion-extraterrestre-chapitre-3-lenlevement/": {
+      "titulo": "Invasion extraterrestre – Chapitre 3 : L’Enlèvement",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:14:18+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6033/gallery-5f685aa62670df0738eefe4cd274bd48/photo-1e8f5f56f5d7c0f486943e6a5895b479.webp",
+      "visto": "2026-12-30T17:14:18+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "This is the sequel to “Alien Invasion” and “The Hunt”. Tonight, the mothership came for you. You wake up on their operating table… Now get out alive.",
+      "repo": "zdix795-blip/invasion-extraterrestre",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/melee-carry/": {
+      "titulo": "Melee Carry",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:14:21+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7917/gallery-bf5d3fb508c9fba91907b7dd7ae13f0e/photo-fcf6c3ad226d4973fb3bfbd8ebde5161.webp",
+      "visto": "2026-12-30T17:14:21+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "GTA VI makes you throw your machete, bat or hammer on the ground as soon as you put it away. Not anymore.",
+      "repo": "gangangdag-cloud/melee-carry",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/driveable-trains/": {
+      "titulo": "Driveable Trains",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:14:23+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1207/gallery-856fd0834a2742d29820837ff61366fc/photo-d6588f88a60d28283e8ee2b4e8c2cbe9.webp",
+      "visto": "2026-12-30T17:14:23+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Allows Players to Freely Drive the Grand Theft Auto VI Trains, such as Freight Trains, Passenger Trains, Metro, etc.",
+      "repo": "Aciseus/Driveable-Trains",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/zombix-plus/": {
+      "titulo": "Zombix Plus",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:14:26+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3689/gallery-02c70d4757e00ae66b6a48ea9fa84fba/photo-28a7065d7578ffc9fabbb64e7cfba76f.webp",
+      "visto": "2026-12-30T17:14:26+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Five bottles of Zombix and only part of your health back? Not anymore. Carry up to 20 bottles, and one Zombix heals you completely.",
+      "repo": "OfficerDoofyGTA/Zombix-Plus",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/deposit-anytime-atm-pending-top-ups/": {
+      "titulo": "Deposit Anytime (ATM Pending Top-Ups)",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:15:01+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10171/gallery-0a4bc547ddaf4e50338a7be44feb5dc5/photo-0ac75a4a77d79db57f3c7d04f178084f.webp",
+      "visto": "2026-12-30T17:15:01+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Ever had BuckMe tell you your account is full? Deposit Anytime fixes that",
+      "repo": "LuciaDX/DepositAnytime",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/auto-jacket-restore-ajr-2/": {
+      "titulo": "Armor Over Jacket (AOJ)",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:15:12+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8987/gallery-621aa213c5abc0d5f1ee90bf687ba885/photo-72a4ead677abd73f8781e6a66918876e.webp",
+      "visto": "2026-12-30T17:15:12+00:00"
+    },
+    "https://gta6-mods.fr/es/kiki-menu/": {
+      "titulo": "KIKI MENU",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:15:14+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6033/gallery-59b127286e24589c16adb2aeda4838ed/photo-bec582decc657b2389dc320457de91f0.webp",
+      "visto": "2026-12-30T17:15:14+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "The shared menu for all my GTA 6 mods. You need it to use them.",
+      "repo": "zdix795-blip/kiki-menu",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/happy-hour-time-control-phone-app/": {
+      "titulo": "Happy Hour – Time-Control Phone App",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:15:17+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8426/gallery-49d8f81b17ed9ad11aae91d1194d2faa/photo-99827b64d38a971f25fa8fc97d9e6f1d.webp",
+      "visto": "2026-12-30T17:15:17+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Happy HourTime, speed and weather, right on your phone.",
+      "repo": "crussong/happy-hour",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/four-wheel-motel-sleep-in-your-vehicle/": {
+      "titulo": "Four Wheel Motel – Sleep in your vehicle",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:15:25+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8426/gallery-57f59d75539d131833285e295d15453f/photo-142d5a644c5e6f4d7dcf1ea9ab3a094f.webp",
+      "visto": "2026-12-30T17:15:25+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Four Wheel MotelSleep in your vehicle, just like in your own bed.",
+      "repo": "crussong/four-wheel-motel",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/sellyourweapons/": {
+      "titulo": "SellYourWeapons",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:15:47+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6452/gallery-9a11d989ed045b3afc252be9f13c3bc6/photo-844565fdc3ea483e92f2acb1d8abb596.webp",
+      "visto": "2026-12-30T17:15:47+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "Sell the guns you find to Yasmani, Tyrone and Dunk.",
+      "repo": "sejobeciragic16-creator/SellYourWeapons_V1.2",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/turkish-gps-guide-automatic-setup/": {
+      "titulo": "Turkish GPS Guide",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:16:00+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9954/gallery-0dc1b87f901476f71d6b4361e10658c8/photo-0d937385f8dac5088bba98b35c6cfbed.webp",
+      "visto": "2026-12-30T17:16:00+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "=== TITLE ===Turkish Voice Navigation",
+      "motivo": "su página solo enlaza letilav0/vise (lo que necesita, no el mod)"
+    },
+    "https://gta6-mods.fr/es/invasion-extraterrestre/": {
+      "titulo": "Invasion extraterrestre",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:16:09+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6033/gallery-631a5224ed1c66e19f67635d8a60807c/photo-5e074df4b880cd6c23211e849f30dc6f.webp",
+      "visto": "2026-12-30T17:16:09+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "NEW REQUIREMENT: you must install my KIKI MENU mod to start the invasion. It is free, on this site, in “Other mods by kiki”.",
+      "repo": "zdix795-blip/invasion-extraterrestre",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/infinite-vehicle-control/": {
+      "titulo": "Infinite Vehicle Control",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:17:05+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9727/gallery-3fd8380c05aae8f12742b3b2b10fc25e/photo-990cc876ad1ea5ad0650dda89b26cf6c.webp",
+      "visto": "2026-12-30T17:17:05+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "INF_VEHCONTROLMade by Infinitedynamo",
+      "repo": "Infinitedynamo/Inf_Vehcontrol",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/viphoneapp/": {
+      "titulo": "VIPhoneApp – VISE",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:17:08+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9678/gallery-f0f98927d0797c61ab825c27066b3d1b/photo-d97263785f49e94cfcf7698a280b6a39.webp",
+      "visto": "2026-12-30T17:17:08+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "repo": "grosskeks/VIPhoneApp"
+    },
+    "https://gta6-mods.fr/es/leonida-skies-realistic-florida-weather-storms-and-puddles-1-0/": {
+      "titulo": "Leonida Skies – Realistic Florida weather, storms, and puddles 1.0.1",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:17:23+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7322/gallery-1c49777060d11bde1597d30adffacece/photo-bd585ae06d2a862127d6319a32e72196.webp",
+      "visto": "2026-12-30T17:17:23+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "EASY INSTALLNew to mods? Use PlugVice, our free GTA VI mod manager. Drag the ZIP in and it installs for you.",
+      "motivo": "su GitHub no existe"
+    },
+    "https://gta6-mods.fr/es/leonida-nights-golden-moon-pink-sky-empty-streets-and-blackout-1-0/": {
+      "titulo": "Leonida Nights – Golden moon, pink sky, empty streets, and blackout 1.0",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:17:25+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7322/gallery-4b112a2955e94dfce7e416e524884990/photo-e7013c44c2f4d4d8f7f7594d40306f57.webp",
+      "visto": "2026-12-30T17:17:25+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "EASY INSTALLNew to mods? Use PlugVice, our free GTA VI mod manager. Drag the ZIP in and it installs for you.",
+      "motivo": "su GitHub no existe"
+    },
+    "https://gta6-mods.fr/es/snake-serpent-viphoneapp/": {
+      "titulo": "Snake – VIPhoneApp – VISE",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:17:28+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9678/gallery-d2c8b0b25596e1022b7b3b6ba9c6eb33/photo-04040d8285c80be6d5b75eb38fa23b9b.webp",
+      "visto": "2026-12-30T17:17:28+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "repo": "grosskeks/Snake"
+    },
+    "https://gta6-mods.fr/es/flitz-ride-hailing-job-with-phone-app/": {
+      "titulo": "Flitz – Ride-Hailing Job with Phone App",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:17:30+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9709/gallery-58245fc0928533310de143953b5eac50/photo-f18bad03d48480654c0401f750727ffc.webp",
+      "visto": "2026-12-30T17:17:30+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "Flitz turns you into a ride-hailing driver. Everything runs through its own app on the in-game phone. The app, all messages and everything passengers say come in English and German. Flitz follows the game’s language. You can also pick one yourself in the app: Profile > Settings.",
+      "repo": "Spuckyy/flitz",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/inspired-ben-10-different-aliens/": {
+      "titulo": "Inspired Ben 10 different Aliens",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:18:17+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8921/gallery-ddbb7a5f43bd8be4a0832b33eafcd607/photo-ea04ac338a86a7b97e3d7e20d39b4581.webp",
+      "visto": "2026-12-30T17:18:17+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "An old alien device lets you turn into one of ten original aliens. Each has its own body, powers and sounds, and changes shape in its own way.",
+      "repo": "adam0307a/alien",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/vise-more-tiles/": {
+      "titulo": "Vise More Tiles",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:18:24+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9678/gallery-948b454c6aa85c18e086f1340a713bb3/photo-8b85b5b3f325e8e3c595c6b9285af2be.webp",
+      "visto": "2026-12-30T17:18:24+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "repo": "grosskeks/More-App-slots"
+    },
+    "https://gta6-mods.fr/es/autopilot-your-car-drives-itself/": {
+      "titulo": "Autopilot – Your Car Drives Itself",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:18:27+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9010/gallery-0156a525ce329d7087e3d78128666475/photo-ec8e4b10d837ecf1619f83b7d82ca068.webp",
+      "visto": "2026-12-30T17:18:27+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "Marca un punto en el mapa, actívalo y el auto maneja solo hasta ahí. Si aceleras o frenas, vuelves a tener el control.",
+      "repo": "matiasdelbulla/PilotoAutomatico",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/endless-beatdown/": {
+      "titulo": "Endless Beatdown",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:18:30+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6452/gallery-8d597c39dbf3c9685275178b6be8b8ba/photo-87d85584b3f845049538a0f3f843ecdb.webp",
+      "visto": "2026-12-30T17:18:30+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "Endless Beatdown takes the limits off melee fights in GTA VI.",
+      "repo": "sejobeciragic16-creator/EndlessBeatdown",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/pop-the-trunk/": {
+      "titulo": "Pop the Trunk",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:18:32+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5744/gallery-bfbac4b3b8e6997e8ccd6d4c3accc0cc/photo-a35e52c439196894c5b2cf1039d9f14f.webp",
+      "visto": "2026-12-30T17:18:32+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "repo": "NaveeleaL/VItamins"
+    },
+    "https://gta6-mods.fr/es/real-florida-gangs-atk-vs-6block/": {
+      "titulo": "Real Florida Gangs: ATK vs 6Block",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:18:50+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2913/gallery-57c83c7c6fc06a389db50b9ddd2fc39a/photo-9e4f0e5cbe19c25c8ffc561059b0ce7b.webp",
+      "visto": "2026-12-30T17:18:50+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "Real Florida Gangs: ATK vs 6Block transforms GTA VI’s Southside (PTT Youngin$) and La Perle / Stockyard (San4San) gangs into real Florida rival factions — ATK vs 6Block (KTA).",
+      "motivo": "su GitHub no existe"
+    },
+    "https://gta6-mods.fr/es/leonida-campfire/": {
+      "titulo": "Leonida Campfire",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:18:58+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9527/gallery-494a636d1dcab5974a63dfaf2036bb45/photo-d21e15dc23abcab37a59276a57cbc109.webp",
+      "visto": "2026-12-30T17:18:58+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "An immersive campfire mod for GTA VI single-player, featuring campfire placement, firewood props, particle effects, dynamic lighting, and automatic cleanup.",
+      "repo": "Wolgou/Leonida-Fire-Camp",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/carryall/": {
+      "titulo": "CarryAll",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:18:58+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9477/gallery-cef8dc31ae939763dcb77bd1adb1a9d7/photo-f456089d69a4f255034adc7483711e3d.webp",
+      "visto": "2026-12-30T17:18:58+00:00"
+    },
+    "https://gta6-mods.fr/es/street-trash-iii-trainer/": {
+      "titulo": "Street Trash III Trainer",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:19:16+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6949/gallery-c2c19a19278e06e23803a9f278d04112/photo-6b6148425caa94f3ff11ffc225b3b112.webp",
+      "visto": "2026-12-30T17:19:16+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "Got a trainer for your game? But what about a trainer for the game inside your game? 😎",
+      "repo": "jaxx1rr/jx_street_trash_godmode",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/better-wiper-blades/": {
+      "titulo": "Better Wiper Blades",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:19:18+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2951/gallery-15ae611a8733ed7028f497e041c33311/photo-fbed29479458b996c8f67db11c953625.webp",
+      "visto": "2026-12-30T17:19:18+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "**Every car drives like its wiper blades are ten years old. This fixes that.**",
+      "repo": "Shaets/BetterWiperBlades",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/better-car-selling/": {
+      "titulo": "Better car selling",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:19:21+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8099/gallery-5403418b21c7ba3679f9a4c15f4290a8/photo-7af79418e031777d695fdf288dbd5770.webp",
+      "visto": "2026-12-30T17:19:21+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "Sell stolen cars faster in GTA VI Story Mode.",
+      "repo": "p0nx77/better-car-selling",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/relative-speed-crumple-beta/": {
+      "titulo": "Relative Speed Crumple [Beta]",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:19:33+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2922/gallery-ca8efd480cde7bacf7c00a7d9708b17a/photo-8f139c89cc315b813ec081da42610cd2.webp",
+      "visto": "2026-12-30T17:19:33+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "RelativeSpeedCrumple (BETA)",
+      "repo": "Kainey/GTA6-Mods",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/jet-blast/": {
+      "titulo": "Jet Blast",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:19:36+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2922/gallery-37da05c4efadd41109b7755b4861261b/photo-27c2b8c3f830b66e0dd560c9a61d336d.webp",
+      "visto": "2026-12-30T17:19:36+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "repo": "Kainey/GTA6-Mods",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/roof-light-sync/": {
+      "titulo": "Roof Light Sync",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:19:38+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2922/gallery-5f86e0d481628d49b8361bdf93bbf0b0/photo-ca1eb553adef983f8177a71a8169c79d.webp",
+      "visto": "2026-12-30T17:19:38+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "repo": "Kainey/GTA6-Mods",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/native-remote-trunk/": {
+      "titulo": "Native Remote Trunk",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:19:41+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9361/gallery-1740b8c71a255e9b0a71a7baee350b10/photo-606e6dc962e507bd5ecc2d1784064253.webp",
+      "visto": "2026-12-30T17:19:41+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "Press O to open or close the trunk of your current or last-driven vehicle. On foot, supported cars use the original in-game key-fob gesture before the trunk moves, without forcing a full-body animation. In the driver seat, the trunk is operated directly. On foot, stay within 12 meters of your last-driven stationary vehicle. Cars without the native key feature use a direct fallback.",
+      "repo": "demenorx-commits/native-remote-trunk",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/coil-fsd-full-self-driving-vise/": {
+      "titulo": "Coil FSD — Full Self-Driving (VISE)",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:19:53+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9223/gallery-ffc9a191f0ae06e64cb991f70e9ba144/photo-a41c0c2fc4e4f64b30d3e10b48b7d191.webp",
+      "visto": "2026-12-30T17:19:53+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "repo": "sephirods/coil-fsd"
+    },
+    "https://gta6-mods.fr/es/build-you-own-mission/": {
+      "titulo": "Build You Own Mission",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:20:38+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8189/gallery-beec91d4aae0ee67d661151d305023d4/photo-6996c4463a064aa0948c92c9c3a91d4d.webp",
+      "visto": "2026-12-30T17:20:38+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "repo": "ACDevkit/Kerosene"
+    },
+    "https://gta6-mods.fr/es/viceppp-pee-poop-puke/": {
+      "titulo": "VICEPPP Pee Poop Puke !",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:20:48+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-887/gallery-726b2b207d4e87f0d114c18ee807c6dc/photo-cf9f8eb2408e24a502c228569704da35.webp",
+      "visto": "2026-12-30T17:20:48+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "VICEPPP Pee Poop Puke ! V1",
+      "motivo": "su página solo enlaza letilav0/vise (lo que necesita, no el mod)"
+    },
+    "https://gta6-mods.fr/es/vicex-story-mode-trainer-and-mod-menu-438-options/": {
+      "titulo": "ViceX: story mode trainer and mod menu, 438 options",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:21:34+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8952/gallery-84b3d5cf1cf8c1c5d52953f67513dc58/photo-0c9bcead9ded2a4da9fee96c998ec0f4.webp",
+      "visto": "2026-12-30T17:21:34+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "repo": "DracoZs/ViceX"
+    },
+    "https://gta6-mods.fr/es/auto-jacket-restore-ajr/": {
+      "titulo": "Auto Jacket Restore (AJR)",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:21:34+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8987/gallery-4e9e8b2723747ded1c0bcebbe1226017/photo-abad2c9836a37898710b3d7c8dd9b65d.webp",
+      "visto": "2026-12-30T17:21:34+00:00"
+    },
+    "https://gta6-mods.fr/es/street-pharmacy/": {
+      "titulo": "Street Pharmacy",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:21:37+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8972/gallery-11d94ab9cb786d1abb838d0d39403114/photo-d328a697e03b95f9c5ddd2f31e455582.webp",
+      "visto": "2026-12-30T17:21:37+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "STREET PHARMACY 1.6.0by nxtgenoutlawA mod for GTA VI on PC. Story mode only.",
+      "repo": "NxtGenOutlaw/Street-Pharmacy",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/pennywise-clowns-and-giant-spider/": {
+      "titulo": "Pennywise, Clowns and Giant Spider",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:21:45+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8921/gallery-e8ba3fd75cedbed5be79a6e6cff48d32/photo-172ac98b3efe9ba719228f1817bbd5d8.webp",
+      "visto": "2026-12-30T17:21:45+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "Turn into Pennywise, two original horror clowns (Zifir and Kasvet) or a giant spider.",
+      "repo": "adam0307a/pennywise",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/cops-control-overhaul/": {
+      "titulo": "Cops Control Overhaul",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:21:48+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8931/gallery-dac1d73c9551d107122560a5c93b7693/photo-ac7d37155b94a8171c64883a8127229a.webp",
+      "visto": "2026-12-30T17:21:48+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "Cops Control Overhaul (CCO) is a complete overhaul of police traffic stops, random stops, and contraband searches for Grand Theft Auto VI (build 1.0.2.1 / VISE).",
+      "repo": "lehenanfsteven-byte/cops-control-overhaul",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/bike-trunk-outfit/": {
+      "titulo": "Bike Outfit Trunk",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:22:23+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7713/gallery-2ea3e2f11521cc8a05c571a664d842d9/photo-665a05de8dafc029e7465426b238dcc2.webp",
+      "visto": "2026-12-30T17:22:23+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "Change outfits at your motorcycle’s trunk, just like you do with a car.",
+      "repo": "Tainkan/BikeTrunkOutfits",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/lights-out/": {
+      "titulo": "Lights Out",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:22:35+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7942/gallery-b072fda3e122ed05f4138214ce9984fa/photo-6422f9753db9ad9fd352d21c9f695002.webp",
+      "visto": "2026-12-30T17:22:35+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "Real night vision goggles you can buy, wear and turn on.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/stop-shooting-g-d-i/": {
+      "titulo": "Stop shooting G.D.I!",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:22:45+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8837/gallery-724c206b51c7307b5b04413937d4b1d8/photo-00e4323a7d0cbbf04ad6b87b5b6bbaaf.webp",
+      "visto": "2026-12-30T17:22:45+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "Tired of your companion shooting the cop when you want a clean exit?Tired of them adding you more wanted level when you just wanted to evade without casualty?Well, you can finally rest, the companion mod got you.Press Dpad Right to access characters options, then:– R3 is for Pacifist mode. Your companion will no longer shoot or attack enemies.-L3 is for wait mod. your companion will no longer follow you.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/havenautosalon/": {
+      "titulo": "HavenAutoSalon – Custom Car Dealerships",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:22:55+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8789/gallery-85952fc950a8c00da11f7d1c62204002/photo-29d8d6b12da5fe0a5e93e16e33f27007.webp",
+      "visto": "2026-12-30T17:22:55+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "Haven Autosalon adds its own car dealerships and used car lots to GTA VI story mode. Buy displayed cars, motorcycles, and ATVs directly in the game world and pay from your BuckMe account. Through the F8 menu, create dealerships, define their territories, and set prices and discounts. The mod also offers map icons, swapping dealership license plates, unparking purchased vehicles, and Czech and English interfaces.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/no-mans-sea-no-map-limit/": {
+      "titulo": "No Man’s Sea – No Map Limit",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:23:00+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8763/gallery-0a50cc1b0f9023195192aa8eeb897da6/photo-9d8538a9670395556af537d5131d6b16.webp",
+      "visto": "2026-12-30T17:23:00+00:00"
+    },
+    "https://gta6-mods.fr/es/powells-construction-and-lumber/": {
+      "titulo": "Powell’s Construction and Lumber",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:23:12+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8074/gallery-f9a38aa16f102982eed571be956ef3af/photo-31b422fba8e39375e56118bffb6ee0e2.webp",
+      "visto": "2026-12-30T17:23:12+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "POWELL’S CONSTRUCTION & LUMBER",
+      "repo": "nds58kzzyw-crypto/powells-construction",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/darkfog-spoiler-free-map-fog/": {
+      "titulo": "DarkFog: Spoiler-Free Map Fog",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:23:30+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7139/gallery-bf25912104dfbe1d2aa5030ce60648a9/photo-3637347c5c57dff0e8254ea51a81542f.webp",
+      "visto": "2026-12-30T17:23:30+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "Darkens the fog of war on the pause map. Uses a fully-automated ReShade shader plus a small VISE .asi plugin that switches between the day and night map profile at the in-game sunrise and sunset times (seasonal time change accounted).",
+      "motivo": "trae ReShade: hay que bajarlo desde la web"
+    },
+    "https://gta6-mods.fr/es/no-police-scanner-remove-the-polices-radio/": {
+      "titulo": "No Police Scanner – Remove the police’s radio",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:23:33+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6395/gallery-26d3532c0f4037a7ec743f6ef4758bd2/photo-8e0a676a01c1e2a080714aa3d38f67e8.webp",
+      "visto": "2026-12-30T17:23:33+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "Removes the police’s radio, because why the fuck do you hear it in the first place?!",
+      "repo": "Kepyyy/No-Police-Scanner",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/eatme/": {
+      "titulo": "EatMe",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:23:33+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5444/gallery-b3c1a4e7f64d16f4f4123d4b6020e977/photo-e626b43f013c23c0dbf4feacebafb309.webp",
+      "visto": "2026-12-30T17:23:33+00:00"
+    },
+    "https://gta6-mods.fr/es/afterdeath/": {
+      "titulo": "Afterdeath",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:23:38+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8630/gallery-4e6a38fea749409a10062338d858460f/photo-2a875467b6c5a97436525390d998577e.webp",
+      "visto": "2026-12-30T17:23:38+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "Afterdeath + manual respawn",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/hold-start-for-map-rdr2-like/": {
+      "titulo": "Hold Start to open Map (RDR2-Like)",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:23:43+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2151/gallery-853ebf0fb0359fc7ce0c61dc86d96c0c/photo-af3b8462f00081bc650623b472bc18c6.webp",
+      "visto": "2026-12-30T17:23:43+00:00",
+      "publicado": "2026-12-26T12:00:00Z",
+      "desc": "For controller users who use Back / Touchpad to change character view.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/yacht-life-a-floating-home-for-jason-and-lucia/": {
+      "titulo": "Yacht Life — A Floating Home for Jason and Lucia",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:24:25+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5681/gallery-7ceed9900a9c283a9bb1d772f2b33755/photo-51d1b98ad4c37b45bdca82cb1b8de8ab.webp",
+      "visto": "2026-12-30T17:24:25+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Do you have a favorite spot off the coast of Vice City to watch the sun set? Now you can live there.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/campfire-tents-lucia-sleeping-outdoors/": {
+      "titulo": "Campfire – Tents, Lucia & Sleeping Outdoors",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:24:30+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7917/gallery-f72323c9553138a1a86f4225f0c5f2dd/photo-9b1d7e7c92d56df1051c8be30708e3e6.webp",
+      "visto": "2026-12-30T17:24:30+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Place a campfire wherever you want, pitch the tent, bring Lucia over, and sleep until morning.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/gps-road-lines/": {
+      "titulo": "GPS On-screen Road Lines",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:24:48+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8484/gallery-d98e2eaa2b265d91d661bc922e6b6917/photo-fd918ff9c0b544638a272ec0c34c84b8.webp",
+      "visto": "2026-12-30T17:24:48+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Looking at the minimap for directions is beyond Distracting…no more!",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/realistic-traffic-pedestrian-density/": {
+      "titulo": "Realistic Traffic & Pedestrian Density",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:24:51+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2034/gallery-d0dd69e17aaef52975c73abae2c26378/photo-5d5d1ec7f4d4bd59302ad066c988cbdb.webp",
+      "visto": "2026-12-30T17:24:51+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Leonida now has rush hours, quiet nights and busy beach weekends. This mod changes how many cars, people and boats are around you by time of day, day of the week, weather and area. It only ever lowers the game’s normal density and never raises it. Late at night it gets quiet, but never empty.",
+      "repo": "fbritoferreira/gta6",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/gang-wars-turf-wars-ranks-crew-gang-phone-beta/": {
+      "titulo": "Gang Wars – Turf Wars, Ranks, Crew & Gang Phone (Beta)",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:24:56+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8469/gallery-a3bbe37a55eb4b88a83bb82112af976e/photo-9525b7dc22ef4ff28a7fa76d7aef9c04.webp",
+      "visto": "2026-12-30T17:24:56+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Rival gangs hit your turf, and you and your crew hold it.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/diego-menu-slow-time-for-gta-6/": {
+      "titulo": "Diego Menu / Slow TIme For GTA 6",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:25:01+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5506/gallery-75f1447b5791529df44f63c61e846b0e/photo-bda85582ff71b215924d363d15359684.webp",
+      "visto": "2026-12-30T17:25:01+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "FEATURES– Slow motion: the world runs up to 100 times slower, but your character keeps their speed– Electric shock: lightning bolts shoot from your hands and knock down nearby NPCs– Carry an NPC: put them on your shoulders, run with them, then put them down or throw them– Color: 10 preset colors or your own, for the trail and lightning– Money: add cash or money on BuckMe (within its limit)– Running on water, adjustable speed and hits that send everything flying– Adjustable menu: size and position– Xbox, PS4 and PS5 controllers supported",
+      "motivo": "su página solo enlaza letilav0/vise (lo que necesita, no el mod)"
+    },
+    "https://gta6-mods.fr/es/sit-anywhere-sofas-chairs-benches-walls/": {
+      "titulo": "Sit Anywhere – Sofas, Chairs, Benches, Walls",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:25:06+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7917/gallery-55305347b02628db587a1b106e763152/photo-f70b38739e424d457818526cda202230.webp",
+      "visto": "2026-12-30T17:25:06+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Sit almost anywhere: sofas, chairs, benches, stools, low walls. And if there’s nothing, on the ground.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/instant-delivery-from-your-phone-to-your-door/": {
+      "titulo": "Instant Delivery – From Your Phone to Your Door",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:25:09+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6922/gallery-5c92d745ac68e9efa33ea8c4346cd910/photo-22ed1f6716ae7a25b827f8a14cab4719.webp",
+      "visto": "2026-12-30T17:25:09+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Una aplicación de reparto funcional en tu teléfono dentro del juego. Pide comida, bebidas, herramientas o muebles, paga con el dinero del juego y observa cómo el repartidor llega hasta ti.",
+      "repo": "PISTOLKKK/INSTANT-DELIVERY",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/rec-film-with-your-phone/": {
+      "titulo": "REC – Film With Your Phone",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:25:14+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7917/gallery-e3cf90c4f9aea9de258568684e9fa5c0/photo-5714772d35bec5b8b58f65a87b5ef13a.webp",
+      "visto": "2026-12-30T17:25:14+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "The GTA VI phone can only take photos. Now it records video.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/dress-to-kill-steal-npc-outfits/": {
+      "titulo": "Dress to Kill – Steal NPC Outfits",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:25:35+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7917/gallery-e2bd89b17d9b4968a0d1ca8f1d1f31db/photo-bb3b45d3c9c7c70f5450305bd0d44885.webp",
+      "visto": "2026-12-30T17:25:35+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Knock someone out (or worse), approach them and hold a button: you kneel down, search the body and leave with all their clothes. They end up in their underwear.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/engine-n-drivetrain-swaps/": {
+      "titulo": "Engine n’ Drivetrain Swaps",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:25:35+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7231/gallery-652094bc0fc95f22044d003ea7403e7a/photo-f978739cbb7cfb42a0ba0cac5f5b43b2.webp",
+      "visto": "2026-12-30T17:25:35+00:00"
+    },
+    "https://gta6-mods.fr/es/better-shopping/": {
+      "titulo": "Better Shopping",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:25:35+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6154/gallery-348b5f01d28ceb005808456380a95cde/photo-705211fca94e907a838bbe6d4dc169be.webp",
+      "visto": "2026-12-30T17:25:35+00:00"
+    },
+    "https://gta6-mods.fr/es/poseidon-menu/": {
+      "titulo": "POSEIDON MENU",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:25:38+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6100/gallery-3d9da1eba0677641fb34ee55b06da2d0/photo-a0985d3fa7488632f915b3f29111eef0.webp",
+      "visto": "2026-12-30T17:25:38+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "POSEIDON is a single-player story mode trainer with its own on-screen menu: your character, weapons, vehicles, teleport and the world in one place. Keyboard and Xbox gamepad, 5 languages.",
+      "repo": "egorich81O/Poseidon",
+      "tag": "v1.1.1",
+      "motivo": "trae un cargador que choca con otros mods"
+    },
+    "https://gta6-mods.fr/es/perfect-heist/": {
+      "titulo": "Perfect Heist (multi-language)",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:25:41+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8146/gallery-bf377424cc643eac2eeecdf22e0018bf/photo-b538af62973eadf14f46395a01c34a19.webp",
+      "visto": "2026-12-30T17:25:41+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "🎬 THE TRAILER: https://youtu.be/7gMhE4QOIRYWhat if a bank could be robbed without a sound, without a witness and without a single star?Perfect Heist turns the 8 banks of Leonida into real heists: hack the alarm, fool the laser sensors, drill the vault and disappear. A single mistake can turn everything upside down.",
+      "repo": "RaptorLegend-gta/Perfect-Heist",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/shrike-911-emergency-response/": {
+      "titulo": "Shrike — 911 Emergency Response",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:25:49+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8157/gallery-feda7922e6b17aa55acf25980253fbc5/photo-b2a5d27127f4b3f8ac82e6bad7810ab9.webp",
+      "visto": "2026-12-30T17:25:49+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "repo": "chencu5958/Shrike"
+    },
+    "https://gta6-mods.fr/es/wheelie-mod-vise/": {
+      "titulo": "Wheelie Mod (VISE) 0.5.0",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:25:52+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8139/gallery-b475b96134fdaf6cbb032a090e5e9b35/photo-75477f1f1c4dbed04cecefaddc4fdebe.webp",
+      "visto": "2026-12-30T17:25:52+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Now you can pull and hold realistic wheelies in muscle cars — on Keyboard, PlayStation DualSense, or Xbox controllers!",
+      "repo": "ziggra4-ops/gta6-vise-wheelie",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/black-eagle-deliveries/": {
+      "titulo": "Black Eagle Deliveries",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:25:57+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8074/gallery-22b355c3e9725aaf7afa158147bf846b/photo-a6f81b9ce03e02a6459a36370df5a8f6.webp",
+      "visto": "2026-12-30T17:25:57+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "It started with a shooting range.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/vicetime-realtime-clock/": {
+      "titulo": "ViceTime – RealTime Clock",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:26:07+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8083/gallery-2a06553c4fa696818301ac475918344f/photo-9ce7ac176e102be5f5c97c7ece2e433e.webp",
+      "visto": "2026-12-30T17:26:07+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "ViceTime syncs the in-game clock with real time. Choose between your Windows clock, German local time and Miami time, and the day-night cycle follows automatically.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/junction-fix/": {
+      "titulo": "Junction Fix",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:26:10+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2901/gallery-e45f8c2b9b3f5691c4f627d12275a9d4/photo-0fc626a393e2e0e6295b11507f4c038a.webp",
+      "visto": "2026-12-30T17:26:10+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "The traffic lights at Thompson Ave and D St in Vice Beach can get stuck, bringing traffic to a standstill. This mod resets the lights’ internal countdown timers when they get stuck so traffic can flow again.",
+      "repo": "dydrmr/junction-fix",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/grapple-hook-just-cause-why-not/": {
+      "titulo": "Grapple hook: Just Cause Why Not",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:26:30+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3994/gallery-713c8b1dde564a736e656620e5f6b143/photo-2e3ffc823d9c8ddd29b8c4209ae23133.webp",
+      "visto": "2026-12-30T17:26:30+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "⚡ Why you should try200 m Chain Grapple — Hold R (Melee) + tap Space (Jump) to zip between buildings, cars, and water launches without touching the ground.Smart Parkour & Auto-Mantle — Automatically pulls you into GTA VI’s native climb (0.5 m from buildings) or scans a 3 m 360° sphere (walls, ledges, vehicles) on Jump. Zero teleporting.2-Point Slingshot Tethers (up to 3) — Tie cars to cars, poles, or peds (50 m range). Smooth ramp-up -> peak-speed slingshot snap -> real RAGE9 physics momentum.Solid 3D Car Targeting — Uses live 3D OBB vehicle bounds so your aim never pierces through windows or doors onto the road.Car Roof Surfing & Wall Swing — Walk on moving roofs or swing across walls while keeping full aim/shoot control.100% Client-Only — Uses native GTA VI animations + VISE FK pose bridge. No external asset packs required.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/running-on-fumes/": {
+      "titulo": "Running on Fumes",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:26:32+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5744/gallery-8e846f87ead15e3848317e4ee82edbac/photo-322e579aa7a34a8e69a5dbca7904ea1f.webp",
+      "visto": "2026-12-30T17:26:32+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "repo": "NaveeleaL/VItamins"
+    },
+    "https://gta6-mods.fr/es/brian-still-buys/": {
+      "titulo": "Brian Still Buys",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:26:37+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7942/gallery-d3368a6eaa89d85716d8c95e2e5af7c8/photo-3bf2e6818855f5490578a7f2e3154957.webp",
+      "visto": "2026-12-30T17:26:37+00:00",
+      "publicado": "2026-12-25T12:00:00Z",
+      "desc": "Brian’s Lockup takes stash bags again.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/hotshot-trucking-simulator/": {
+      "titulo": "Hotshot Trucking Simulator UPDATED",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:26:42+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6379/gallery-ae566b8217f4247d0fc033bd71be2a63/photo-0e4f2b5edf48fbd558dbb7d43d71bcb3.jpg",
+      "visto": "2026-12-30T17:26:42+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "desc": "Check version list for LARP",
+      "motivo": "su página solo enlaza letilav0/vise (lo que necesita, no el mod)"
+    },
+    "https://gta6-mods.fr/es/nosee-ink-tattoo-studios-2393-tattoos/": {
+      "titulo": "Nosee Ink – Tattoo Studios (2,393 Tattoos)",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:26:45+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3238/gallery-b59a3792cbce0a95c5e96056060a74a8/photo-54fd18d827f703a0966ceb425c343aca.webp",
+      "visto": "2026-12-30T17:26:45+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "repo": "NoseeMods/nosee-ink"
+    },
+    "https://gta6-mods.fr/es/sunsetx-premium-gta-6-mod-menu/": {
+      "titulo": "SunsetX – Premium GTA 6 Mod Menu",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:26:49+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7916/gallery-fe78e0ebd8ae828ede40695d3ff6aa8c/photo-ae125176e0cec4d7d6efd1a81b9e67dc.webp",
+      "visto": "2026-12-30T17:26:49+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "desc": "SUNSETX – Ultimate GTA 6 Mod Menu",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/homestead-garage-add-on-functional-vehicle-storage/": {
+      "titulo": "Functional Garage – Homestead Addon",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:27:35+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7017/gallery-eeca378599a5e83d9a3e025ddbac769f/photo-f11b2dabe772739c3294664ea05b6a92.webp",
+      "visto": "2026-12-30T17:27:35+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "desc": "This mod no longer seems to be needed as of Homestead 0.5.0. Feel free to use it anyway, or stick with an older version of Homestead.",
+      "motivo": "su GitHub no existe"
+    },
+    "https://gta6-mods.fr/es/viceeditor/": {
+      "titulo": "ViceEditor",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:27:35+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7892/gallery-c33d5456cfe190de05710da741e05771/photo-f44a3af89bfd6c3f3bb394f81c96f2a3.webp",
+      "visto": "2026-12-30T17:27:35+00:00"
+    },
+    "https://gta6-mods.fr/es/car-dashboard-realistic-gauges-for-every-car-type/": {
+      "titulo": "Car Dashboard – Realistic Gauges for Every Car Type",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:27:44+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7687/gallery-0c3f8e33d7581f7a0fbd627868746f0b/photo-5fcf7e4803af619374ce67e00d19d5bd.webp",
+      "visto": "2026-12-30T17:27:44+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "desc": "Instrument panel for GTA VI cars. Each type of vehicle has its own dashboard, which shows up by itself when you get in. First version, still in testing. In-game messages are in Portuguese.",
+      "motivo": "su página solo enlaza letilav0/vise (lo que necesita, no el mod)"
+    },
+    "https://gta6-mods.fr/es/tee-time-jason-vs-lucia-golf/": {
+      "titulo": "Tee Time — Jason vs. Lucia Golf",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:27:49+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5681/gallery-1f7697190ae4f6c5fc615a102bb472e9/photo-45ac5e4938f7f0c996e73a53f1ab6bbf.webp",
+      "visto": "2026-12-30T17:27:49+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "desc": "Lucia only has a short putt left to sink. You are still in the bunker. Who will win this hole?",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/increased-stash-bag/": {
+      "titulo": "Increased Stash Bag",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:28:32+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7557/gallery-7d223c7afc8d3a48dd8d7b4f0b5dc071/photo-9feb501dfa013358bf476213c05e3de9.webp",
+      "visto": "2026-12-30T17:28:32+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "repo": "Peron4TheWin/IncreasedStashBagSize"
+    },
+    "https://gta6-mods.fr/es/hitman/": {
+      "titulo": "Hitman",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:28:37+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2788/gallery-f552cdbab2400231403fdceb1da7637f/photo-4fc7d45f65cecff9f57070a5a86d8449.webp",
+      "visto": "2026-12-30T17:28:37+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "desc": "Short description:Take contract hits from your phone. Tap the Hits tile and the job arrives as real texts in Messages from Unknown — the client’s wording, then a short written description of your target — a GPS route is set to his search area, and when the hit is done the payout lands in your bank as an Unknown transaction. The texts live in a thread of their own that holds nothing but your contracts. No app screens, no overhead diamond, no pinpoint marker: read the description, work the zone, find your man.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/biggerwallet/": {
+      "titulo": "BiggerWallet",
+      "estado": "ya estaba",
+      "mirado": "2026-12-30T17:28:37+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7774/gallery-d654464c2f5c641217e1bd35b3df36ee/photo-166c1a996dde515a079c90550e47f13e.webp",
+      "visto": "2026-12-30T17:28:37+00:00"
+    },
+    "https://gta6-mods.fr/es/sleeping-around-rv-camper/": {
+      "titulo": "Sleeping Around – RV Camper",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:29:46+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-8c992e7c54425f11f04a7a3785705101/photo-be7ec7410a3b59ac04b71b77025014ea.webp",
+      "visto": "2026-12-30T17:29:46+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "desc": "Version 0.9.2: Store stash bags in the Moocher and Trotter at the game’s Storage prompt, up to 10 bags per camper. Loadout now appears only in registered campers.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/gamedevice-windows/": {
+      "titulo": "GameDeVIce (Windows)",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:29:55+00:00",
+      "categoria": "Scripts",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1893/gallery-87a29a88d4ac658b8d52108c10e0f72e/photo-15b1608d8985aeea11537b9f6364164a.webp",
+      "visto": "2026-12-30T17:29:55+00:00",
+      "publicado": "2026-12-24T12:00:00Z",
+      "desc": "Open Game Boy Color on iFruit to pull out a playable 3D handheld, or open Digamma to play directly on the phone. Both apps come in one Windows installer and share your games and progress within the same launcher.",
+      "repo": "StrawberryEggRoll/Game-DeVIce",
+      "tag": "v0.6.3",
+      "motivo": "no trae ningún .asi, .dll ni script"
+    },
+    "https://gta6-mods.fr/es/vi-re-grade-no-reshade-color-grading/": {
+      "titulo": "VI Re-Grade – No Reshade Color Grading",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:30:41+00:00",
+      "categoria": "Gráficos",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5127/gallery-2cd1e111bbcc674660a053befc2cf895/photo-b66162163361d355d6903c7f8ec62681.webp",
+      "visto": "2026-12-30T17:30:41+00:00",
+      "publicado": "2026-12-27T12:00:00Z",
+      "desc": "Five colour looks for GTA VI story mode, switched in game with one key. No ReShade, no DLLs, no game file edits.By OxidMods.",
+      "motivo": "trae ReShade: hay que bajarlo desde la web"
+    },
+    "https://gta6-mods.fr/es/trunk-anywhere/": {
+      "titulo": "Trunk Anywhere",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:35:38+00:00",
+      "categoria": "Varios",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8099/gallery-0e0db781029040fd18cf9ac1bb210fb2/photo-0aefeea464b19945406ebebe88af3f4a.webp",
+      "visto": "2026-12-30T17:35:38+00:00",
+      "publicado": "2026-12-30T12:00:00Z",
+      "desc": "Left your rifle in the car three blocks back? Hold Tab on foot to open your car’s loadout wheel. Pick your gear, release Tab, and keep moving.",
+      "repo": "p0nx77/trunk-anywhere",
+      "motivo": "sin release descargable"
+    },
+    "https://gta6-mods.fr/es/boot-screen/": {
+      "titulo": "Boot Screen",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:35:49+00:00",
+      "categoria": "Varios",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10562/gallery-6f1063e32a2eaad729b921fee476e5ad/photo-f3ee71c5a673b32d2c2636ec3ec70789.webp",
+      "visto": "2026-12-30T17:35:49+00:00",
+      "publicado": "2026-12-29T12:00:00Z",
+      "desc": "A boot image for larp-more-better (LMB) – covers the shader compile/load behind the title’s boot screen, then gets the player into the game and fades away – shipped as a native mods\\ DLL.",
+      "motivo": "sin GitHub"
+    },
+    "https://gta6-mods.fr/es/photo-studio/": {
+      "titulo": "Photo Studio+",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:35:52+00:00",
+      "categoria": "Varios",
+      "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10544/gallery-ff01cec8c6549092e1e53e213b24477c/photo-5f5e3d370aed7e36dcdf12512d1ea466.webp",
+      "visto": "2026-12-30T17:35:52+00:00",
+      "publicado": "2026-12-28T12:00:00Z",
+      "desc": "A free camera for Rockstar’s photo mode. Fly anywhere, shoot anything, save your settings.",
+      "motivo": "su GitHub no existe"
+    },
+    "https://portwatch-vi.xyz/mods/#maskel": {
+      "titulo": "maskel",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:40:09+00:00",
+      "categoria": "Scripts",
+      "foto": "https://avatars.githubusercontent.com/u/43516780?v=4",
+      "visto": "2026-12-30T17:40:09+00:00",
+      "desc": "Exhaust crackles, bangs, a DSG brap and flames, made with the game's own exhaust sounds.",
+      "repo": "M45k3L/pops-and-bangs",
+      "tag": "v0.12.2",
+      "motivo": "no trae ningún .asi, .dll ni script",
+      "pwCat": "Diversión",
+      "listado": "2026-12-30T16:14:53.430Z"
+    },
+    "https://portwatch-vi.xyz/mods/#refuel-mod": {
+      "titulo": "Refuel Mod",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:40:40+00:00",
+      "categoria": "Scripts",
+      "foto": "https://raw.githubusercontent.com/robin00795/gta6-refuel-mod/main/docs/banner.jpg",
+      "visto": "2026-12-30T17:40:40+00:00",
+      "desc": "Take the nozzle at a gas pump, pull the hose, open the fuel flap and fill up your car.",
+      "repo": "robin00795/gta6-refuel-mod",
+      "tag": "v1.8.0",
+      "motivo": "trae archivos de datos del juego",
+      "pwCat": "Diversión",
+      "listado": "2026-12-30T00:59:54.890Z"
+    },
+    "https://portwatch-vi.xyz/mods/#viui-customizable-pc-keyboard-ui-luau-fr": {
+      "titulo": "VIUI — Customizable PC + Keyboard UI & Luau Framework",
+      "estado": "no se puede",
+      "mirado": "2026-12-30T17:41:52+00:00",
+      "categoria": "Herramientas",
+      "foto": "https://raw.githubusercontent.com/mraerozz/viui/main/docs/screenshots/stock_f8_editor.jpg",
+      "visto": "2026-12-30T17:41:52+00:00",
+      "desc": "Customize all UI elements in-game and with Luau. Built from the ground up for PC + Keyboard.",
+      "repo": "mraerozz/viui",
+      "motivo": "sin release descargable",
+      "pwCat": "Hooks",
+      "listado": "2026-12-29T16:45:24.011Z"
     }
   },
-  "mirado": "2026-12-28T20:42:23+00:00"
+  "mirado": "2026-12-30T17:44:20+00:00"
 }
