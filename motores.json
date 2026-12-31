@@ -418,10 +418,10 @@
    "descripcion": "Solo versiones larp. F5: menú (coches, ropa, teletransporte...). F11: noclip. Fin: observador fantasma. Lleva ViceHook (lo usan otros mods). No puede ir a la vez que VISE.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.15.5-alpha/Kerosene-0.15.5-alpha-larp.zip",
-   "sha": "d8c1159554286f4cb423ab3f9dc8732b1d1e8a0ceef175598af71cc74eb6534f",
-   "tam": 13324806,
-   "fecha": "2026-12-30T12:16:28+00:00",
+   "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.15.6-alpha/Kerosene-0.15.6-alpha-larp.zip",
+   "sha": "d5939128c350caaef0a663e2f0640976e5e2b472497ea755ed08a469c24d61b0",
+   "tam": 13336416,
+   "fecha": "2026-12-31T01:19:50+00:00",
    "ini": [
     {
      "archivo": "../mods/Kerosene/settings.ini",
@@ -432,7 +432,7 @@
    ],
    "fuenteId": "1482713329",
    "fuenteZip": "^Kerosene-.*-larp\\.zip$",
-   "fuenteVersion": "v0.15.5-alpha",
+   "fuenteVersion": "v0.15.6-alpha",
    "categoria": "Menús",
    "choca": [
     "vise"
@@ -1049,13 +1049,13 @@
    "descripcion": "Solo versiones larp. El GPS hace rutas con sentido (sin vueltas raras) y puedes acercar o alejar el minimapa. Inicio: abre su menú (flechas e Intro para elegir); se guarda solo en x3gps.ini.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.4.0/x3GPS-v0.4.0.zip",
-   "sha": "2a2ebcdefdaeb8c54829d0443dd2f50da02dbcfa996c72c4f758b77918eddb18",
-   "tam": 163200,
-   "fecha": "2026-12-27T06:33:32+00:00",
+   "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.5.0/x3GPS-v0.5.0.zip",
+   "sha": "5fd49c39c867cfe17874facb2547da0e5f1024e039d9ca0e8893714b6c27b835",
+   "tam": 2880574,
+   "fecha": "2026-12-31T01:19:55+00:00",
    "fuenteId": "1489263724",
    "fuenteZip": "^x3GPS-.*\\.zip$",
-   "fuenteVersion": "v0.4.0",
+   "fuenteVersion": "v0.5.0",
    "categoria": "Scripts",
    "mapa": [
     [
@@ -1177,13 +1177,13 @@
    "descripcion": "Solo versiones larp. Modo zombis por oleadas con armas, caja misteriosa y puntos. Cómo se usa: carga tu partida, pulsa F4, elige «Start zombie mode» y una zona. Flechas para moverte por el menú. Abrir el menú pausa a los zombis. Necesita Kerosene (se activa solo, trae ViceHook). F4 lo usa también VISE: no los tengas a la vez.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v2.5.0/LeonidaUndead-v2.5.0.zip",
-   "sha": "3e91fa52c66445a262f62bfa7307316036a5766b0e2b899f89535d4c462c1a76",
-   "tam": 499682333,
-   "fecha": "2026-12-30T17:44:17+00:00",
+   "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v2.6.0/LeonidaUndead-v2.6.0.zip",
+   "sha": "ccdbdb1b86b86f9a97dbbe7d68a81731a8309f97399f36a688e5694543ab57a2",
+   "tam": 507629958,
+   "fecha": "2026-12-31T01:19:56+00:00",
    "fuenteId": "1492708380",
    "fuenteZip": "^LeonidaUndead-.*\\.zip$",
-   "fuenteVersion": "v2.5.0",
+   "fuenteVersion": "v2.6.0",
    "categoria": "Scripts",
    "aplanar": true,
    "mapa": [
@@ -10922,7 +10922,7 @@
     "titulo": "Suspect",
     "autor": "DKSus17",
     "marca": "NVIDIA",
-    "nota": 97.6,
+    "nota": 97.2,
     "web": "https://github.com/DKSus17/Suspect",
     "desc": "",
     "repo": "DKSus17/Suspect",
@@ -10943,7 +10943,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-30T19:54:28+00:00"
+  "fecha": "2026-12-31T01:19:49+00:00"
  },
  "modsWeb": [
   {
