@@ -312,7 +312,7 @@
     "tam": 39556599
    },
    "buildwatch": {
-    "nota": 96,
+    "nota": 97,
     "nueva": false,
     "nombre": "vodka-continued",
     "graficas": [
@@ -10917,6 +10917,22 @@
   ],
   "pendientes": [
    {
+    "clave": "suspect",
+    "nombre": "Suspect",
+    "titulo": "Suspect",
+    "autor": "DKSus17",
+    "marca": "NVIDIA",
+    "nota": 96.9,
+    "web": "https://github.com/DKSus17/Suspect",
+    "desc": "",
+    "repo": "DKSus17/Suspect",
+    "version": "v3.3.0",
+    "url": "https://github.com/DKSus17/Suspect/releases/download/v3.3.0/Suspect-v3.3.0-licenses.zip",
+    "archivo": "Suspect-v3.3.0-licenses.zip",
+    "tam": 604231,
+    "sha": "460d3e51df5056dd561ca029c8cee1a349a37be94f71b165f09e74851f10ef67"
+   },
+   {
     "clave": "larpamdrdna1",
     "nombre": "larp-amd-rdna1",
     "titulo": "larp-amd-rdna1",
@@ -10927,7 +10943,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2026-12-31T17:35:27+00:00"
+  "fecha": "2027-01-01T07:38:58+00:00"
  },
  "modsWeb": [
   {
