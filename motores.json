@@ -453,10 +453,10 @@
    "descripcion": "Solo versiones larp. Insert: menú de rendimiento (DLSS/FSR, ajustes). F3: entrenador (F4 es del Kerosene).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v4.0.0/M0-Mod-Menu-v4.0.0-Manual-Windows-x64.zip",
-   "sha": "89f9458c98cea07ad2c58cc1bdce8ce92bda0eae974df675349b93d6c9d6958d",
-   "tam": 2937017,
-   "fecha": "2026-12-31T17:35:28+00:00",
+   "url": "https://github.com/AntiDajjal/m0-mod-menu/releases/download/v4.1.0/M0-Mod-Menu-v4.1.0-Manual-Windows-x64.zip",
+   "sha": "2b648fb8b6d8063bd75140a01de22f7c0aaee9086a96be83776efe86e9915157",
+   "tam": 2964304,
+   "fecha": "2027-01-01T16:56:05+00:00",
    "archivo": "mod-m0-mod-menu-20261213132822.zip",
    "ini": [
     {
@@ -482,7 +482,7 @@
      "bin/M0ModMenu/"
     ]
    ],
-   "fuenteVersion": "v4.0.0",
+   "fuenteVersion": "v4.1.0",
    "categoria": "Menús",
    "tecla": {
     "archivo": "M0ModMenu/M0Config.ini",
@@ -611,13 +611,13 @@
    "descripcion": "Solo versiones larp. Lo necesitan muchos mods (se activa solo con ellos). F4: su menú. Coordenadas abajo a la izquierda: en el menú pulsa Ctrl+F, escribe «telemetry» y activa «Live Telemetry HUD». Velocímetro: busca «speedometer» y activa «Speedometer HUD» (KM/H o MPH); sale al ir en coche y se queda guardado. No puede ir a la vez que Kerosene: los dos usan el mismo archivo.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/letilav0/VISE/releases/download/v1.2.5/VISE-Runner-Bundle-1.2.5-windows-x64.zip",
-   "sha": "060867d6dd20eacb64e6b5ac77b8efaa1f78482935c7a5521ff3dd65cc79ad53",
-   "tam": 20660367,
-   "fecha": "2026-12-31T09:51:46+00:00",
+   "url": "https://github.com/letilav0/VISE/releases/download/v1.2.6/VISE-Runner-Bundle-1.2.6-windows-x64.zip",
+   "sha": "c375ef5c80e5476807806f024a486e712086d36af450512ffc001b3a68d5ca62",
+   "tam": 20890570,
+   "fecha": "2027-01-01T16:56:06+00:00",
    "fuenteId": "1482758370",
    "fuenteZip": "^VISE-Runner-Bundle-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v1.2.5",
+   "fuenteVersion": "v1.2.6",
    "categoria": "Necesarios",
    "aplanar": true,
    "mapa": [
@@ -900,13 +900,13 @@
    "descripcion": "Solo versiones larp. Pon objetos, coches y personas en el mapa y guárdalo. F1: abre o cierra el editor. WASD, Q/E y ratón: mover la cámara (Mayús más rápido). Clic izquierdo o F: poner o elegir. Supr: borrar. Ctrl+Z deshacer, Ctrl+S guardar. H: esconder el menú. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/TheImZguy/IMZMapEditor/releases/download/v1.0.2/IMZMapEditor-v1.0.2.zip",
-   "sha": "af7c5bb0e35dcda178db5151721158d3e5fc57b175d43af65a232249b40fffca",
-   "tam": 530461,
-   "fecha": "2026-12-13T18:00:00Z",
+   "url": "https://github.com/TheImZguy/IMZMapEditor/releases/download/v1.1.0/IMZMapEditor-v1.1.0.zip",
+   "sha": "34c485fd51c48b2da83613ed1d615ddaf3cdb6d5f5b8daa8439ac43d9b34339e",
+   "tam": 817534,
+   "fecha": "2027-01-01T16:56:08+00:00",
    "fuenteId": "1491880114",
    "fuenteZip": "^IMZMapEditor-.*\\.zip$",
-   "fuenteVersion": "v1.0.2",
+   "fuenteVersion": "v1.1.0",
    "categoria": "Herramientas",
    "mapa": [
     [
@@ -10922,15 +10922,15 @@
     "titulo": "Suspect",
     "autor": "DKSus17",
     "marca": "NVIDIA",
-    "nota": 96.9,
+    "nota": 97.2,
     "web": "https://github.com/DKSus17/Suspect",
     "desc": "",
     "repo": "DKSus17/Suspect",
-    "version": "v3.3.0",
-    "url": "https://github.com/DKSus17/Suspect/releases/download/v3.3.0/Suspect-v3.3.0-licenses.zip",
-    "archivo": "Suspect-v3.3.0-licenses.zip",
-    "tam": 604231,
-    "sha": "460d3e51df5056dd561ca029c8cee1a349a37be94f71b165f09e74851f10ef67"
+    "version": "v3.3.1",
+    "url": "https://github.com/DKSus17/Suspect/releases/download/v3.3.1/Suspect-v3.3.1-licenses.zip",
+    "archivo": "Suspect-v3.3.1-licenses.zip",
+    "tam": 604232,
+    "sha": "2e01749e8ea5f4d6e4f60e72ff20569a6089381e74f529049d725d3ab1b0baad"
    },
    {
     "clave": "larpamdrdna1",
@@ -10943,7 +10943,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2027-01-01T07:38:58+00:00"
+  "fecha": "2027-01-01T16:56:04+00:00"
  },
  "modsWeb": [
   {
