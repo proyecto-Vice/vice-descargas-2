@@ -239,6 +239,21 @@
    "publicada": "2026-12-19T17:49:51Z",
    "id": "b6542610",
    "comentario": 6542610
+  },
+  {
+   "mision": "Primeras impresiones",
+   "pct": 1,
+   "fecha": "2027-01-01T16:17:02Z",
+   "auto": true,
+   "autor": "santhysanthy",
+   "slot": "SARC0015",
+   "zip": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/partidas/partida-b6564121.zip",
+   "sha": "cbe38d7a2a38b155ccffcfcb7d41378d9e87fddbbeffc65c98acaf4e478b6d95",
+   "tam": 549525,
+   "foto": "https://github.com/proyecto-Vice/vice-descargas-2/releases/download/partidas/foto-b6564121.jpg",
+   "publicada": "2027-01-01T21:46:06Z",
+   "id": "b6564121",
+   "comentario": 6564121
   }
  ],
  "buzon_hechos": [
@@ -257,6 +272,7 @@
   "6531558",
   "6532450",
   "6536444",
-  "6542610"
+  "6542610",
+  "6564121"
  ]
 }
