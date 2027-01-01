@@ -1352,13 +1352,13 @@
    "descripcion": "Solo versiones larp. Menú de trucos de ViceHook que carga mods en Lua. F4: lo abre (mando: RB + cruceta derecha). Flechas o teclado numérico para moverte, Intro elegir, Retroceso volver. Necesita Kerosene (se activa solo, trae ViceHook).",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.39.0/ViceHook-0.39.0-windows-x64.zip",
-   "sha": "1c322784289e9fc24600fcab7280ac341d2c7e4a4065412f10748af4b399379f",
-   "tam": 25368798,
-   "fecha": "2026-12-31T23:54:35+00:00",
+   "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.40.0/ViceHook-0.40.0-windows-x64.zip",
+   "sha": "d9c1eb782be629402c922d0a90486dffaf723f21aae0889dd64fed7b7e1e9351",
+   "tam": 26131365,
+   "fecha": "2027-01-01T17:47:30+00:00",
    "fuenteId": "1478483229",
    "fuenteZip": "^ViceHook-.*-windows-x64\\.zip$",
-   "fuenteVersion": "v0.39.0",
+   "fuenteVersion": "v0.40.0",
    "categoria": "Menús",
    "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-4fbdf185c2aad8da3983e889a28eabc4/photo-bb66d35a3cacc7165e5280f1813e3c68.webp",
    "mapa": [
@@ -10957,14 +10957,14 @@
    "alta": "2026-12-27T12:00:00Z"
   },
   {
-   "id": "vi-re-grade-no-reshade-color-gradi-pag",
-   "nombre": "VI Re-Grade – No Reshade Color Grading",
-   "descripcion": "Five colour looks for GTA VI story mode, switched in game with one key. No ReShade, no DLLs, no game file edits.By OxidMods.",
+   "id": "real-drinks-mod-pag",
+   "nombre": "Real Drinks Mod",
+   "descripcion": "The Real Drinks Mod replaces fictional in-game beverage branding with authentic, real-world counterparts (such as Coca-Cola, Sprite, and more).",
    "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/vi-re-grade-no-reshade-color-grading/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5127/gallery-2cd1e111bbcc674660a053befc2cf895/photo-b66162163361d355d6903c7f8ec62681.webp",
-   "motivo": "trae ReShade: hay que bajarlo desde la web",
-   "alta": "2026-12-27T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/real-drinks-mod/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-59/gallery-9ecb83465fbb7a6608e8b2d2a8e0d124/photo-dd036bd2927ae1f9876cae5801962f3e.webp",
+   "motivo": "su página solo enlaza letilav0/vise (lo que necesita, no el mod)",
+   "alta": "2026-12-31T12:00:00Z"
   },
   {
    "id": "maze-center-pag",
@@ -10977,24 +10977,24 @@
    "alta": "2026-12-31T12:00:00Z"
   },
   {
-   "id": "mandy-love-for-larp-more-better-pl-pag",
-   "nombre": "Mandy Love for Larp More Better (Play as Mandy)",
-   "descripcion": "Play as Mandy in place of Lucia on Larp More Better 0.9.x, in gameplay, missions and cutscenes.",
+   "id": "fit-lab-body-shape-and-physique-mo-pag",
+   "nombre": "FIT LAB – Body Shape and Physique Mod",
+   "descripcion": "FIT LAB — Advanced Character Customization",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/mandy-love-for-larp-more-better-play-as-mandy/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-11660/gallery-4b0fe85d0ea1f1488d14d98e42abb6f7/photo-b38ae6157b34405166f861fa8cf61812.webp",
+   "pagina": "https://gta6-mods.fr/es/fit-lab/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2027/user-12705/gallery-bf62839fdcf4c1255d815d64467393d2/photo-2bf0030bd0aa5110bfe74ff452e891b9.webp",
    "motivo": "sin release descargable",
-   "alta": "2026-12-30T12:00:00Z"
+   "alta": "2027-01-01T12:00:00Z"
   },
   {
-   "id": "raul-s-houseboat-pag",
-   "nombre": "Raul’s Houseboat",
-   "descripcion": "Restores Raul’s houseboat at its Chapter 3 dock as a home, with a working bed and the game’s own wardrobe.",
+   "id": "mapping-cin-ma-script-pag",
+   "nombre": "Mapping cinéma + script",
+   "descripcion": "A real movie theater in downtown Vice City, playing YOUR videos on the big screen.",
    "categoria": "Mapas",
-   "pagina": "https://gta6-mods.fr/es/rauls-houseboat/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-6e4663f261ee7c2ad2a8aeace2190b38/photo-40312d255d7be4a3c538fac04ca89055.webp",
-   "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)",
-   "alta": "2026-12-26T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/mapping-cinema-script/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6033/gallery-9f19e156abfa028d1308fdd03a2fb3a7/photo-7238840de263d2e2ad18e6431669ceee.webp",
+   "motivo": "su página solo enlaza letilav0/vise (lo que necesita, no el mod)",
+   "alta": "2026-12-31T12:00:00Z"
   },
   {
    "id": "55-stanier-taxi-kit-pag",
@@ -11048,15 +11048,15 @@
    "alta": "2026-12-17T10:52:47.907Z"
   },
   {
-   "id": "maskel-pag",
-   "nombre": "maskel",
-   "descripcion": "Exhaust crackles, bangs, a DSG brap and flames, made with the game's own exhaust sounds.",
+   "id": "hellmet-combat-pag",
+   "nombre": "HELLMET Combat",
+   "descripcion": "See Leonida through a camera strapped to Jason's head, like in HELLMET, the Roblox game.",
    "categoria": "Diversión",
-   "pagina": "https://github.com/M45k3L/pops-and-bangs",
-   "foto": "https://avatars.githubusercontent.com/u/43516780?v=4",
-   "motivo": "no trae ningún .asi, .dll ni script",
+   "pagina": "https://github.com/timeisgettingold/HELLMET-Combat",
+   "foto": "https://raw.githubusercontent.com/timeisgettingold/HELLMET-Combat/main/gallery/banner.jpg",
+   "motivo": "sin release descargable",
    "web": "portwatch",
-   "alta": "2026-12-30T16:14:53.430Z"
+   "alta": "2027-01-01T06:00:23.621Z"
   },
   {
    "id": "real-car-logos-pengvin-native-linu-pag",
@@ -11124,14 +11124,14 @@
    "alta": "2026-12-24T12:00:00Z"
   },
   {
-   "id": "fath-s-shockwave-pag",
-   "nombre": "Fath’s Shockwave",
-   "descripcion": "Shockwave rebuilds how explosions look. Without it, they glow bright orange and then vanish. With it, the fire burns down into black smoke that bursts out of the middle of the blast, spreads, and drifts away before it fades.",
+   "id": "vi-re-grade-no-reshade-color-gradi-pag",
+   "nombre": "VI Re-Grade – No Reshade Color Grading",
+   "descripcion": "Five colour looks for GTA VI story mode, switched in game with one key. No ReShade, no DLLs, no game file edits.By OxidMods.",
    "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/faths-shockwave/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-56a95ff8c08ef0bf676ca5396fedc08b/photo-bb196456b82aeff1ad87691190ae4280.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-26T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/vi-re-grade-no-reshade-color-grading/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5127/gallery-2cd1e111bbcc674660a053befc2cf895/photo-b66162163361d355d6903c7f8ec62681.webp",
+   "motivo": "trae ReShade: hay que bajarlo desde la web",
+   "alta": "2026-12-27T12:00:00Z"
   },
   {
    "id": "hazey-standalone-loader-pag",
@@ -11144,22 +11144,22 @@
    "alta": "2026-12-30T12:00:00Z"
   },
   {
-   "id": "airpods-pro-pag",
-   "nombre": "AirPods Pro",
-   "descripcion": "Replaces the in-game earbuds with AirPods Pro for Jason and Lucia.",
+   "id": "boricua-ink-12-tattoos-for-luc-a-j-pag",
+   "nombre": "Boricua Ink – 12 Tattoos for Lucía & Jason [VISE]",
+   "descripcion": "We all know Lucía is Boricua, right? So she deserves more ink in pure Puerto Rican style.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/airpods-pro/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7869/gallery-04f5ce155872186f1fdc4af264d9570c/photo-a137c5fcafa9ad6cafc6f994fca70bc7.webp",
-   "motivo": "no trae ningún .asi, .dll ni script",
-   "alta": "2026-12-28T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/boricua-ink-12-tattoos-for-lucia-jason-vise/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10460/gallery-9e7fe77a93b762ffcce4de57ecaa1591/photo-e436b28549e1a1a7f5ae3fe1c30e39bd.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-30T12:00:00Z"
   },
   {
-   "id": "the-y-hotel-chapter-4-safehouse-pag",
-   "nombre": "The Y Hotel – Chapter 4 Safehouse",
-   "descripcion": "You lose the suite at the Y Hotel when Chapter 4 ends, and the lift no longer takes you to its floor. This mod gives it back, so you can keep using it as a safehouse.",
+   "id": "otaria-mattia-s-yacht-pag",
+   "nombre": "Otaria – Mattia’s Yacht",
+   "descripcion": "Brings Mattia’s yacht back to Vice City as a home, with a working bed and the game’s own wardrobe.",
    "categoria": "Mapas",
-   "pagina": "https://gta6-mods.fr/es/the-y-hotel-chapter-4-safehouse/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-c9cbf76ee6eeba20edd3b49e746d0fd9/photo-34cb1a1bf3f27cb3a05166ecef7a560f.webp",
+   "pagina": "https://gta6-mods.fr/es/otaria-mattias-yacht/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-57e23bc64ab8b850c3e4da662d276e05/photo-a344a89278ce8e16d9ccea557c757fda.webp",
    "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)",
    "alta": "2026-12-26T12:00:00Z"
   },
@@ -11194,15 +11194,15 @@
    "alta": "2026-12-28T12:00:00Z"
   },
   {
-   "id": "refuel-mod-pag",
-   "nombre": "Refuel Mod",
-   "descripcion": "Take the nozzle at a gas pump, pull the hose, open the fuel flap and fill up your car.",
+   "id": "maskel-pag",
+   "nombre": "maskel",
+   "descripcion": "Exhaust crackles, bangs, a DSG brap and flames, made with the game's own exhaust sounds.",
    "categoria": "Diversión",
-   "pagina": "https://github.com/robin00795/gta6-refuel-mod",
-   "foto": "https://raw.githubusercontent.com/robin00795/gta6-refuel-mod/main/docs/banner.jpg",
-   "motivo": "trae archivos de datos del juego",
+   "pagina": "https://github.com/M45k3L/pops-and-bangs",
+   "foto": "https://avatars.githubusercontent.com/u/43516780?v=4",
+   "motivo": "no trae ningún .asi, .dll ni script",
    "web": "portwatch",
-   "alta": "2026-12-30T00:59:54.890Z"
+   "alta": "2026-12-30T16:14:53.430Z"
   },
   {
    "id": "neon-weapon-wheel-pag",
@@ -11259,43 +11259,43 @@
    "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "police-bright-area-lights-pag",
-   "nombre": "Police Bright Area Lights",
-   "descripcion": "Adds 4 alternating beams of light around police vehicle sirens red/blue to light up areas at night!",
+   "id": "fath-s-shockwave-pag",
+   "nombre": "Fath’s Shockwave",
+   "descripcion": "Shockwave rebuilds how explosions look. Without it, they glow bright orange and then vanish. With it, the fire burns down into black smoke that bursts out of the middle of the blast, spreads, and drifts away before it fades.",
    "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/police-bright-area-lights/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5758/gallery-6619eab0458718e9190d2ddbafb6e16c/photo-8d91294133b560ac6e95b63a065ecc8c.webp",
+   "pagina": "https://gta6-mods.fr/es/faths-shockwave/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-56a95ff8c08ef0bf676ca5396fedc08b/photo-bb196456b82aeff1ad87691190ae4280.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-25T12:00:00Z"
+   "alta": "2026-12-26T12:00:00Z"
   },
   {
-   "id": "palmtree-gta-vi-modding-tool-early-pag",
-   "nombre": "Palmtree – GTA VI Modding Tool (Early Beta)",
-   "descripcion": "Palmtree — The GTA VI Modding Tool (Early Beta)",
+   "id": "hazey-car-loader-pag",
+   "nombre": "Hazey Car Loader",
+   "descripcion": "Turn my cars on and off with one click. For PC, game version 1.0.2.1.This is only the loader, the cars are separate downloads on my page.",
    "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/palmtree-gta-vi-modding-tool-early-beta/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10110/gallery-cf5b4c2eb10e41ee0aa4ce2f0eef1f80/photo-ba9e23ad1f9dc38d555019ade17646f0.webp",
+   "pagina": "https://gta6-mods.fr/es/hazey-car-loader/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7871/gallery-caca6d389bff1985b84be071b4357195/photo-8aa4c84fdb2f7c002049e0811cdba789.webp",
    "motivo": "sin release descargable",
    "alta": "2026-12-28T12:00:00Z"
   },
   {
-   "id": "cal-kestis-in-vice-city-pag",
-   "nombre": "Cal Kestis in Vice City",
-   "descripcion": "Play as Cal Kestis from star wars jedi survivor",
+   "id": "mandy-love-for-larp-more-better-pl-pag",
+   "nombre": "Mandy Love for Larp More Better (Play as Mandy)",
+   "descripcion": "Play as Mandy in place of Lucia on Larp More Better 0.9.x, in gameplay, missions and cutscenes.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/cal-kestis-in-vice-city/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9217/gallery-9bf42706be17b52877d3f7908285c5d4/photo-ed791567d91eda7f0e1ceae1be4bf358.webp",
+   "pagina": "https://gta6-mods.fr/es/mandy-love-for-larp-more-better-play-as-mandy/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-11660/gallery-4b0fe85d0ea1f1488d14d98e42abb6f7/photo-b38ae6157b34405166f861fa8cf61812.webp",
    "motivo": "sin release descargable",
-   "alta": "2026-12-28T12:00:00Z"
+   "alta": "2026-12-30T12:00:00Z"
   },
   {
-   "id": "bayside-safehouse-chapter-3-pag",
-   "nombre": "Bayside Safehouse (Chapter 3)",
-   "descripcion": "You lose the flat in Bayside when Chapter 3 ends. This mod gives it back, so you can keep using it as a safehouse in later chapters.",
+   "id": "raul-s-houseboat-pag",
+   "nombre": "Raul’s Houseboat",
+   "descripcion": "Restores Raul’s houseboat at its Chapter 3 dock as a home, with a working bed and the game’s own wardrobe.",
    "categoria": "Mapas",
-   "pagina": "https://gta6-mods.fr/es/bayside-safehouse-chapter-3/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-34904e420a9fb7a473947a1b75254cb5/photo-60487af8b24e289913595d1efd06eaa5.webp",
-   "motivo": "sin GitHub",
+   "pagina": "https://gta6-mods.fr/es/rauls-houseboat/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-6e4663f261ee7c2ad2a8aeace2190b38/photo-40312d255d7be4a3c538fac04ca89055.webp",
+   "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)",
    "alta": "2026-12-26T12:00:00Z"
   },
   {
@@ -11329,15 +11329,15 @@
    "alta": "2026-12-27T12:00:00Z"
   },
   {
-   "id": "knotstar-phone-pag",
-   "nombre": "KnotStar Phone",
-   "descripcion": "A preview with safe posts, not a screenshot from the game. The art belongs to its artists on e621.",
+   "id": "refuel-mod-pag",
+   "nombre": "Refuel Mod",
+   "descripcion": "Take the nozzle at a gas pump, pull the hose, open the fuel flap and fill up your car.",
    "categoria": "Diversión",
-   "pagina": "https://github.com/timeisgettingold/KnotStar-Phone",
-   "foto": "https://raw.githubusercontent.com/timeisgettingold/KnotStar-Phone/main/gallery/1.jpg",
-   "motivo": "sin release descargable",
+   "pagina": "https://github.com/robin00795/gta6-refuel-mod",
+   "foto": "https://raw.githubusercontent.com/robin00795/gta6-refuel-mod/main/docs/banner.jpg",
+   "motivo": "trae archivos de datos del juego",
    "web": "portwatch",
-   "alta": "2026-12-28T13:27:39.540Z"
+   "alta": "2026-12-30T00:59:54.890Z"
   },
   {
    "id": "frame-generation-but-better-pag2",
@@ -11394,43 +11394,43 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "valoria-weather-pag",
-   "nombre": "Valoria Weather",
-   "descripcion": "🎄 Valoria Christmas — Native Snow Mod",
+   "id": "realistic-rain-on-glass-pag",
+   "nombre": "Realistic Rain on Glass",
+   "descripcion": "Raindrops now fall, slide and shrink on glass, and react to your speed when you drive. New in 1.1: the wipers push the water.",
    "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/valoria-weather/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6886/gallery-54dfe9e80b1f4b3a197189e51a27988c/photo-904f775d56960fad57cf36252133901f.webp",
-   "motivo": "sin GitHub",
+   "pagina": "https://gta6-mods.fr/es/realistic-rain-on-glass/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4633/gallery-b350b1b4351cd4c91f49064a3159f442/photo-5ca36e71da51995674cdddd62b3524a3.webp",
+   "motivo": "sin release descargable",
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "mangrove-manager-pag",
-   "nombre": "Mangrove Manager",
-   "descripcion": "A mod manager for GTA VI story mode on PC, for people who already have their game running. One Windows program, no installer, about 9 MB, and free.",
+   "id": "palmtree-gta-vi-modding-tool-early-pag",
+   "nombre": "Palmtree – GTA VI Modding Tool (Early Beta)",
+   "descripcion": "Palmtree — The GTA VI Modding Tool (Early Beta)",
    "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/mangrove-manager/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10562/gallery-a9c2dae18d6c6dd9fe3b63b92599766b/photo-188dfd852068e597e4bf154e887c995e.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-28T12:00:00Z"
-  },
-  {
-   "id": "hair-studio-pag",
-   "nombre": "Hair Studio",
-   "descripcion": "Hair Studio – Edit your characters hairstyles directly in game (Lucia only for now)",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/hair-studio/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10117/gallery-062abbb9c498c4ad85749dacb8b82350/photo-987d6e88010e54812f0069828da95219.webp",
+   "pagina": "https://gta6-mods.fr/es/palmtree-gta-vi-modding-tool-early-beta/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10110/gallery-cf5b4c2eb10e41ee0aa4ce2f0eef1f80/photo-ba9e23ad1f9dc38d555019ade17646f0.webp",
    "motivo": "sin release descargable",
    "alta": "2026-12-28T12:00:00Z"
   },
   {
-   "id": "open-all-doors-for-vise-pag",
-   "nombre": "Open All Doors for VISE",
-   "descripcion": "Legal Notice: I am not the official owner of this project; I only adapted it for VISE for easier use. Tested on VODKA 0.9.2.",
+   "id": "cal-kestis-in-vice-city-pag",
+   "nombre": "Cal Kestis in Vice City",
+   "descripcion": "Play as Cal Kestis from star wars jedi survivor",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/cal-kestis-in-vice-city/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9217/gallery-9bf42706be17b52877d3f7908285c5d4/photo-ed791567d91eda7f0e1ceae1be4bf358.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-28T12:00:00Z"
+  },
+  {
+   "id": "the-y-hotel-chapter-4-safehouse-pag",
+   "nombre": "The Y Hotel – Chapter 4 Safehouse",
+   "descripcion": "You lose the suite at the Y Hotel when Chapter 4 ends, and the lift no longer takes you to its floor. This mod gives it back, so you can keep using it as a safehouse.",
    "categoria": "Mapas",
-   "pagina": "https://gta6-mods.fr/es/open-all-doors-for-vise/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6024/gallery-ad76fa8733bc36243e5bb460875fd966/photo-0eaf422ef238a967fa77e79cff8d487f.webp",
-   "motivo": "sin GitHub",
+   "pagina": "https://gta6-mods.fr/es/the-y-hotel-chapter-4-safehouse/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-c9cbf76ee6eeba20edd3b49e746d0fd9/photo-34cb1a1bf3f27cb3a05166ecef7a560f.webp",
+   "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)",
    "alta": "2026-12-26T12:00:00Z"
   },
   {
@@ -11464,15 +11464,15 @@
    "alta": "2026-12-27T12:00:00Z"
   },
   {
-   "id": "knotstar-billboards-pag",
-   "nombre": "KnotStar Billboards",
-   "descripcion": "Furry ads for companies that should be in prison.",
+   "id": "knotstar-phone-pag",
+   "nombre": "KnotStar Phone",
+   "descripcion": "A preview with safe posts, not a screenshot from the game. The art belongs to its artists on e621.",
    "categoria": "Diversión",
-   "pagina": "https://github.com/timeisgettingold/KnotStar-Billboards",
-   "foto": "https://raw.githubusercontent.com/timeisgettingold/KnotStar-Billboards/main/gallery/1.jpg",
+   "pagina": "https://github.com/timeisgettingold/KnotStar-Phone",
+   "foto": "https://raw.githubusercontent.com/timeisgettingold/KnotStar-Phone/main/gallery/1.jpg",
    "motivo": "sin release descargable",
    "web": "portwatch",
-   "alta": "2026-12-28T13:27:39.027Z"
+   "alta": "2026-12-28T13:27:39.540Z"
   },
   {
    "id": "octane-pag",
@@ -11507,44 +11507,44 @@
    "alta": "2026-12-19T12:00:00Z"
   },
   {
-   "id": "realistic-rain-on-glass-pag",
-   "nombre": "Realistic Rain on Glass",
-   "descripcion": "Raindrops now fall, slide and shrink on glass, and react to your speed when you drive. New in 1.1: the wipers push the water.",
+   "id": "golden-vice-blue-sky-and-vivid-col-pag",
+   "nombre": "Golden Vice – Blue sky and vivid colors (no ReShade) 1.0 bet",
+   "descripcion": "Golden Vice changes the colors of GTA VI from inside the game itself. During the day, the sky becomes truly blue, the sun gets a warm touch, and the shadows become deeper. When it gets dark, it automatically switches to a night look: neon and stronger lights,…",
    "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/realistic-rain-on-glass/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4633/gallery-b350b1b4351cd4c91f49064a3159f442/photo-5ca36e71da51995674cdddd62b3524a3.webp",
-   "motivo": "sin release descargable",
+   "pagina": "https://gta6-mods.fr/es/golden-vice-blue-sky-and-vivid-colors-no-reshade-1-0-beta/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7322/gallery-92a4ee4e9d76914d9f05382da4ed2280/photo-abe4fc30c56bfd52ecff0a0ffd394c69.webp",
+   "motivo": "trae ReShade: hay que bajarlo desde la web",
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "hazey-car-loader-pag",
-   "nombre": "Hazey Car Loader",
-   "descripcion": "Turn my cars on and off with one click. For PC, game version 1.0.2.1.This is only the loader, the cars are separate downloads on my page.",
+   "id": "mangrove-manager-pag",
+   "nombre": "Mangrove Manager",
+   "descripcion": "A mod manager for GTA VI story mode on PC, for people who already have their game running. One Windows program, no installer, about 9 MB, and free.",
    "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/hazey-car-loader/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7871/gallery-caca6d389bff1985b84be071b4357195/photo-8aa4c84fdb2f7c002049e0811cdba789.webp",
-   "motivo": "sin release descargable",
-   "alta": "2026-12-28T12:00:00Z"
-  },
-  {
-   "id": "alpine-stars-racing-boots-pag",
-   "nombre": "Alpine Stars Racing Boots",
-   "descripcion": "Motorcycle racing boots for Jason in four colours. They are new items in the thrift shop and replace none of the game’s boots.",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/alpine-stars-racing-boots/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8220/gallery-5883d3f3b622f76206fccab0fab62ff6/photo-e4acae249d7d84a9cb83de5bdcbd2701.webp",
-   "motivo": "sin release descargable",
-   "alta": "2026-12-28T12:00:00Z"
-  },
-  {
-   "id": "checking-out-chapter-2-safehouse-r-pag",
-   "nombre": "Checking Out – Chapter 2 Safehouse Restored (Starlet Motel)",
-   "descripcion": "Brings the Starlet Motel safehouse back to life after it gets boarded up at the end of Chapter 2.",
-   "categoria": "Mapas",
-   "pagina": "https://gta6-mods.fr/es/checking-out-chapter-2-safehouse-restored-starlet-motel/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-12424795de230e39cfc25dde7936bb96/photo-5d2a240a4ad19986021e95a3cbb2f8c6.webp",
+   "pagina": "https://gta6-mods.fr/es/mangrove-manager/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10562/gallery-a9c2dae18d6c6dd9fe3b63b92599766b/photo-188dfd852068e597e4bf154e887c995e.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-22T12:00:00Z"
+   "alta": "2026-12-28T12:00:00Z"
+  },
+  {
+   "id": "iphone-18-pro-max-burgundy-for-gta-pag",
+   "nombre": "iPhone 18 Pro Max (Burgundy) for GTA 6 2.6.1 beta (iPhone Du",
+   "descripcion": "New in 2.6.1 beta: your wallpapers shuffled, calls in your hand",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/iphone-18-pro-max-burgundy-for-gta-6/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8427/gallery-1266ea666fa75c7970a2081d8a8a6e83/photo-c860e398ef0ad96ea44babd0cc86917e.webp",
+   "motivo": "su página solo enlaza recompdev/tequila (lo que necesita, no el mod)",
+   "alta": "2026-12-29T12:00:00Z"
+  },
+  {
+   "id": "bayside-safehouse-chapter-3-pag",
+   "nombre": "Bayside Safehouse (Chapter 3)",
+   "descripcion": "You lose the flat in Bayside when Chapter 3 ends. This mod gives it back, so you can keep using it as a safehouse in later chapters.",
+   "categoria": "Mapas",
+   "pagina": "https://gta6-mods.fr/es/bayside-safehouse-chapter-3/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-34904e420a9fb7a473947a1b75254cb5/photo-60487af8b24e289913595d1efd06eaa5.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-26T12:00:00Z"
   },
   {
    "id": "police-patrol-mod-v03-pag",
@@ -11577,15 +11577,15 @@
    "alta": "2026-12-27T12:00:00Z"
   },
   {
-   "id": "ppccssxx6-pag",
-   "nombre": "PPCCSSXX6",
-   "descripcion": "PCSX2 on the televisions of The GAME 6. Walk up to a TV that is on, press L3, and your PlayStation 2 games play on its screen, with their sound coming from the TV.",
+   "id": "knotstar-billboards-pag",
+   "nombre": "KnotStar Billboards",
+   "descripcion": "Furry ads for companies that should be in prison.",
    "categoria": "Diversión",
-   "pagina": "https://github.com/FeelFried/PPCCSSXX6",
-   "foto": "https://github.com/user-attachments/assets/6cd1f6e4-266c-43a3-b9d5-d99bbd971a51",
+   "pagina": "https://github.com/timeisgettingold/KnotStar-Billboards",
+   "foto": "https://raw.githubusercontent.com/timeisgettingold/KnotStar-Billboards/main/gallery/1.jpg",
    "motivo": "sin release descargable",
    "web": "portwatch",
-   "alta": "2026-12-26T02:52:12.859Z"
+   "alta": "2026-12-28T13:27:39.027Z"
   },
   {
    "id": "skyline-pag",
@@ -11610,44 +11610,54 @@
    "alta": "2026-12-27T18:18:03.990Z"
   },
   {
-   "id": "golden-vice-blue-sky-and-vivid-col-pag",
-   "nombre": "Golden Vice – Blue sky and vivid colors (no ReShade) 1.0 bet",
-   "descripcion": "Golden Vice changes the colors of GTA VI from inside the game itself. During the day, the sky becomes truly blue, the sun gets a warm touch, and the shadows become deeper. When it gets dark, it automatically switches to a night look: neon and stronger lights,…",
+   "id": "longshot-xr-50-precision-rifle-pag",
+   "nombre": "Longshot XR-50 Precision Rifle",
+   "descripcion": "The Longshot XR-50 adds a brand-new high-powered precision rifle to GTA VI, designed for players looking for a modern long-range weapon with a tactical appearance and detailed animations.",
+   "categoria": "Armas",
+   "pagina": "https://gta6-mods.fr/es/longshot-xr-50-precision-rifle/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/3884-longshot-xr-50-precision-rifle/attachment-3876-ebe1ddbf761e226253b2-sniper_789.webp",
+   "motivo": "de muestra: aún sin archivo",
+   "muestra": true
+  },
+  {
+   "id": "police-bright-area-lights-pag",
+   "nombre": "Police Bright Area Lights",
+   "descripcion": "Adds 4 alternating beams of light around police vehicle sirens red/blue to light up areas at night!",
    "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/golden-vice-blue-sky-and-vivid-colors-no-reshade-1-0-beta/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7322/gallery-92a4ee4e9d76914d9f05382da4ed2280/photo-abe4fc30c56bfd52ecff0a0ffd394c69.webp",
-   "motivo": "trae ReShade: hay que bajarlo desde la web",
+   "pagina": "https://gta6-mods.fr/es/police-bright-area-lights/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5758/gallery-6619eab0458718e9190d2ddbafb6e16c/photo-8d91294133b560ac6e95b63a065ecc8c.webp",
+   "motivo": "sin GitHub",
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "plugvice-mod-manager-pag",
-   "nombre": "PlugVice – Mod Manager",
-   "descripcion": "PlugVice puts mods in the right place for you. Drag the ZIP onto the window, read what the mod does and click Install. Did not like it? Click Undo.",
+   "id": "leonida-tracker-link-live-100-trac-pag",
+   "nombre": "Leonida Tracker & Link – Live 100% Tracker & Map Markers",
+   "descripcion": "Leonida Link connects your game to Leonida Tracker, a free site that shows everything you have left to do in GTA VI: missions, collectibles, stunts, vehicles, animals and the 100% checklist. Your page updates by itself while you play.",
    "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/plugvice-mod-manager/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7322/gallery-c88aec2cf5ef87ebbdf4d9862de6aa65/photo-0badeddbeb003645f486ad9c73600175.webp",
-   "motivo": "sin GitHub",
+   "pagina": "https://gta6-mods.fr/es/leonida-link-live-100-tracker-map-markers/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9575/gallery-52656a1795b38f310925d1f8b0f5090c/photo-5d4002d825262c1b13aaf482080b81aa.webp",
+   "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)",
    "alta": "2026-12-27T12:00:00Z"
   },
   {
-   "id": "principe-corse-riding-jacket-pag",
-   "nombre": "Principe Corse Riding Jacket",
-   "descripcion": "A red, white and black leather racer jacket for Jason, in the style of a factory race team. It is a new item in the thrift shop and replaces none of the game’s jackets.",
+   "id": "hair-studio-pag",
+   "nombre": "Hair Studio",
+   "descripcion": "Hair Studio – Edit your characters hairstyles directly in game (Lucia only for now)",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/principe-corse-riding-jacket/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8220/gallery-2e6f08092068ccad7de28b7d5f1b3155/photo-d0f57f5b664b6c79a4039a46a003f939.webp",
+   "pagina": "https://gta6-mods.fr/es/hair-studio/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10117/gallery-062abbb9c498c4ad85749dacb8b82350/photo-987d6e88010e54812f0069828da95219.webp",
    "motivo": "sin release descargable",
    "alta": "2026-12-28T12:00:00Z"
   },
   {
-   "id": "real-places-pag",
-   "nombre": "Real Places",
-   "descripcion": "¡Juega a GTA VI con los nombres reales de Florida en tu mapa! Vice City pasa a ser Miami, Leonida pasa a ser Florida, el condado de Vice-Dale pasa a ser el condado de Miami-Dade, y mucho más.",
+   "id": "open-all-doors-for-vise-pag",
+   "nombre": "Open All Doors for VISE",
+   "descripcion": "Legal Notice: I am not the official owner of this project; I only adapted it for VISE for easier use. Tested on VODKA 0.9.2.",
    "categoria": "Mapas",
-   "pagina": "https://gta6-mods.fr/es/real-places/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-893/gallery-d5749eb40cf454a0fc5e9b3be471c055/photo-6b35ab8f4960d272afd4b5c406c8dafc.webp",
-   "motivo": "sin release descargable",
-   "alta": "2026-12-14T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/open-all-doors-for-vise/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6024/gallery-ad76fa8733bc36243e5bb460875fd966/photo-0eaf422ef238a967fa77e79cff8d487f.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-26T12:00:00Z"
   },
   {
    "id": "keep-engine-running-pag",
@@ -11680,15 +11690,15 @@
    "alta": "2026-12-26T12:00:00Z"
   },
   {
-   "id": "policeecologyoptimize-pag",
-   "nombre": "PoliceEcologyOptimize",
-   "descripcion": "An external, memory-only police ecosystem overhaul suite for GTA VI (v1.0.2.1) — zero game file modifications.",
+   "id": "ppccssxx6-pag",
+   "nombre": "PPCCSSXX6",
+   "descripcion": "PCSX2 on the televisions of The GAME 6. Walk up to a TV that is on, press L3, and your PlayStation 2 games play on its screen, with their sound coming from the TV.",
    "categoria": "Diversión",
-   "pagina": "https://github.com/Frost-Flash/PoliceEcologyOptimize",
-   "foto": "https://github.com/user-attachments/assets/5b15a361-05c1-4149-b84e-ec62af88cf12",
-   "motivo": "trae un cargador que choca con otros mods",
+   "pagina": "https://github.com/FeelFried/PPCCSSXX6",
+   "foto": "https://github.com/user-attachments/assets/6cd1f6e4-266c-43a3-b9d5-d99bbd971a51",
+   "motivo": "sin release descargable",
    "web": "portwatch",
-   "alta": "2026-12-25T10:36:03.931Z"
+   "alta": "2026-12-26T02:52:12.859Z"
   },
   {
    "id": "gta-6-playtime-calculator-pag",
@@ -11702,34 +11712,54 @@
    "alta": "2026-12-27T17:45:53.307Z"
   },
   {
-   "id": "fath-s-bullet-impacts-pag",
-   "nombre": "Fath’s Bullet Impacts",
-   "descripcion": "Bullet Impacts turns up what bullets do to the world. Without it, a pistol and a .50 leave much the same puff, and the dust is blown away the moment it appears. With it, every round hits like its size, and the dust behaves like dust.",
-   "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/faths-bullet-impacts/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-0e9824a8adc813af9bf3c92fc3ac0718/photo-277448c6e72647bee6404119a2e605c7.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-23T12:00:00Z"
+   "id": "photon-light-saber-pag",
+   "nombre": "Photon Light Saber",
+   "descripcion": "El Photon Saber añade un arma de hoja de energía futurista a GTA VI, diseñada para jugadores que quieren un arma cuerpo a cuerpo de ciencia ficción con un estilo limpio y de alta tecnología.",
+   "categoria": "Armas",
+   "pagina": "https://gta6-mods.fr/es/photon-light-saber/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/3984-photon-light-saber/attachment-3978-3f8b2c4684c8bbdfe6b7-sabre_276.webp",
+   "motivo": "de muestra: aún sin archivo",
+   "muestra": true
   },
   {
-   "id": "leonida-tracker-link-live-100-trac-pag",
-   "nombre": "Leonida Tracker & Link – Live 100% Tracker & Map Markers",
-   "descripcion": "Leonida Link connects your game to Leonida Tracker, a free site that shows everything you have left to do in GTA VI: missions, collectibles, stunts, vehicles, animals and the 100% checklist. Your page updates by itself while you play.",
+   "id": "valoria-weather-pag",
+   "nombre": "Valoria Weather",
+   "descripcion": "🎄 Valoria Christmas — Native Snow Mod",
+   "categoria": "Gráficos",
+   "pagina": "https://gta6-mods.fr/es/valoria-weather/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6886/gallery-54dfe9e80b1f4b3a197189e51a27988c/photo-904f775d56960fad57cf36252133901f.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-25T12:00:00Z"
+  },
+  {
+   "id": "plugvice-mod-manager-pag",
+   "nombre": "PlugVice – Mod Manager",
+   "descripcion": "PlugVice puts mods in the right place for you. Drag the ZIP onto the window, read what the mod does and click Install. Did not like it? Click Undo.",
    "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/leonida-link-live-100-tracker-map-markers/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9575/gallery-52656a1795b38f310925d1f8b0f5090c/photo-5d4002d825262c1b13aaf482080b81aa.webp",
-   "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)",
+   "pagina": "https://gta6-mods.fr/es/plugvice-mod-manager/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7322/gallery-c88aec2cf5ef87ebbdf4d9862de6aa65/photo-0badeddbeb003645f486ad9c73600175.webp",
+   "motivo": "sin GitHub",
    "alta": "2026-12-27T12:00:00Z"
   },
   {
-   "id": "accurate-airpods-max-pag",
-   "nombre": "Accurate AirPods Max",
-   "descripcion": "Replace the Clef Headphones in GTA VI with AirPods Max for Lucia and Jason.",
+   "id": "alpine-stars-racing-boots-pag",
+   "nombre": "Alpine Stars Racing Boots",
+   "descripcion": "Motorcycle racing boots for Jason in four colours. They are new items in the thrift shop and replace none of the game’s boots.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/accurate-airpods-max/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10049/gallery-7ea9efa33e8b75ab827f9cb4382f346f/photo-4ca729ecb03aea20f25d9bde76ca6147.webp",
-   "motivo": "no trae ningún .asi, .dll ni script",
+   "pagina": "https://gta6-mods.fr/es/alpine-stars-racing-boots/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8220/gallery-5883d3f3b622f76206fccab0fab62ff6/photo-e4acae249d7d84a9cb83de5bdcbd2701.webp",
+   "motivo": "sin release descargable",
    "alta": "2026-12-28T12:00:00Z"
+  },
+  {
+   "id": "checking-out-chapter-2-safehouse-r-pag",
+   "nombre": "Checking Out – Chapter 2 Safehouse Restored (Starlet Motel)",
+   "descripcion": "Brings the Starlet Motel safehouse back to life after it gets boarded up at the end of Chapter 2.",
+   "categoria": "Mapas",
+   "pagina": "https://gta6-mods.fr/es/checking-out-chapter-2-safehouse-restored-starlet-motel/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-12424795de230e39cfc25dde7936bb96/photo-5d2a240a4ad19986021e95a3cbb2f8c6.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
    "id": "vice-dial-radio-on-demand-track-se-pag",
@@ -11762,15 +11792,15 @@
    "alta": "2026-12-26T12:00:00Z"
   },
   {
-   "id": "redline-automotive-overhaul-pag",
-   "nombre": "Redline Automotive Overhaul",
-   "descripcion": "Your build finally sounds like your build. Engine sound, turbo, supercharger, exhaust pops, flames and downshifts for GTA VI story mode. Tuned against real vehicles and driven by the parts on your car.",
+   "id": "policeecologyoptimize-pag",
+   "nombre": "PoliceEcologyOptimize",
+   "descripcion": "An external, memory-only police ecosystem overhaul suite for GTA VI (v1.0.2.1) — zero game file modifications.",
    "categoria": "Diversión",
-   "pagina": "https://github.com/ywsav/redline-suite",
-   "foto": "https://raw.githubusercontent.com/ywsav/redline-suite/main/images/1-banner.jpg",
-   "motivo": "no trae ningún .asi, .dll ni script",
+   "pagina": "https://github.com/Frost-Flash/PoliceEcologyOptimize",
+   "foto": "https://github.com/user-attachments/assets/5b15a361-05c1-4149-b84e-ec62af88cf12",
+   "motivo": "trae un cargador que choca con otros mods",
    "web": "portwatch",
-   "alta": "2026-12-24T12:31:23.536Z"
+   "alta": "2026-12-25T10:36:03.931Z"
   },
   {
    "id": "leonida-playbook-pag",
@@ -11784,14 +11814,24 @@
    "alta": "2026-12-25T23:53:29.833Z"
   },
   {
-   "id": "real-florida-brands-car-badges-jer-pag",
-   "nombre": "Real Florida Brands: car badges, jerseys, weapons & clothing",
-   "descripcion": "Real car, gun and clothing brands: 1,123 names, 1,107 textures, 36 cars with real badges, 114 wheel caps with 33 real makers and 80 stickers for vans, trucks, boats and race cars. Real jerseys for the Miami Heat, Dolphins and Marlins, and more than 280 real pr…",
+   "id": "classic-wood-furniture-for-pump-sh-pag",
+   "nombre": "Classic Wood Furniture for Pump Shotgun",
+   "descripcion": "The Classic Wood Furniture for Pump Shotgun gives the standard pump shotgun in GTA VI a more traditional look by replacing the default synthetic furniture with a polished wood finish.",
+   "categoria": "Armas",
+   "pagina": "https://gta6-mods.fr/es/classic-wood-furniture-for-pump-shotgun/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/4028-classic-wood-furniture-for-pump-shotgun/attachment-4022-9b4413eefa63e35ef585-pompe_835.webp",
+   "motivo": "de muestra: aún sin archivo",
+   "muestra": true
+  },
+  {
+   "id": "fath-s-bullet-impacts-pag",
+   "nombre": "Fath’s Bullet Impacts",
+   "descripcion": "Bullet Impacts turns up what bullets do to the world. Without it, a pistol and a .50 leave much the same puff, and the dust is blown away the moment it appears. With it, every round hits like its size, and the dust behaves like dust.",
    "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/real-brands-car-badges-jerseys-weapons-clothing/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5696/gallery-5f9e4b6e18ca965a4b07356e59b64c93/photo-5ac3e7fff44ab91b6f991c4c661a38cd.webp",
+   "pagina": "https://gta6-mods.fr/es/faths-bullet-impacts/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-0e9824a8adc813af9bf3c92fc3ac0718/photo-277448c6e72647bee6404119a2e605c7.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-22T12:00:00Z"
+   "alta": "2026-12-23T12:00:00Z"
   },
   {
    "id": "vicce-in-game-map-editor-and-loade-pag",
@@ -11804,14 +11844,24 @@
    "alta": "2026-12-24T12:00:00Z"
   },
   {
-   "id": "cartel-skull-bandana-for-lucia-jas-pag",
-   "nombre": "Cartel Skull Bandana for Lucia & Jason",
-   "descripcion": "Players can obtain the Cartel Skull mask by using glitches during missions or some side missions. I tried this myself and had trouble, so this mod is for players like me.",
+   "id": "principe-corse-riding-jacket-pag",
+   "nombre": "Principe Corse Riding Jacket",
+   "descripcion": "A red, white and black leather racer jacket for Jason, in the style of a factory race team. It is a new item in the thrift shop and replaces none of the game’s jackets.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/cartel-skull-bandana-for-lucia-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9011/gallery-297446cf04d46cc4149a64cb45656aca/photo-27a9017bdca1598135319ee00631a6b3.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-26T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/principe-corse-riding-jacket/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8220/gallery-2e6f08092068ccad7de28b7d5f1b3155/photo-d0f57f5b664b6c79a4039a46a003f939.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-28T12:00:00Z"
+  },
+  {
+   "id": "real-places-pag",
+   "nombre": "Real Places",
+   "descripcion": "¡Juega a GTA VI con los nombres reales de Florida en tu mapa! Vice City pasa a ser Miami, Leonida pasa a ser Florida, el condado de Vice-Dale pasa a ser el condado de Miami-Dade, y mucho más.",
+   "categoria": "Mapas",
+   "pagina": "https://gta6-mods.fr/es/real-places/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-893/gallery-d5749eb40cf454a0fc5e9b3be471c055/photo-6b35ab8f4960d272afd4b5c406c8dafc.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-14T12:00:00Z"
   },
   {
    "id": "the-word-is-yours-free-roam-overha-pag",
@@ -11844,15 +11894,15 @@
    "alta": "2026-12-26T12:00:00Z"
   },
   {
-   "id": "yandex-music-radio-for-pengvin-pag",
-   "nombre": "Yandex Music Radio for PengVIn",
-   "descripcion": "Мод добавляет Яндекс Музыку в колесо радио. При запуске игры он открывает веб-плеер в отдельном окне Chrome. Вы можете слушать «Мою волну» и свои плейлисты, переключать треки из игры и видеть название песни и исполнителя в штатной строке радио.",
+   "id": "redline-automotive-overhaul-pag",
+   "nombre": "Redline Automotive Overhaul",
+   "descripcion": "Your build finally sounds like your build. Engine sound, turbo, supercharger, exhaust pops, flames and downshifts for GTA VI story mode. Tuned against real vehicles and driven by the parts on your car.",
    "categoria": "Diversión",
-   "pagina": "https://github.com/Axedem/pengvin-yandex-radio",
-   "foto": "https://avatars.githubusercontent.com/u/6673253?v=4",
-   "motivo": "sin release descargable",
+   "pagina": "https://github.com/ywsav/redline-suite",
+   "foto": "https://raw.githubusercontent.com/ywsav/redline-suite/main/images/1-banner.jpg",
+   "motivo": "no trae ningún .asi, .dll ni script",
    "web": "portwatch",
-   "alta": "2026-12-21T09:30:35.186Z"
+   "alta": "2026-12-24T12:31:23.536Z"
   },
   {
    "id": "gta-6-mod-manager-pag",
@@ -11866,34 +11916,35 @@
    "alta": "2026-12-24T06:02:15.147Z"
   },
   {
-   "id": "fath-s-muzzle-blast-pag",
-   "nombre": "Fath’s Muzzle Blast",
-   "descripcion": "Muzzle Blast turns up what guns do to the air around them. A thin, pale jet shoots straight out of the barrel, tears apart and is gone within a few tenths of a second, while the view behind it bends like on high-speed footage. It works for you and for everyone…",
+   "id": "real-florida-brands-car-badges-jer-pag",
+   "nombre": "Real Florida Brands: car badges, jerseys, weapons & clothing",
+   "descripcion": "Real car, gun and clothing brands: 1,123 names, 1,107 textures, 36 cars with real badges, 114 wheel caps with 33 real makers and 80 stickers for vans, trucks, boats and race cars. Real jerseys for the Miami Heat, Dolphins and Marlins, and more than 280 real pr…",
    "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/faths-muzzle-blast/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-8a8443bb5300bff954ce9b2060b91480/photo-0d632122aa69bbde7854d398f465dc5c.webp",
+   "pagina": "https://gta6-mods.fr/es/real-brands-car-badges-jerseys-weapons-clothing/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5696/gallery-5f9e4b6e18ca965a4b07356e59b64c93/photo-5ac3e7fff44ab91b6f991c4c661a38cd.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "aviary-mod-manager-pag",
-   "nombre": "Aviary Mod Manager",
-   "descripcion": "A friendly mod manager for Windows: browse mods, install them with one click, switch them on and off, update and remove them cleanly. No folders, no READMEs, no DLLs to understand.",
+   "id": "vicelink-pag",
+   "nombre": "VIceLink",
+   "descripcion": "VIceLink: the place to talk, share and play together",
    "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/aviary-mod-manager/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-674/gallery-9da1a700ddb013f28b6606188a3ac7ed/photo-c39ff7430d9cc3e04d1e3c3f176696ab.webp",
-   "motivo": "sin release descargable",
-   "alta": "2026-12-23T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/vicelink/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6017/gallery-6566ce13f61a4d38e2d0a0028d2e5f58/photo-d96ec80e6c51c86f53f1a7dd73f9e484.webp",
+   "motivo": "de muestra: aún sin archivo",
+   "muestra": true,
+   "alta": "2026-12-24T12:00:00Z"
   },
   {
-   "id": "tattoo-unlocked-pag",
-   "nombre": "Tattoo Unlocked",
-   "descripcion": "Every tattoo studio sells every style. Small and lightweight: no menu, no settings.",
+   "id": "accurate-airpods-max-pag",
+   "nombre": "Accurate AirPods Max",
+   "descripcion": "Replace the Clef Headphones in GTA VI with AirPods Max for Lucia and Jason.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/tattoo-unlocked/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8255/gallery-1493b877c8281d6dd51e198656384728/photo-eea16bf6aaa6dd288aeb3fab79364a2f.webp",
-   "motivo": "sin release descargable",
-   "alta": "2026-12-26T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/accurate-airpods-max/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-10049/gallery-7ea9efa33e8b75ab827f9cb4382f346f/photo-4ca729ecb03aea20f25d9bde76ca6147.webp",
+   "motivo": "no trae ningún .asi, .dll ni script",
+   "alta": "2026-12-28T12:00:00Z"
   },
   {
    "id": "ramiel-from-evangelion-work-in-pro-pag",
@@ -11926,15 +11977,15 @@
    "alta": "2026-12-26T12:00:00Z"
   },
   {
-   "id": "dirty-money-pag",
-   "nombre": "Dirty Money",
-   "descripcion": "Start with nothing and build a criminal business empire in GTA VI story mode.",
+   "id": "yandex-music-radio-for-pengvin-pag",
+   "nombre": "Yandex Music Radio for PengVIn",
+   "descripcion": "Мод добавляет Яндекс Музыку в колесо радио. При запуске игры он открывает веб-плеер в отдельном окне Chrome. Вы можете слушать «Мою волну» и свои плейлисты, переключать треки из игры и видеть название песни и исполнителя в штатной строке радио.",
    "categoria": "Diversión",
-   "pagina": "https://github.com/tyeterry1-ctrl/dirty-money",
-   "foto": "https://avatars.githubusercontent.com/u/258115973?v=4",
-   "motivo": "trae un cargador que choca con otros mods",
+   "pagina": "https://github.com/Axedem/pengvin-yandex-radio",
+   "foto": "https://avatars.githubusercontent.com/u/6673253?v=4",
+   "motivo": "sin release descargable",
    "web": "portwatch",
-   "alta": "2026-12-21T01:31:03.292Z"
+   "alta": "2026-12-21T09:30:35.186Z"
   },
   {
    "id": "spotify-app-mod-pag",
@@ -11948,33 +11999,34 @@
    "alta": "2026-12-23T09:15:21.890Z"
   },
   {
-   "id": "viking-s-forecastvi-live-miami-wea-pag",
-   "nombre": "Viking’s ForecastVI | Live Miami Weather for GTA VI",
-   "descripcion": "Viking’s ForecastVI | Clima en vivo de Miami para GTA VIVersión 0.1.0 Beta 1",
+   "id": "fath-s-muzzle-blast-pag",
+   "nombre": "Fath’s Muzzle Blast",
+   "descripcion": "Muzzle Blast turns up what guns do to the air around them. A thin, pale jet shoots straight out of the barrel, tears apart and is gone within a few tenths of a second, while the view behind it bends like on high-speed footage. It works for you and for everyone…",
    "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/vikings-forecastvi-live-miami-weather-for-gta-vi/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4016/gallery-c18b456ed9c785502618353f8c109b9b/photo-00ea97584a7fe27fde0176412e79b129.webp",
-   "motivo": "sin GitHub"
+   "pagina": "https://gta6-mods.fr/es/faths-muzzle-blast/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1813/gallery-8a8443bb5300bff954ce9b2060b91480/photo-0d632122aa69bbde7854d398f465dc5c.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "live-in-memory-reputation-pag",
-   "nombre": "Live in memory reputation",
-   "descripcion": "Aquí tienes un desglose de lo que hace el mod Vice City Living Memory & Reputation en tu juego:",
+   "id": "aviary-mod-manager-pag",
+   "nombre": "Aviary Mod Manager",
+   "descripcion": "A friendly mod manager for Windows: browse mods, install them with one click, switch them on and off, update and remove them cleanly. No folders, no READMEs, no DLLs to understand.",
    "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/live-in-memory-reputation/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4523/gallery-bd5a7e2a2c3ffdfe5bca9d99f597e06c/photo-3aa48ab73e319b76744650ab70854070.jpg",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-20T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/aviary-mod-manager/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-674/gallery-9da1a700ddb013f28b6606188a3ac7ed/photo-c39ff7430d9cc3e04d1e3c3f176696ab.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-23T12:00:00Z"
   },
   {
-   "id": "87-football-shirts-shop-for-jason-pag",
-   "nombre": "87 Football Shirts Shop for Jason and Lucia",
-   "descripcion": "Football shirt shop inside the Endzone stores in Vice City. You pick from the rack, see the shirt on the character’s body, buy it and it stays with you.",
+   "id": "airpods-pro-pag",
+   "nombre": "AirPods Pro",
+   "descripcion": "Replaces the in-game earbuds with AirPods Pro for Jason and Lucia.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/87-football-shirts-shop-for-jason-and-lucia/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7687/gallery-2291cdd527f5251663c36d52e845f9d1/photo-776c2da2d0009227e55c186b35efa9fb.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-26T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/airpods-pro/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7869/gallery-04f5ce155872186f1fdc4af264d9570c/photo-a137c5fcafa9ad6cafc6f994fca70bc7.webp",
+   "motivo": "no trae ningún .asi, .dll ni script",
+   "alta": "2026-12-28T12:00:00Z"
   },
   {
    "id": "keep-it-professional-criminal-prof-pag",
@@ -12007,15 +12059,15 @@
    "alta": "2026-12-26T12:00:00Z"
   },
   {
-   "id": "navidrome-pag",
-   "nombre": "NaVIdrome",
-   "descripcion": "NaVIdrome 0.1.0 adds a 23rd radio station fed by a Navidrome, Jellyfin or Plex server instead of a local folder. This Linux x86-64 preview targets GTA VI 1.0.2.1 and PengVIn mod ABI 1.4. It needs no separate VISE install or external audio player, and talks…",
+   "id": "dirty-money-pag",
+   "nombre": "Dirty Money",
+   "descripcion": "Start with nothing and build a criminal business empire in GTA VI story mode.",
    "categoria": "Diversión",
-   "pagina": "https://github.com/Kriicky/NaVIdrome",
-   "foto": "https://raw.githubusercontent.com/Kriicky/NaVIdrome/master/header.jpeg",
-   "motivo": "sin release descargable",
+   "pagina": "https://github.com/tyeterry1-ctrl/dirty-money",
+   "foto": "https://avatars.githubusercontent.com/u/258115973?v=4",
+   "motivo": "trae un cargador que choca con otros mods",
    "web": "portwatch",
-   "alta": "2026-12-20T19:09:14.954Z"
+   "alta": "2026-12-21T01:31:03.292Z"
   },
   {
    "id": "vital-by-proper-pag",
@@ -12039,24 +12091,24 @@
    "alta": "2026-12-18T12:00:00Z"
   },
   {
-   "id": "xbox-controller-setup-guide-melee-pag",
-   "nombre": "Xbox Controller Setup/Guide – Melee HUD",
-   "descripcion": "Consulta los controles de Xbox durante una pelea a puñetazos sin abrir el menú de pausa. Xbox Fight Guide muestra LT para fijar objetivo, X para golpes y contraataques, A para defensa y RT para agarres. Un botón se ilumina cuando VISE lo detecta en tu mando.",
+   "id": "gta5-to-gta6-car-covert-lckcarmake-pag",
+   "nombre": "GTA5 TO GTA6 CAR COVERT LCKCARMAKER",
+   "descripcion": "LCK CAR MAKER 0.2 — One-Click Add-On Vehicle Creator & GTA V to GTA VI Converter",
    "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/xbox-controller-setup-guide-melee-hud/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4268/gallery-6144bd4fc98489713df3fc49458db3dc/photo-42a70e3e87441de850b64fbddb1230fb.webp",
+   "pagina": "https://gta6-mods.fr/es/gta5-to-gta6-car-covert-lckcarmaker/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7180/gallery-b04026b16a5ee769ac9831938908f202/photo-c2ab9c3b2da81f5634417caf3e7da709.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-20T12:00:00Z"
+   "alta": "2026-12-23T12:00:00Z"
   },
   {
-   "id": "argentina-football-shirt-pack-cami-pag",
-   "nombre": "Argentina Football Shirt – Pack Camisetas de Fútbol de Argen",
-   "descripcion": "PACK CAMISETAS DE FUTBOL DE ARGENTINA PARA GTA VIBy UnkDoppel",
+   "id": "airpods-max-pag",
+   "nombre": "AirPods Max",
+   "descripcion": "Replaces the in-game over-ear headphones with AirPods Max for Jason and Lucia. Works on the head and around the neck, in every colour the in-game store sells for this model.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/argentina-football-shirt-pack-camisetas-de-futbol-de-argentina-afa-river-boca/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8711/gallery-8b32b17fd70b10180dd59bddc683bf1e/photo-2f08c91da97088bfab7fef85026bf561.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-26T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/airpods-max/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7869/gallery-0fb4231e9867380cb8d2462d4838bd9d/photo-391fad3290afe17178cbdd4a151d50f9.webp",
+   "motivo": "no trae ningún .asi, .dll ni script",
+   "alta": "2026-12-27T12:00:00Z"
   },
   {
    "id": "virtualcockpit-version-1-0-0-hud-e-pag",
@@ -12089,15 +12141,15 @@
    "alta": "2026-12-26T12:00:00Z"
   },
   {
-   "id": "pengvin-custom-radio-pag",
-   "nombre": "PengVIn Custom Radio",
-   "descripcion": "Custom Radio 0.2.4 adds a 23rd radio station for music on your PC. This Linux x86-64 preview targets GTA VI 1.0.2.1 and PengVIn mod ABI 1.4. It needs no separate VISE install or external audio player.",
+   "id": "navidrome-pag",
+   "nombre": "NaVIdrome",
+   "descripcion": "NaVIdrome 0.1.0 adds a 23rd radio station fed by a Navidrome, Jellyfin or Plex server instead of a local folder. This Linux x86-64 preview targets GTA VI 1.0.2.1 and PengVIn mod ABI 1.4. It needs no separate VISE install or external audio player, and talks…",
    "categoria": "Diversión",
-   "pagina": "https://github.com/Atitla/pengvin-custom-radio",
-   "foto": "https://github.com/user-attachments/assets/a7d95ae9-455e-4ecf-a255-40e50ac1733f",
+   "pagina": "https://github.com/Kriicky/NaVIdrome",
+   "foto": "https://raw.githubusercontent.com/Kriicky/NaVIdrome/master/header.jpeg",
    "motivo": "sin release descargable",
    "web": "portwatch",
-   "alta": "2026-12-20T03:05:57.173Z"
+   "alta": "2026-12-20T19:09:14.954Z"
   },
   {
    "id": "fruitbridge-pag",
@@ -12111,33 +12163,33 @@
    "alta": "2026-12-20T06:35:12.823Z"
   },
   {
-   "id": "aquavision-8k-ultra-hd-water-overh-pag",
-   "nombre": "AquaVision 8K – Ultra HD Water Overhaul",
-   "descripcion": "AquaVision 8K es una renovación visual completa del agua de GTA VI, diseñada para ofrecer texturas más nítidas, reflejos más ricos y superficies oceánicas más detalladas en todo Vice City y la costa circundante.",
+   "id": "dlss-5-for-larp-vodka-pag",
+   "nombre": "DLSS 5 for Larp+vodka",
+   "descripcion": "Esta es una adaptación de herramientas existentes a una carpeta de Larp Community o a una carpeta de Vodka. No creé GITC Uplift, ReShade ni el entorno de ejecución de NVIDIA.",
    "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/aquavision-8k-ultra-hd-water-overhaul/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/3850-aquavision-8k-ultra-hd-water-overhaul/attachment-3843-c2ff8c44549bdb49fa68-eau_358.webp",
-   "motivo": "de muestra: aún sin archivo",
-   "muestra": true
+   "pagina": "https://gta6-mods.fr/es/dlss-5-for-larp/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1087/gallery-412eafc9c0df300a501a92fafa5addd7/photo-97e652ed33bc44ca5370a36df8cbcd8a.webp",
+   "motivo": "trae ReShade: hay que bajarlo desde la web",
+   "alta": "2026-12-14T12:00:00Z"
   },
   {
-   "id": "pgf-s-vice-hub-pag",
-   "nombre": "PGF’s Vice Hub",
-   "descripcion": "El Vice Hub de PGF reúne en un solo menú lo que requeriría una docena de mods distintos, ordenado para que puedas encontrarlo. F4 lo abre, se maneja con teclado y ratón, y el mando queda para el juego",
+   "id": "gta-vi-car-tool-pag",
+   "nombre": "GTA VI Car Tool",
+   "descripcion": "GTA VI CAR TOOL 3.6Built by TH-Scripts. Free and open source.",
    "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/pgfs-vice-hub/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3401/gallery-7530a124e88d9224a08fe7d0118376db/photo-147db613f93cad98e2985c92fb604435.webp",
-   "motivo": "sin release descargable",
-   "alta": "2026-12-19T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/gta-vi-car-tool/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4384/gallery-1dbe2e4f4b2938e77a2901650414fab6/photo-e5dae4cb150d5069086429cf22ee89e9.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-23T12:00:00Z"
   },
   {
-   "id": "tattoo-studio-pag",
-   "nombre": "Tattoo Studio",
-   "descripcion": "Put your own pictures on Lucia, Jason and 602 other characters as real tattoos. Import a PNG, click the body where you want it, then move, resize, turn or fade it. The design follows the skin around arms and legs, over the shoulder and across the waist.",
+   "id": "lucia-nordic-preset-villain-wear-pag",
+   "nombre": "Lucia Nordic Preset (Villain Wear)",
+   "descripcion": "Eight Nordic looks for Lucia, made for the Villain Wear mod.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/tattoo-studio-custom-tattoos-from-your-own-pngs/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8625/gallery-d7b5d8407798667d5c6a46d7a529f100/photo-dd36af6a788f51fa32ee5399817570c9.webp",
-   "motivo": "sin GitHub",
+   "pagina": "https://gta6-mods.fr/es/lucia-nordic-preset-villain-wear/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3098/gallery-46cbcae5f8109edbf56d1bcd181114c0/photo-f4e1973bb90d3ae33e66fcfedcc9c1a3.webp",
+   "motivo": "sin release descargable",
    "alta": "2026-12-26T12:00:00Z"
   },
   {
@@ -12171,34 +12223,45 @@
    "alta": "2026-12-26T12:00:00Z"
   },
   {
-   "id": "atmosphere-overhaul-enhanced-volum-pag",
-   "nombre": "Atmosphere Overhaul – Enhanced Volumetric Clouds",
-   "descripcion": "Atmosphere Overhaul improves GTA VI’s volumetric cloud system with denser formations, smoother transitions, better lighting and more natural cloud coverage across Leonida.",
+   "id": "pengvin-custom-radio-pag",
+   "nombre": "PengVIn Custom Radio",
+   "descripcion": "Custom Radio 0.2.4 adds a 23rd radio station for music on your PC. This Linux x86-64 preview targets GTA VI 1.0.2.1 and PengVIn mod ABI 1.4. It needs no separate VISE install or external audio player.",
+   "categoria": "Diversión",
+   "pagina": "https://github.com/Atitla/pengvin-custom-radio",
+   "foto": "https://github.com/user-attachments/assets/a7d95ae9-455e-4ecf-a255-40e50ac1733f",
+   "motivo": "sin release descargable",
+   "web": "portwatch",
+   "alta": "2026-12-20T03:05:57.173Z"
+  },
+  {
+   "id": "brutal-fistfights-standalone-pag",
+   "nombre": "Brutal Fistfights (Standalone)",
+   "descripcion": "Este es un mod independiente que se puede usar solo, pero complementa y está incluido en mi revisión de violencia – GoreVI",
    "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/atmosphere-overhaul-enhanced-volumetric-clouds/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/3928-atmosphere-overhaul-enhanced-volumetric-clouds/attachment-3921-6bce02a478e0a3445afe-nuage_21.webp",
-   "motivo": "de muestra: aún sin archivo",
-   "muestra": true
+   "pagina": "https://gta6-mods.fr/es/brutal-fistfights-standalone/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-711/gallery-d57a77109c9b5d381ad8323a49b2a5b3/photo-16a21707d1a167d7b6608a8eff3682c9.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-14T12:00:00Z"
   },
   {
-   "id": "hot-reload-allows-hot-swapping-of-pag",
-   "nombre": "Hot Reload (allows hot swapping of mods while game is runnin",
-   "descripcion": "HotReload para GTA VI (ViceHook)===============================",
+   "id": "xbox-controller-setup-guide-melee-pag",
+   "nombre": "Xbox Controller Setup/Guide – Melee HUD",
+   "descripcion": "Consulta los controles de Xbox durante una pelea a puñetazos sin abrir el menú de pausa. Xbox Fight Guide muestra LT para fijar objetivo, X para golpes y contraataques, A para defensa y RT para agarres. Un botón se ilumina cuando VISE lo detecta en tu mando.",
    "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/hot-reload-allows-hot-swapping-of-mods-while-game-is-running/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-547/gallery-fa7ef2f0dd1e61daa1550ab63a43ba78/photo-f1789a2917137f63cf68d4c2ed09d9a2.webp",
+   "pagina": "https://gta6-mods.fr/es/xbox-controller-setup-guide-melee-hud/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4268/gallery-6144bd4fc98489713df3fc49458db3dc/photo-42a70e3e87441de850b64fbddb1230fb.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-13T12:00:00Z"
+   "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "french-stockings-v0-1-0-pag",
-   "nombre": "French Stockings v0.1.0",
-   "descripcion": "French Stockings: Replaces the material colors for « Tights Base Layer Bottoms 2 » so it looks like french stockings. Because I do not like fishnet stockings.Known issue: The stockings have a visual glitch on the top of the foot while walking.",
+   "id": "cartel-skull-bandana-for-lucia-jas-pag",
+   "nombre": "Cartel Skull Bandana for Lucia & Jason",
+   "descripcion": "Players can obtain the Cartel Skull mask by using glitches during missions or some side missions. I tried this myself and had trouble, so this mod is for players like me.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/french-stockings-v0-1-0/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5312/gallery-68540fb521729f02a3bd8b332cc47ec7/photo-98f6ea320b576b014c6a58c2375982b5.webp",
+   "pagina": "https://gta6-mods.fr/es/cartel-skull-bandana-for-lucia-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-9011/gallery-297446cf04d46cc4149a64cb45656aca/photo-27a9017bdca1598135319ee00631a6b3.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-25T12:00:00Z"
+   "alta": "2026-12-26T12:00:00Z"
   },
   {
    "id": "invasion-extraterrestre-chapitre-2-pag",
@@ -12231,34 +12294,24 @@
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "pyrofx-enhanced-explosions-pag",
-   "nombre": "PyroFX – Enhanced Explosions",
-   "descripcion": "PyroFX es una revisión completa de los efectos visuales para GTA VI que mejora la apariencia de las explosiones, bolas de fuego, humo, chispas y escombros sin cambiar la jugabilidad principal.",
-   "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/pyrofx-enhanced-explosions/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/4003-pyrofx-enhanced-explosions/attachment-3995-af55e7ed8ad060b3eacb-explosion_590.webp",
-   "motivo": "de muestra: aún sin archivo",
-   "muestra": true
-  },
-  {
-   "id": "leonida-vr-pag",
-   "nombre": "Leonida VR",
-   "descripcion": "LarpCity de desplazamiento libre con seguimiento de cabeza para el Oculus Rift S.",
+   "id": "live-in-memory-reputation-pag",
+   "nombre": "Live in memory reputation",
+   "descripcion": "Aquí tienes un desglose de lo que hace el mod Vice City Living Memory & Reputation en tu juego:",
    "categoria": "Herramientas",
-   "pagina": "https://gta6-mods.fr/es/leonida-vr/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-cb5d385df4fe28f278010c5d60845a12/photo-d944d1c81310c32f111b914b59ff3d2e.webp",
-   "motivo": "sin release descargable",
-   "alta": "2026-12-10T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/live-in-memory-reputation/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4523/gallery-bd5a7e2a2c3ffdfe5bca9d99f597e06c/photo-3aa48ab73e319b76744650ab70854070.jpg",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "play-as-trevor-pag",
-   "nombre": "Play as Trevor",
-   "descripcion": "Trevor Philips – Play as Trevor in GTA VI",
+   "id": "87-football-shirts-shop-for-jason-pag",
+   "nombre": "87 Football Shirts Shop for Jason and Lucia",
+   "descripcion": "Football shirt shop inside the Endzone stores in Vice City. You pick from the rack, see the shirt on the character’s body, buy it and it stays with you.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/play-as-trevor/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7000/gallery-610e07337610a17db3e7653281c12145/photo-fb3c688b5b9bc5a23f0d7abc7cb9e4c5.webp",
+   "pagina": "https://gta6-mods.fr/es/87-football-shirts-shop-for-jason-and-lucia/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7687/gallery-2291cdd527f5251663c36d52e845f9d1/photo-776c2da2d0009227e55c186b35efa9fb.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-25T12:00:00Z"
+   "alta": "2026-12-26T12:00:00Z"
   },
   {
    "id": "invasion-extraterrestre-chapitre-3-pag",
@@ -12291,24 +12344,24 @@
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "leonida-visuals-complete-graphics-pag",
-   "nombre": "Leonida Visuals – Complete Graphics Overhaul",
-   "descripcion": "Leonida Visuals es una revisión visual completa para GTA VI diseñada para mejorar la atmósfera general del juego sin cambiar por completo su dirección artística original.",
-   "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/revision-completa-de-graficos-de-leonida-visuals/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/4838-leonida-visuals-complete-graphics-overhaul/attachment-4823-6228d20d051a8c0dd2c0-graphique-1_196.webp",
-   "motivo": "de muestra: aún sin archivo",
-   "muestra": true
+   "id": "pgf-s-vice-hub-pag",
+   "nombre": "PGF’s Vice Hub",
+   "descripcion": "El Vice Hub de PGF reúne en un solo menú lo que requeriría una docena de mods distintos, ordenado para que puedas encontrarlo. F4 lo abre, se maneja con teclado y ratón, y el mando queda para el juego",
+   "categoria": "Herramientas",
+   "pagina": "https://gta6-mods.fr/es/pgfs-vice-hub/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3401/gallery-7530a124e88d9224a08fe7d0118376db/photo-147db613f93cad98e2985c92fb604435.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-19T12:00:00Z"
   },
   {
-   "id": "native-6-5-jason-mod-pag",
-   "nombre": "Native 6’5 Jason Mod",
-   "descripcion": "A simple native Mod that makes Jason a 6’5 mogger.",
+   "id": "argentina-football-shirt-pack-cami-pag",
+   "nombre": "Argentina Football Shirt – Pack Camisetas de Fútbol de Argen",
+   "descripcion": "PACK CAMISETAS DE FUTBOL DE ARGENTINA PARA GTA VIBy UnkDoppel",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/native-65-jason-mod/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7000/gallery-779da6da9201c36c113ba0920f0aa278/photo-36561d08bd7908e68574e0bceb3c6447.webp",
-   "motivo": "sin release descargable",
-   "alta": "2026-12-25T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/argentina-football-shirt-pack-camisetas-de-futbol-de-argentina-afa-river-boca/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8711/gallery-8b32b17fd70b10180dd59bddc683bf1e/photo-2f08c91da97088bfab7fef85026bf561.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-26T12:00:00Z"
   },
   {
    "id": "melee-carry-pag",
@@ -12341,24 +12394,24 @@
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "brutal-fistfights-standalone-pag",
-   "nombre": "Brutal Fistfights (Standalone)",
-   "descripcion": "Este es un mod independiente que se puede usar solo, pero complementa y está incluido en mi revisión de violencia – GoreVI",
-   "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/brutal-fistfights-standalone/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-711/gallery-d57a77109c9b5d381ad8323a49b2a5b3/photo-16a21707d1a167d7b6608a8eff3682c9.webp",
+   "id": "smp-six-multiplayer-pag",
+   "nombre": "SMP – Six Multiplayer",
+   "descripcion": "SMP — Multijugador para GTA VI",
+   "categoria": "Herramientas",
+   "pagina": "https://gta6-mods.fr/es/smp-six-multiplayer/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1910/gallery-39ae37a294c5e5d74bb6af8082d95eb6/photo-136dab9e2f24c5e7e8df6517a7e5ac3a.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-14T12:00:00Z"
+   "alta": "2026-12-17T12:00:00Z"
   },
   {
-   "id": "fenerbahce-120th-anniversary-jerse-pag",
-   "nombre": "Fenerbahce 120th Anniversary Jersey (1907-2027) for Jason [2",
-   "descripcion": "Fenerium Fenerbahçe 120th Anniversary (1907–2027) Special Striped Jersey for Jason — with full 2048×2048 HD texture quality.",
+   "id": "tattoo-studio-pag",
+   "nombre": "Tattoo Studio",
+   "descripcion": "Put your own pictures on Lucia, Jason and 602 other characters as real tattoos. Import a PNG, click the body where you want it, then move, resize, turn or fade it. The design follows the skin around arms and legs, over the shoulder and across the waist.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/fenerbahce-120th-anniversary-jersey-1907-2027-for-jason-2048px-hd/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7735/gallery-3a6123e058ba94f6a2178ba9c1e74bae/photo-9d2067bd493c384e0105d9b35809dafd.webp",
+   "pagina": "https://gta6-mods.fr/es/tattoo-studio-custom-tattoos-from-your-own-pngs/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-8625/gallery-d7b5d8407798667d5c6a46d7a529f100/photo-dd36af6a788f51fa32ee5399817570c9.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-24T12:00:00Z"
+   "alta": "2026-12-26T12:00:00Z"
   },
   {
    "id": "driveable-trains-pag",
@@ -12391,24 +12444,24 @@
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "dlss-5-for-larp-vodka-pag",
-   "nombre": "DLSS 5 for Larp+vodka",
-   "descripcion": "Esta es una adaptación de herramientas existentes a una carpeta de Larp Community o a una carpeta de Vodka. No creé GITC Uplift, ReShade ni el entorno de ejecución de NVIDIA.",
-   "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/dlss-5-for-larp/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1087/gallery-412eafc9c0df300a501a92fafa5addd7/photo-97e652ed33bc44ca5370a36df8cbcd8a.webp",
-   "motivo": "trae ReShade: hay que bajarlo desde la web",
-   "alta": "2026-12-14T12:00:00Z"
+   "id": "worldforge-vi-in-game-map-editor-pag",
+   "nombre": "WorldForge VI – In-Game Map Editor",
+   "descripcion": "WorldForge VI es un editor de mapas dentro del juego para GTA VI que te permite crear, editar y guardar entornos personalizados sin salir del juego.",
+   "categoria": "Herramientas",
+   "pagina": "https://gta6-mods.fr/es/worldforge-vi-in-game-map-editor/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/3965-worldforge-vi-in-game-map-editor/attachment-3961-170f17a6a9f9f900ffc0-map-editor.webp",
+   "motivo": "de muestra: aún sin archivo",
+   "muestra": true
   },
   {
-   "id": "gang-colors-addon-mask-shoes-rags-pag",
-   "nombre": "Gang colors addon – Mask, shoes & rags",
-   "descripcion": "Gang Colors: Paisley Clothes Pack for Jason and LuciaNew paisley clothes in six colors. They’re added to the game as new pieces, so nothing you already own gets replaced. You don’t buy or unlock anything: they show up in your wardrobe, under their own Gang Col…",
+   "id": "french-stockings-v0-1-0-pag",
+   "nombre": "French Stockings v0.1.0",
+   "descripcion": "French Stockings: Replaces the material colors for « Tights Base Layer Bottoms 2 » so it looks like french stockings. Because I do not like fishnet stockings.Known issue: The stockings have a visual glitch on the top of the foot while walking.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/gang-colors-addon/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1934/gallery-e78bc2cdcd7f579fe457d7a895aa1c34/photo-6ee731f5fddba96ff9006df274a6c823.webp",
+   "pagina": "https://gta6-mods.fr/es/french-stockings-v0-1-0/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-5312/gallery-68540fb521729f02a3bd8b332cc47ec7/photo-98f6ea320b576b014c6a58c2375982b5.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-23T12:00:00Z"
+   "alta": "2026-12-25T12:00:00Z"
   },
   {
    "id": "zombix-plus-pag",
@@ -12441,24 +12494,22 @@
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "gorevi-brutal-fistfights-violence-pag",
-   "nombre": "GoreVI + Brutal Fistfights – Violence Overhaul",
-   "descripcion": "GoreVI – Desmembramiento mejorado, cámara lenta fluida y peleas a puñetazos brutales",
-   "categoria": "Gráficos",
-   "pagina": "https://gta6-mods.fr/es/gorevi/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-711/gallery-8f128ae6926dc7c85ba15976746dacb3/photo-583d1c25a8edc613e2c984dc6e92fc64.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-12T12:00:00Z"
+   "id": "scripthook-vi-native-script-runtim-pag",
+   "nombre": "ScriptHook VI – Native Script Runtime",
+   "descripcion": "Mod de la web de mods.",
+   "categoria": "Herramientas",
+   "pagina": "https://gta6-mods.fr/es/scripthook-vi-native-script-runtime/",
+   "motivo": "sin GitHub"
   },
   {
-   "id": "hairyjason-thicker-3d-body-hair-fo-pag",
-   "nombre": "HairyJason – Thicker 3D Body Hair for Jason",
-   "descripcion": "HairyJason gives Jason noticeably thicker body hair on his chest, belly, arms, back and legs. It uses the game’s own 3D strand hair, so it catches the light and shows in his silhouette instead of looking painted on.",
+   "id": "native-6-5-jason-mod-pag",
+   "nombre": "Native 6’5 Jason Mod",
+   "descripcion": "A simple native Mod that makes Jason a 6’5 mogger.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/hairyjason-thicker-3d-body-hair-for-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6944/gallery-712180a00e132049f20e9ccc1a1a549f/photo-694c264cfb8d0b3f9d19225730caa519.webp",
-   "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)",
-   "alta": "2026-12-23T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/native-65-jason-mod/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7000/gallery-779da6da9201c36c113ba0920f0aa278/photo-36561d08bd7908e68574e0bceb3c6447.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-25T12:00:00Z"
   },
   {
    "id": "deposit-anytime-atm-pending-top-up-pag",
@@ -12491,14 +12542,24 @@
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "the-punisher-armor-vest-pag",
-   "nombre": "The Punisher Armor Vest",
-   "descripcion": "A black armour vest with a worn white Punisher skull for Jason. Pick it in the item wheel, like any other vest.",
+   "id": "sprint-indoors-hotel-fast-travel-pag",
+   "nombre": "Sprint Indoors & Hotel Fast Travel",
+   "descripcion": "Dos funciones de calidad de vida para el modo historia de GTA VI.",
+   "categoria": "Herramientas",
+   "pagina": "https://gta6-mods.fr/es/sprint-indoors-hotel-fast-travel/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-770/gallery-ed0954d4bd59d43c1e25aa9e77b26367/photo-8b14eea0e112f04e3d3ad62f0f8f7a3e.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-13T12:00:00Z"
+  },
+  {
+   "id": "fenerbahce-120th-anniversary-jerse-pag",
+   "nombre": "Fenerbahce 120th Anniversary Jersey (1907-2027) for Jason [2",
+   "descripcion": "Fenerium Fenerbahçe 120th Anniversary (1907–2027) Special Striped Jersey for Jason — with full 2048×2048 HD texture quality.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/the-punisher-armor-vest/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1757/gallery-a2bc6b5c6da12d92408b69ee07f9a908/photo-2c0fb93c096743ff08e6561ccbf7838e.webp",
-   "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)",
-   "alta": "2026-12-22T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/fenerbahce-120th-anniversary-jersey-1907-2027-for-jason-2048px-hd/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-7735/gallery-3a6123e058ba94f6a2178ba9c1e74bae/photo-9d2067bd493c384e0105d9b35809dafd.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-24T12:00:00Z"
   },
   {
    "id": "kiki-menu-pag",
@@ -12531,14 +12592,24 @@
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "tommy-vercetti-pag",
-   "nombre": "Tommy Vercetti",
-   "descripcion": "A very cool mod that brings Tommy back to Vice City.",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/tommy-vercetti/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2213/gallery-345c7e43c159d90adb174132830bd0d3/photo-c7e59527724a1e6bf65d595171e3fa29.webp",
+   "id": "hot-reload-allows-hot-swapping-of-pag",
+   "nombre": "Hot Reload (allows hot swapping of mods while game is runnin",
+   "descripcion": "HotReload para GTA VI (ViceHook)===============================",
+   "categoria": "Herramientas",
+   "pagina": "https://gta6-mods.fr/es/hot-reload-allows-hot-swapping-of-mods-while-game-is-running/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-547/gallery-fa7ef2f0dd1e61daa1550ab63a43ba78/photo-f1789a2917137f63cf68d4c2ed09d9a2.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-22T12:00:00Z"
+   "alta": "2026-12-13T12:00:00Z"
+  },
+  {
+   "id": "hairyjason-thicker-3d-body-hair-fo-pag",
+   "nombre": "HairyJason – Thicker 3D Body Hair for Jason",
+   "descripcion": "HairyJason gives Jason noticeably thicker body hair on his chest, belly, arms, back and legs. It uses the game’s own 3D strand hair, so it catches the light and shows in his silhouette instead of looking painted on.",
+   "categoria": "Jugador",
+   "pagina": "https://gta6-mods.fr/es/hairyjason-thicker-3d-body-hair-for-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6944/gallery-712180a00e132049f20e9ccc1a1a549f/photo-694c264cfb8d0b3f9d19225730caa519.webp",
+   "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)",
+   "alta": "2026-12-23T12:00:00Z"
   },
   {
    "id": "happy-hour-time-control-phone-app-pag",
@@ -12571,14 +12642,24 @@
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "harley-quinn-gta-vi-pag",
-   "nombre": "HARLEY QUINN GTA VI",
-   "descripcion": "The mod that turns the character into Harley Quinn offers full playability and uses GTA VI’s own physics. Please share your thoughts on this mod – thank you! Made by ALIRAHIMI.",
+   "id": "leonida-vr-pag",
+   "nombre": "Leonida VR",
+   "descripcion": "LarpCity de desplazamiento libre con seguimiento de cabeza para el Oculus Rift S.",
+   "categoria": "Herramientas",
+   "pagina": "https://gta6-mods.fr/es/leonida-vr/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-cb5d385df4fe28f278010c5d60845a12/photo-d944d1c81310c32f111b914b59ff3d2e.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-10T12:00:00Z"
+  },
+  {
+   "id": "gang-colors-addon-mask-shoes-rags-pag",
+   "nombre": "Gang colors addon – Mask, shoes & rags",
+   "descripcion": "Gang Colors: Paisley Clothes Pack for Jason and LuciaNew paisley clothes in six colors. They’re added to the game as new pieces, so nothing you already own gets replaced. You don’t buy or unlock anything: they show up in your wardrobe, under their own Gang Col…",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/harley-quinn-gta-vi/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2213/gallery-f383af487b33cda6c42548f88375a86e/photo-899b60c178ea3763f3626dc16fa1bc8b.webp",
+   "pagina": "https://gta6-mods.fr/es/gang-colors-addon/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1934/gallery-e78bc2cdcd7f579fe457d7a895aa1c34/photo-6ee731f5fddba96ff9006df274a6c823.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-22T12:00:00Z"
+   "alta": "2026-12-23T12:00:00Z"
   },
   {
    "id": "four-wheel-motel-sleep-in-your-veh-pag",
@@ -12611,12 +12692,12 @@
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "fortnite-dr-doom-variant-pag",
-   "nombre": "Fortnite Dr Doom Variant",
-   "descripcion": "A Dr Doom character replacement.",
+   "id": "viper-s-tattoos-for-lucia-pag",
+   "nombre": "Viper’s Tattoos for Lucia",
+   "descripcion": "FR: This is a mod to apply Viper’s tattoos onto Lucia, tested only on Vodka via ViceHook.The mod can be toggled on/off in one click.Your current tattoos are kept and can be layered over Viper’s.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/fortnite-dr-doom-variant/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-6338/gallery-ba6642f02cf671d1b508a53cf42d0e0f/photo-5253f9740ef695fb1a4918bedd4735d1.webp",
+   "pagina": "https://gta6-mods.fr/es/vipers-tattoos-for-lucia/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-13/gallery-6137d04b48b97677ea6dc723010e54fa/photo-cf9c6f85d7e9fd9ee0c6fbd9a48b3541.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-22T12:00:00Z"
   },
@@ -12651,12 +12732,12 @@
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "viper-s-tattoos-for-lucia-pag",
-   "nombre": "Viper’s Tattoos for Lucia",
-   "descripcion": "FR: This is a mod to apply Viper’s tattoos onto Lucia, tested only on Vodka via ViceHook.The mod can be toggled on/off in one click.Your current tattoos are kept and can be layered over Viper’s.",
+   "id": "kingys-functional-backpack-mod-wea-pag",
+   "nombre": "Kingys Functional Backpack Mod (Wearable Bag for Jason & Luc",
+   "descripcion": "Kingys GTA 6 Functional Backpack Mod (Wearable Bag for Jason & Lucia)",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/vipers-tattoos-for-lucia/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-13/gallery-6137d04b48b97677ea6dc723010e54fa/photo-cf9c6f85d7e9fd9ee0c6fbd9a48b3541.webp",
+   "pagina": "https://gta6-mods.fr/es/kingys-functional-backpack-mod-wearable-bag-for-jason-lucia/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1468/gallery-913162ab2184b32c36e894bad6436d53/photo-0a8f88ff0bda597c67f2ba8f529f9341.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-22T12:00:00Z"
   },
@@ -12691,12 +12772,12 @@
    "alta": "2026-12-25T12:00:00Z"
   },
   {
-   "id": "kingys-functional-backpack-mod-wea-pag",
-   "nombre": "Kingys Functional Backpack Mod (Wearable Bag for Jason & Luc",
-   "descripcion": "Kingys GTA 6 Functional Backpack Mod (Wearable Bag for Jason & Lucia)",
+   "id": "carl-johnson-in-gta-vi-pag",
+   "nombre": "CARL JOHNSON IN GTA VI",
+   "descripcion": "Hello, I made a mod that lets you go back to your childhood memories and play the game with CJ.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/kingys-functional-backpack-mod-wearable-bag-for-jason-lucia/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1468/gallery-913162ab2184b32c36e894bad6436d53/photo-0a8f88ff0bda597c67f2ba8f529f9341.webp",
+   "pagina": "https://gta6-mods.fr/es/carl-johnson-in-gta-vi/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2213/gallery-e11a6ffd27e6454271e03baa9a29c588/photo-a27699a791d9da616796702993c199af.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-22T12:00:00Z"
   },
@@ -12731,13 +12812,13 @@
    "alta": "2026-12-24T12:00:00Z"
   },
   {
-   "id": "carl-johnson-in-gta-vi-pag",
-   "nombre": "CARL JOHNSON IN GTA VI",
-   "descripcion": "Hello, I made a mod that lets you go back to your childhood memories and play the game with CJ.",
+   "id": "the-punisher-armor-vest-pag",
+   "nombre": "The Punisher Armor Vest",
+   "descripcion": "A black armour vest with a worn white Punisher skull for Jason. Pick it in the item wheel, like any other vest.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/carl-johnson-in-gta-vi/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2213/gallery-e11a6ffd27e6454271e03baa9a29c588/photo-a27699a791d9da616796702993c199af.webp",
-   "motivo": "sin GitHub",
+   "pagina": "https://gta6-mods.fr/es/the-punisher-armor-vest/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1757/gallery-a2bc6b5c6da12d92408b69ee07f9a908/photo-2c0fb93c096743ff08e6561ccbf7838e.webp",
+   "motivo": "su página solo enlaza 0x000null/vicehook (lo que necesita, no el mod)",
    "alta": "2026-12-22T12:00:00Z"
   },
   {
@@ -12771,14 +12852,14 @@
    "alta": "2026-12-24T12:00:00Z"
   },
   {
-   "id": "galatasaray-home-kit-briggs-49-jer-pag",
-   "nombre": "Galatasaray Home Kit – Briggs 49 Jersey",
-   "descripcion": "Luce los colores del Galatasaray en Vice City.",
+   "id": "tommy-vercetti-pag",
+   "nombre": "Tommy Vercetti",
+   "descripcion": "A very cool mod that brings Tommy back to Vice City.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/galatasaray-home-kit-briggs-49-jersey/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-717/gallery-58083d1f17436acb81e7a88bf984d13f/photo-5caa1aea219fef98433c0d21237cdd00.webp",
-   "motivo": "su página solo enlaza 0x000null/vicerpf (lo que necesita, no el mod)",
-   "alta": "2026-12-21T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/tommy-vercetti/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2213/gallery-345c7e43c159d90adb174132830bd0d3/photo-c7e59527724a1e6bf65d595171e3fa29.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
    "id": "infinite-vehicle-control-pag",
@@ -12811,14 +12892,14 @@
    "alta": "2026-12-24T12:00:00Z"
   },
   {
-   "id": "liverpool-kit-replacer-for-the-bri-pag",
-   "nombre": "Liverpool Kit replacer for the Briggs 49 Jersey",
-   "descripcion": "Convierte la **Briggs 49 Jersey (White & Blue)** de Jason de la tienda Endzone en un uniforme local rojo del Liverpool.",
+   "id": "harley-quinn-gta-vi-pag",
+   "nombre": "HARLEY QUINN GTA VI",
+   "descripcion": "The mod that turns the character into Harley Quinn offers full playability and uses GTA VI’s own physics. Please share your thoughts on this mod – thank you! Made by ALIRAHIMI.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/liverpool-kit-replacer-for-the-briggs-49-jersey/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2058/gallery-873803485a99731a8fa1a30cad0fe2b8/photo-df415d98390b0096f6256a487728b9c8.webp",
+   "pagina": "https://gta6-mods.fr/es/harley-quinn-gta-vi/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2213/gallery-f383af487b33cda6c42548f88375a86e/photo-899b60c178ea3763f3626dc16fa1bc8b.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-21T12:00:00Z"
+   "alta": "2026-12-22T12:00:00Z"
   },
   {
    "id": "leonida-skies-realistic-florida-we-pag",
@@ -12851,12 +12932,12 @@
    "alta": "2026-12-24T12:00:00Z"
   },
   {
-   "id": "fat-asf-pag",
-   "nombre": "Fat ASF",
-   "descripcion": "FAT ASF — Beta 0.5.0 🍔Jason y Lucia, edición XXL. Un mod de GTA VI",
+   "id": "jason-as-kodak-black-pag",
+   "nombre": "Jason as Kodak Black",
+   "descripcion": "Juega como Kodak Black durante todo el juego. Jason lleva su cara, cuerpo, pelo y ropa, pero por debajo sigue siendo Jason, con las mismas animaciones, teléfono y progreso de la historia. Esto no es un intercambio de modelo, y está diseñado para evitar los pro…",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/fat-asf/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1236/gallery-e9978fe0b980611af468a1c8b9557b84/photo-a7bb9b62b60da5bf27d38e6cdf33fc77.webp",
+   "pagina": "https://gta6-mods.fr/es/jason-as-kodak-black/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1934/gallery-82cdc044e01d1f27f5900df425b813ac/photo-c90a15fd2358ff0d7669365862aacb7d.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-21T12:00:00Z"
   },
@@ -12891,12 +12972,12 @@
    "alta": "2026-12-23T12:00:00Z"
   },
   {
-   "id": "football-shirts-pack-inter-miami-r-pag",
-   "nombre": "Football Shirts Pack – Inter Miami, Real Madrid, Barcelona &",
-   "descripcion": "Four football shirts for Jason and Lucia, with their name and number 10 on the back: Real Madrid, FC Barcelona, Malaga CF and Inter Miami. Names and numbers are based on the lettering of the real kits.",
+   "id": "fat-asf-pag",
+   "nombre": "Fat ASF",
+   "descripcion": "FAT ASF — Beta 0.5.0 🍔Jason y Lucia, edición XXL. Un mod de GTA VI",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/football-shirts-pack-inter-miami-real-madrid-barcelona-malaga-jason-lucia/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4633/gallery-3fdfad18fd93c244c3372ebd2bae6241/photo-039a22e12a5b6a7c953f0cfdef8b6aef.webp",
+   "pagina": "https://gta6-mods.fr/es/fat-asf/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1236/gallery-e9978fe0b980611af468a1c8b9557b84/photo-a7bb9b62b60da5bf27d38e6cdf33fc77.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-21T12:00:00Z"
   },
@@ -12931,12 +13012,12 @@
    "alta": "2026-12-23T12:00:00Z"
   },
   {
-   "id": "jason-as-kodak-black-pag",
-   "nombre": "Jason as Kodak Black",
-   "descripcion": "Juega como Kodak Black durante todo el juego. Jason lleva su cara, cuerpo, pelo y ropa, pero por debajo sigue siendo Jason, con las mismas animaciones, teléfono y progreso de la historia. Esto no es un intercambio de modelo, y está diseñado para evitar los pro…",
+   "id": "football-shirts-pack-inter-miami-r-pag",
+   "nombre": "Football Shirts Pack – Inter Miami, Real Madrid, Barcelona &",
+   "descripcion": "Four football shirts for Jason and Lucia, with their name and number 10 on the back: Real Madrid, FC Barcelona, Malaga CF and Inter Miami. Names and numbers are based on the lettering of the real kits.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/jason-as-kodak-black/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1934/gallery-82cdc044e01d1f27f5900df425b813ac/photo-c90a15fd2358ff0d7669365862aacb7d.webp",
+   "pagina": "https://gta6-mods.fr/es/football-shirts-pack-inter-miami-real-madrid-barcelona-malaga-jason-lucia/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4633/gallery-3fdfad18fd93c244c3372ebd2bae6241/photo-039a22e12a5b6a7c953f0cfdef8b6aef.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-21T12:00:00Z"
   },
@@ -12971,14 +13052,14 @@
    "alta": "2026-12-23T12:00:00Z"
   },
   {
-   "id": "psg-jordan-2026-27-endzone-collect-pag",
-   "nombre": "PSG × Jordan 2026/27 — Endzone Collection",
-   "descripcion": "Encuentra la colección PSG × Jordan 2026/27 en Endzone en Washington Beach, cerca de Bean Machine Coffee. Busca los escudos del PSG en el escaparate y luego el cartel de Paris Jordan sobre la pared de camisetas.",
+   "id": "liverpool-kit-replacer-for-the-bri-pag",
+   "nombre": "Liverpool Kit replacer for the Briggs 49 Jersey",
+   "descripcion": "Convierte la **Briggs 49 Jersey (White & Blue)** de Jason de la tienda Endzone en un uniforme local rojo del Liverpool.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/psg-x-jordan-2026-27-endzone-collection/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4353/gallery-b08a1843f56553ff06eea5d7c8c8c1ec/photo-c518e39f41d23ecd3209fa44d8965d53.webp",
-   "motivo": "su página solo enlaza 0x000null/vicerpf (lo que necesita, no el mod)",
-   "alta": "2026-12-20T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/liverpool-kit-replacer-for-the-briggs-49-jersey/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2058/gallery-873803485a99731a8fa1a30cad0fe2b8/photo-df415d98390b0096f6256a487728b9c8.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-21T12:00:00Z"
   },
   {
    "id": "autopilot-your-car-drives-itself-pag",
@@ -13011,12 +13092,12 @@
    "alta": "2026-12-23T12:00:00Z"
   },
   {
-   "id": "vasco-da-gama-home-jersey-jason-pag",
-   "nombre": "Vasco da Gama Home Jersey (Jason)",
-   "descripcion": "Black Vasco da Gama shirt for Jason, with a diagonal white sash, centered red cross, and white details on the collar and sleeves. Replaces the Vintage V-Rock T-Shirt (Faded Black) in story mode. The download includes the installer and tutorial.",
+   "id": "the-burnt-peanut-playable-characte-pag",
+   "nombre": "The Burnt Peanut – Playable Character [VicePeds]",
+   "descripcion": "The Burnt Peanut has officially arrived in GTA VI! 🥜",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/vasco-da-gama-home-jersey-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-6f4416450e415e46aa4070782b5f5d31/photo-fe3857f27edcec3abeefb152aa12a8ba.webp",
+   "pagina": "https://gta6-mods.fr/es/the-burnt-peanut-playable-character-vicepeds/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-78ab4e4006d9de1019883216c863029d/photo-3b58d8e39f095db90c9279f46ffa92c2.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
@@ -13051,12 +13132,12 @@
    "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "bangu-home-jersey-jason-pag",
-   "nombre": "Bangu Home Jersey (Jason)",
-   "descripcion": "Bangu shirt for Jason, with a central red stripe, club crest and sleeve details. The mod replaces the texture of the MID Strike Twice T-Shirt (Black). The same texture also appears on the blue and green variants, which share the texture. The tutorial is includ…",
+   "id": "corinthians-home-jersey-jason-pag",
+   "nombre": "Corinthians Home Jersey (Jason)",
+   "descripcion": "A Corinthians game jersey for Jason, with a white body, black raglan sleeves, and the club crest centered below the Nike logo. Version 1.1 fixes the pinkish areas that appeared around the shoulders, collar, sides, and hem.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/bangu-home-jersey-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-1e2dc3e8637ef04c13df3494aa2c0e3a/photo-ac84ae38098c309cee22aa21b9078a26.webp",
+   "pagina": "https://gta6-mods.fr/es/corinthians-home-jersey-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-2c162d04f47916c32a69c58b1c1830f4/photo-b5800b804f80543bee5e3252a2a27d26.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
@@ -13091,12 +13172,12 @@
    "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "fluminense-jersey-crop-top-jason-a-pag",
-   "nombre": "Fluminense Jersey & Crop Top (Jason and Lucia)",
-   "descripcion": "Camiseta tricolor del Fluminense para Jason y top de tirantes para Lucia, ambos con las rayas y el escudo del club. La descarga incluye los dos modelos y el tutorial. Puedes instalar una prenda o las dos. En el modo historia, el método confirmado para equipar…",
+   "id": "cyber-leek-playable-tactical-veget-pag",
+   "nombre": "Cyber Leek – Playable Tactical Vegetable [VicePeds]",
+   "descripcion": "SOLO ARREGLANDO ALGUNAS FUGAS",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/fluminense-jersey-crop-top-jason-and-lucia/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-005e18c7eb01f118151466a69bdd5e6a/photo-2137b839335292e6f321989392f0363a.webp",
+   "pagina": "https://gta6-mods.fr/es/cyber-leek-playable-tactical-vegetable-vicepeds/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-bba2bb70af7bde30c1254d8f8fb29c1d/photo-1670df8c95fe0cd1dbf353c935f523d9.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
@@ -13131,12 +13212,12 @@
    "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "flamengo-home-jersey-de-arrascaeta-pag",
-   "nombre": "Flamengo Home Jersey – De Arrascaeta #10 (Jason)",
-   "descripcion": "Flamengo’s red-and-black jersey for Jason, featuring the name « DE ARRASCAETA » and the number 10 on the back.After installing the mod, look for the « Vice City Manatees Jersey (Black) » at the Eris Downtown store; it costs $119 in-game.An installation tutoria…",
+   "id": "tesla-optimus-playable-humanoid-ro-pag",
+   "nombre": "Tesla Optimus – Playable Humanoid Robot [VicePeds]",
+   "descripcion": "¡Tesla Optimus ha llegado a Vice City!",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/flamengo-home-jersey-de-arrascaeta-10-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-54310b5eb1e817a39429c73bdd418c07/photo-7942c3841bdf8e1efa94bd53fe6f383b.webp",
+   "pagina": "https://gta6-mods.fr/es/tesla-optimus-playable-humanoid-robot-vicepeds/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-4faeff948fa3844559d2c31b30ac68a6/photo-d511316b34c49024d35a10950c893293.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
@@ -13171,13 +13252,13 @@
    "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "vinny-vinesauce-s-hat-pag",
-   "nombre": "Vinny Vinesauce’s Hat",
-   "descripcion": "Convierte la Gorra Buck and Bait (logotipo del ciervo negro) en el famoso sombrero que lleva vinny vinesauce.",
+   "id": "botafogo-home-jersey-7-jason-pag",
+   "nombre": "Botafogo Home Jersey #7 (Jason)",
+   "descripcion": "Botafogo black-and-white shirt for Jason, with the Lone Star on the chest and the number 7 on the back. Version 1.2 improves the alignment of the stripes on the shoulders and sleeves. The mod replaces the Imponte Ruiner T-Shirt (Faded Black) in story mode.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/vinny-vinesauces-hat/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4598/gallery-564a76db80f164a2d3655a51820e32aa/photo-7fd63174e68a6068da7154b65ac1ba5b.webp",
-   "motivo": "su página solo enlaza 0x000null/vicerpf (lo que necesita, no el mod)",
+   "pagina": "https://gta6-mods.fr/es/botafogo-home-jersey-7-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-27f15dfb90962fbf643b94eff0eedbf0/photo-9b65f458ba830e7d8db242174cb5236b.webp",
+   "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
   {
@@ -13211,12 +13292,12 @@
    "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "the-burnt-peanut-playable-characte-pag",
-   "nombre": "The Burnt Peanut – Playable Character [VicePeds]",
-   "descripcion": "The Burnt Peanut has officially arrived in GTA VI! 🥜",
+   "id": "bahia-tricolor-jersey-jason-pag",
+   "nombre": "Bahia Tricolor Jersey (Jason)",
+   "descripcion": "Camiseta tricolor del Esporte Clube Bahia para Jason, con rayas espejadas, mangas azules, cuello blanco en V y escudo con dos estrellas. En la espalda, el detalle BBMP · 1931 rinde homenaje al club. Sustituye a la Briggs 49 Jersey (White & Blue) en el modo his…",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/the-burnt-peanut-playable-character-vicepeds/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-78ab4e4006d9de1019883216c863029d/photo-3b58d8e39f095db90c9279f46ffa92c2.webp",
+   "pagina": "https://gta6-mods.fr/es/bahia-tricolor-jersey-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-9e8d1d11b2441b99964b5beba94482b2/photo-163fa3f6dd7652fd7b50f3d22885cc7c.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
@@ -13251,12 +13332,12 @@
    "alta": "2026-12-22T12:00:00Z"
   },
   {
-   "id": "corinthians-home-jersey-jason-pag",
-   "nombre": "Corinthians Home Jersey (Jason)",
-   "descripcion": "A Corinthians game jersey for Jason, with a white body, black raglan sleeves, and the club crest centered below the Nike logo. Version 1.1 fixes the pinkish areas that appeared around the shoulders, collar, sides, and hem.",
+   "id": "shared-tattoos-mod-jason-lucia-all-pag",
+   "nombre": "Shared Tattoos Mod (Jason & Lucia — All Parlors)",
+   "descripcion": "Hace que los 737 tatuajes únicos de Grand Theft Auto VI estén disponibles para Jason y Lucia en todos los estudios de tatuajes, en las 11 zonas del cuerpo.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/corinthians-home-jersey-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-2c162d04f47916c32a69c58b1c1830f4/photo-b5800b804f80543bee5e3252a2a27d26.webp",
+   "pagina": "https://gta6-mods.fr/es/shared-tattoos-mod-jason-lucia-all-parlors/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4549/gallery-db263a2be065332be04d2976b0a0daa5/photo-870174e8ecb1900bab3669c9867eccc7.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
@@ -13280,13 +13361,13 @@
    "motivo": "sin GitHub"
   },
   {
-   "id": "cyber-leek-playable-tactical-veget-pag",
-   "nombre": "Cyber Leek – Playable Tactical Vegetable [VicePeds]",
-   "descripcion": "SOLO ARREGLANDO ALGUNAS FUGAS",
+   "id": "vinny-vinesauce-s-hat-pag",
+   "nombre": "Vinny Vinesauce’s Hat",
+   "descripcion": "Convierte la Gorra Buck and Bait (logotipo del ciervo negro) en el famoso sombrero que lleva vinny vinesauce.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/cyber-leek-playable-tactical-vegetable-vicepeds/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-bba2bb70af7bde30c1254d8f8fb29c1d/photo-1670df8c95fe0cd1dbf353c935f523d9.webp",
-   "motivo": "sin GitHub",
+   "pagina": "https://gta6-mods.fr/es/vinny-vinesauces-hat/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4598/gallery-564a76db80f164a2d3655a51820e32aa/photo-7fd63174e68a6068da7154b65ac1ba5b.webp",
+   "motivo": "su página solo enlaza 0x000null/vicerpf (lo que necesita, no el mod)",
    "alta": "2026-12-20T12:00:00Z"
   },
   {
@@ -13310,13 +13391,13 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "tesla-optimus-playable-humanoid-ro-pag",
-   "nombre": "Tesla Optimus – Playable Humanoid Robot [VicePeds]",
-   "descripcion": "¡Tesla Optimus ha llegado a Vice City!",
+   "id": "psg-jordan-2026-27-endzone-collect-pag",
+   "nombre": "PSG × Jordan 2026/27 — Endzone Collection",
+   "descripcion": "Encuentra la colección PSG × Jordan 2026/27 en Endzone en Washington Beach, cerca de Bean Machine Coffee. Busca los escudos del PSG en el escaparate y luego el cartel de Paris Jordan sobre la pared de camisetas.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/tesla-optimus-playable-humanoid-robot-vicepeds/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-3954/gallery-4faeff948fa3844559d2c31b30ac68a6/photo-d511316b34c49024d35a10950c893293.webp",
-   "motivo": "sin GitHub",
+   "pagina": "https://gta6-mods.fr/es/psg-x-jordan-2026-27-endzone-collection/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4353/gallery-b08a1843f56553ff06eea5d7c8c8c1ec/photo-c518e39f41d23ecd3209fa44d8965d53.webp",
+   "motivo": "su página solo enlaza 0x000null/vicerpf (lo que necesita, no el mod)",
    "alta": "2026-12-20T12:00:00Z"
   },
   {
@@ -13340,12 +13421,12 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "gr-mio-home-jersey-10-jason-pag",
-   "nombre": "Grêmio Home Jersey #10 (Jason)",
-   "descripcion": "Faded Flamingos T-Shirt (Stained White Heather Melange)",
+   "id": "vasco-da-gama-home-jersey-jason-pag",
+   "nombre": "Vasco da Gama Home Jersey (Jason)",
+   "descripcion": "Black Vasco da Gama shirt for Jason, with a diagonal white sash, centered red cross, and white details on the collar and sleeves. Replaces the Vintage V-Rock T-Shirt (Faded Black) in story mode. The download includes the installer and tutorial.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/gremio-home-jersey-10-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-aa2f398c0151e6367096f80fb10513ce/photo-79fa83966ed22a5fd72c516f265ebd98.webp",
+   "pagina": "https://gta6-mods.fr/es/vasco-da-gama-home-jersey-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-6f4416450e415e46aa4070782b5f5d31/photo-fe3857f27edcec3abeefb152aa12a8ba.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
@@ -13370,12 +13451,12 @@
    "alta": "2026-12-20T12:00:00Z"
   },
   {
-   "id": "botafogo-home-jersey-7-jason-pag",
-   "nombre": "Botafogo Home Jersey #7 (Jason)",
-   "descripcion": "Botafogo black-and-white shirt for Jason, with the Lone Star on the chest and the number 7 on the back. Version 1.2 improves the alignment of the stripes on the shoulders and sleeves. The mod replaces the Imponte Ruiner T-Shirt (Faded Black) in story mode.",
+   "id": "bangu-home-jersey-jason-pag",
+   "nombre": "Bangu Home Jersey (Jason)",
+   "descripcion": "Bangu shirt for Jason, with a central red stripe, club crest and sleeve details. The mod replaces the texture of the MID Strike Twice T-Shirt (Black). The same texture also appears on the blue and green variants, which share the texture. The tutorial is includ…",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/botafogo-home-jersey-7-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-27f15dfb90962fbf643b94eff0eedbf0/photo-9b65f458ba830e7d8db242174cb5236b.webp",
+   "pagina": "https://gta6-mods.fr/es/bangu-home-jersey-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-1e2dc3e8637ef04c13df3494aa2c0e3a/photo-ac84ae38098c309cee22aa21b9078a26.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
@@ -13400,12 +13481,12 @@
    "muestra": true
   },
   {
-   "id": "bahia-tricolor-jersey-jason-pag",
-   "nombre": "Bahia Tricolor Jersey (Jason)",
-   "descripcion": "Camiseta tricolor del Esporte Clube Bahia para Jason, con rayas espejadas, mangas azules, cuello blanco en V y escudo con dos estrellas. En la espalda, el detalle BBMP · 1931 rinde homenaje al club. Sustituye a la Briggs 49 Jersey (White & Blue) en el modo his…",
+   "id": "fluminense-jersey-crop-top-jason-a-pag",
+   "nombre": "Fluminense Jersey & Crop Top (Jason and Lucia)",
+   "descripcion": "Camiseta tricolor del Fluminense para Jason y top de tirantes para Lucia, ambos con las rayas y el escudo del club. La descarga incluye los dos modelos y el tutorial. Puedes instalar una prenda o las dos. En el modo historia, el método confirmado para equipar…",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/bahia-tricolor-jersey-jason/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-9e8d1d11b2441b99964b5beba94482b2/photo-163fa3f6dd7652fd7b50f3d22885cc7c.webp",
+   "pagina": "https://gta6-mods.fr/es/fluminense-jersey-crop-top-jason-and-lucia/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-005e18c7eb01f118151466a69bdd5e6a/photo-2137b839335292e6f321989392f0363a.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
@@ -13430,12 +13511,12 @@
    "muestra": true
   },
   {
-   "id": "shared-tattoos-mod-jason-lucia-all-pag",
-   "nombre": "Shared Tattoos Mod (Jason & Lucia — All Parlors)",
-   "descripcion": "Hace que los 737 tatuajes únicos de Grand Theft Auto VI estén disponibles para Jason y Lucia en todos los estudios de tatuajes, en las 11 zonas del cuerpo.",
+   "id": "flamengo-home-jersey-de-arrascaeta-pag",
+   "nombre": "Flamengo Home Jersey – De Arrascaeta #10 (Jason)",
+   "descripcion": "Flamengo’s red-and-black jersey for Jason, featuring the name « DE ARRASCAETA » and the number 10 on the back.After installing the mod, look for the « Vice City Manatees Jersey (Black) » at the Eris Downtown store; it costs $119 in-game.An installation tutoria…",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/shared-tattoos-mod-jason-lucia-all-parlors/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4549/gallery-db263a2be065332be04d2976b0a0daa5/photo-870174e8ecb1900bab3669c9867eccc7.webp",
+   "pagina": "https://gta6-mods.fr/es/flamengo-home-jersey-de-arrascaeta-10-jason/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-4036/gallery-54310b5eb1e817a39429c73bdd418c07/photo-7942c3841bdf8e1efa94bd53fe6f383b.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-20T12:00:00Z"
   },
@@ -13460,12 +13541,12 @@
    "muestra": true
   },
   {
-   "id": "animal-play-pag",
-   "nombre": "Animal play",
-   "descripcion": "Te permite jugar como cualquier animal del juego y transformar partes de animales en ti",
+   "id": "ghost-mw4-for-jason-call-of-duty-pag",
+   "nombre": "Ghost MW4 for Jason | Call of Duty",
+   "descripcion": "Juega como Simon “Ghost” Riley de Call of Duty en el modo historia de GTA VI. Este atuendo completo para Jason incluye la máscara de calavera, los auriculares, el poncho de dos caras, el equipo táctico, los guantes y las botas. Los guantes están riggeados en 3…",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/animalsplay/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2780/gallery-22026448b3b9f82a5b9dc8920debe6cb/photo-a63b0233849f98cb87994fab7acce797.webp",
+   "pagina": "https://gta6-mods.fr/es/ghost-mw4-for-jason-call-of-duty/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2907/gallery-6b4787321a52875b6365a8157b54353c/photo-aa97b2255621b6ba4487a74c8cc41123.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-18T12:00:00Z"
   },
@@ -13490,12 +13571,12 @@
    "muestra": true
   },
   {
-   "id": "ghost-mw4-for-jason-call-of-duty-pag",
-   "nombre": "Ghost MW4 for Jason | Call of Duty",
-   "descripcion": "Juega como Simon “Ghost” Riley de Call of Duty en el modo historia de GTA VI. Este atuendo completo para Jason incluye la máscara de calavera, los auriculares, el poncho de dos caras, el equipo táctico, los guantes y las botas. Los guantes están riggeados en 3…",
+   "id": "animal-play-pag",
+   "nombre": "Animal play",
+   "descripcion": "Te permite jugar como cualquier animal del juego y transformar partes de animales en ti",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/ghost-mw4-for-jason-call-of-duty/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2907/gallery-6b4787321a52875b6365a8157b54353c/photo-aa97b2255621b6ba4487a74c8cc41123.webp",
+   "pagina": "https://gta6-mods.fr/es/animalsplay/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-2780/gallery-22026448b3b9f82a5b9dc8920debe6cb/photo-a63b0233849f98cb87994fab7acce797.webp",
    "motivo": "sin GitHub",
    "alta": "2026-12-18T12:00:00Z"
   },
@@ -13520,14 +13601,14 @@
    "muestra": true
   },
   {
-   "id": "glove-compartment-glove-customizat-pag",
-   "nombre": "Glove Compartment – Glove Customization",
-   "descripcion": "Choose from 124 pairs of gloves for Jason and 111 for Lucia in the game’s own wardrobe, including hidden, story-exclusive and NPC styles.",
+   "id": "bodykit-body-shape-and-live-weight-pag",
+   "nombre": "BodyKit: Body Shape and Live Weight Gain",
+   "descripcion": "BodyKit 1.0.0: live weight gain for Lucia and Jason",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/glove-compartment-glove-customization/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-cfe24af71b1c68fa92757c5214474ee9/photo-9590a7c7965be066408117a4d567633c.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-17T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/bodykit-body-shape-and-live-weight-gain/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1153/gallery-1feefa9d10f926e903da17c202c7d973/photo-d5e99e92b0cb89afb271b9c86b7dca08.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-14T12:00:00Z"
   },
   {
    "id": "lights-out-pag",
@@ -13550,14 +13631,14 @@
    "muestra": true
   },
   {
-   "id": "jason-8k-ultra-hd-character-textur-pag",
-   "nombre": "Jason 8K – Ultra HD Character Textures",
-   "descripcion": "Jason 8K mejora las texturas del personaje de Jason con una revisión completa en alta resolución diseñada para el juego en primeros planos, las cinemáticas, las capturas de pantalla y las grabaciones cinematográficas.",
+   "id": "guilty-pleasure-striper-model-swap-pag",
+   "nombre": "Guilty Pleasure – Striper Model Swaper",
+   "descripcion": "Usa solo 1. El entrenador tiene una función extra. La fuente está dentro para ambos.Permite intercambiar principalmente a las bailarinas de Strip Club por Vicky, Mandy y Lucia. El entrenador añade un Jason un poco con errores como bailarina.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/jason-8k-ultra-hd-character-textures/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/3949-jason-8k-ultra-hd-character-textures/attachment-3942-f724378cb1617650af86-jason.webp",
-   "motivo": "de muestra: aún sin archivo",
-   "muestra": true
+   "pagina": "https://gta6-mods.fr/es/guilty-pleasure-striper-model-swaper-lucia-swaper/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1008/gallery-8f3e9955e4a5e1978a82bd570befd720/photo-b5a8c187c9d53bc29f3edc37e5ae023c.webp",
+   "motivo": "sin GitHub",
+   "alta": "2026-12-14T12:00:00Z"
   },
   {
    "id": "stop-shooting-g-d-i-pag",
@@ -13580,14 +13661,14 @@
    "muestra": true
   },
   {
-   "id": "guilty-pleasure-striper-model-swap-pag",
-   "nombre": "Guilty Pleasure – Striper Model Swaper",
-   "descripcion": "Usa solo 1. El entrenador tiene una función extra. La fuente está dentro para ambos.Permite intercambiar principalmente a las bailarinas de Strip Club por Vicky, Mandy y Lucia. El entrenador añade un Jason un poco con errores como bailarina.",
+   "id": "too-much-baggage-stash-bag-customi-pag",
+   "nombre": "Too Much Baggage – Stash Bag Customization",
+   "descripcion": "Choose from 19 stash bags in the game’s own wardrobe, and give each of Jason and Lucia’s outfits its own bag.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/guilty-pleasure-striper-model-swaper-lucia-swaper/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1008/gallery-8f3e9955e4a5e1978a82bd570befd720/photo-b5a8c187c9d53bc29f3edc37e5ae023c.webp",
+   "pagina": "https://gta6-mods.fr/es/too-much-baggage-stash-bag-customization/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-e40e3c7433cc5cfa04840c602e2beb26/photo-f15469aecf30edfcae142a60a4a8ec08.webp",
    "motivo": "sin GitHub",
-   "alta": "2026-12-14T12:00:00Z"
+   "alta": "2026-12-13T12:00:00Z"
   },
   {
    "id": "havenautosalon-custom-car-dealersh-pag",
@@ -13610,14 +13691,14 @@
    "muestra": true
   },
   {
-   "id": "bodykit-body-shape-and-live-weight-pag",
-   "nombre": "BodyKit: Body Shape and Live Weight Gain",
-   "descripcion": "BodyKit 0.2.2: Forma corporal y aumento de peso en vivo para Jason y Lucia",
+   "id": "vicky-love-pag",
+   "nombre": "Vicky Love",
+   "descripcion": "Juega todo el juego como Vicky, en lugar de Lucia: jugabilidad, misiones y cinemáticas. Un solo archivo, sin menú, nada que configurar.",
    "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/bodykit-body-shape-and-live-weight-gain/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-1153/gallery-1feefa9d10f926e903da17c202c7d973/photo-d5e99e92b0cb89afb271b9c86b7dca08.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-14T12:00:00Z"
+   "pagina": "https://gta6-mods.fr/es/vicky-love/",
+   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-0eb96072e91802b659a1eea86f9e002d/photo-6df26a70c19849a7f0bcb54c4a673fb0.webp",
+   "motivo": "sin release descargable",
+   "alta": "2026-12-11T12:00:00Z"
   },
   {
    "id": "powell-s-construction-and-lumber-pag",
@@ -13640,16 +13721,6 @@
    "muestra": true
   },
   {
-   "id": "too-much-baggage-stash-bag-customi-pag",
-   "nombre": "Too Much Baggage – Stash Bag Customization",
-   "descripcion": "Choose from 19 stash bags in the game’s own wardrobe, and give each of Jason and Lucia’s outfits its own bag.",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/too-much-baggage-stash-bag-customization/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-585/gallery-e40e3c7433cc5cfa04840c602e2beb26/photo-f15469aecf30edfcae142a60a4a8ec08.webp",
-   "motivo": "sin GitHub",
-   "alta": "2026-12-13T12:00:00Z"
-  },
-  {
    "id": "darkfog-spoiler-free-map-fog-pag",
    "nombre": "DarkFog: Spoiler-Free Map Fog",
    "descripcion": "Darkens the fog of war on the pause map. Uses a fully-automated ReShade shader plus a small VISE .asi plugin that switches between the day and night map profile at the in-game sunrise and sunset times (seasonal time change accounted).",
@@ -13668,16 +13739,6 @@
    "foto": "https://img.gta6-mods.fr/images-mods/2026/3993-nomad-24-travel-trailer/attachment-3986-464954d9c394c19dd7f8-caravane.webp",
    "motivo": "de muestra: aún sin archivo",
    "muestra": true
-  },
-  {
-   "id": "vicky-love-pag",
-   "nombre": "Vicky Love",
-   "descripcion": "Juega todo el juego como Vicky, en lugar de Lucia: jugabilidad, misiones y cinemáticas. Un solo archivo, sin menú, nada que configurar.",
-   "categoria": "Jugador",
-   "pagina": "https://gta6-mods.fr/es/vicky-love/",
-   "foto": "https://img.gta6-mods.fr/images-mods/2026/user-560/gallery-0eb96072e91802b659a1eea86f9e002d/photo-6df26a70c19849a7f0bcb54c4a673fb0.webp",
-   "motivo": "sin release descargable",
-   "alta": "2026-12-11T12:00:00Z"
   },
   {
    "id": "no-police-scanner-remove-the-polic-pag",
