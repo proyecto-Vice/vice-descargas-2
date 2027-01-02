@@ -376,7 +376,7 @@
    },
    "exeOriginal": "yotikz.exe",
    "buildwatch": {
-    "nota": 30,
+    "nota": 27,
     "nueva": false,
     "nombre": "yotikz",
     "graficas": [
@@ -690,13 +690,13 @@
    "descripcion": "Solo versiones larp. Luces de emergencia: hace que las luces rojas y azules de los coches de policía y emergencias iluminen la calle, los edificios y los coches de alrededor. Solo se nota en coches con sirena. Cómo se usa: súbete a un coche de policía y pulsa el botón de la sirena del juego (una vez: solo luces, otra: persecución con sirena, otra: apagado). Fin: siguiente patrón de luces, AvPág: el anterior. Abajo a la derecha sale su panel (necesita Pantalla en ventana o sin bordes). Se ajusta en mods\\VIbrant.ini.",
    "destino": "motor",
    "activo": true,
-   "url": "https://github.com/properrrr/VIbrant/releases/download/v0.15.10/VIbrant-v0.15.10-Source.zip",
-   "sha": "01dcd7ce500f9eef45594b1cbd001788d51160a23613522dac156decf8b00d66",
-   "tam": 1608822,
-   "fecha": "2026-12-29T21:33:39+00:00",
+   "url": "https://github.com/properrrr/VIbrant/releases/download/v0.15.11/VIbrant-v0.15.11-Source.zip",
+   "sha": "9e2d032c8a23b39d866ddaab7fd48ef8f18067fa7db9e19a4aee51ea0e0cdb84",
+   "tam": 1639904,
+   "fecha": "2027-01-02T07:07:43+00:00",
    "fuenteId": "1494509915",
    "fuenteZip": "^VIbrant-.*\\.zip$",
-   "fuenteVersion": "v0.15.10",
+   "fuenteVersion": "v0.15.11",
    "categoria": "Gráficos",
    "mapa": [
     [
@@ -10943,7 +10943,7 @@
     "desc": ""
    }
   ],
-  "fecha": "2027-01-02T00:10:40+00:00"
+  "fecha": "2027-01-02T07:07:42+00:00"
  },
  "modsWeb": [
   {
